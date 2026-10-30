@@ -20,7 +20,7 @@ public final class EitanSeatEntity extends SeatEntity {
     private SubLevel body(){var c=SubLevelContainer.getContainer(level());return c==null||bodyId==null?null:c.getSubLevel(bodyId);}
     public EitanController controller(){var b=body();if(b==null)return null;var p=b.getPlot().getCenterBlock().offset(relativeControl);return level().getBlockEntity(p) instanceof EitanController c?c:null;}
     public boolean matches(EitanController c){var b=c.body();return b!=null&&b.getUniqueId().equals(bodyId)&&c.getBlockPos().subtract(b.getPlot().getCenterBlock()).equals(relativeControl);}
-    private Vec3 feet(EitanController c){var s=EitanData.SEATS.get(seat);return c.world(s.x(),s.y()-.62,s.z()+(seat==0?.16:0));}
+    private Vec3 feet(EitanController c){var s=EitanData.SEATS.get(seat);return c.world(s.x(),s.y()-EitanSeatedPose.FOOT_DROP,s.z()+(seat==0?.16:0));}
     private float heading(){var b=body();if(b==null)return 180;var f=b.logicalPose().transformNormal(new Vector3d(0,0,-1));return (float)Math.toDegrees(Math.atan2(-f.x,f.z));}
     public float initialYaw(){var s=EitanData.SEATS.get(seat);return heading()+(s.inward()?(s.x()<0?90:-90):0);}
     @Override protected void positionRider(Entity passenger,Entity.MoveFunction move){if(hasPassenger(passenger)){var p=getPassengerRidingPosition(passenger);move.accept(passenger,p.x,p.y,p.z);}}

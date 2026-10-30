@@ -1,0 +1,1000 @@
+{
+  "revision": "E01-R12",
+  "geometry_sha256": "392088c20f678bbd6cde4abae7cf9a167de5ac626a3d5c740e399f65a42bcd8c",
+  "assembly_sha256": "d8f595f06d595548b4686dcc6aeb3080b413042a14ef75431c6cd036f45ab41b",
+  "passed": false,
+  "sheet_objects": [
+    "aft passage floor extension",
+    "central floor",
+    "continuous ramp frame",
+    "fixed ramp jamb -1",
+    "fixed ramp jamb 1",
+    "inner side floor underlap -1",
+    "inner side floor underlap 1",
+    "interior liner -1",
+    "interior liner 1",
+    "projecting aft hull shoulder -1",
+    "projecting aft hull shoulder 1",
+    "ramp door leaf",
+    "ramp door lower rebate",
+    "ramp door rebate -1",
+    "ramp door rebate 1",
+    "ramp side seal -1",
+    "ramp side seal 1",
+    "recessed aft roof lintel",
+    "troop roof"
+  ],
+  "closed_joint_rays": 524160,
+  "miss_count": 66474,
+  "miss_samples": [
+    [
+      "rear aperture",
+      -1,
+      -0.7105,
+      0.8825
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7105,
+      0.8825
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7105,
+      2.4975
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7105,
+      2.4975
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7105,
+      2.5025
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7105,
+      2.5025
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7105,
+      2.5075000000000003
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7105,
+      2.5075000000000003
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7105,
+      2.5125
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7105,
+      2.5125
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7055,
+      0.8825
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7055,
+      0.8825
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7055,
+      2.4975
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7055,
+      2.4975
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7055,
+      2.5025
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7055,
+      2.5025
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7055,
+      2.5075000000000003
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7055,
+      2.5075000000000003
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7055,
+      2.5125
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7055,
+      2.5125
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.8825
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.8825
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.8875
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.8875
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.8925
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.8925
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.8975
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.8975
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9025
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9025
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9075
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9075
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9125
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9125
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9175
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9175
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9225
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9225
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9275
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9275
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9325
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9325
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9375
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9375
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9425
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9425
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9475
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9475
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9525
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9525
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9575
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9575
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9625
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9625
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9675
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9675
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9725
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9725
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9775
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9775
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9825
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9825
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9875
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9875
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9925
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9925
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      0.9975
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.9975
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0025
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0025
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0075
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0075
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0125
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0125
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0175
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0175
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0225
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0225
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0275
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0275
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0325
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0325
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0375
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0375
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0425
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0425
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0475
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0475
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0525
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0525
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0575
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0575
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0625
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0625
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0675
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0675
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0725
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0725
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0775000000000001
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0775000000000001
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0825
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0825
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0875
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0875
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0925
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0925
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.0975
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.0975
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1025
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1025
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1075
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1075
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1125
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1125
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1175
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1175
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1225
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1225
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1275
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1275
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1325
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1325
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1375
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1375
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1425
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1425
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1475
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1475
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1525
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1525
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1575
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1575
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1625
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1625
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1675
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1675
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1724999999999999
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1724999999999999
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1775
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1775
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1825
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1825
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1875
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1875
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1925
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1925
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.1975
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.1975
+    ],
+    [
+      "rear aperture",
+      -1,
+      -0.7005,
+      1.2025000000000001
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      1.2025000000000001
+    ]
+  ],
+  "backface_count": 5805,
+  "backface_samples": [
+    [
+      "rear aperture",
+      1,
+      -0.7105,
+      0.8775
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7055,
+      0.8775
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.7005,
+      0.8775
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.6955,
+      0.8775
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.6905,
+      0.8775
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.6855,
+      0.8775
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.6805,
+      0.8775
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.6755,
+      0.8775
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.6705,
+      0.8775
+    ],
+    [
+      "rear aperture",
+      1,
+      -0.6655,
+      0.8775
+    ]
+  ],
+  "rear_view_fan_rays": 13950,
+  "rear_fan_miss_count": 0,
+  "rear_fan_miss_samples": [],
+  "open_portal_samples": 18,
+  "opening_errors": [],
+  "scope": "Finite geometric sightlines; targeted seams sampled at 0.5 mm across and 2.5/5 mm along. Not continuous watertight certification or a native shader check."
+}

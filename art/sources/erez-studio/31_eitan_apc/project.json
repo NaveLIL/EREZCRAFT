@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "31_eitan_apc",
   "title": "Eitan APC E01 — Minecraft dimensional and articulated model",
-  "revision": "E01-R11",
+  "revision": "E01-R12",
   "purpose": "1:1 nominal Eitan game model, documented estimates, interior and prescribed opening kinematics. No real manufacturing or operational vehicle certification.",
   "units": {
     "length": "mm",
@@ -250,7 +250,7 @@
     },
     {
       "id": "GAME-NATIVE",
-      "text": "R11 new seat positions, brackets, door hinge, cabin and suspension need native drive/passenger/cold shader validation. Owner currently prohibits Minecraft launches; R10 evidence is historical.",
+      "text": "R12 raised seats and new compact rider/eye mixins require native client, armour, slope exit and cold shader validation. Owner prohibits Minecraft launches.",
       "method": "inspection",
       "required_for": [
         "concept"
@@ -307,7 +307,7 @@
       "id": "GAME-ADAPTER",
       "description": "Runtime validation is separate from the geometric concept gate.",
       "state": "accepted",
-      "rationale": "R11 is offline-verified only. Owner is playing on the server and prohibits new Minecraft processes. Production alpha.26/E01-R7 unchanged.",
+      "rationale": "R12 is offline-only: new rider/eye mixins, raised cushions and rear overlaps need native gameplay and cold shader checks. Owner currently prohibits Minecraft launches; production and owner profile unchanged.",
       "required_for": [
         "concept"
       ]
@@ -706,93 +706,193 @@
       "id": "R11-OVERLAY",
       "path": "tools/interior_r11.py",
       "role": "source",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "R11-BUILD",
       "path": "tools/build_cabin_r11.py",
       "role": "source",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "R11-CLEARANCE-PROBES",
       "path": "tools/probe_cabin_r11.py",
       "role": "source",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "R11-MOUNT-AUDIT",
       "path": "tools/audit_mounts_r11.py",
       "role": "source",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "R11-VERIFY",
       "path": "tools/verify_cabin_r11.py",
       "role": "source",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "R11-CABIN",
       "path": "reports/CABIN_R11.json",
       "role": "report",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "R11-PROBES",
       "path": "reports/CABIN_PROBES_R11.json",
       "role": "report",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "R11-MOUNTS",
       "path": "reports/CABIN_MOUNTS_R11.json",
       "role": "report",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "R11-STATIC-AUDIT",
       "path": "reports/CABIN_AUDIT_R11.json",
       "role": "report",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "R11-RENDER",
       "path": "tools/render_cabin_r11.py",
+      "role": "source",
+      "required_for": [],
+      "historical": true
+    },
+    {
+      "id": "R11-RENDER-CHECK",
+      "path": "reports/RENDER_R11.json",
+      "role": "report",
+      "required_for": [],
+      "historical": true
+    },
+    {
+      "id": "R11-MATERIALS-CHECK",
+      "path": "reports/PAINT_R11_CHECK.json",
+      "role": "report",
+      "required_for": [],
+      "historical": true
+    },
+    {
+      "id": "R12-OVERLAY",
+      "path": "tools/seating_r12.py",
       "role": "source",
       "required_for": [
         "concept"
       ]
     },
     {
-      "id": "R11-RENDER-CHECK",
-      "path": "reports/RENDER_R11.json",
+      "id": "R12-BUILD",
+      "path": "tools/build_cabin_r12.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R12-VERIFY",
+      "path": "tools/verify_seating_r12.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R12-CHECK",
+      "path": "reports/CABIN_R12.json",
       "role": "report",
       "required_for": [
         "concept"
       ]
     },
     {
-      "id": "R11-MATERIALS-CHECK",
-      "path": "reports/PAINT_R11_CHECK.json",
+      "id": "R12-BODY-PROBE",
+      "path": "tools/probe_seated_body_r12.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R12-BODY",
+      "path": "reports/SEATED_BODY_R12.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R12-RENDER",
+      "path": "tools/render_seating_r12.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R12-RENDER-CHECK",
+      "path": "reports/RENDER_R12.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R12-REAR",
+      "path": "tools/rear_r12.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R12-REAR-VERIFY",
+      "path": "tools/verify_rear_r12.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R12-REAR-CHECK",
+      "path": "reports/REAR_WALL_R12.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R12-SHELL-VERIFY",
+      "path": "tools/verify_shell_r12.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R12-SHELL-CHECK",
+      "path": "reports/CABIN_SHELL_R12.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R12-MATERIALS-CHECK",
+      "path": "reports/PAINT_R12_CHECK.json",
       "role": "report",
       "required_for": [
         "concept"

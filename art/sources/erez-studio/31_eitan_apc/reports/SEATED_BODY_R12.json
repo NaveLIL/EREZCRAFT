@@ -1,0 +1,544 @@
+{
+  "revision": "E01-R12",
+  "geometry_sha256": "fdb43bbfb2efd4d84b0e3857533a6c9055d0cfe60f13524669a3763d4964de65",
+  "contacts": [
+    {
+      "seat": "TROOP_SEAT_L1",
+      "body_part": "torso",
+      "obstacle": "TROOP_SEAT_L1 olive pad",
+      "aabb_depth_mm": [
+        340.0,
+        390.0,
+        27.05
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_L1",
+      "body_part": "leg -1",
+      "obstacle": "TROOP_SEAT_L1 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_L1",
+      "body_part": "leg 1",
+      "obstacle": "TROOP_SEAT_L1 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_L2",
+      "body_part": "torso",
+      "obstacle": "TROOP_SEAT_L2 olive pad",
+      "aabb_depth_mm": [
+        340.0,
+        390.0,
+        27.05
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_L2",
+      "body_part": "leg -1",
+      "obstacle": "TROOP_SEAT_L2 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_L2",
+      "body_part": "leg 1",
+      "obstacle": "TROOP_SEAT_L2 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_L3",
+      "body_part": "torso",
+      "obstacle": "TROOP_SEAT_L3 olive pad",
+      "aabb_depth_mm": [
+        340.0,
+        390.0,
+        27.05
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_L3",
+      "body_part": "leg -1",
+      "obstacle": "TROOP_SEAT_L3 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_L3",
+      "body_part": "leg 1",
+      "obstacle": "TROOP_SEAT_L3 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_L4",
+      "body_part": "torso",
+      "obstacle": "TROOP_SEAT_L4 olive pad",
+      "aabb_depth_mm": [
+        340.0,
+        390.0,
+        27.05
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_L4",
+      "body_part": "leg -1",
+      "obstacle": "TROOP_SEAT_L4 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_L4",
+      "body_part": "leg 1",
+      "obstacle": "TROOP_SEAT_L4 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_L5",
+      "body_part": "torso",
+      "obstacle": "TROOP_SEAT_L5 olive pad",
+      "aabb_depth_mm": [
+        340.0,
+        390.0,
+        27.05
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_L5",
+      "body_part": "leg -1",
+      "obstacle": "TROOP_SEAT_L5 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_L5",
+      "body_part": "leg 1",
+      "obstacle": "TROOP_SEAT_L5 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_R1",
+      "body_part": "torso",
+      "obstacle": "TROOP_SEAT_R1 olive pad",
+      "aabb_depth_mm": [
+        340.0,
+        390.0,
+        27.05
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_R1",
+      "body_part": "leg -1",
+      "obstacle": "TROOP_SEAT_R1 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_R1",
+      "body_part": "leg 1",
+      "obstacle": "TROOP_SEAT_R1 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_R2",
+      "body_part": "torso",
+      "obstacle": "TROOP_SEAT_R2 olive pad",
+      "aabb_depth_mm": [
+        340.0,
+        390.0,
+        27.05
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_R2",
+      "body_part": "leg -1",
+      "obstacle": "TROOP_SEAT_R2 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_R2",
+      "body_part": "leg 1",
+      "obstacle": "TROOP_SEAT_R2 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_R3",
+      "body_part": "torso",
+      "obstacle": "TROOP_SEAT_R3 olive pad",
+      "aabb_depth_mm": [
+        340.0,
+        390.0,
+        27.05
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_R3",
+      "body_part": "leg -1",
+      "obstacle": "TROOP_SEAT_R3 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_R3",
+      "body_part": "leg 1",
+      "obstacle": "TROOP_SEAT_R3 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_R4",
+      "body_part": "torso",
+      "obstacle": "TROOP_SEAT_R4 olive pad",
+      "aabb_depth_mm": [
+        340.0,
+        390.0,
+        27.05
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_R4",
+      "body_part": "leg -1",
+      "obstacle": "TROOP_SEAT_R4 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "TROOP_SEAT_R4",
+      "body_part": "leg 1",
+      "obstacle": "TROOP_SEAT_R4 olive pad",
+      "aabb_depth_mm": [
+        312.18,
+        200.68,
+        35.0
+      ]
+    },
+    {
+      "seat": "CREW_DRIVER",
+      "body_part": "torso",
+      "obstacle": "CREW_DRIVER back pad",
+      "aabb_depth_mm": [
+        410.0,
+        11.56,
+        400.0
+      ]
+    },
+    {
+      "seat": "CREW_DRIVER",
+      "body_part": "torso",
+      "obstacle": "CREW_DRIVER cushion",
+      "aabb_depth_mm": [
+        468.75,
+        535.56,
+        43.55
+      ]
+    },
+    {
+      "seat": "CREW_DRIVER",
+      "body_part": "leg -1",
+      "obstacle": "CREW_DRIVER cushion",
+      "aabb_depth_mm": [
+        248.45,
+        400.23,
+        100.0
+      ]
+    },
+    {
+      "seat": "CREW_DRIVER",
+      "body_part": "leg 1",
+      "obstacle": "CREW_DRIVER cushion",
+      "aabb_depth_mm": [
+        248.45,
+        400.23,
+        100.0
+      ]
+    },
+    {
+      "seat": "CREW_COMMANDER",
+      "body_part": "torso",
+      "obstacle": "CREW_COMMANDER back pad",
+      "aabb_depth_mm": [
+        410.0,
+        11.56,
+        400.0
+      ]
+    },
+    {
+      "seat": "CREW_COMMANDER",
+      "body_part": "torso",
+      "obstacle": "CREW_COMMANDER cushion",
+      "aabb_depth_mm": [
+        468.75,
+        445.56,
+        43.55
+      ]
+    },
+    {
+      "seat": "CREW_COMMANDER",
+      "body_part": "leg -1",
+      "obstacle": "CREW_COMMANDER cushion",
+      "aabb_depth_mm": [
+        248.45,
+        310.23,
+        100.0
+      ]
+    },
+    {
+      "seat": "CREW_COMMANDER",
+      "body_part": "leg 1",
+      "obstacle": "CREW_COMMANDER cushion",
+      "aabb_depth_mm": [
+        248.45,
+        310.23,
+        100.0
+      ]
+    },
+    {
+      "seat": "CREW_OPERATOR",
+      "body_part": "torso",
+      "obstacle": "CREW_OPERATOR back pad",
+      "aabb_depth_mm": [
+        410.0,
+        11.56,
+        400.0
+      ]
+    },
+    {
+      "seat": "CREW_OPERATOR",
+      "body_part": "torso",
+      "obstacle": "CREW_OPERATOR cushion",
+      "aabb_depth_mm": [
+        468.75,
+        445.56,
+        43.55
+      ]
+    },
+    {
+      "seat": "CREW_OPERATOR",
+      "body_part": "leg -1",
+      "obstacle": "CREW_OPERATOR cushion",
+      "aabb_depth_mm": [
+        248.97,
+        317.89,
+        100.0
+      ]
+    },
+    {
+      "seat": "CREW_OPERATOR",
+      "body_part": "leg 1",
+      "obstacle": "CREW_OPERATOR cushion",
+      "aabb_depth_mm": [
+        248.97,
+        317.89,
+        100.0
+      ]
+    }
+  ],
+  "passenger_contacts": [],
+  "feet": [
+    {
+      "seat": "TROOP_SEAT_L1",
+      "leg": "leg -1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_L1",
+      "leg": "leg 1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_L2",
+      "leg": "leg -1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_L2",
+      "leg": "leg 1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_L3",
+      "leg": "leg -1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_L3",
+      "leg": "leg 1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_L4",
+      "leg": "leg -1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_L4",
+      "leg": "leg 1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_L5",
+      "leg": "leg -1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_L5",
+      "leg": "leg 1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_R1",
+      "leg": "leg -1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_R1",
+      "leg": "leg 1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_R2",
+      "leg": "leg -1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_R2",
+      "leg": "leg 1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_R3",
+      "leg": "leg -1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_R3",
+      "leg": "leg 1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_R4",
+      "leg": "leg -1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "TROOP_SEAT_R4",
+      "leg": "leg 1",
+      "min_z_m": 1.2300362586975098,
+      "above_visual_floor_m": 0.35003625869750976
+    },
+    {
+      "seat": "CREW_DRIVER",
+      "leg": "leg -1",
+      "min_z_m": 0.8930047750473022,
+      "above_visual_floor_m": 0.013004775047302242
+    },
+    {
+      "seat": "CREW_DRIVER",
+      "leg": "leg 1",
+      "min_z_m": 0.8930047750473022,
+      "above_visual_floor_m": 0.013004775047302242
+    },
+    {
+      "seat": "CREW_COMMANDER",
+      "leg": "leg -1",
+      "min_z_m": 0.8930047750473022,
+      "above_visual_floor_m": 0.013004775047302242
+    },
+    {
+      "seat": "CREW_COMMANDER",
+      "leg": "leg 1",
+      "min_z_m": 0.8930047750473022,
+      "above_visual_floor_m": 0.013004775047302242
+    },
+    {
+      "seat": "CREW_OPERATOR",
+      "leg": "leg -1",
+      "min_z_m": 0.9022911190986633,
+      "above_visual_floor_m": 0.022291119098663326
+    },
+    {
+      "seat": "CREW_OPERATOR",
+      "leg": "leg 1",
+      "min_z_m": 0.9022911190986633,
+      "above_visual_floor_m": 0.022291119098663326
+    }
+  ],
+  "scope": "Neutral torso and rigid single-piece legs from the declared pose; armour, arms/items and dynamic animation remain native checks. Upholstery contact is retained for review, not silently suppressed."
+}

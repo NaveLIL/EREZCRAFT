@@ -7,7 +7,7 @@ for item in r['outputs']:
  f=AS/'textures/block/eitan'/(item['material']+'.png');assert sha(f)==item['sha256'],f
 # The already accepted original camouflage stays byte-identical.
 camo=next(i for i in old['outputs'] if i['material']=='exterior_camo');assert sha(AS/'textures/block/eitan/exterior_camo.png')==camo['output_sha256']
-vehicle=json.loads((ROOT/'src/main/resources/data/interstice/eitan/vehicle.json').read_text());revision=vehicle['revision'];assert revision in ['E01-R10','E01-R11']
+vehicle=json.loads((ROOT/'src/main/resources/data/interstice/eitan/vehicle.json').read_text());revision=vehicle['revision'];assert revision in ['E01-R10','E01-R11','E01-R12']
 assert len(vehicle['suspension_links'])==16 and len(vehicle['monitors'])==8
 assert sum(m.get('video_sector',-1)>=0 for m in vehicle['monitors'])==7
 ramp=[c for c in vehicle['cells'] if c['ramp_light']];assert ramp and all(c['light']==15 for c in ramp)

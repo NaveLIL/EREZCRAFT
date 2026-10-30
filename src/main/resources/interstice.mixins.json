@@ -23,7 +23,8 @@
     "SkatPlayerLoginMixin",
     "EitanPassengerLoadMixin",
     "EitanWheelContactMixin",
-    "EitanStepClearanceMixin"
+    "EitanStepClearanceMixin",
+    "EitanSeatedEyeMixin"
   ],
   "client": [
     "ClientLevelGeometryMixin",
@@ -57,7 +58,8 @@
     "EitanSensorSkyMixin",
     "EitanIrisCameraMixin",
     "EitanDhCameraMixin",
-    "EitanLevelRendererAccess"
+    "EitanLevelRendererAccess",
+    "EitanHumanoidPoseMixin"
   ],
   "injectors": {
     "defaultRequire": 1

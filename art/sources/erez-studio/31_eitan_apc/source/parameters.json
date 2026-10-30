@@ -1,5 +1,5 @@
 {
-  "revision": "E01-R11",
+  "revision": "E01-R12",
   "length_m": 8.35,
   "width_m": 3.34,
   "nominal_height_m": 3.12,
@@ -37,7 +37,7 @@
   "driver_eye_m": [
     -0.6,
     -1.92,
-    2.04
+    2.05390625
   ],
   "driver_initial_pitch_deg": 15,
   "external_camera_sector_deg": 150,
@@ -59,7 +59,27 @@
     "flat_top": 0.875
   },
   "feedback_revision": "Owner inspection 30 October: tyre beads, linked suspension, apertures, camera feeds, door rebate and ramp floodlight.",
-  "cabin_revision": "R11 packaging: neutral-pitch helmet yaw clearance, supported equipment, narrow ducts, clear access aisle and mounted seat hinges.",
+  "cabin_revision": "R12 raised cushions (~440 mm above floor), compact rider head/leg pose and matched eye height. R12 native verification pending.",
+  "seated_pose": {
+    "id": "compact-v1",
+    "player_scale": 0.9375,
+    "head_y_pixels": 4.2,
+    "head_drop_m": 0.24609375,
+    "eye_height_m": 1.37390625,
+    "body_pitch_rad": 0.5,
+    "body_forward_pixels": 4.0,
+    "leg_z_pixels": 0.0,
+    "feet_drop_m": 0.54,
+    "leg_pitch_rad": -0.92,
+    "low_crew_leg_pitch_rad": -1.0,
+    "troop_leg_pitch_rad": -1.4,
+    "troop_leg_z_pixels": 1.37,
+    "troop_leg_y_pixels": 11.8,
+    "leg_yaw_rad": 0.06,
+    "leg_roll_rad": 0.01,
+    "source": "Vanilla HumanoidModel crouching torso/head with riding legs adjusted down for the raised cushion; one-piece Minecraft legs, not a human joint simulation."
+  },
+  "rear_wall_revision": "R12 interior overlaps: close side/top/threshold and door header sightlines; preserve outward opening and source stern contour.",
   "paint_style": "Original sand/olive spotted exterior; solid cabin and dark wheelwell materials. Owner authorized replacement of the old tiled steel pattern on 2026-10-30.",
   "paint_uv": "Global uniform-scale box projection from closed vehicle coordinates; no per-panel or per-block repeat."
 }

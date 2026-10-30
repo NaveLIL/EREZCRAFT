@@ -1,9 +1,9 @@
 {
-  "revision": "E01-R11",
+  "revision": "E01-R12",
   "unit": "m",
   "geometry_authority": "source/eitan_E01.json",
   "parameters": {
-    "revision": "E01-R11",
+    "revision": "E01-R12",
     "length_m": 8.35,
     "width_m": 3.34,
     "nominal_height_m": 3.12,
@@ -41,7 +41,7 @@
     "driver_eye_m": [
       -0.6,
       -1.92,
-      2.04
+      2.05390625
     ],
     "driver_initial_pitch_deg": 15,
     "external_camera_sector_deg": 150,
@@ -63,7 +63,27 @@
       "flat_top": 0.875
     },
     "feedback_revision": "Owner inspection 30 October: tyre beads, linked suspension, apertures, camera feeds, door rebate and ramp floodlight.",
-    "cabin_revision": "R11 packaging: neutral-pitch helmet yaw clearance, supported equipment, narrow ducts, clear access aisle and mounted seat hinges.",
+    "cabin_revision": "R12 raised cushions (~440 mm above floor), compact rider head/leg pose and matched eye height. R12 native verification pending.",
+    "seated_pose": {
+      "id": "compact-v1",
+      "player_scale": 0.9375,
+      "head_y_pixels": 4.2,
+      "head_drop_m": 0.24609375,
+      "eye_height_m": 1.37390625,
+      "body_pitch_rad": 0.5,
+      "body_forward_pixels": 4.0,
+      "leg_z_pixels": 0.0,
+      "feet_drop_m": 0.54,
+      "leg_pitch_rad": -0.92,
+      "low_crew_leg_pitch_rad": -1.0,
+      "troop_leg_pitch_rad": -1.4,
+      "troop_leg_z_pixels": 1.37,
+      "troop_leg_y_pixels": 11.8,
+      "leg_yaw_rad": 0.06,
+      "leg_roll_rad": 0.01,
+      "source": "Vanilla HumanoidModel crouching torso/head with riding legs adjusted down for the raised cushion; one-piece Minecraft legs, not a human joint simulation."
+    },
+    "rear_wall_revision": "R12 interior overlaps: close side/top/threshold and door header sightlines; preserve outward opening and source stern contour.",
     "paint_style": "Original sand/olive spotted exterior; solid cabin and dark wheelwell materials. Owner authorized replacement of the old tiled steel pattern on 2026-10-30.",
     "paint_uv": "Global uniform-scale box projection from closed vehicle coordinates; no per-panel or per-block repeat."
   },
@@ -276,7 +296,7 @@
       "pivot": [
         -0.84,
         -0.1,
-        1.06
+        1.27
       ],
       "role": "folding_troop_pan",
       "axis": "Y",
@@ -288,7 +308,7 @@
       "pivot": [
         -0.84,
         0.62,
-        1.06
+        1.27
       ],
       "role": "folding_troop_pan",
       "axis": "Y",
@@ -300,7 +320,7 @@
       "pivot": [
         -0.84,
         1.34,
-        1.06
+        1.27
       ],
       "role": "folding_troop_pan",
       "axis": "Y",
@@ -312,7 +332,7 @@
       "pivot": [
         -0.84,
         2.06,
-        1.06
+        1.27
       ],
       "role": "folding_troop_pan",
       "axis": "Y",
@@ -324,7 +344,7 @@
       "pivot": [
         -0.84,
         2.7399999999999998,
-        1.06
+        1.27
       ],
       "role": "folding_troop_pan",
       "axis": "Y",
@@ -336,7 +356,7 @@
       "pivot": [
         0.84,
         0.62,
-        1.06
+        1.27
       ],
       "role": "folding_troop_pan",
       "axis": "Y",
@@ -348,7 +368,7 @@
       "pivot": [
         0.84,
         1.34,
-        1.06
+        1.27
       ],
       "role": "folding_troop_pan",
       "axis": "Y",
@@ -360,7 +380,7 @@
       "pivot": [
         0.84,
         2.06,
-        1.06
+        1.27
       ],
       "role": "folding_troop_pan",
       "axis": "Y",
@@ -372,7 +392,7 @@
       "pivot": [
         0.84,
         2.7399999999999998,
-        1.06
+        1.27
       ],
       "role": "folding_troop_pan",
       "axis": "Y",
@@ -8360,16 +8380,16 @@
       "material": "black",
       "shape": "box",
       "center": [
-        -0.708,
-        3.29,
-        1.69
+        -0.699,
+        3.238,
+        1.695
       ],
       "size": [
-        0.009,
-        0.055,
-        1.61
+        0.07,
+        0.024,
+        1.64
       ],
-      "bevel": 0.002,
+      "bevel": 0.001,
       "rotation": [
         0,
         0,
@@ -8904,16 +8924,16 @@
       "material": "black",
       "shape": "box",
       "center": [
-        0.708,
-        3.29,
-        1.69
+        0.699,
+        3.238,
+        1.695
       ],
       "size": [
-        0.009,
-        0.055,
-        1.61
+        0.07,
+        0.024,
+        1.64
       ],
-      "bevel": 0.002,
+      "bevel": 0.001,
       "rotation": [
         0,
         0,
@@ -11387,11 +11407,11 @@
       "center": [
         -0.975,
         -0.1,
-        1.56
+        1.535
       ],
       "side": -1,
       "width": 0.48,
-      "height": 0.48,
+      "height": 0.43,
       "depth": 0.035
     },
     {
@@ -11403,7 +11423,7 @@
       "center": [
         -0.675,
         -0.1,
-        1.06
+        1.27
       ],
       "size": [
         0.4,
@@ -11421,7 +11441,7 @@
           "center": [
             -0.86,
             -0.29500000000000004,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -11433,7 +11453,7 @@
           "center": [
             -0.86,
             0.095,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -11452,7 +11472,7 @@
       "center": [
         -0.675,
         -0.1,
-        1.096
+        1.306
       ],
       "size": [
         0.34,
@@ -11528,8 +11548,8 @@
       "shape": "box",
       "center": [
         -0.62,
-        -0.1,
-        1.13
+        0.18000000000000002,
+        1.3399999999999999
       ],
       "size": [
         0.055,
@@ -11552,11 +11572,11 @@
       "center": [
         -0.975,
         0.62,
-        1.56
+        1.535
       ],
       "side": -1,
       "width": 0.48,
-      "height": 0.48,
+      "height": 0.43,
       "depth": 0.035
     },
     {
@@ -11568,7 +11588,7 @@
       "center": [
         -0.675,
         0.62,
-        1.06
+        1.27
       ],
       "size": [
         0.4,
@@ -11586,7 +11606,7 @@
           "center": [
             -0.86,
             0.425,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -11598,7 +11618,7 @@
           "center": [
             -0.86,
             0.815,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -11617,7 +11637,7 @@
       "center": [
         -0.675,
         0.62,
-        1.096
+        1.306
       ],
       "size": [
         0.34,
@@ -11693,8 +11713,8 @@
       "shape": "box",
       "center": [
         -0.62,
-        0.62,
-        1.13
+        0.9,
+        1.3399999999999999
       ],
       "size": [
         0.055,
@@ -11717,11 +11737,11 @@
       "center": [
         -0.975,
         1.34,
-        1.56
+        1.535
       ],
       "side": -1,
       "width": 0.48,
-      "height": 0.48,
+      "height": 0.43,
       "depth": 0.035
     },
     {
@@ -11733,7 +11753,7 @@
       "center": [
         -0.675,
         1.34,
-        1.06
+        1.27
       ],
       "size": [
         0.4,
@@ -11751,7 +11771,7 @@
           "center": [
             -0.86,
             1.145,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -11763,7 +11783,7 @@
           "center": [
             -0.86,
             1.5350000000000001,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -11782,7 +11802,7 @@
       "center": [
         -0.675,
         1.34,
-        1.096
+        1.306
       ],
       "size": [
         0.34,
@@ -11858,8 +11878,8 @@
       "shape": "box",
       "center": [
         -0.62,
-        1.34,
-        1.13
+        1.62,
+        1.3399999999999999
       ],
       "size": [
         0.055,
@@ -11882,11 +11902,11 @@
       "center": [
         -0.975,
         2.06,
-        1.56
+        1.535
       ],
       "side": -1,
       "width": 0.48,
-      "height": 0.48,
+      "height": 0.43,
       "depth": 0.035
     },
     {
@@ -11898,7 +11918,7 @@
       "center": [
         -0.675,
         2.06,
-        1.06
+        1.27
       ],
       "size": [
         0.4,
@@ -11916,7 +11936,7 @@
           "center": [
             -0.86,
             1.865,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -11928,7 +11948,7 @@
           "center": [
             -0.86,
             2.255,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -11947,7 +11967,7 @@
       "center": [
         -0.675,
         2.06,
-        1.096
+        1.306
       ],
       "size": [
         0.34,
@@ -12023,8 +12043,8 @@
       "shape": "box",
       "center": [
         -0.62,
-        2.06,
-        1.13
+        2.34,
+        1.3399999999999999
       ],
       "size": [
         0.055,
@@ -12047,11 +12067,11 @@
       "center": [
         -0.975,
         2.7399999999999998,
-        1.56
+        1.535
       ],
       "side": -1,
       "width": 0.48,
-      "height": 0.48,
+      "height": 0.43,
       "depth": 0.035
     },
     {
@@ -12063,7 +12083,7 @@
       "center": [
         -0.675,
         2.7399999999999998,
-        1.06
+        1.27
       ],
       "size": [
         0.4,
@@ -12081,7 +12101,7 @@
           "center": [
             -0.86,
             2.585,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -12093,7 +12113,7 @@
           "center": [
             -0.86,
             2.9749999999999996,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -12112,7 +12132,7 @@
       "center": [
         -0.675,
         2.7399999999999998,
-        1.096
+        1.306
       ],
       "size": [
         0.34,
@@ -12188,8 +12208,8 @@
       "shape": "box",
       "center": [
         -0.62,
-        2.7399999999999998,
-        1.13
+        3.0199999999999996,
+        1.3399999999999999
       ],
       "size": [
         0.055,
@@ -12212,11 +12232,11 @@
       "center": [
         0.975,
         0.62,
-        1.56
+        1.535
       ],
       "side": 1,
       "width": 0.48,
-      "height": 0.48,
+      "height": 0.43,
       "depth": 0.035
     },
     {
@@ -12228,7 +12248,7 @@
       "center": [
         0.675,
         0.62,
-        1.06
+        1.27
       ],
       "size": [
         0.4,
@@ -12246,7 +12266,7 @@
           "center": [
             0.86,
             0.425,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -12258,7 +12278,7 @@
           "center": [
             0.86,
             0.815,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -12277,7 +12297,7 @@
       "center": [
         0.675,
         0.62,
-        1.096
+        1.306
       ],
       "size": [
         0.34,
@@ -12353,8 +12373,8 @@
       "shape": "box",
       "center": [
         0.62,
-        0.62,
-        1.13
+        0.9,
+        1.3399999999999999
       ],
       "size": [
         0.055,
@@ -12377,11 +12397,11 @@
       "center": [
         0.975,
         1.34,
-        1.56
+        1.535
       ],
       "side": 1,
       "width": 0.48,
-      "height": 0.48,
+      "height": 0.43,
       "depth": 0.035
     },
     {
@@ -12393,7 +12413,7 @@
       "center": [
         0.675,
         1.34,
-        1.06
+        1.27
       ],
       "size": [
         0.4,
@@ -12411,7 +12431,7 @@
           "center": [
             0.86,
             1.145,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -12423,7 +12443,7 @@
           "center": [
             0.86,
             1.5350000000000001,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -12442,7 +12462,7 @@
       "center": [
         0.675,
         1.34,
-        1.096
+        1.306
       ],
       "size": [
         0.34,
@@ -12518,8 +12538,8 @@
       "shape": "box",
       "center": [
         0.62,
-        1.34,
-        1.13
+        1.62,
+        1.3399999999999999
       ],
       "size": [
         0.055,
@@ -12542,11 +12562,11 @@
       "center": [
         0.975,
         2.06,
-        1.56
+        1.535
       ],
       "side": 1,
       "width": 0.48,
-      "height": 0.48,
+      "height": 0.43,
       "depth": 0.035
     },
     {
@@ -12558,7 +12578,7 @@
       "center": [
         0.675,
         2.06,
-        1.06
+        1.27
       ],
       "size": [
         0.4,
@@ -12576,7 +12596,7 @@
           "center": [
             0.86,
             1.865,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -12588,7 +12608,7 @@
           "center": [
             0.86,
             2.255,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -12607,7 +12627,7 @@
       "center": [
         0.675,
         2.06,
-        1.096
+        1.306
       ],
       "size": [
         0.34,
@@ -12683,8 +12703,8 @@
       "shape": "box",
       "center": [
         0.62,
-        2.06,
-        1.13
+        2.34,
+        1.3399999999999999
       ],
       "size": [
         0.055,
@@ -12707,11 +12727,11 @@
       "center": [
         0.975,
         2.7399999999999998,
-        1.56
+        1.535
       ],
       "side": 1,
       "width": 0.48,
-      "height": 0.48,
+      "height": 0.43,
       "depth": 0.035
     },
     {
@@ -12723,7 +12743,7 @@
       "center": [
         0.675,
         2.7399999999999998,
-        1.06
+        1.27
       ],
       "size": [
         0.4,
@@ -12741,7 +12761,7 @@
           "center": [
             0.86,
             2.585,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -12753,7 +12773,7 @@
           "center": [
             0.86,
             2.9749999999999996,
-            1.06
+            1.27
           ],
           "size": [
             0.09,
@@ -12772,7 +12792,7 @@
       "center": [
         0.675,
         2.7399999999999998,
-        1.096
+        1.306
       ],
       "size": [
         0.34,
@@ -12848,8 +12868,8 @@
       "shape": "box",
       "center": [
         0.62,
-        2.7399999999999998,
-        1.13
+        3.0199999999999996,
+        1.3399999999999999
       ],
       "size": [
         0.055,
@@ -12871,13 +12891,13 @@
       "shape": "box",
       "center": [
         -0.6,
-        -2.08,
-        0.94
+        -1.8800000000000001,
+        1.03
       ],
       "size": [
         0.3,
-        0.34,
-        0.12
+        0.12,
+        0.29999999999999993
       ],
       "bevel": 0.015,
       "rotation": [
@@ -12894,12 +12914,12 @@
       "shape": "box",
       "center": [
         -0.6,
-        -2.08,
-        1.04
+        -1.98,
+        1.22
       ],
       "size": [
         0.48,
-        0.48,
+        0.54,
         0.1
       ],
       "bevel": 0.028,
@@ -12917,13 +12937,13 @@
       "shape": "box",
       "center": [
         -0.6,
-        -1.86,
-        1.38
+        -1.6500000000000001,
+        1.485
       ],
       "size": [
         0.51,
         0.1,
-        0.61
+        0.51
       ],
       "bevel": 0.024,
       "rotation": [
@@ -12940,13 +12960,13 @@
       "shape": "box",
       "center": [
         -0.6,
-        -1.9220000000000002,
-        1.38
+        -1.7120000000000002,
+        1.5
       ],
       "size": [
         0.41,
         0.028,
-        0.45
+        0.4
       ],
       "bevel": 0.018,
       "rotation": [
@@ -12963,8 +12983,8 @@
       "shape": "box",
       "center": [
         -0.6,
-        -1.87,
-        1.6599999999999997
+        -1.6600000000000001,
+        1.65
       ],
       "size": [
         0.29,
@@ -12985,14 +13005,14 @@
       "material": "steel",
       "shape": "box",
       "center": [
-        -0.64,
-        -1.08,
-        0.9450000000000001
+        -0.6,
+        -0.8800000000000001,
+        1.03
       ],
       "size": [
         0.3,
-        0.34,
-        0.13
+        0.12,
+        0.29999999999999993
       ],
       "bevel": 0.015,
       "rotation": [
@@ -13008,9 +13028,9 @@
       "material": "seat_pad",
       "shape": "box",
       "center": [
-        -0.64,
+        -0.6,
         -1.08,
-        1.05
+        1.22
       ],
       "size": [
         0.48,
@@ -13031,14 +13051,14 @@
       "material": "ivory",
       "shape": "box",
       "center": [
-        -0.64,
-        -0.8600000000000001,
-        1.3900000000000001
+        -0.6,
+        -0.81,
+        1.485
       ],
       "size": [
         0.51,
         0.1,
-        0.61
+        0.51
       ],
       "bevel": 0.024,
       "rotation": [
@@ -13054,14 +13074,14 @@
       "material": "seat_pad",
       "shape": "box",
       "center": [
-        -0.64,
-        -0.922,
-        1.3900000000000001
+        -0.6,
+        -0.872,
+        1.5
       ],
       "size": [
         0.41,
         0.028,
-        0.45
+        0.4
       ],
       "bevel": 0.018,
       "rotation": [
@@ -13077,9 +13097,9 @@
       "material": "seat_pad",
       "shape": "box",
       "center": [
-        -0.64,
-        -0.8700000000000001,
-        1.67
+        -0.6,
+        -0.8200000000000001,
+        1.65
       ],
       "size": [
         0.29,
@@ -13100,14 +13120,14 @@
       "material": "steel",
       "shape": "box",
       "center": [
-        0.65,
-        -0.3,
-        0.9749999999999999
+        0.6,
+        -0.09999999999999998,
+        1.055
       ],
       "size": [
         0.3,
-        0.34,
-        0.18999999999999984
+        0.12,
+        0.35
       ],
       "bevel": 0.015,
       "rotation": [
@@ -13123,9 +13143,9 @@
       "material": "seat_pad",
       "shape": "box",
       "center": [
-        0.65,
+        0.6,
         -0.3,
-        1.1099999999999999
+        1.27
       ],
       "size": [
         0.48,
@@ -13146,14 +13166,14 @@
       "material": "ivory",
       "shape": "box",
       "center": [
-        0.65,
-        -0.07999999999999999,
-        1.4500000000000002
+        0.6,
+        -0.029999999999999985,
+        1.485
       ],
       "size": [
         0.51,
         0.1,
-        0.61
+        0.51
       ],
       "bevel": 0.024,
       "rotation": [
@@ -13169,14 +13189,14 @@
       "material": "seat_pad",
       "shape": "box",
       "center": [
-        0.65,
-        -0.142,
-        1.4500000000000002
+        0.6,
+        -0.09199999999999998,
+        1.5
       ],
       "size": [
         0.41,
         0.028,
-        0.45
+        0.4
       ],
       "bevel": 0.018,
       "rotation": [
@@ -13192,9 +13212,9 @@
       "material": "seat_pad",
       "shape": "box",
       "center": [
-        0.65,
-        -0.09,
-        1.73
+        0.6,
+        -0.039999999999999994,
+        1.65
       ],
       "size": [
         0.29,
@@ -14381,8 +14401,8 @@
       "shape": "mesh",
       "center": [
         -0.6,
-        -1.777,
-        1.47
+        -1.567,
+        1.635
       ],
       "bevel": 0.003,
       "rotation": [
@@ -14567,8 +14587,8 @@
       "shape": "box",
       "center": [
         -0.6,
-        -1.7545,
-        1.47
+        -1.5445,
+        1.635
       ],
       "size": [
         0.35,
@@ -19911,7 +19931,7 @@
       "center": [
         -0.75,
         3.1,
-        1.75
+        1.72
       ],
       "radius": 0.035,
       "depth": 0.12,
@@ -19926,7 +19946,7 @@
       "shape": "cylinder",
       "center": [
         -0.65,
-        3.27,
+        3.3,
         1.13
       ],
       "radius": 0.03,
@@ -19943,7 +19963,7 @@
       "center": [
         0.75,
         3.1,
-        1.75
+        1.72
       ],
       "radius": 0.035,
       "depth": 0.12,
@@ -19958,7 +19978,7 @@
       "shape": "cylinder",
       "center": [
         0.65,
-        3.27,
+        3.3,
         1.13
       ],
       "radius": 0.03,
@@ -20093,7 +20113,7 @@
       "center": [
         -0.865,
         -0.1,
-        1.06
+        1.27
       ],
       "radius": 0.018,
       "depth": 0.42,
@@ -20109,7 +20129,7 @@
       "center": [
         -0.865,
         -0.25,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20126,12 +20146,12 @@
       "a": [
         -0.901,
         -0.29500000000000004,
-        1.06
+        1.27
       ],
       "b": [
         -0.865,
         -0.29500000000000004,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20144,7 +20164,7 @@
       "center": [
         -0.865,
         0.04999999999999999,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20161,12 +20181,12 @@
       "a": [
         -0.901,
         0.095,
-        1.06
+        1.27
       ],
       "b": [
         -0.865,
         0.095,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20215,7 +20235,7 @@
       "center": [
         -0.865,
         0.62,
-        1.06
+        1.27
       ],
       "radius": 0.018,
       "depth": 0.42,
@@ -20231,7 +20251,7 @@
       "center": [
         -0.865,
         0.47,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20248,12 +20268,12 @@
       "a": [
         -0.901,
         0.425,
-        1.06
+        1.27
       ],
       "b": [
         -0.865,
         0.425,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20266,7 +20286,7 @@
       "center": [
         -0.865,
         0.77,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20283,12 +20303,12 @@
       "a": [
         -0.901,
         0.815,
-        1.06
+        1.27
       ],
       "b": [
         -0.865,
         0.815,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20337,7 +20357,7 @@
       "center": [
         -0.865,
         1.34,
-        1.06
+        1.27
       ],
       "radius": 0.018,
       "depth": 0.42,
@@ -20353,7 +20373,7 @@
       "center": [
         -0.865,
         1.1900000000000002,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20370,12 +20390,12 @@
       "a": [
         -0.901,
         1.145,
-        1.06
+        1.27
       ],
       "b": [
         -0.865,
         1.145,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20388,7 +20408,7 @@
       "center": [
         -0.865,
         1.49,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20405,12 +20425,12 @@
       "a": [
         -0.901,
         1.5350000000000001,
-        1.06
+        1.27
       ],
       "b": [
         -0.865,
         1.5350000000000001,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20459,7 +20479,7 @@
       "center": [
         -0.865,
         2.06,
-        1.06
+        1.27
       ],
       "radius": 0.018,
       "depth": 0.42,
@@ -20475,7 +20495,7 @@
       "center": [
         -0.865,
         1.9100000000000001,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20492,12 +20512,12 @@
       "a": [
         -0.901,
         1.865,
-        1.06
+        1.27
       ],
       "b": [
         -0.865,
         1.865,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20510,7 +20530,7 @@
       "center": [
         -0.865,
         2.21,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20527,12 +20547,12 @@
       "a": [
         -0.901,
         2.255,
-        1.06
+        1.27
       ],
       "b": [
         -0.865,
         2.255,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20581,7 +20601,7 @@
       "center": [
         -0.865,
         2.7399999999999998,
-        1.06
+        1.27
       ],
       "radius": 0.018,
       "depth": 0.42,
@@ -20597,7 +20617,7 @@
       "center": [
         -0.865,
         2.59,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20614,12 +20634,12 @@
       "a": [
         -0.901,
         2.545,
-        1.06
+        1.27
       ],
       "b": [
         -0.865,
         2.545,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20632,7 +20652,7 @@
       "center": [
         -0.865,
         2.8899999999999997,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20649,12 +20669,12 @@
       "a": [
         -0.901,
         2.9349999999999996,
-        1.06
+        1.27
       ],
       "b": [
         -0.865,
         2.9349999999999996,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20703,7 +20723,7 @@
       "center": [
         0.865,
         0.62,
-        1.06
+        1.27
       ],
       "radius": 0.018,
       "depth": 0.42,
@@ -20719,7 +20739,7 @@
       "center": [
         0.865,
         0.47,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20736,12 +20756,12 @@
       "a": [
         0.901,
         0.425,
-        1.06
+        1.27
       ],
       "b": [
         0.865,
         0.425,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20754,7 +20774,7 @@
       "center": [
         0.865,
         0.77,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20771,12 +20791,12 @@
       "a": [
         0.901,
         0.815,
-        1.06
+        1.27
       ],
       "b": [
         0.865,
         0.815,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20825,7 +20845,7 @@
       "center": [
         0.865,
         1.34,
-        1.06
+        1.27
       ],
       "radius": 0.018,
       "depth": 0.42,
@@ -20841,7 +20861,7 @@
       "center": [
         0.865,
         1.1900000000000002,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20858,12 +20878,12 @@
       "a": [
         0.901,
         1.145,
-        1.06
+        1.27
       ],
       "b": [
         0.865,
         1.145,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20876,7 +20896,7 @@
       "center": [
         0.865,
         1.49,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20893,12 +20913,12 @@
       "a": [
         0.901,
         1.5350000000000001,
-        1.06
+        1.27
       ],
       "b": [
         0.865,
         1.5350000000000001,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20947,7 +20967,7 @@
       "center": [
         0.865,
         2.06,
-        1.06
+        1.27
       ],
       "radius": 0.018,
       "depth": 0.42,
@@ -20963,7 +20983,7 @@
       "center": [
         0.865,
         1.9100000000000001,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -20980,12 +21000,12 @@
       "a": [
         0.901,
         1.865,
-        1.06
+        1.27
       ],
       "b": [
         0.865,
         1.865,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -20998,7 +21018,7 @@
       "center": [
         0.865,
         2.21,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -21015,12 +21035,12 @@
       "a": [
         0.901,
         2.255,
-        1.06
+        1.27
       ],
       "b": [
         0.865,
         2.255,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -21069,7 +21089,7 @@
       "center": [
         0.865,
         2.7399999999999998,
-        1.06
+        1.27
       ],
       "radius": 0.018,
       "depth": 0.42,
@@ -21085,7 +21105,7 @@
       "center": [
         0.865,
         2.59,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -21102,12 +21122,12 @@
       "a": [
         0.901,
         2.545,
-        1.06
+        1.27
       ],
       "b": [
         0.865,
         2.545,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -21120,7 +21140,7 @@
       "center": [
         0.865,
         2.8899999999999997,
-        1.06
+        1.27
       ],
       "radius": 0.03,
       "thickness": 0.007,
@@ -21137,12 +21157,12 @@
       "a": [
         0.901,
         2.9349999999999996,
-        1.06
+        1.27
       ],
       "b": [
         0.865,
         2.9349999999999996,
-        1.06
+        1.27
       ],
       "width": 0.03
     },
@@ -23280,8 +23300,8 @@
       "shape": "box",
       "center": [
         -0.6,
-        -1.812,
-        1.47
+        -1.602,
+        1.635
       ],
       "size": [
         0.28,
@@ -23421,7 +23441,7 @@
       "shape": "beam",
       "a": [
         -0.65,
-        -1.81,
+        -1.6,
         1.3
       ],
       "b": [
@@ -23502,6 +23522,273 @@
         1.76
       ],
       "width": 0.025
+    },
+    {
+      "name": "TROOP_SEAT_L1 buckle tab",
+      "group": "TROOP_SEAT_L1",
+      "material": "strap",
+      "shape": "beam",
+      "a": [
+        -0.62,
+        0.145,
+        1.27
+      ],
+      "b": [
+        -0.62,
+        0.18000000000000002,
+        1.3399999999999999
+      ],
+      "width": 0.016,
+      "id": "P0922"
+    },
+    {
+      "name": "TROOP_SEAT_L2 buckle tab",
+      "group": "TROOP_SEAT_L2",
+      "material": "strap",
+      "shape": "beam",
+      "a": [
+        -0.62,
+        0.865,
+        1.27
+      ],
+      "b": [
+        -0.62,
+        0.9,
+        1.3399999999999999
+      ],
+      "width": 0.016,
+      "id": "P0923"
+    },
+    {
+      "name": "TROOP_SEAT_L3 buckle tab",
+      "group": "TROOP_SEAT_L3",
+      "material": "strap",
+      "shape": "beam",
+      "a": [
+        -0.62,
+        1.585,
+        1.27
+      ],
+      "b": [
+        -0.62,
+        1.62,
+        1.3399999999999999
+      ],
+      "width": 0.016,
+      "id": "P0924"
+    },
+    {
+      "name": "TROOP_SEAT_L4 buckle tab",
+      "group": "TROOP_SEAT_L4",
+      "material": "strap",
+      "shape": "beam",
+      "a": [
+        -0.62,
+        2.305,
+        1.27
+      ],
+      "b": [
+        -0.62,
+        2.34,
+        1.3399999999999999
+      ],
+      "width": 0.016,
+      "id": "P0925"
+    },
+    {
+      "name": "TROOP_SEAT_L5 buckle tab",
+      "group": "TROOP_SEAT_L5",
+      "material": "strap",
+      "shape": "beam",
+      "a": [
+        -0.62,
+        2.985,
+        1.27
+      ],
+      "b": [
+        -0.62,
+        3.0199999999999996,
+        1.3399999999999999
+      ],
+      "width": 0.016,
+      "id": "P0926"
+    },
+    {
+      "name": "TROOP_SEAT_R1 buckle tab",
+      "group": "TROOP_SEAT_R1",
+      "material": "strap",
+      "shape": "beam",
+      "a": [
+        0.62,
+        0.865,
+        1.27
+      ],
+      "b": [
+        0.62,
+        0.9,
+        1.3399999999999999
+      ],
+      "width": 0.016,
+      "id": "P0927"
+    },
+    {
+      "name": "TROOP_SEAT_R2 buckle tab",
+      "group": "TROOP_SEAT_R2",
+      "material": "strap",
+      "shape": "beam",
+      "a": [
+        0.62,
+        1.585,
+        1.27
+      ],
+      "b": [
+        0.62,
+        1.62,
+        1.3399999999999999
+      ],
+      "width": 0.016,
+      "id": "P0928"
+    },
+    {
+      "name": "TROOP_SEAT_R3 buckle tab",
+      "group": "TROOP_SEAT_R3",
+      "material": "strap",
+      "shape": "beam",
+      "a": [
+        0.62,
+        2.305,
+        1.27
+      ],
+      "b": [
+        0.62,
+        2.34,
+        1.3399999999999999
+      ],
+      "width": 0.016,
+      "id": "P0929"
+    },
+    {
+      "name": "TROOP_SEAT_R4 buckle tab",
+      "group": "TROOP_SEAT_R4",
+      "material": "strap",
+      "shape": "beam",
+      "a": [
+        0.62,
+        2.985,
+        1.27
+      ],
+      "b": [
+        0.62,
+        3.0199999999999996,
+        1.3399999999999999
+      ],
+      "width": 0.016,
+      "id": "P0930"
+    },
+    {
+      "name": "CREW_DRIVER back lower support -1",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "beam",
+      "a": [
+        -0.852,
+        -1.73,
+        1.22
+      ],
+      "b": [
+        -0.852,
+        -1.6500000000000001,
+        1.23
+      ],
+      "width": 0.03,
+      "id": "P0931"
+    },
+    {
+      "name": "CREW_DRIVER back lower support 1",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "beam",
+      "a": [
+        -0.348,
+        -1.73,
+        1.22
+      ],
+      "b": [
+        -0.348,
+        -1.6500000000000001,
+        1.23
+      ],
+      "width": 0.03,
+      "id": "P0932"
+    },
+    {
+      "id": "P0933",
+      "name": "rear aperture upper overlap",
+      "group": "HULL",
+      "material": "black",
+      "shape": "box",
+      "center": [
+        0,
+        3.238,
+        2.49
+      ],
+      "size": [
+        1.46,
+        0.024,
+        0.08
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0934",
+      "name": "rear threshold overlap",
+      "group": "HULL",
+      "material": "black",
+      "shape": "box",
+      "center": [
+        0,
+        3.24,
+        0.882
+      ],
+      "size": [
+        1.46,
+        0.028,
+        0.026
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0935",
+      "name": "ramp door upper rebate",
+      "group": "RAMP",
+      "material": "black",
+      "shape": "box",
+      "center": [
+        0,
+        3.297,
+        2.3225
+      ],
+      "size": [
+        0.77,
+        0.026,
+        0.06
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
     }
   ],
   "seats": [
@@ -23509,9 +23796,9 @@
       "id": "TROOP_SEAT_L1",
       "role": "troop",
       "position_m": [
-        -0.67,
+        -0.71,
         -0.1,
-        1.08
+        1.29
       ],
       "facing": "inward",
       "certainty": "Seat shell style from reference photographs; exact position adapted."
@@ -23520,9 +23807,9 @@
       "id": "TROOP_SEAT_L2",
       "role": "troop",
       "position_m": [
-        -0.67,
+        -0.71,
         0.62,
-        1.08
+        1.29
       ],
       "facing": "inward",
       "certainty": "Seat shell style from reference photographs; exact position adapted."
@@ -23531,9 +23818,9 @@
       "id": "TROOP_SEAT_L3",
       "role": "troop",
       "position_m": [
-        -0.67,
+        -0.71,
         1.34,
-        1.08
+        1.29
       ],
       "facing": "inward",
       "certainty": "Seat shell style from reference photographs; exact position adapted."
@@ -23542,9 +23829,9 @@
       "id": "TROOP_SEAT_L4",
       "role": "troop",
       "position_m": [
-        -0.67,
+        -0.71,
         2.06,
-        1.08
+        1.29
       ],
       "facing": "inward",
       "certainty": "Seat shell style from reference photographs; exact position adapted."
@@ -23553,9 +23840,9 @@
       "id": "TROOP_SEAT_L5",
       "role": "troop",
       "position_m": [
-        -0.67,
+        -0.71,
         2.7399999999999998,
-        1.08
+        1.29
       ],
       "facing": "inward",
       "certainty": "Seat shell style from reference photographs; exact position adapted."
@@ -23564,9 +23851,9 @@
       "id": "TROOP_SEAT_R1",
       "role": "troop",
       "position_m": [
-        0.67,
+        0.71,
         0.62,
-        1.08
+        1.29
       ],
       "facing": "inward",
       "certainty": "Seat shell style from reference photographs; exact position adapted."
@@ -23575,9 +23862,9 @@
       "id": "TROOP_SEAT_R2",
       "role": "troop",
       "position_m": [
-        0.67,
+        0.71,
         1.34,
-        1.08
+        1.29
       ],
       "facing": "inward",
       "certainty": "Seat shell style from reference photographs; exact position adapted."
@@ -23586,9 +23873,9 @@
       "id": "TROOP_SEAT_R3",
       "role": "troop",
       "position_m": [
-        0.67,
+        0.71,
         2.06,
-        1.08
+        1.29
       ],
       "facing": "inward",
       "certainty": "Seat shell style from reference photographs; exact position adapted."
@@ -23597,9 +23884,9 @@
       "id": "TROOP_SEAT_R4",
       "role": "troop",
       "position_m": [
-        0.67,
+        0.71,
         2.7399999999999998,
-        1.08
+        1.29
       ],
       "facing": "inward",
       "certainty": "Seat shell style from reference photographs; exact position adapted."
@@ -23610,7 +23897,7 @@
       "position_m": [
         -0.6,
         -2.08,
-        1.04
+        1.22
       ],
       "facing": "forward",
       "certainty": "Role count confirmed; exact placement adapted from public photos."
@@ -23619,9 +23906,9 @@
       "id": "CREW_COMMANDER",
       "role": "commander",
       "position_m": [
-        -0.64,
+        -0.6,
         -1.08,
-        1.05
+        1.22
       ],
       "facing": "forward",
       "certainty": "Role count confirmed; exact placement adapted from public photos."
@@ -23630,9 +23917,9 @@
       "id": "CREW_OPERATOR",
       "role": "remote_station_operator",
       "position_m": [
-        0.65,
+        0.6,
         -0.3,
-        1.1099999999999999
+        1.27
       ],
       "facing": "forward",
       "certainty": "Role count confirmed; exact placement adapted from public photos."
@@ -23673,11 +23960,11 @@
       "fixed_m": [
         -0.75,
         3.1,
-        1.75
+        1.72
       ],
       "moving_closed_m": [
         -0.65,
-        3.27,
+        3.3,
         1.13
       ],
       "tube_length_m": 0.6,
@@ -23691,11 +23978,11 @@
       "fixed_m": [
         0.75,
         3.1,
-        1.75
+        1.72
       ],
       "moving_closed_m": [
         0.65,
-        3.27,
+        3.3,
         1.13
       ],
       "tube_length_m": 0.6,

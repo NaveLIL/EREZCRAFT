@@ -18,7 +18,7 @@ public abstract class EitanCameraViewMixin {
         var c=seat.controller();if(c==null||!(c.body() instanceof dev.ryanhcode.sable.sublevel.ClientSubLevel body))return;
         var s=pro.erez.interstice.vehicle.EitanData.SEATS.get(seat.seatIndex());var o=c.origin();var eye=(EitanCameraAccess)this;
         double height=net.minecraft.util.Mth.lerp(partial,eye.interstice$getOldEye(),eye.interstice$getEye());
-        var point=body.renderPose(partial).transformPosition(new Vector3d(o.getX()+s.x(),o.getY()+s.y()-.62+height,o.getZ()+s.z()+(seat.seatIndex()==0?.16:0)));
+        var point=body.renderPose(partial).transformPosition(new Vector3d(o.getX()+s.x(),o.getY()+s.y()-pro.erez.interstice.vehicle.EitanSeatedPose.FOOT_DROP+height,o.getZ()+s.z()+(seat.seatIndex()==0?.16:0)));
         setPosition(point.x,point.y,point.z);
         var chassis=new Quaternionf(body.renderPose(partial).orientation());
         var forward=new Vector3f(0,0,-1).rotate(chassis);

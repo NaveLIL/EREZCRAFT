@@ -24,4 +24,4 @@ anchors={root(i) for i,a in enumerate(items) if a['group'] in ['HULL','ROOF']};f
 for i,a in enumerate(items):
  if a['group']=='INTERIOR' and root(i) not in anchors:floating.setdefault(root(i),[]).append(a['name'])
 report=dict(geometry_sha256=hashlib.sha256((ROOT/'source/eitan_E01.json').read_bytes()).hexdigest(),assembly_sha256=hashlib.sha256((ROOT/'assembly/eitan_E01.blend').read_bytes()).hexdigest(),scope='Discrete surface proximity graph within 8 mm; intended internal clearances may appear connected. Does not prove strength or every attachment.',floating_components=list(floating.values()),surface_connections=links)
-(ROOT/'reports/CABIN_MOUNTS_R11.json').write_text(json.dumps(report,indent=2)+'\n');print('CABIN_MOUNTS',json.dumps(report['floating_components']))
+(ROOT/f"reports/CABIN_MOUNTS_{json.loads((ROOT/'source/eitan_E01.json').read_text())['revision'].split('-')[-1]}.json").write_text(json.dumps(report,indent=2)+'\n');print('CABIN_MOUNTS',json.dumps(report['floating_components']))

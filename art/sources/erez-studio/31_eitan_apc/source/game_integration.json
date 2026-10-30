@@ -1,5 +1,5 @@
 {
-  "status": "E01-R11_offline_candidate_native_pending",
+  "status": "E01-R12_offline_candidate_native_pending",
   "preview_registry_flag": "interstice.eitanPreview",
   "minecraft_source": "D:/repos/Minecraft/EREZCRAFT/src/main/java/pro/erez/interstice/vehicle",
   "scale": "1 m = 1 block",
@@ -90,10 +90,10 @@
     "policy": "Crouch through aisle/rear opening, then interact with any visible seat part. R9 grows the exterior while retaining the R8 workstation and twelve seat positions."
   },
   "required_work": [
-    "R11 native avatar/armour/limb and passenger inspection",
-    "R11 slope exit/walk and cold persistence",
-    "R11 Complementary cold and shader toggle",
-    "Real-server multiplayer/capacity before production delivery"
+    "Apply the new rider/eye mixins in an authorised full client with DH",
+    "Native R12 rider/armour/arms and slope exit/walk",
+    "R12 cold persistence and shaders",
+    "Multiplayer/capacity before production delivery"
   ],
   "not_implemented": [
     "public deployment",
@@ -102,7 +102,7 @@
     "APS",
     "recipes and progression"
   ],
-  "revision": "E01-R11",
+  "revision": "E01-R12",
   "runtime_registry": "interstice:eitan_controller; conditional Create+Offroad+Sable",
   "runtime_report": "reports/GAME_RUNTIME.json",
   "implemented": [
@@ -116,15 +116,15 @@
     "Original spotted exterior paint, plain cabin materials and closed inner wheel wells"
   ],
   "open_validation": [
-    "R11 native avatar/armour/limb and passenger inspection",
-    "R11 slope exit/walk and cold persistence",
-    "R11 Complementary cold and shader toggle",
-    "Real-server multiplayer/capacity before production delivery"
+    "Apply the new rider/eye mixins in an authorised full client with DH",
+    "Native R12 rider/armour/arms and slope exit/walk",
+    "R12 cold persistence and shaders",
+    "Multiplayer/capacity before production delivery"
   ],
-  "verification_report": "EREZCRAFT/docs/verification/EITAN_CABIN_R11.json",
+  "verification_report": "EREZCRAFT/docs/verification/EITAN_CABIN_R12.json",
   "historical_dedicated_report": "D:/repos/Minecraft/EREZCRAFT/docs/verification/EITAN_DRIVE.json",
   "validation": {
-    "report": "docs/verification/EITAN_CABIN_R11.json",
+    "report": "docs/verification/EITAN_CABIN_R12.json",
     "offline_geometry_passed": true,
     "native_accepted": false,
     "full_clients": 0,

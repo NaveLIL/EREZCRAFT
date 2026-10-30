@@ -1,0 +1,14 @@
+{
+  "revision": "E01-R12",
+  "geometry_sha256": "fdb43bbfb2efd4d84b0e3857533a6c9055d0cfe60f13524669a3763d4964de65",
+  "assembly_sha256": "bb368acfc3ed55d56281a45917868f0d3fe52b5caf3e335736de82a96af3850f",
+  "head_samples": 84,
+  "head_hits": [],
+  "aisle_samples": 13,
+  "aisle_hits": [],
+  "motion_samples": 330,
+  "motion_hits": [],
+  "suspension_samples": 112,
+  "suspension_hits": [],
+  "scope": "Diagnostic evaluated meshes. Neutral-pitch vanilla 1 px helmet and 22 discrete poses per motion channel; not continuous clearance certification or native collision acceptance."
+}

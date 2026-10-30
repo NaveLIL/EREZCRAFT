@@ -18,9 +18,9 @@ faces=[[1,3,2,0],[6,7,5,4],[4,5,1,0],[3,7,6,2],[2,6,4,0],[5,7,3,1]]
 for seat in d['seats']:
  x,y,z=seat['position_m'];y+=.16 if seat['role']=='driver' else 0;orient=(math.pi/2 if x>0 else -math.pi/2) if seat['facing']=='inward' else 0
  for yaw in [-90,-60,-30,0,30,60,90]:
-  # Neutral pitch with a conventional 1 px vanilla helmet. Other armour and
+  # Neutral pitch with the declared seated head drop and a conventional 1 px vanilla helmet. Other armour and
   # unrestricted pitch remain a native visual fit test, explicitly pending.
-  rot=Matrix.Rotation(orient+math.radians(yaw),3,'Z');pivot=Vector((x,y,z-.62+1.4071875));v=[pivot+rot@Vector((a*.29296875,b*.29296875,h)) for a in [-1,1] for b in [-1,1] for h in [-.05859375,.52734375]]
+  rot=Matrix.Rotation(orient+math.radians(yaw),3,'Z');pivot=Vector((x,y,z-d['parameters'].get('seated_pose',{}).get('feet_drop_m',.62)+1.4071875-d['parameters'].get('seated_pose',{}).get('head_drop_m',0)));v=[pivot+rot@Vector((a*.29296875,b*.29296875,h)) for a in [-1,1] for b in [-1,1] for h in [-.05859375,.52734375]]
   box=dict(v=v,lo=Vector(tuple(min(p[i] for p in v) for i in range(3))),hi=Vector(tuple(max(p[i] for p in v) for i in range(3))),tree=BVHTree.FromPolygons(v,faces));head_samples+=1
   for p in fixed:
    if contact(box,p):head_hits.append([seat['id'],yaw,p['name']])
@@ -72,4 +72,4 @@ for link in d['suspension_links']:
    for b in obstacles:
     if contact(q,b):suspension_hits.append([link['name'],travel,p['name'],b['name']])
 report=dict(revision=d['revision'],geometry_sha256=hashlib.sha256((ROOT/'source/eitan_E01.json').read_bytes()).hexdigest(),assembly_sha256=hashlib.sha256((ROOT/'assembly/eitan_E01.blend').read_bytes()).hexdigest(),head_samples=head_samples,head_hits=head_hits,aisle_samples=aisle_samples,aisle_hits=aisle_hits,motion_samples=samples,motion_hits=motion,suspension_samples=suspension_samples,suspension_hits=suspension_hits,scope='Diagnostic evaluated meshes. Neutral-pitch vanilla 1 px helmet and 22 discrete poses per motion channel; not continuous clearance certification or native collision acceptance.')
-(ROOT/'reports/CABIN_PROBES_R11.json').write_text(json.dumps(report,indent=2)+'\n');print('CABIN_PROBES',len(head_hits),'head hits',len(motion),'motion hits',len(aisle_hits),'aisle hits')
+(ROOT/f"reports/CABIN_PROBES_{d['revision'].split('-')[-1]}.json").write_text(json.dumps(report,indent=2)+'\n');print('CABIN_PROBES',len(head_hits),'head hits',len(motion),'motion hits',len(aisle_hits),'aisle hits')
