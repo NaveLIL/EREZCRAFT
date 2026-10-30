@@ -1,0 +1,2020 @@
+{
+  "geometry_sha256": "ec1d28a736bc160fdea89ec5d99e2b1d5cd6d350f99c285a89e73be0e05b5a90",
+  "assembly_sha256": "108361d6c099b76de51a947abce0c43cd405a37e7bee61551e01da9d2884e229",
+  "scope": "Discrete surface proximity graph within 8 mm; intended internal clearances may appear connected. Does not prove strength or every attachment.",
+  "floating_components": [],
+  "surface_connections": [
+    [
+      "commander controller",
+      "commander control shelf"
+    ],
+    [
+      "commander display bezel",
+      "commander display"
+    ],
+    [
+      "commander monitor seat bracket",
+      "commander display bezel"
+    ],
+    [
+      "commander shelf upright",
+      "commander control shelf"
+    ],
+    [
+      "commander shelf upright",
+      "commander shelf seat root"
+    ],
+    [
+      "CREW_COMMANDER back pad",
+      "CREW_COMMANDER back"
+    ],
+    [
+      "CREW_COMMANDER cushion",
+      "CREW_COMMANDER back"
+    ],
+    [
+      "CREW_COMMANDER headrest",
+      "CREW_COMMANDER back"
+    ],
+    [
+      "CREW_COMMANDER headrest",
+      "CREW_COMMANDER back pad"
+    ],
+    [
+      "CREW_COMMANDER pedestal",
+      "central floor"
+    ],
+    [
+      "CREW_COMMANDER pedestal",
+      "CREW_COMMANDER cushion"
+    ],
+    [
+      "CREW_DRIVER back",
+      "commander display bezel"
+    ],
+    [
+      "CREW_DRIVER back",
+      "commander monitor seat bracket"
+    ],
+    [
+      "CREW_DRIVER back",
+      "commander shelf seat root"
+    ],
+    [
+      "CREW_DRIVER back pad",
+      "CREW_DRIVER back"
+    ],
+    [
+      "CREW_DRIVER cushion",
+      "CREW_DRIVER back"
+    ],
+    [
+      "CREW_DRIVER headrest",
+      "commander display bezel"
+    ],
+    [
+      "CREW_DRIVER headrest",
+      "CREW_DRIVER back"
+    ],
+    [
+      "CREW_DRIVER headrest",
+      "CREW_DRIVER back pad"
+    ],
+    [
+      "CREW_DRIVER pedestal",
+      "central floor"
+    ],
+    [
+      "CREW_DRIVER pedestal",
+      "CREW_DRIVER cushion"
+    ],
+    [
+      "CREW_OPERATOR back pad",
+      "CREW_OPERATOR back"
+    ],
+    [
+      "CREW_OPERATOR cushion",
+      "CREW_OPERATOR back"
+    ],
+    [
+      "CREW_OPERATOR headrest",
+      "CREW_OPERATOR back"
+    ],
+    [
+      "CREW_OPERATOR headrest",
+      "CREW_OPERATOR back pad"
+    ],
+    [
+      "CREW_OPERATOR pedestal",
+      "central floor"
+    ],
+    [
+      "CREW_OPERATOR pedestal",
+      "CREW_OPERATOR cushion"
+    ],
+    [
+      "driver accelerator pedal arm",
+      "driver accelerator pedal"
+    ],
+    [
+      "driver brake pedal arm",
+      "driver brake pedal"
+    ],
+    [
+      "driver ceiling lamp housing",
+      "driver ceiling lamp"
+    ],
+    [
+      "driver console arch support",
+      "driver console"
+    ],
+    [
+      "driver display rail foot",
+      "driver console arch support"
+    ],
+    [
+      "driver display support rail",
+      "driver display rail foot"
+    ],
+    [
+      "driver instruments case",
+      "driver instruments"
+    ],
+    [
+      "driver instruments mount",
+      "driver instruments case"
+    ],
+    [
+      "driver instruments rail stem",
+      "driver display support rail"
+    ],
+    [
+      "driver instruments rail stem",
+      "driver instruments mount"
+    ],
+    [
+      "driver monitor 0",
+      "driver display 0"
+    ],
+    [
+      "driver monitor 1",
+      "driver display 1"
+    ],
+    [
+      "driver monitor 2",
+      "driver display 2"
+    ],
+    [
+      "driver monitor bracket 0",
+      "driver display support rail"
+    ],
+    [
+      "driver monitor bracket 1",
+      "driver display support rail"
+    ],
+    [
+      "driver monitor bracket 2",
+      "driver display support rail"
+    ],
+    [
+      "driver monitor bracket 2",
+      "driver instruments rail stem"
+    ],
+    [
+      "driver monitor cable trunk",
+      "driver display support rail"
+    ],
+    [
+      "driver monitor cable trunk",
+      "driver instruments mount"
+    ],
+    [
+      "driver monitor rear mounting plate 0",
+      "driver monitor 0"
+    ],
+    [
+      "driver monitor rear mounting plate 0",
+      "driver monitor bracket 0"
+    ],
+    [
+      "driver monitor rear mounting plate 1",
+      "driver monitor 1"
+    ],
+    [
+      "driver monitor rear mounting plate 1",
+      "driver monitor bracket 1"
+    ],
+    [
+      "driver monitor rear mounting plate 2",
+      "driver monitor 2"
+    ],
+    [
+      "driver monitor rear mounting plate 2",
+      "driver monitor bracket 2"
+    ],
+    [
+      "driver pedal base plate",
+      "driver accelerator pedal arm"
+    ],
+    [
+      "driver pedal base plate",
+      "driver brake pedal arm"
+    ],
+    [
+      "driver side console",
+      "driver monitor cable trunk"
+    ],
+    [
+      "driver side console armrest",
+      "driver side console"
+    ],
+    [
+      "driver side console pedestal",
+      "central floor"
+    ],
+    [
+      "driver side console pedestal",
+      "driver side console"
+    ],
+    [
+      "driver side console switch plate",
+      "driver control engine"
+    ],
+    [
+      "driver side console switch plate",
+      "driver control lights"
+    ],
+    [
+      "driver side console switch plate",
+      "driver control parking"
+    ],
+    [
+      "driver side console switch plate",
+      "driver side console"
+    ],
+    [
+      "equipment bag floor plinth",
+      "equipment bag"
+    ],
+    [
+      "extinguisher band mount -1 1.0",
+      "extinguisher -1"
+    ],
+    [
+      "extinguisher band mount -1 1.27",
+      "extinguisher -1"
+    ],
+    [
+      "extinguisher band mount 1 1.0",
+      "extinguisher 1"
+    ],
+    [
+      "extinguisher band mount 1 1.27",
+      "extinguisher 1"
+    ],
+    [
+      "extinguisher retaining band -1 1.0",
+      "extinguisher -1"
+    ],
+    [
+      "extinguisher retaining band -1 1.0",
+      "extinguisher band mount -1 1.0"
+    ],
+    [
+      "extinguisher retaining band -1 1.27",
+      "extinguisher -1"
+    ],
+    [
+      "extinguisher retaining band -1 1.27",
+      "extinguisher band mount -1 1.27"
+    ],
+    [
+      "extinguisher retaining band 1 1.0",
+      "extinguisher 1"
+    ],
+    [
+      "extinguisher retaining band 1 1.0",
+      "extinguisher band mount 1 1.0"
+    ],
+    [
+      "extinguisher retaining band 1 1.27",
+      "extinguisher 1"
+    ],
+    [
+      "extinguisher retaining band 1 1.27",
+      "extinguisher band mount 1 1.27"
+    ],
+    [
+      "extinguisher top -1",
+      "extinguisher -1"
+    ],
+    [
+      "extinguisher top 1",
+      "extinguisher 1"
+    ],
+    [
+      "extinguisher wall plate -1",
+      "engine partition liner"
+    ],
+    [
+      "extinguisher wall plate -1",
+      "extinguisher -1"
+    ],
+    [
+      "extinguisher wall plate -1",
+      "extinguisher band mount -1 1.0"
+    ],
+    [
+      "extinguisher wall plate -1",
+      "extinguisher band mount -1 1.27"
+    ],
+    [
+      "extinguisher wall plate -1",
+      "extinguisher retaining band -1 1.0"
+    ],
+    [
+      "extinguisher wall plate -1",
+      "extinguisher retaining band -1 1.27"
+    ],
+    [
+      "extinguisher wall plate 1",
+      "engine partition liner"
+    ],
+    [
+      "extinguisher wall plate 1",
+      "extinguisher 1"
+    ],
+    [
+      "extinguisher wall plate 1",
+      "extinguisher band mount 1 1.0"
+    ],
+    [
+      "extinguisher wall plate 1",
+      "extinguisher band mount 1 1.27"
+    ],
+    [
+      "extinguisher wall plate 1",
+      "extinguisher retaining band 1 1.0"
+    ],
+    [
+      "extinguisher wall plate 1",
+      "extinguisher retaining band 1 1.27"
+    ],
+    [
+      "floor grip strip 0",
+      "central floor"
+    ],
+    [
+      "floor grip strip 1",
+      "central floor"
+    ],
+    [
+      "floor grip strip 2",
+      "central floor"
+    ],
+    [
+      "floor grip strip 3",
+      "central floor"
+    ],
+    [
+      "floor grip strip 4",
+      "central floor"
+    ],
+    [
+      "floor grip strip 5",
+      "central floor"
+    ],
+    [
+      "floor grip strip 6",
+      "central floor"
+    ],
+    [
+      "floor grip strip 7",
+      "central floor"
+    ],
+    [
+      "front wheelwell liner -1",
+      "driver console arch support"
+    ],
+    [
+      "front wheelwell liner -1",
+      "driver display rail foot"
+    ],
+    [
+      "inner side floor underlap 1",
+      "engine partition liner"
+    ],
+    [
+      "inner side floor underlap 1",
+      "equipment bag floor plinth"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel fastener -1 0 1.43"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel fastener -1 0 2.3"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel fastener -1 1 1.43"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel fastener -1 1 2.3"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel fastener -1 2 1.43"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel fastener -1 2 2.3"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel fastener -1 3 1.43"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel fastener -1 3 2.3"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel fastener -1 4 1.43"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel fastener -1 4 2.3"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel fastener -1 5 1.43"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel fastener -1 5 2.3"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel fastener -1 6 1.43"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel fastener -1 6 2.3"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel seam -1 0"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel seam -1 1"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel seam -1 2"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel seam -1 3"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel seam -1 4"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel seam -1 5"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel seam -1 6"
+    ],
+    [
+      "interior liner -1",
+      "cabin panel seam upper -1"
+    ],
+    [
+      "interior liner -1",
+      "electronics rack -1"
+    ],
+    [
+      "interior liner -1",
+      "front wheelwell liner -1"
+    ],
+    [
+      "interior liner -1",
+      "inner side floor underlap -1"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel fastener 1 1 1.43"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel fastener 1 1 2.3"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel fastener 1 2 1.43"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel fastener 1 2 2.3"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel fastener 1 3 1.43"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel fastener 1 3 2.3"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel fastener 1 4 1.43"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel fastener 1 4 2.3"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel fastener 1 5 1.43"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel fastener 1 5 2.3"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel fastener 1 6 1.43"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel fastener 1 6 2.3"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel seam 1 1"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel seam 1 2"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel seam 1 3"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel seam 1 4"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel seam 1 5"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel seam 1 6"
+    ],
+    [
+      "interior liner 1",
+      "cabin panel seam upper 1"
+    ],
+    [
+      "interior liner 1",
+      "electronics rack 1"
+    ],
+    [
+      "interior liner 1",
+      "engine partition liner"
+    ],
+    [
+      "interior liner 1",
+      "equipment bag floor plinth"
+    ],
+    [
+      "interior liner 1",
+      "front wheelwell liner 1"
+    ],
+    [
+      "interior liner 1",
+      "inner side floor underlap 1"
+    ],
+    [
+      "operator controller",
+      "operator control shelf"
+    ],
+    [
+      "operator display bezel",
+      "operator display"
+    ],
+    [
+      "operator monitor shelf stem",
+      "operator control shelf"
+    ],
+    [
+      "operator monitor shelf stem",
+      "operator display bezel"
+    ],
+    [
+      "operator shelf partition root",
+      "engine partition liner"
+    ],
+    [
+      "operator shelf partition root",
+      "operator control shelf"
+    ],
+    [
+      "operator shelf upright",
+      "operator control shelf"
+    ],
+    [
+      "operator shelf upright",
+      "operator shelf partition root"
+    ],
+    [
+      "overhead grab rail -1",
+      "grab rail roof bracket -1 0.15"
+    ],
+    [
+      "overhead grab rail -1",
+      "grab rail roof bracket -1 3.12"
+    ],
+    [
+      "overhead grab rail 1",
+      "grab rail roof bracket 1 0.15"
+    ],
+    [
+      "overhead grab rail 1",
+      "grab rail roof bracket 1 3.12"
+    ],
+    [
+      "overhead service channel -1",
+      "channel plate -1 0"
+    ],
+    [
+      "overhead service channel -1",
+      "channel plate -1 1"
+    ],
+    [
+      "overhead service channel -1",
+      "channel plate -1 2"
+    ],
+    [
+      "overhead service channel -1",
+      "channel plate -1 3"
+    ],
+    [
+      "overhead service channel -1",
+      "channel plate -1 4"
+    ],
+    [
+      "overhead service channel -1",
+      "channel plate -1 5"
+    ],
+    [
+      "overhead service channel -1",
+      "channel plate -1 6"
+    ],
+    [
+      "overhead service channel -1",
+      "interior liner -1"
+    ],
+    [
+      "overhead service channel 1",
+      "channel plate 1 0"
+    ],
+    [
+      "overhead service channel 1",
+      "channel plate 1 1"
+    ],
+    [
+      "overhead service channel 1",
+      "channel plate 1 2"
+    ],
+    [
+      "overhead service channel 1",
+      "channel plate 1 3"
+    ],
+    [
+      "overhead service channel 1",
+      "channel plate 1 4"
+    ],
+    [
+      "overhead service channel 1",
+      "channel plate 1 5"
+    ],
+    [
+      "overhead service channel 1",
+      "channel plate 1 6"
+    ],
+    [
+      "overhead service channel 1",
+      "interior liner 1"
+    ],
+    [
+      "projecting aft hull shoulder -1",
+      "interior liner -1"
+    ],
+    [
+      "projecting aft hull shoulder 1",
+      "interior liner 1"
+    ],
+    [
+      "radio ventilation -1 0",
+      "electronics rack -1"
+    ],
+    [
+      "radio ventilation -1 1",
+      "electronics rack -1"
+    ],
+    [
+      "radio ventilation -1 2",
+      "electronics rack -1"
+    ],
+    [
+      "radio ventilation -1 3",
+      "electronics rack -1"
+    ],
+    [
+      "radio ventilation 1 0",
+      "electronics rack 1"
+    ],
+    [
+      "radio ventilation 1 1",
+      "electronics rack 1"
+    ],
+    [
+      "radio ventilation 1 2",
+      "electronics rack 1"
+    ],
+    [
+      "radio ventilation 1 3",
+      "electronics rack 1"
+    ],
+    [
+      "raised wheelwell -1",
+      "interior liner -1"
+    ],
+    [
+      "raised wheelwell 1",
+      "CREW_OPERATOR back"
+    ],
+    [
+      "raised wheelwell 1",
+      "engine partition liner"
+    ],
+    [
+      "raised wheelwell 1",
+      "equipment bag floor plinth"
+    ],
+    [
+      "raised wheelwell 1",
+      "interior liner 1"
+    ],
+    [
+      "roof centre fore",
+      "driver ceiling lamp housing"
+    ],
+    [
+      "roof centre fore",
+      "interior liner -1"
+    ],
+    [
+      "roof centre fore",
+      "interior liner 1"
+    ],
+    [
+      "sealed engine bay",
+      "engine partition liner"
+    ],
+    [
+      "sealed engine bay",
+      "front wheelwell liner 1"
+    ],
+    [
+      "sealed engine bay",
+      "inner side floor underlap 1"
+    ],
+    [
+      "sealed engine bay",
+      "interior liner 1"
+    ],
+    [
+      "sealed engine bay",
+      "main sloped glacis"
+    ],
+    [
+      "sealed fore footwell floor",
+      "CREW_DRIVER pedestal"
+    ],
+    [
+      "sealed fore footwell floor",
+      "driver heel rest"
+    ],
+    [
+      "sealed fore footwell floor",
+      "driver pedal base plate"
+    ],
+    [
+      "sealed fore footwell floor",
+      "driver side console pedestal"
+    ],
+    [
+      "steering column console root",
+      "driver console"
+    ],
+    [
+      "steering column console root",
+      "steering column"
+    ],
+    [
+      "steering hub",
+      "steering column"
+    ],
+    [
+      "steering spoke 0",
+      "driver steering wheel"
+    ],
+    [
+      "steering spoke 0",
+      "steering column"
+    ],
+    [
+      "steering spoke 0",
+      "steering hub"
+    ],
+    [
+      "steering spoke 120",
+      "driver steering wheel"
+    ],
+    [
+      "steering spoke 120",
+      "steering column"
+    ],
+    [
+      "steering spoke 120",
+      "steering hub"
+    ],
+    [
+      "steering spoke 120",
+      "steering spoke 0"
+    ],
+    [
+      "steering spoke 240",
+      "driver steering wheel"
+    ],
+    [
+      "steering spoke 240",
+      "steering column"
+    ],
+    [
+      "steering spoke 240",
+      "steering hub"
+    ],
+    [
+      "steering spoke 240",
+      "steering spoke 0"
+    ],
+    [
+      "steering spoke 240",
+      "steering spoke 120"
+    ],
+    [
+      "stepped roof transition",
+      "interior liner -1"
+    ],
+    [
+      "stepped roof transition",
+      "interior liner 1"
+    ],
+    [
+      "troop display -1",
+      "interior liner -1"
+    ],
+    [
+      "troop display 1",
+      "interior liner 1"
+    ],
+    [
+      "troop monitor -1",
+      "cabin panel seam -1 2"
+    ],
+    [
+      "troop monitor -1",
+      "electronics rack -1"
+    ],
+    [
+      "troop monitor -1",
+      "interior liner -1"
+    ],
+    [
+      "troop monitor -1",
+      "radio status -1"
+    ],
+    [
+      "troop monitor -1",
+      "troop display -1"
+    ],
+    [
+      "troop monitor 1",
+      "cabin panel seam 1 2"
+    ],
+    [
+      "troop monitor 1",
+      "electronics rack 1"
+    ],
+    [
+      "troop monitor 1",
+      "interior liner 1"
+    ],
+    [
+      "troop monitor 1",
+      "radio status 1"
+    ],
+    [
+      "troop monitor 1",
+      "troop display 1"
+    ],
+    [
+      "troop roof",
+      "grab rail roof bracket -1 0.15"
+    ],
+    [
+      "troop roof",
+      "grab rail roof bracket -1 3.12"
+    ],
+    [
+      "troop roof",
+      "grab rail roof bracket 1 0.15"
+    ],
+    [
+      "troop roof",
+      "grab rail roof bracket 1 3.12"
+    ],
+    [
+      "TROOP_SEAT_L1 harness -0.17",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L1 harness 0.17",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L1 hinge pin",
+      "TROOP_SEAT_L1 hinge bearing -1"
+    ],
+    [
+      "TROOP_SEAT_L1 hinge pin",
+      "TROOP_SEAT_L1 hinge bearing 1"
+    ],
+    [
+      "TROOP_SEAT_L1 hinge support -1",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L1 hinge support -1",
+      "TROOP_SEAT_L1 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L1 hinge support 1",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L1 hinge support 1",
+      "TROOP_SEAT_L1 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L1 perforated back",
+      "TROOP_SEAT_L1 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L1 perforated back",
+      "TROOP_SEAT_L1 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_L1 perforated back",
+      "TROOP_SEAT_L1 harness -0.17"
+    ],
+    [
+      "TROOP_SEAT_L1 perforated back",
+      "TROOP_SEAT_L1 harness 0.17"
+    ],
+    [
+      "TROOP_SEAT_L1 seat pan",
+      "TROOP_SEAT_L1 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L1 seat pan",
+      "TROOP_SEAT_L1 hinge support -1"
+    ],
+    [
+      "TROOP_SEAT_L1 seat pan",
+      "TROOP_SEAT_L1 hinge support 1"
+    ],
+    [
+      "TROOP_SEAT_L1 suspension rail",
+      "inner side floor underlap -1"
+    ],
+    [
+      "TROOP_SEAT_L1 suspension rail",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L1 suspension rail",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L1 suspension rail",
+      "TROOP_SEAT_L1 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L1 suspension rail",
+      "TROOP_SEAT_L1 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_L1 wall standoff 1.32",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L1 wall standoff 1.32",
+      "TROOP_SEAT_L1 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L1 wall standoff 1.32",
+      "TROOP_SEAT_L1 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_L1 wall standoff 2.2",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L1 wall standoff 2.2",
+      "TROOP_SEAT_L1 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_L2 harness -0.17",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L2 harness 0.17",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L2 hinge pin",
+      "TROOP_SEAT_L2 hinge bearing -1"
+    ],
+    [
+      "TROOP_SEAT_L2 hinge pin",
+      "TROOP_SEAT_L2 hinge bearing 1"
+    ],
+    [
+      "TROOP_SEAT_L2 hinge support -1",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L2 hinge support -1",
+      "TROOP_SEAT_L2 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L2 hinge support 1",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L2 hinge support 1",
+      "TROOP_SEAT_L2 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L2 perforated back",
+      "TROOP_SEAT_L2 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L2 perforated back",
+      "TROOP_SEAT_L2 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_L2 perforated back",
+      "TROOP_SEAT_L2 harness -0.17"
+    ],
+    [
+      "TROOP_SEAT_L2 perforated back",
+      "TROOP_SEAT_L2 harness 0.17"
+    ],
+    [
+      "TROOP_SEAT_L2 seat pan",
+      "TROOP_SEAT_L2 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L2 seat pan",
+      "TROOP_SEAT_L2 hinge support -1"
+    ],
+    [
+      "TROOP_SEAT_L2 seat pan",
+      "TROOP_SEAT_L2 hinge support 1"
+    ],
+    [
+      "TROOP_SEAT_L2 suspension rail",
+      "inner side floor underlap -1"
+    ],
+    [
+      "TROOP_SEAT_L2 suspension rail",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L2 suspension rail",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L2 suspension rail",
+      "TROOP_SEAT_L2 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L2 suspension rail",
+      "TROOP_SEAT_L2 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_L2 wall standoff 1.32",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L2 wall standoff 1.32",
+      "TROOP_SEAT_L2 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L2 wall standoff 1.32",
+      "TROOP_SEAT_L2 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_L2 wall standoff 2.2",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L2 wall standoff 2.2",
+      "TROOP_SEAT_L2 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_L3 harness -0.17",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L3 harness 0.17",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L3 hinge pin",
+      "TROOP_SEAT_L3 hinge bearing -1"
+    ],
+    [
+      "TROOP_SEAT_L3 hinge pin",
+      "TROOP_SEAT_L3 hinge bearing 1"
+    ],
+    [
+      "TROOP_SEAT_L3 hinge support -1",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L3 hinge support -1",
+      "TROOP_SEAT_L3 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L3 hinge support 1",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L3 hinge support 1",
+      "TROOP_SEAT_L3 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L3 perforated back",
+      "TROOP_SEAT_L3 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L3 perforated back",
+      "TROOP_SEAT_L3 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_L3 perforated back",
+      "TROOP_SEAT_L3 harness -0.17"
+    ],
+    [
+      "TROOP_SEAT_L3 perforated back",
+      "TROOP_SEAT_L3 harness 0.17"
+    ],
+    [
+      "TROOP_SEAT_L3 seat pan",
+      "TROOP_SEAT_L3 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L3 seat pan",
+      "TROOP_SEAT_L3 hinge support -1"
+    ],
+    [
+      "TROOP_SEAT_L3 seat pan",
+      "TROOP_SEAT_L3 hinge support 1"
+    ],
+    [
+      "TROOP_SEAT_L3 suspension rail",
+      "inner side floor underlap -1"
+    ],
+    [
+      "TROOP_SEAT_L3 suspension rail",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L3 suspension rail",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L3 suspension rail",
+      "TROOP_SEAT_L3 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L3 suspension rail",
+      "TROOP_SEAT_L3 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_L3 wall standoff 1.32",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L3 wall standoff 1.32",
+      "TROOP_SEAT_L3 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L3 wall standoff 1.32",
+      "TROOP_SEAT_L3 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_L3 wall standoff 2.2",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L3 wall standoff 2.2",
+      "TROOP_SEAT_L3 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_L4 harness -0.17",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L4 harness 0.17",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L4 hinge pin",
+      "TROOP_SEAT_L4 hinge bearing -1"
+    ],
+    [
+      "TROOP_SEAT_L4 hinge pin",
+      "TROOP_SEAT_L4 hinge bearing 1"
+    ],
+    [
+      "TROOP_SEAT_L4 hinge support -1",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L4 hinge support -1",
+      "TROOP_SEAT_L4 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L4 hinge support 1",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L4 hinge support 1",
+      "TROOP_SEAT_L4 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L4 perforated back",
+      "TROOP_SEAT_L4 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L4 perforated back",
+      "TROOP_SEAT_L4 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_L4 perforated back",
+      "TROOP_SEAT_L4 harness -0.17"
+    ],
+    [
+      "TROOP_SEAT_L4 perforated back",
+      "TROOP_SEAT_L4 harness 0.17"
+    ],
+    [
+      "TROOP_SEAT_L4 seat pan",
+      "TROOP_SEAT_L4 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L4 seat pan",
+      "TROOP_SEAT_L4 hinge support -1"
+    ],
+    [
+      "TROOP_SEAT_L4 seat pan",
+      "TROOP_SEAT_L4 hinge support 1"
+    ],
+    [
+      "TROOP_SEAT_L4 suspension rail",
+      "inner side floor underlap -1"
+    ],
+    [
+      "TROOP_SEAT_L4 suspension rail",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L4 suspension rail",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L4 suspension rail",
+      "TROOP_SEAT_L4 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L4 suspension rail",
+      "TROOP_SEAT_L4 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_L4 wall standoff 1.32",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L4 wall standoff 1.32",
+      "TROOP_SEAT_L4 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L4 wall standoff 1.32",
+      "TROOP_SEAT_L4 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_L4 wall standoff 2.2",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L4 wall standoff 2.2",
+      "TROOP_SEAT_L4 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_L5 harness -0.17",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L5 harness 0.17",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L5 hinge pin",
+      "TROOP_SEAT_L5 hinge bearing -1"
+    ],
+    [
+      "TROOP_SEAT_L5 hinge pin",
+      "TROOP_SEAT_L5 hinge bearing 1"
+    ],
+    [
+      "TROOP_SEAT_L5 hinge support -1",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L5 hinge support -1",
+      "TROOP_SEAT_L5 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L5 hinge support 1",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L5 hinge support 1",
+      "TROOP_SEAT_L5 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L5 perforated back",
+      "TROOP_SEAT_L5 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L5 perforated back",
+      "TROOP_SEAT_L5 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_L5 perforated back",
+      "TROOP_SEAT_L5 harness -0.17"
+    ],
+    [
+      "TROOP_SEAT_L5 perforated back",
+      "TROOP_SEAT_L5 harness 0.17"
+    ],
+    [
+      "TROOP_SEAT_L5 seat pan",
+      "TROOP_SEAT_L5 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_L5 seat pan",
+      "TROOP_SEAT_L5 hinge support -1"
+    ],
+    [
+      "TROOP_SEAT_L5 seat pan",
+      "TROOP_SEAT_L5 hinge support 1"
+    ],
+    [
+      "TROOP_SEAT_L5 suspension rail",
+      "inner side floor underlap -1"
+    ],
+    [
+      "TROOP_SEAT_L5 suspension rail",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L5 suspension rail",
+      "raised wheelwell -1"
+    ],
+    [
+      "TROOP_SEAT_L5 suspension rail",
+      "TROOP_SEAT_L5 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L5 suspension rail",
+      "TROOP_SEAT_L5 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_L5 wall standoff 1.32",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L5 wall standoff 1.32",
+      "TROOP_SEAT_L5 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_L5 wall standoff 1.32",
+      "TROOP_SEAT_L5 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_L5 wall standoff 2.2",
+      "interior liner -1"
+    ],
+    [
+      "TROOP_SEAT_L5 wall standoff 2.2",
+      "TROOP_SEAT_L5 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_R1 harness -0.17",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R1 harness 0.17",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R1 hinge pin",
+      "TROOP_SEAT_R1 hinge bearing -1"
+    ],
+    [
+      "TROOP_SEAT_R1 hinge pin",
+      "TROOP_SEAT_R1 hinge bearing 1"
+    ],
+    [
+      "TROOP_SEAT_R1 hinge support -1",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R1 hinge support -1",
+      "TROOP_SEAT_R1 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_R1 hinge support 1",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R1 hinge support 1",
+      "TROOP_SEAT_R1 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_R1 perforated back",
+      "TROOP_SEAT_R1 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_R1 perforated back",
+      "TROOP_SEAT_R1 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_R1 perforated back",
+      "TROOP_SEAT_R1 harness -0.17"
+    ],
+    [
+      "TROOP_SEAT_R1 perforated back",
+      "TROOP_SEAT_R1 harness 0.17"
+    ],
+    [
+      "TROOP_SEAT_R1 seat pan",
+      "TROOP_SEAT_R1 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_R1 seat pan",
+      "TROOP_SEAT_R1 hinge support -1"
+    ],
+    [
+      "TROOP_SEAT_R1 seat pan",
+      "TROOP_SEAT_R1 hinge support 1"
+    ],
+    [
+      "TROOP_SEAT_R1 suspension rail",
+      "inner side floor underlap 1"
+    ],
+    [
+      "TROOP_SEAT_R1 suspension rail",
+      "interior liner 1"
+    ],
+    [
+      "TROOP_SEAT_R1 suspension rail",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R1 suspension rail",
+      "TROOP_SEAT_R1 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_R1 suspension rail",
+      "TROOP_SEAT_R1 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_R1 wall standoff 1.32",
+      "interior liner 1"
+    ],
+    [
+      "TROOP_SEAT_R1 wall standoff 1.32",
+      "TROOP_SEAT_R1 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_R1 wall standoff 1.32",
+      "TROOP_SEAT_R1 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_R1 wall standoff 2.2",
+      "interior liner 1"
+    ],
+    [
+      "TROOP_SEAT_R1 wall standoff 2.2",
+      "TROOP_SEAT_R1 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_R2 harness -0.17",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R2 harness 0.17",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R2 hinge pin",
+      "TROOP_SEAT_R2 hinge bearing -1"
+    ],
+    [
+      "TROOP_SEAT_R2 hinge pin",
+      "TROOP_SEAT_R2 hinge bearing 1"
+    ],
+    [
+      "TROOP_SEAT_R2 hinge support -1",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R2 hinge support -1",
+      "TROOP_SEAT_R2 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_R2 hinge support 1",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R2 hinge support 1",
+      "TROOP_SEAT_R2 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_R2 perforated back",
+      "TROOP_SEAT_R2 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_R2 perforated back",
+      "TROOP_SEAT_R2 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_R2 perforated back",
+      "TROOP_SEAT_R2 harness -0.17"
+    ],
+    [
+      "TROOP_SEAT_R2 perforated back",
+      "TROOP_SEAT_R2 harness 0.17"
+    ],
+    [
+      "TROOP_SEAT_R2 seat pan",
+      "TROOP_SEAT_R2 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_R2 seat pan",
+      "TROOP_SEAT_R2 hinge support -1"
+    ],
+    [
+      "TROOP_SEAT_R2 seat pan",
+      "TROOP_SEAT_R2 hinge support 1"
+    ],
+    [
+      "TROOP_SEAT_R2 suspension rail",
+      "inner side floor underlap 1"
+    ],
+    [
+      "TROOP_SEAT_R2 suspension rail",
+      "interior liner 1"
+    ],
+    [
+      "TROOP_SEAT_R2 suspension rail",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R2 suspension rail",
+      "TROOP_SEAT_R2 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_R2 suspension rail",
+      "TROOP_SEAT_R2 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_R2 wall standoff 1.32",
+      "interior liner 1"
+    ],
+    [
+      "TROOP_SEAT_R2 wall standoff 1.32",
+      "TROOP_SEAT_R2 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_R2 wall standoff 1.32",
+      "TROOP_SEAT_R2 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_R2 wall standoff 2.2",
+      "interior liner 1"
+    ],
+    [
+      "TROOP_SEAT_R2 wall standoff 2.2",
+      "TROOP_SEAT_R2 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_R3 harness -0.17",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R3 harness 0.17",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R3 hinge pin",
+      "TROOP_SEAT_R3 hinge bearing -1"
+    ],
+    [
+      "TROOP_SEAT_R3 hinge pin",
+      "TROOP_SEAT_R3 hinge bearing 1"
+    ],
+    [
+      "TROOP_SEAT_R3 hinge support -1",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R3 hinge support -1",
+      "TROOP_SEAT_R3 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_R3 hinge support 1",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R3 hinge support 1",
+      "TROOP_SEAT_R3 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_R3 perforated back",
+      "TROOP_SEAT_R3 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_R3 perforated back",
+      "TROOP_SEAT_R3 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_R3 perforated back",
+      "TROOP_SEAT_R3 harness -0.17"
+    ],
+    [
+      "TROOP_SEAT_R3 perforated back",
+      "TROOP_SEAT_R3 harness 0.17"
+    ],
+    [
+      "TROOP_SEAT_R3 seat pan",
+      "TROOP_SEAT_R3 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_R3 seat pan",
+      "TROOP_SEAT_R3 hinge support -1"
+    ],
+    [
+      "TROOP_SEAT_R3 seat pan",
+      "TROOP_SEAT_R3 hinge support 1"
+    ],
+    [
+      "TROOP_SEAT_R3 suspension rail",
+      "inner side floor underlap 1"
+    ],
+    [
+      "TROOP_SEAT_R3 suspension rail",
+      "interior liner 1"
+    ],
+    [
+      "TROOP_SEAT_R3 suspension rail",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R3 suspension rail",
+      "TROOP_SEAT_R3 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_R3 suspension rail",
+      "TROOP_SEAT_R3 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_R3 wall standoff 1.32",
+      "interior liner 1"
+    ],
+    [
+      "TROOP_SEAT_R3 wall standoff 1.32",
+      "TROOP_SEAT_R3 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_R3 wall standoff 1.32",
+      "TROOP_SEAT_R3 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_R3 wall standoff 2.2",
+      "interior liner 1"
+    ],
+    [
+      "TROOP_SEAT_R3 wall standoff 2.2",
+      "TROOP_SEAT_R3 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_R4 harness -0.17",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R4 harness 0.17",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R4 hinge pin",
+      "TROOP_SEAT_R4 hinge bearing -1"
+    ],
+    [
+      "TROOP_SEAT_R4 hinge pin",
+      "TROOP_SEAT_R4 hinge bearing 1"
+    ],
+    [
+      "TROOP_SEAT_R4 hinge support -1",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R4 hinge support -1",
+      "TROOP_SEAT_R4 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_R4 hinge support 1",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R4 hinge support 1",
+      "TROOP_SEAT_R4 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_R4 perforated back",
+      "TROOP_SEAT_R4 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_R4 perforated back",
+      "TROOP_SEAT_R4 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_R4 perforated back",
+      "TROOP_SEAT_R4 harness -0.17"
+    ],
+    [
+      "TROOP_SEAT_R4 perforated back",
+      "TROOP_SEAT_R4 harness 0.17"
+    ],
+    [
+      "TROOP_SEAT_R4 seat pan",
+      "TROOP_SEAT_R4 hinge pin"
+    ],
+    [
+      "TROOP_SEAT_R4 seat pan",
+      "TROOP_SEAT_R4 hinge support -1"
+    ],
+    [
+      "TROOP_SEAT_R4 seat pan",
+      "TROOP_SEAT_R4 hinge support 1"
+    ],
+    [
+      "TROOP_SEAT_R4 suspension rail",
+      "inner side floor underlap 1"
+    ],
+    [
+      "TROOP_SEAT_R4 suspension rail",
+      "interior liner 1"
+    ],
+    [
+      "TROOP_SEAT_R4 suspension rail",
+      "raised wheelwell 1"
+    ],
+    [
+      "TROOP_SEAT_R4 suspension rail",
+      "TROOP_SEAT_R4 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_R4 suspension rail",
+      "TROOP_SEAT_R4 back support 1.75"
+    ],
+    [
+      "TROOP_SEAT_R4 wall standoff 1.32",
+      "interior liner 1"
+    ],
+    [
+      "TROOP_SEAT_R4 wall standoff 1.32",
+      "TROOP_SEAT_R4 back support 1.4"
+    ],
+    [
+      "TROOP_SEAT_R4 wall standoff 1.32",
+      "TROOP_SEAT_R4 suspension rail"
+    ],
+    [
+      "TROOP_SEAT_R4 wall standoff 2.2",
+      "interior liner 1"
+    ],
+    [
+      "TROOP_SEAT_R4 wall standoff 2.2",
+      "TROOP_SEAT_R4 suspension rail"
+    ],
+    [
+      "vent outlet -1 0",
+      "channel plate -1 0"
+    ],
+    [
+      "vent outlet -1 0",
+      "overhead service channel -1"
+    ],
+    [
+      "vent outlet -1 1",
+      "channel plate -1 1"
+    ],
+    [
+      "vent outlet -1 1",
+      "overhead service channel -1"
+    ],
+    [
+      "vent outlet -1 2",
+      "channel plate -1 2"
+    ],
+    [
+      "vent outlet -1 2",
+      "overhead service channel -1"
+    ],
+    [
+      "vent outlet -1 3",
+      "channel plate -1 3"
+    ],
+    [
+      "vent outlet -1 3",
+      "overhead service channel -1"
+    ],
+    [
+      "vent outlet -1 4",
+      "channel plate -1 4"
+    ],
+    [
+      "vent outlet -1 4",
+      "overhead service channel -1"
+    ],
+    [
+      "vent outlet -1 5",
+      "channel plate -1 5"
+    ],
+    [
+      "vent outlet -1 5",
+      "overhead service channel -1"
+    ],
+    [
+      "vent outlet -1 6",
+      "channel plate -1 6"
+    ],
+    [
+      "vent outlet -1 6",
+      "overhead service channel -1"
+    ],
+    [
+      "vent outlet 1 0",
+      "channel plate 1 0"
+    ],
+    [
+      "vent outlet 1 0",
+      "overhead service channel 1"
+    ],
+    [
+      "vent outlet 1 1",
+      "channel plate 1 1"
+    ],
+    [
+      "vent outlet 1 1",
+      "overhead service channel 1"
+    ],
+    [
+      "vent outlet 1 2",
+      "channel plate 1 2"
+    ],
+    [
+      "vent outlet 1 2",
+      "overhead service channel 1"
+    ],
+    [
+      "vent outlet 1 3",
+      "channel plate 1 3"
+    ],
+    [
+      "vent outlet 1 3",
+      "overhead service channel 1"
+    ],
+    [
+      "vent outlet 1 4",
+      "channel plate 1 4"
+    ],
+    [
+      "vent outlet 1 4",
+      "overhead service channel 1"
+    ],
+    [
+      "vent outlet 1 5",
+      "channel plate 1 5"
+    ],
+    [
+      "vent outlet 1 5",
+      "overhead service channel 1"
+    ],
+    [
+      "vent outlet 1 6",
+      "channel plate 1 6"
+    ],
+    [
+      "vent outlet 1 6",
+      "overhead service channel 1"
+    ],
+    [
+      "wheel arch inner wall -1",
+      "interior liner -1"
+    ],
+    [
+      "wheel arch inner wall 1",
+      "engine partition liner"
+    ],
+    [
+      "wheel arch inner wall 1",
+      "interior liner 1"
+    ],
+    [
+      "WHEEL_L2 coilover body",
+      "interior liner -1"
+    ],
+    [
+      "WHEEL_L2 spring top pad",
+      "interior liner -1"
+    ],
+    [
+      "WHEEL_L3 coilover body",
+      "interior liner -1"
+    ],
+    [
+      "WHEEL_L3 spring top pad",
+      "interior liner -1"
+    ],
+    [
+      "WHEEL_R2 coilover body",
+      "interior liner 1"
+    ],
+    [
+      "WHEEL_R2 spring top pad",
+      "equipment bag floor plinth"
+    ],
+    [
+      "WHEEL_R2 spring top pad",
+      "interior liner 1"
+    ],
+    [
+      "WHEEL_R3 coilover body",
+      "interior liner 1"
+    ],
+    [
+      "WHEEL_R3 spring top pad",
+      "interior liner 1"
+    ]
+  ]
+}

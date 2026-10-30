@@ -1,0 +1,20 @@
+{
+  "revision": "E01-R11",
+  "geometry_sha256": "ec1d28a736bc160fdea89ec5d99e2b1d5cd6d350f99c285a89e73be0e05b5a90",
+  "assembly_sha256": "108361d6c099b76de51a947abce0c43cd405a37e7bee61551e01da9d2884e229",
+  "images_sha256": {
+    "r11-cutaway.png": "5880dde98576ad2c4626bc25955b51e17d2a0daf0b39431148866c7a9ba18cee",
+    "r11-driver.png": "f96c0b253f8ea264b364b95cdf059674c80fd7e9fb8f71a0eaca698a712ccfcf",
+    "r11-aisle.png": "37d3fdcb6e27403428631df05e9930a8e8a475d8001e10a63820e2ba55144bd1",
+    "r11-seat.png": "9a1e0c6838b2d4108d1c1b1a3ce15dcfeb20422ba3e71a71a0c9fb1f3a50fc65",
+    "r11-open.png": "927229dfc00bf397beecfd9b2de21a1ec6854c6538b6c5611d5e80cdb651ab26"
+  },
+  "views": [
+    "r11-cutaway.png",
+    "r11-driver.png",
+    "r11-aisle.png",
+    "r11-seat.png",
+    "r11-open.png"
+  ],
+  "scope": "Blender studio previews, not Minecraft screenshots. Rendering does not save or modify the verified scene. Driver inspection uses Blender softboxes, not evidence of game lighting or video feeds."
+}

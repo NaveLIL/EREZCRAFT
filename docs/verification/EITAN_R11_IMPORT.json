@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "revision": "E01-R11",
+  "geometry_sha256": "ec1d28a736bc160fdea89ec5d99e2b1d5cd6d350f99c285a89e73be0e05b5a90",
+  "assembly_sha256": "108361d6c099b76de51a947abce0c43cd405a37e7bee61551e01da9d2884e229",
+  "baseline_commit": "d64602b66169537b1ccee8673f0086ef8db6b4c3",
+  "persistent_storage_ids_unchanged": true,
+  "cells": 128,
+  "bones": 44,
+  "physical_mounts": 8,
+  "seats": 12,
+  "display_surfaces": 8,
+  "video_surfaces": 7,
+  "previous_runtime_triangles": 69160,
+  "runtime_triangles": 72784,
+  "triangle_delta": 3624,
+  "new_camera_render_passes": 0,
+  "camera_renderer_unchanged": true,
+  "native_performance_accepted": false,
+  "scope": "Registry/resource comparison only; not in-world persistence or FPS acceptance."
+}

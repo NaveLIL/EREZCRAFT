@@ -1,0 +1,49 @@
+{
+  "revision": "E01-R11",
+  "passed": true,
+  "scope": "Offline evaluated geometry only; no Minecraft process was started for R11.",
+  "native_accepted": false,
+  "geometry_sha256": "ec1d28a736bc160fdea89ec5d99e2b1d5cd6d350f99c285a89e73be0e05b5a90",
+  "assembly_sha256": "108361d6c099b76de51a947abce0c43cd405a37e7bee61551e01da9d2884e229",
+  "dimensions_m_xyz": [
+    3.3380000591278076,
+    8.348597049713135,
+    3.1189412474632263
+  ],
+  "evaluated_triangles": 57184,
+  "checks": {
+    "helmet_neutral_pitch_yaw_poses": 84,
+    "helmet_intersections": 0,
+    "moving_channel_poses": 330,
+    "moving_unrelated_surface_intersections": 0,
+    "suspension_link_travel_poses": 112,
+    "suspension_cabin_intersections": 0,
+    "crouching_aisle_volumes": 13,
+    "aisle_intersections": 0,
+    "unmounted_surface_components": 0,
+    "closed_roof_rays": 12960,
+    "shell_visibility_rays": 1400,
+    "driver_screen_visibility_rays": 60,
+    "driver_control_visibility_rays": 3
+  },
+  "evidence_sha256": {
+    "MODEL_CHECK.json": "ca568bd36f2e15fa46500f4ce0fa05708a3d0644f49002a17fcb37b87dfd148a",
+    "ROOF_FIT.json": "9e0f64b9dd5046bc86cad66ccd11f5480560d80fc929ab6ee450d463a23b883f",
+    "HATCH_SEAL.json": "cda95921457bac0fe1eb3ae73f43ef2866768818f9d7af4a0179577ccca2348d",
+    "EXTERIOR_R9.json": "75088c0df5b61af3136fba2147ac4c71fa4b3eef8449659fb6bc2ecbae5ccaa8",
+    "FOOTWELL.json": "e7b2ed1211bf47d7902e8bded59118031fb260d9e446cd991a48685aeaed254e",
+    "COCKPIT_R8.json": "b905f1d73069ef1a7ea6663503400585bf4c48baa9d492422c5fd5e9898f5675",
+    "FEEDBACK_R10.json": "c2326200958da9da5591e92bcd32f6fda5cbafc47497263d2a6a3934e0d33366",
+    "CABIN_PROBES_R11.json": "630e31c8a7ad8a8beb1af9e5413505a099f5d41be60f4d01eefdce4636147b22",
+    "CABIN_MOUNTS_R11.json": "1d907bfca29393b23ca50e260e88be82b7037ac484d9ecb2f63dda35488c76e7",
+    "CABIN_AUDIT_R11.json": "a0da85924b74c9e1353d8ccccfad04b4904dfb0f205b2f4a78181df7dbd8f21a"
+  },
+  "limitations": [
+    "Discrete surface samples are not continuous collision certification.",
+    "Helmet test uses neutral pitch and a conventional vanilla 1 px helmet; other armour, pitch and full passenger limb poses need native inspection.",
+    "Cabin aisle volume is 0.60 m wide and 1.50 m tall: crouch, not standing clearance.",
+    "An 8 mm surface proximity graph checks visible mounting continuity, not attachment strength.",
+    "Raw static contacts include fasteners, upholstery, overlap seals and bracket joints; their report is retained, not reported as zero.",
+    "No R11 client/server gameplay, cold reload, shader toggle or performance acceptance."
+  ]
+}

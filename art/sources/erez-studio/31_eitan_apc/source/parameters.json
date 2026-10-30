@@ -1,5 +1,5 @@
 {
-  "revision": "E01-R10",
+  "revision": "E01-R11",
   "length_m": 8.35,
   "width_m": 3.34,
   "nominal_height_m": 3.12,
@@ -26,7 +26,7 @@
   "rear_shoulder_top_z_m": 2.6,
   "rear_recess_status": "Owner-corrected integral flat-top stern: ramp at last axle; rising underside and inclined aft cut, no separate beams or humps.",
   "ramp_tip_open_z_m": 0.005,
-  "troop_aisle_width_m": 1.1,
+  "troop_aisle_width_m": 0.95,
   "unit_policy": "Model metres: 1 Blender unit = 1 m = 1 Minecraft block. Register measurements are mm.",
   "height_scope": "Body, folded mirrors and compact RCWS envelope; flexible antennas excluded.",
   "dimension_status": "R9 game envelope is slightly larger than R8; source photographs guide proportions. Values are game adaptations, not manufacturer drawings.",
@@ -37,7 +37,7 @@
   "driver_eye_m": [
     -0.6,
     -1.92,
-    2.17
+    2.04
   ],
   "driver_initial_pitch_deg": 15,
   "external_camera_sector_deg": 150,
@@ -59,6 +59,7 @@
     "flat_top": 0.875
   },
   "feedback_revision": "Owner inspection 30 October: tyre beads, linked suspension, apertures, camera feeds, door rebate and ramp floodlight.",
+  "cabin_revision": "R11 packaging: neutral-pitch helmet yaw clearance, supported equipment, narrow ducts, clear access aisle and mounted seat hinges.",
   "paint_style": "Original sand/olive spotted exterior; solid cabin and dark wheelwell materials. Owner authorized replacement of the old tiled steel pattern on 2026-10-30.",
   "paint_uv": "Global uniform-scale box projection from closed vehicle coordinates; no per-panel or per-block repeat."
 }

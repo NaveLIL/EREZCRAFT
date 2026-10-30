@@ -1,17 +1,17 @@
 {
-  "revision": "E01-R10",
+  "revision": "E01-R11",
   "runtime_revision": "vehicle-v1",
-  "geometry_sha256": "f9b53355fdd8a7a335f075b0afd8f3ddecbff0cf94041be3dd3e480f50edbcda",
-  "assembly_sha256": "7cd3ebc45df2c1864ad329023fcca36869ac595a6b75ff0bc9e09fa53b6e5319",
+  "geometry_sha256": "ec1d28a736bc160fdea89ec5d99e2b1d5cd6d350f99c285a89e73be0e05b5a90",
+  "assembly_sha256": "108361d6c099b76de51a947abce0c43cd405a37e7bee61551e01da9d2884e229",
   "steps": 16,
-  "max_integer_snap_error_m": 4.4286251068115234e-05,
-  "render_triangles_all_models": 69160,
+  "max_integer_snap_error_m": 2.6464462280273438e-05,
+  "render_triangles_all_models": 72784,
   "collision_method": "Conservative 1/16 solids; swept samples include radius*half-angle bound; stock wheel contacts replace tyre solids.",
   "cells": 128,
   "bones": 44,
   "collision_groups": 14,
   "monitors": 8,
   "wheel_mounts": 8,
-  "runtime_sha256": "0757d9334e7814bb712f1499346b1510683b3e2381501c0e8f1aa057df322a14",
-  "script_sha256": "4c4cdc90d1a00ebab4bef9ee596b9c840e698c0fc1b28592f36c1f635ba06dce"
+  "runtime_sha256": "9d0beab0bed70a1d2e067589c99df34b72c5ec1e7626921495e84acf0587a0a5",
+  "script_sha256": "3b9225766e150097de8c04804d95353079a194aa1cc3e18935acadc50384b684"
 }

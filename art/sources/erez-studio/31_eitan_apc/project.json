@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "31_eitan_apc",
   "title": "Eitan APC E01 — Minecraft dimensional and articulated model",
-  "revision": "E01-R10",
+  "revision": "E01-R11",
   "purpose": "1:1 nominal Eitan game model, documented estimates, interior and prescribed opening kinematics. No real manufacturing or operational vehicle certification.",
   "units": {
     "length": "mm",
@@ -250,7 +250,7 @@
     },
     {
       "id": "GAME-NATIVE",
-      "text": "R10 actual slope exit/walk, multiple cabin seat exits, rolled camera, mechanisms, light, video and cold shader validation; historical R7/R8/R9 evidence does not satisfy this revision.",
+      "text": "R11 new seat positions, brackets, door hinge, cabin and suspension need native drive/passenger/cold shader validation. Owner currently prohibits Minecraft launches; R10 evidence is historical.",
       "method": "inspection",
       "required_for": [
         "concept"
@@ -278,7 +278,7 @@
     },
     {
       "id": "PAINT-SEPARATION",
-      "text": "Accepted R9 exterior unchanged, original low-contrast monochrome cabin materials and shared UV; current R10 resources verified.",
+      "text": "Accepted R9 exterior and authored R10 monochrome finishes remain unchanged in the R11 cabin geometry.",
       "method": "inspection",
       "required_for": [
         "concept"
@@ -307,7 +307,7 @@
       "id": "GAME-ADAPTER",
       "description": "Runtime validation is separate from the geometric concept gate.",
       "state": "accepted",
-      "rationale": "R10 native checks are in progress; historical evidence is retained and must not be presented as current acceptance. Production alpha.26/E01-R7 unchanged.",
+      "rationale": "R11 is offline-verified only. Owner is playing on the server and prohibits new Minecraft processes. Production alpha.26/E01-R7 unchanged.",
       "required_for": [
         "concept"
       ]
@@ -577,9 +577,8 @@
       "id": "R9-BUILD",
       "path": "tools/build_runtime_r9.py",
       "role": "source",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "R9-SHELL",
@@ -662,9 +661,8 @@
       "id": "R10-BUILD",
       "path": "tools/build_runtime_r10.py",
       "role": "source",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "R10-VERIFY",
@@ -694,13 +692,107 @@
       "id": "R10-RENDER",
       "path": "tools/render_exterior_r10.py",
       "role": "source",
+      "required_for": [],
+      "historical": true
+    },
+    {
+      "id": "R10-RENDER-CHECK",
+      "path": "reports/RENDER_R10.json",
+      "role": "report",
+      "required_for": [],
+      "historical": true
+    },
+    {
+      "id": "R11-OVERLAY",
+      "path": "tools/interior_r11.py",
+      "role": "source",
       "required_for": [
         "concept"
       ]
     },
     {
-      "id": "R10-RENDER-CHECK",
-      "path": "reports/RENDER_R10.json",
+      "id": "R11-BUILD",
+      "path": "tools/build_cabin_r11.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R11-CLEARANCE-PROBES",
+      "path": "tools/probe_cabin_r11.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R11-MOUNT-AUDIT",
+      "path": "tools/audit_mounts_r11.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R11-VERIFY",
+      "path": "tools/verify_cabin_r11.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R11-CABIN",
+      "path": "reports/CABIN_R11.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R11-PROBES",
+      "path": "reports/CABIN_PROBES_R11.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R11-MOUNTS",
+      "path": "reports/CABIN_MOUNTS_R11.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R11-STATIC-AUDIT",
+      "path": "reports/CABIN_AUDIT_R11.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R11-RENDER",
+      "path": "tools/render_cabin_r11.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R11-RENDER-CHECK",
+      "path": "reports/RENDER_R11.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R11-MATERIALS-CHECK",
+      "path": "reports/PAINT_R11_CHECK.json",
       "role": "report",
       "required_for": [
         "concept"

@@ -365,6 +365,8 @@ from exterior_r9 import apply
 apply(P,parts,groups,box,beam,cyl,ring,solid,panel)
 from feedback_r10 import apply as apply_feedback
 apply_feedback(model,box,beam,cyl,ring,solid)
+from interior_r11 import apply as apply_cabin
+apply_cabin(model,box,beam,cyl,ring,solid)
 from paint_r9 import apply as apply_paint
 apply_paint(P,parts,palette)
 # Stable historical IDs survive additions to the workstation.

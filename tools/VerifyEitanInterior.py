@@ -7,9 +7,9 @@ for item in r['outputs']:
  f=AS/'textures/block/eitan'/(item['material']+'.png');assert sha(f)==item['sha256'],f
 # The already accepted original camouflage stays byte-identical.
 camo=next(i for i in old['outputs'] if i['material']=='exterior_camo');assert sha(AS/'textures/block/eitan/exterior_camo.png')==camo['output_sha256']
-vehicle=json.loads((ROOT/'src/main/resources/data/interstice/eitan/vehicle.json').read_text());assert vehicle['revision']=='E01-R10'
+vehicle=json.loads((ROOT/'src/main/resources/data/interstice/eitan/vehicle.json').read_text());revision=vehicle['revision'];assert revision in ['E01-R10','E01-R11']
 assert len(vehicle['suspension_links'])==16 and len(vehicle['monitors'])==8
 assert sum(m.get('video_sector',-1)>=0 for m in vehicle['monitors'])==7
 ramp=[c for c in vehicle['cells'] if c['ramp_light']];assert ramp and all(c['light']==15 for c in ramp)
-manifest=dict(passed=True,revision='E01-R10',geometry_sha256=vehicle['geometry_sha256'],textures=r['outputs'],exterior_sha256=camo['output_sha256'],exterior_unchanged=True,shared_camera_displays=7,instruments=1,ramp_light_cells=[c['pos'] for c in ramp],scope='Imported asset contracts; actual display pixels and world light require native checks.')
-(ROOT/'docs/verification/EITAN_R10_ASSETS.json').write_text(json.dumps(manifest,indent=2)+'\n');print('EITAN_R10_ASSETS_PASS')
+manifest=dict(passed=True,revision=revision,geometry_sha256=vehicle['geometry_sha256'],textures=r['outputs'],exterior_sha256=camo['output_sha256'],exterior_unchanged=True,shared_camera_displays=7,instruments=1,ramp_light_cells=[c['pos'] for c in ramp],scope='Imported asset contracts; actual display pixels and world light require native checks.')
+(ROOT/f'docs/verification/EITAN_{revision.split("-")[-1]}_ASSETS.json').write_text(json.dumps(manifest,indent=2)+'\n');print('EITAN_ASSETS_PASS',revision)

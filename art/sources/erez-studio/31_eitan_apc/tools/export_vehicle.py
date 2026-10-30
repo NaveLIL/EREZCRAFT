@@ -5,16 +5,17 @@ and animated cached models are separate. Stock preview snapshots stay intact.
 """
 from pathlib import Path
 from collections import defaultdict
-import ast, bpy, json, math, hashlib
+import ast, bpy, json, math, hashlib, sys
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'tools'))
 OUT=ROOT/'exports/minecraft';OUT.mkdir(exist_ok=True)
 R=16;N=16;SUB=4;HALF=math.sqrt(3)/(2*R)
 direction=Vector((1,.0271,.0137)).normalized()
 data=json.loads((ROOT/'source/eitan_E01.json').read_text())
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
-for report in ['MODEL_CHECK','ROOF_FIT']+(['HATCH_SEAL'] if data['parameters'].get('monitor_face_recess_m') else [])+(['FOOTWELL'] if any(p['name']=='sealed fore footwell floor' for p in data['parts']) else []):
+for report in ['MODEL_CHECK','ROOF_FIT']+(['CABIN_R11'] if data['revision']=='E01-R11' else [])+(['HATCH_SEAL'] if data['parameters'].get('monitor_face_recess_m') else [])+(['FOOTWELL'] if any(p['name']=='sealed fore footwell floor' for p in data['parts']) else []):
     check=json.loads((ROOT/f'reports/{report}.json').read_text())
     assert check['passed'] and check['geometry_sha256']==sha(ROOT/'source/eitan_E01.json')
     assert check['assembly_sha256']==sha(ROOT/'assembly/eitan_E01.blend')

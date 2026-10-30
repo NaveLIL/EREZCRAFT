@@ -1,0 +1,160 @@
+{
+  "passed": true,
+  "scope": "Owner-requested working boat delivery; not a general blueprint fix",
+  "server_version": "0.7.0-preview.121-vehicle-fleet",
+  "public_sequence": 26,
+  "server_release_changed": false,
+  "production_server_restarted": false,
+  "blueprint_code_changed": false,
+  "ship_uuid": "49428471-83fd-4f11-9ee4-e0c9255e3a0e",
+  "owner_uuid": "836c22ec-6f31-4dad-abaf-37fd0795f518",
+  "dimension": "minecraft:overworld",
+  "construction_origin": [
+    -629,
+    64,
+    943
+  ],
+  "first_observed_position": [
+    -628.4989013671875,
+    65.34564971923828,
+    944.0321044921875
+  ],
+  "last_recorded_position": [
+    -497.6562805175781,
+    65.4050521850586,
+    1117.7301025390625
+  ],
+  "horizontal_displacement_m": 217.46444756853205,
+  "source": "Vanilla RCON administrative Skat construction with owner assignment",
+  "fuel_supplied_coal": 64,
+  "fuel_source": "Vanilla item replace into the initially empty owned fuel bunker",
+  "fuel_bunker_after": "20481029, 130, 20483078 has the following block data: [{count: 62, Slot: 0b, id: \"minecraft:coal\"}]\n\u001b[0m",
+  "engine_fuel_after": "20481029, 134, 20483089 has the following block data: 42263\n\u001b[0m",
+  "owner_confirmed_visible_and_sails": true,
+  "owner_confirmation": "Да, виден и плывёт",
+  "owner_ship_present_after_ticket_release": true,
+  "production_new_forced_chunks_released": 9,
+  "diagnostic_probe": {
+    "private_probe_stopped": true,
+    "temporary_diagnostic_jar_removed": true,
+    "private_v6_forced_released": [
+      [
+        -34,
+        67
+      ],
+      [
+        -34,
+        68
+      ],
+      [
+        -34,
+        69
+      ],
+      [
+        -34,
+        70
+      ],
+      [
+        -34,
+        71
+      ],
+      [
+        -33,
+        67
+      ],
+      [
+        -33,
+        68
+      ],
+      [
+        -33,
+        69
+      ],
+      [
+        -33,
+        70
+      ],
+      [
+        -33,
+        71
+      ],
+      [
+        -32,
+        67
+      ],
+      [
+        -32,
+        68
+      ],
+      [
+        -32,
+        69
+      ],
+      [
+        -32,
+        70
+      ],
+      [
+        -32,
+        71
+      ],
+      [
+        -31,
+        67
+      ],
+      [
+        -31,
+        68
+      ],
+      [
+        -31,
+        69
+      ],
+      [
+        -31,
+        70
+      ],
+      [
+        -31,
+        71
+      ],
+      [
+        -30,
+        67
+      ],
+      [
+        -30,
+        68
+      ],
+      [
+        -30,
+        69
+      ],
+      [
+        -30,
+        70
+      ],
+      [
+        -30,
+        71
+      ]
+    ],
+    "production_server_healthy": true,
+    "production_server_restarted": false
+  },
+  "diagnostics": {
+    "overworld_flat_pad_survived": true,
+    "overworld_simulated_player_survived": true,
+    "v6_obstructed_site_rejected": "java.lang.IllegalArgumentException: Ship needs a clear, loaded drydock: BlockPos{x=-513, y=62, z=1116}",
+    "production_failure": "Three earlier ships removed by Sable: extreme Y coordinate range",
+    "root_cause_proven": false,
+    "general_blueprint_fix_verified": false
+  },
+  "evidence_sha256": {
+    "owner-delivery.json": "c9be9f206957d4730e03567dbce6a27f05a8bd00c384ba39e65956e6f8348de7",
+    "cleanup.json": "2d90194facb1ec91cc2ffcf4f21cd636fccd642cbbed453b383639e3fce3890d",
+    "result-overworld.json": "d58e423d9fc1f4d42ea663c9fada7ab2200c58cb406ca4fc44d2e0a958296568",
+    "result-overworldplayer.json": "345ad2e7f7137dd215a1c405458b4eafadff4ff10a5ca45dde8c131ce1f5bf28",
+    "result-v6.json": "424f6841358cba37793fc646c0169442b7154082761e2c2df7d9227326830871"
+  }
+}
