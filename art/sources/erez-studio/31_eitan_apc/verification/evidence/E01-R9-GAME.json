@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "id": "E01-R9-GAME",
+  "created_at": "2026-10-30T12:06:27+00:00",
+  "method": "inspection",
+  "result": "pass",
+  "origin": "operator_record",
+  "observations": {
+    "DIM-L": {
+      "metric": "length_mm",
+      "value": 8348.623752593994,
+      "unit": "mm"
+    },
+    "DIM-W": {
+      "metric": "width_mm",
+      "value": 3159.9998474121094,
+      "unit": "mm"
+    },
+    "DIM-H": {
+      "metric": "height_mm",
+      "value": 3118.9412474632263,
+      "unit": "mm"
+    },
+    "RAMP-GROUND": {
+      "metric": "ramp_continuous_min_z_mm",
+      "value": 6.7671403174819345,
+      "unit": "mm"
+    },
+    "REAR-RECESS": {
+      "metric": "rear_recess_mm",
+      "value": 769.3819999694824,
+      "unit": "mm"
+    },
+    "REAR-RISE": {
+      "metric": "rear_shoulder_rise_mm",
+      "value": -9.536743172944284e-05,
+      "unit": "mm"
+    },
+    "BOW-JOINT": {
+      "metric": "bow_main_side_offset_mm",
+      "value": 0.11348724365234375,
+      "unit": "mm"
+    },
+    "SEATS": {
+      "metric": "seats",
+      "value": 12,
+      "unit": "count"
+    },
+    "WHEELS": {
+      "metric": "wheels",
+      "value": 8,
+      "unit": "count"
+    },
+    "SEAT-FOLD": {
+      "metric": "folded_pans_rising",
+      "value": 9,
+      "unit": "count"
+    },
+    "REAR-MOTION": {
+      "metric": "rear_sampled_surface_intersections",
+      "value": 0,
+      "unit": "count"
+    },
+    "HATCH-VISIBILITY": {
+      "metric": "roof_visibility_misses",
+      "value": 0,
+      "unit": "count"
+    },
+    "FOOTWELL-VISIBILITY": {
+      "metric": "footwell_visibility_misses",
+      "value": 0,
+      "unit": "count"
+    },
+    "STATE": {
+      "metric": "state_contract_passed",
+      "value": true,
+      "unit": "bool"
+    },
+    "EXPORT": {
+      "metric": "glb_round_trip_passed",
+      "value": true,
+      "unit": "bool"
+    },
+    "ROOF-FIT": {
+      "metric": "roof_fit_passed",
+      "value": true,
+      "unit": "bool"
+    },
+    "GAME-NATIVE": {
+      "metric": "game_native_passed",
+      "value": true,
+      "unit": "bool"
+    },
+    "PAINT-SEPARATION": {
+      "metric": "paint_assets_passed",
+      "value": true,
+      "unit": "bool"
+    },
+    "COCKPIT-VISIBILITY": {
+      "metric": "cockpit_visibility_misses",
+      "value": 0,
+      "unit": "count"
+    }
+  },
+  "dependencies": {
+    "assembly/eitan_E01.blend": "524599cd87f255fd9cb628b879997d2bd33155940d489f00be2e02fc9e5be805",
+    "docs/ASSUMPTIONS.md": "e11d6613bfdbbd229420b380c22a95100e87c488c66586a37f86243adea39063",
+    "exports/eitan_E01_boarding.glb": "2f3793fb38e9c0a0a2745aef03d66fdc1739c4d90bc373abed4474a58f549895",
+    "exports/eitan_E01_closed.glb": "e6353215d29220844bead80374103d6cf67c4663f055fe3b910765eb12bc8f59",
+    "materials/exterior_camo_original.png": "3a6ec2be1441a9331651ed6e2737e0c3501a8712078f3225d943055b2cd25732",
+    "materials/generation_r9.json": "a145e84e4d149ea201ba4c0525b013489e748921145898bfd9ad4b87b57b81c3",
+    "reports/COCKPIT_R8.json": "e3b83d59133b297575d3e53d4c1938002ff4c4ce1901acde670586afa80939b8",
+    "reports/FOOTWELL.json": "54ec1499dcea02cad5b38ec7b61ccc856ab9fe7891a8d18d723deaeb8bf60975",
+    "reports/GAME_RUNTIME.json": "5760d945f31c16e45dae24b2f37341ce2a729e9d26efd51a6d6f5d19e1bb617c",
+    "reports/HATCH_SEAL.json": "ff47c8e884c92679bb95e2d7bfff7a81664122d938c5cf9838e470947b3437e1",
+    "reports/MODEL_CHECK.json": "3e0f4be71f5e180ef13b0ebbcb94e0a0abcaef9fd839571eb84fc920a84a1260",
+    "reports/PAINT_R9_CHECK.json": "dd0cd368f580be5cd2a37206df5384ebea42bf7f5c580ca4e5b9e01828661045",
+    "reports/ROOF_FIT.json": "7d247582ea65c8f2315df01f725cd7ffb3bb1c49bd2562bdcaf288f75789a7a9",
+    "reports/VEHICLE_EXPORT.json": "59e972cdf83005fd0ae082cfb5a37a52e86b695bab03944e61f5b9fe83174a4b",
+    "source/eitan_E01.json": "f3dbf647fb052269474e81de46266f3ad702574ed72a6c6b188def47ffc8899c",
+    "source/game_integration.json": "ae424b90dfe5255e8a4b25a9fc986a0df2f5aeec7a426319dc202ac4a36cf474",
+    "source/parameters.json": "83966647583142157d7b04f0270f17f90958b45ad6c51f255146db3d4f4cb890",
+    "source/sources.json": "9d5f91bf9625cec8eb2352a11b0d9805348f322a0c1ca689a29cfb9348d47df7",
+    "tools/build_design.py": "1e2a49a8c4449c3446a424a5e86d6526f68b938387098baaa7167a77f0be93c6",
+    "tools/build_runtime_r9.py": "551b46d484a1f1b9cef2427f818dc2ec4a3ca71c900dbf06a1c5e8160f007bc4",
+    "tools/build_scene.py": "47f02b5e352fbc7db8d85e7ecf58429becbc2e9f46541c55b48afab09094c68b",
+    "tools/export_minecraft.py": "6766ba9bbea78c108fccf9c871915c6a6d6ec1288ea532d607fdc629ff8969ba",
+    "tools/export_vehicle.py": "7e71cf6e4417788e33f131cdc88bdbab524ecf9a00502f01e41aa05573565500",
+    "tools/exterior_r9.py": "8c224bd2e3b95bbae59685479b9beb26b9934f4f4771f6d65c3de01a6083661b",
+    "tools/mechanism_state.py": "e8db935cd9fe6afac810a1e70f147ea94d48d3bbd68cd5ff7b2f1cd3f7f8bb61",
+    "tools/paint_r9.py": "9ff634587e0cd337222e3ce5e48113e7d021b6eb75719b3e0c11807186caf67d",
+    "tools/paint_uv.py": "8fd536caddc8c0a4755c7eb7ea65456e979d1708913f23ec6328d3bc1fe6e741",
+    "tools/prepare_records.py": "3fe9ececf6e74d73898cececb5b9cea62b2f06bb7f9b6480b7fc9a62e8b03fb8",
+    "tools/record_exterior_r9.py": "3709aaac6d1b317bbe8ac7402b99e91a2654eb437596c01b9dd743be5de96834",
+    "tools/render_exterior_r9.py": "f59ddeee0cb62091b4676df3598912e12fb643ecc086c870724806aaf92ba82e",
+    "tools/shell_r9.py": "4543402e686982996ed0bf361f119815e7ed220fd4437ac15d2320b7447b8147",
+    "tools/verify_exterior_r9.py": "20679f5515bd69d0c06b6b52da576a50fc4ad9a089df0251a7eff176b12f6de1",
+    "tools/verify_footwell.py": "793fb5f38359943b031cabc7d7e598f9b61e83afdf138a38e87381ff3650a007",
+    "tools/verify_hatch_seal.py": "ecc69050e594098c5ee42986be65c778d6a27e5a772206f4e6128f6d894c5a06",
+    "tools/verify_model.py": "7410355063fb3b52919a38efd30906638fd8bdf469153c1e22942452bce082c8",
+    "tools/verify_roof_fit.py": "fc4fd2d8985edc8ad44dbb9e42d6548dd8ccaed362efa9531759630c7eb983b8",
+    "verification/runtime-r9-inspection.json": "41912a83d0de2b84bb96408b278d3cd3c0b8f203dc2645c0676301d99eaeb793"
+  },
+  "basis_sha256": "60708b681573ec6be2d771ee33218439d9b0222482e4d4cd58f8a36c70a1c096",
+  "tool_sha256": "f827ee741f4643bd11ddd5caeb986c88ac7460b7934256d5dcf5cbffb069279e",
+  "tool_version": "0.1.0",
+  "limitations": [
+    "Local isolated candidate with one real player/vehicle and DH; no new real-server multiplayer capacity claim.",
+    "Existing R7/R8 vehicles need a separate migration check for four additional cells before production delivery.",
+    "Camera A/B uses a 60 FPS cap and a bounded scene; triangle reduction alone does not prove a frame-time improvement.",
+    "Finite visibility rays and sampled panel intersections are not continuous mechanical certification.",
+    "User GLB is a local visual reference only; none of its meshes are shipped.",
+    "Pre-paint draft07 had one missing cold camera marker. The final candidate repeats create/cold with actual client block/ray diagnostics; all three markers are present. No camera production code was changed for that draft failure.",
+    "Virtual game model, no manufacturing, armour or physical vehicle certification.",
+    "Discrete collision samples are not a continuous clearance proof."
+  ],
+  "details": {
+    "setup": "Blender 5.2.2 evaluated geometry and traced original reports; separate full-pack Java21 native processes with DH. Geometric report flags describe only their own scope."
+  }
+}

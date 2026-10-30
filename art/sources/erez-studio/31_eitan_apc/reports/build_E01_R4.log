@@ -1,0 +1,2291 @@
+D:\repos\Blender\creations\31_eitan_apc\tools\build_scene.py:14: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world.use_nodes=True;bg=next(n for n in scene.world.node_tree.nodes if n.type=='BACKGROUND');bg.inputs['Color'].default_value=(.16,.17,.18,1);bg.inputs['Strength'].default_value=.5
+D:\repos\Blender\creations\31_eitan_apc\tools\build_scene.py:26: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  rgb=tuple(linear(int(color[i:i+2],16)/255) for i in (1,3,5));mat=bpy.data.materials.new('E01 / '+name);mat.use_nodes=True;mat.diffuse_color=(*rgb,1)
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+INFO Draco is available, use library at C:\Users\Dimon\AppData\Local\Programs\blender-5.2.2-windows-x64\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Users\Dimon\AppData\Local\Programs\blender-5.2.2-windows-x64\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+21:17:01 | INFO: Starting glTF 2.0 export
+21:17:01 | INFO: Extracting primitive: flexible antenna 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: flexible antenna -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: aft shoulder cap seam 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: aft shoulder cap seam -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 0 -1.31 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 0 -1.31 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 0 -2.41 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 0 -2.41 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 1 -0.11 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 1 -0.11 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 1 -1.0899999999999999 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 1 -1.0899999999999999 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 2 0.11 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 2 0.11 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 2 1.0899999999999999 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 2 1.0899999999999999 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 3 1.31 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 3 1.31 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 3 2.29 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 3 2.29 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 4 2.51 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 4 2.51 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 4 2.92 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 4 2.92 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 0 -1.31 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 0 -1.31 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 0 -2.41 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 0 -2.41 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 1 -0.11 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 1 -0.11 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 1 -1.0899999999999999 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 1 -1.0899999999999999 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 2 0.11 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 2 0.11 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 2 1.0899999999999999 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 2 1.0899999999999999 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 3 1.31 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 3 1.31 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 3 2.29 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 3 2.29 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 4 2.51 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 4 2.51 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 4 2.92 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 4 2.92 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: bow cheek 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: bow cheek -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: central floor
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: fixed ramp jamb 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: fixed ramp jamb -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: folded mirror 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: folded mirror -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: folded mirror arm 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: folded mirror arm -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: front identification plate
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: front towing eye 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: front towing eye -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: headlight lens 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: headlight lens -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: headlight recess 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: headlight recess -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood seam 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood seam 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood seam 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood seam 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood seam 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood service latch 0.0 -2.83
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood service latch 0.0 -3.5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood service latch 0.93 -2.83
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood service latch 0.93 -3.5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood service latch -0.93 -2.83
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood service latch -0.93 -3.5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: lower aft corner 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: lower aft corner -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: lower corner access cover 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: lower corner access cover -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: lower nose
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: main sloped glacis
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: mirror glass 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: mirror glass -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: projecting aft hull shoulder 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: projecting aft hull shoulder -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: raised wheelwell 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: raised wheelwell -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp main hinge 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp main hinge -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp side seal 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp side seal -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear light surround 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear light surround -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear red lamp 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear red lamp -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear service cover 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear service cover -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear skid 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear skid -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear skid bracket 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear skid bracket -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear towing shackle 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear towing shackle -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: recess passage cheek 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: recess passage cheek -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: recessed aft roof lintel
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rubber mudflap 1 3.38
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rubber mudflap 1 -3.43
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rubber mudflap -1 3.38
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rubber mudflap -1 -3.43
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: service cover hinge 1 1.85
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: service cover hinge 1 2.37
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: service cover hinge -1 1.85
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: service cover hinge -1 2.37
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: service cover pull 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: service cover pull -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side 1 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side 1 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side 1 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side 1 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side 1 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side -1 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side -1 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side -1 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side -1 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side -1 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing clevis 1 0.071
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing clevis 1 -0.071
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing clevis -1 0.071
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing clevis -1 -0.071
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing cross pin 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing cross pin -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing socket 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing socket -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: V belly 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: V belly -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: wheel arch scallops 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: wheel arch scallops -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander control shelf
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander controller
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander display
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander display bezel
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_COMMANDER back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_COMMANDER back pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_COMMANDER cushion
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_COMMANDER headrest
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_COMMANDER pedestal
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_DRIVER back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_DRIVER back pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_DRIVER cushion
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_DRIVER headrest
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_DRIVER pedestal
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_OPERATOR back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_OPERATOR back pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_OPERATOR cushion
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_OPERATOR headrest
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_OPERATOR pedestal
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver console
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver display 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver display 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver display 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver monitor 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver monitor 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver monitor 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver steering wheel
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: electronics rack 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: electronics rack -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: engine partition liner
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: equipment bag
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: extinguisher 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: extinguisher -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: extinguisher top 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: extinguisher top -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: interior liner 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: interior liner -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: operator control shelf
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: operator controller
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: operator display
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: operator display bezel
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: overhead grab rail 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: overhead grab rail -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: overhead service channel 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: overhead service channel -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (1, 0)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (1, 1)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (1, 2)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (1, 3)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (1, 4)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (-1, 0)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (-1, 1)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (-1, 2)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (-1, 3)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (-1, 4)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sealed engine bay
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: steering spoke 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: steering spoke 120
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: steering spoke 240
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L1 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L1 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L1 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L1 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L1 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L1 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L1 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L2 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L2 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L2 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L2 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L2 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L2 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L2 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L3 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L3 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L3 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L3 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L3 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L3 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L3 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L4 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L4 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L4 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L4 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L4 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L4 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L4 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L5 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L5 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L5 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L5 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L5 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L5 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L5 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R1 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R1 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R1 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R1 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R1 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R1 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R1 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R2 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R2 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R2 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R2 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R2 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R2 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R2 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R3 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R3 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R3 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R3 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R3 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R3 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R3 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R4 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R4 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R4 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R4 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R4 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R4 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R4 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: continuous ramp frame
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (1, 0)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (1, 1)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (1, 2)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (1, 3)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (1, 4)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (-1, 0)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (-1, 1)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (-1, 2)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (-1, 3)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (-1, 4)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp handrail 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp handrail -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: door hinge 1.24
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: door hinge 2.12
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: door inner pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: door inside handle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: door outside handle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp door leaf
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: RAMP_ACTUATOR_1 rod
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: RAMP_ACTUATOR_1 tube
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: RAMP_ACTUATOR_-1 rod
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: RAMP_ACTUATOR_-1 tube
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: antenna socket 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: antenna socket -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander hatch gasket
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander periscope body 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander periscope body 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander periscope body 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander periscope glass 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander periscope glass 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander periscope glass 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander grab handle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander hatch lid
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander hinge 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander hinge -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: crew roof
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver hatch gasket
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver periscope body 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver periscope body 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver periscope body 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver periscope glass 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver periscope glass 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver periscope glass 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver grab handle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver hatch lid
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver hinge 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver hinge -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: glacis roof transition
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: interior ceiling lamp 1.1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: interior ceiling lamp 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: interior ceiling lamp -0.1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: optics lens
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: remote station base
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: remote station body
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: remote station optics
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: remote station receiver
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: roof centre fore
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: roof electronics 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: roof electronics -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: roof rack (1, 0.36)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: roof rack (1, -0.95)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: roof rack (-1, 0.36)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: roof rack (-1, -0.95)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: roof rack top 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: roof rack top -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sensor face 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sensor face -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: stepped roof transition
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: troop roof
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: troop hatch centre underlap
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: troop hatch half -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: troop hatch handle -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: troop hatch hinge (-1, 1.08)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: troop hatch hinge (-1, 1.92)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: troop hatch half 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: troop hatch handle 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: troop hatch hinge (1, 1.08)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: troop hatch hinge (1, 1.92)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: visual barrel
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 hub
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 lug 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 lug 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 lug 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 lug 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 lug 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 lug 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 lug 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 lug 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 lug 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 lug 9
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 rim
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 rim lip
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 tyre
+21:17:01 | INFO: Primitives created: 2
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 hub
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 lug 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 lug 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 lug 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 lug 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 lug 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 lug 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 lug 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 lug 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 lug 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 lug 9
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 rim
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 rim lip
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 tyre
+21:17:01 | INFO: Primitives created: 2
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 hub
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 lug 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 lug 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 lug 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 lug 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 lug 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 lug 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 lug 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 lug 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 lug 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 lug 9
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 rim
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 rim lip
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 tyre
+21:17:01 | INFO: Primitives created: 2
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 hub
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 lug 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 lug 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 lug 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 lug 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 lug 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 lug 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 lug 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 lug 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 lug 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 lug 9
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 rim
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 rim lip
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 tyre
+21:17:01 | INFO: Primitives created: 2
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 hub
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 lug 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 lug 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 lug 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 lug 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 lug 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 lug 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 lug 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 lug 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 lug 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 lug 9
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 rim
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 rim lip
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 tyre
+21:17:01 | INFO: Primitives created: 2
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 hub
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 lug 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 lug 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 lug 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 lug 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 lug 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 lug 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 lug 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 lug 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 lug 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 lug 9
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 rim
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 rim lip
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 tyre
+21:17:01 | INFO: Primitives created: 2
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 hub
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 lug 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 lug 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 lug 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 lug 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 lug 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 lug 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 lug 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 lug 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 lug 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 lug 9
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 rim
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 rim lip
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 tyre
+21:17:01 | INFO: Primitives created: 2
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 hub
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 lug 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 lug 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 lug 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 lug 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 lug 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 lug 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 lug 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 lug 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 lug 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 lug 9
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 rim
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 rim lip
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 tyre
+21:17:01 | INFO: Primitives created: 2
+21:17:01 | INFO: Finished glTF 2.0 export in 0.6987195014953613 s
+
+21:17:01 | INFO: Starting glTF 2.0 export
+21:17:01 | INFO: Extracting primitive: flexible antenna 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: flexible antenna -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: aft shoulder cap seam 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: aft shoulder cap seam -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 0 -1.31 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 0 -1.31 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 0 -2.41 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 0 -2.41 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 1 -0.11 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 1 -0.11 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 1 -1.0899999999999999 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 1 -1.0899999999999999 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 2 0.11 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 2 0.11 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 2 1.0899999999999999 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 2 1.0899999999999999 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 3 1.31 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 3 1.31 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 3 2.29 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 3 2.29 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 4 2.51 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 4 2.51 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 4 2.92 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener 1 4 2.92 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 0 -1.31 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 0 -1.31 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 0 -2.41 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 0 -2.41 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 1 -0.11 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 1 -0.11 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 1 -1.0899999999999999 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 1 -1.0899999999999999 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 2 0.11 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 2 0.11 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 2 1.0899999999999999 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 2 1.0899999999999999 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 3 1.31 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 3 1.31 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 3 2.29 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 3 2.29 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 4 2.51 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 4 2.51 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 4 2.92 1.66
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: armor fastener -1 4 2.92 2.4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: bow cheek 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: bow cheek -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: central floor
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: fixed ramp jamb 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: fixed ramp jamb -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: folded mirror 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: folded mirror -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: folded mirror arm 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: folded mirror arm -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: front identification plate
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: front towing eye 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: front towing eye -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: headlight lens 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: headlight lens -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: headlight recess 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: headlight recess -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood seam 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood seam 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood seam 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood seam 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood seam 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood service latch 0.0 -2.83
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood service latch 0.0 -3.5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood service latch 0.93 -2.83
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood service latch 0.93 -3.5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood service latch -0.93 -2.83
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: hood service latch -0.93 -3.5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: lower aft corner 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: lower aft corner -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: lower corner access cover 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: lower corner access cover -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: lower nose
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: main sloped glacis
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: mirror glass 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: mirror glass -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: projecting aft hull shoulder 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: projecting aft hull shoulder -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: raised wheelwell 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: raised wheelwell -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp main hinge 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp main hinge -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp side seal 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp side seal -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear light surround 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear light surround -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear red lamp 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear red lamp -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear service cover 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear service cover -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear skid 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear skid -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear skid bracket 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear skid bracket -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear towing shackle 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rear towing shackle -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: recess passage cheek 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: recess passage cheek -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: recessed aft roof lintel
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rubber mudflap 1 3.38
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rubber mudflap 1 -3.43
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rubber mudflap -1 3.38
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: rubber mudflap -1 -3.43
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: service cover hinge 1 1.85
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: service cover hinge 1 2.37
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: service cover hinge -1 1.85
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: service cover hinge -1 2.37
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: service cover pull 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: service cover pull -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side 1 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side 1 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side 1 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side 1 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side 1 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side -1 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side -1 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side -1 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side -1 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sloped modular side -1 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing clevis 1 0.071
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing clevis 1 -0.071
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing clevis -1 0.071
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing clevis -1 -0.071
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing cross pin 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing cross pin -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing socket 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: towing socket -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: V belly 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: V belly -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: wheel arch scallops 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: wheel arch scallops -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L1 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L2 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L3 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_L4 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R1 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R2 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R3 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 coil 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 coil 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 coil 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 coil 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 coil 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 coil 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 damper
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 wishbone 0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: WHEEL_R4 wishbone -0.16
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate 1 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: channel plate -1 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander control shelf
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander controller
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander display
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: commander display bezel
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_COMMANDER back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_COMMANDER back pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_COMMANDER cushion
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_COMMANDER headrest
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_COMMANDER pedestal
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_DRIVER back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_DRIVER back pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_DRIVER cushion
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_DRIVER headrest
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_DRIVER pedestal
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_OPERATOR back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_OPERATOR back pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_OPERATOR cushion
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_OPERATOR headrest
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: CREW_OPERATOR pedestal
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver console
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver display 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver display 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver display 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver monitor 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver monitor 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver monitor 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: driver steering wheel
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: electronics rack 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: electronics rack -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: engine partition liner
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: equipment bag
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: extinguisher 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: extinguisher -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: extinguisher top 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: extinguisher top -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: floor grip strip 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: interior liner 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: interior liner -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: operator control shelf
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: operator controller
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: operator display
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: operator display bezel
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: overhead grab rail 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: overhead grab rail -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: overhead service channel 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: overhead service channel -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (1, 0)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (1, 1)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (1, 2)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (1, 3)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (1, 4)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (-1, 0)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (-1, 1)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (-1, 2)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (-1, 3)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: radio unit (-1, 4)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: sealed engine bay
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: steering spoke 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: steering spoke 120
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: steering spoke 240
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L1 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L1 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L1 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L1 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L1 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L1 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L1 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L2 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L2 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L2 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L2 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L2 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L2 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L2 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L3 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L3 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L3 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L3 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L3 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L3 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L3 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L4 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L4 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L4 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L4 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L4 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L4 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L4 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L5 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L5 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L5 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L5 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L5 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L5 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_L5 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R1 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R1 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R1 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R1 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R1 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R1 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R1 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R2 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R2 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R2 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R2 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R2 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R2 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R2 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R3 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R3 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R3 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R3 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R3 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R3 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R3 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R4 belt buckle
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R4 olive pad
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R4 seat pan
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R4 harness 0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R4 harness -0.17
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R4 perforated back
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: TROOP_SEAT_R4 suspension rail
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet 1 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 0
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 2
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 3
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 4
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 5
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 6
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 7
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: vent outlet -1 8
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: continuous ramp frame
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (1, 0)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (1, 1)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (1, 2)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (1, 3)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (1, 4)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (-1, 0)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (-1, 1)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (-1, 2)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (-1, 3)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp grip (-1, 4)
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp handrail 1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: ramp handrail -1
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: door hinge 1.24
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: door hinge 2.12
+21:17:01 | INFO: Primitives created: 1
+21:17:01 | INFO: Extracting primitive: door inner pad
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: door inside handle
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: door outside handle
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: ramp door leaf
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: RAMP_ACTUATOR_1 rod
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: RAMP_ACTUATOR_1 tube
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: RAMP_ACTUATOR_-1 rod
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: RAMP_ACTUATOR_-1 tube
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: antenna socket 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: antenna socket -1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: commander hatch gasket
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: commander periscope body 0
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: commander periscope body 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: commander periscope body 2
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: commander periscope glass 0
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: commander periscope glass 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: commander periscope glass 2
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: commander grab handle
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: commander hatch lid
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: commander hinge 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: commander hinge -1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: crew roof
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: driver hatch gasket
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: driver periscope body 0
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: driver periscope body 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: driver periscope body 2
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: driver periscope glass 0
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: driver periscope glass 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: driver periscope glass 2
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: driver grab handle
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: driver hatch lid
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: driver hinge 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: driver hinge -1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: glacis roof transition
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: interior ceiling lamp 1.1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: interior ceiling lamp 2.4
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: interior ceiling lamp -0.1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: optics lens
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: remote station base
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: remote station body
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: remote station optics
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: remote station receiver
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: roof centre fore
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: roof electronics 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: roof electronics -1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: roof rack (1, 0.36)
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: roof rack (1, -0.95)
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: roof rack (-1, 0.36)
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: roof rack (-1, -0.95)
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: roof rack top 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: roof rack top -1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: sensor face 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: sensor face -1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: stepped roof transition
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: troop roof
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: troop hatch centre underlap
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: troop hatch half -1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: troop hatch handle -1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: troop hatch hinge (-1, 1.08)
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: troop hatch hinge (-1, 1.92)
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: troop hatch half 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: troop hatch handle 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: troop hatch hinge (1, 1.08)
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: troop hatch hinge (1, 1.92)
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: visual barrel
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L1 hub
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L1 lug 0
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L1 lug 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L1 lug 2
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L1 lug 3
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L1 lug 4
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L1 lug 5
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L1 lug 6
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L1 lug 7
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L1 lug 8
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L1 lug 9
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L1 rim
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L1 rim lip
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L1 tyre
+21:17:02 | INFO: Primitives created: 2
+21:17:02 | INFO: Extracting primitive: WHEEL_L2 hub
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L2 lug 0
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L2 lug 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L2 lug 2
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L2 lug 3
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L2 lug 4
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L2 lug 5
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L2 lug 6
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L2 lug 7
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L2 lug 8
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L2 lug 9
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L2 rim
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L2 rim lip
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L2 tyre
+21:17:02 | INFO: Primitives created: 2
+21:17:02 | INFO: Extracting primitive: WHEEL_L3 hub
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L3 lug 0
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L3 lug 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L3 lug 2
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L3 lug 3
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L3 lug 4
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L3 lug 5
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L3 lug 6
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L3 lug 7
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L3 lug 8
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L3 lug 9
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L3 rim
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L3 rim lip
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L3 tyre
+21:17:02 | INFO: Primitives created: 2
+21:17:02 | INFO: Extracting primitive: WHEEL_L4 hub
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L4 lug 0
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L4 lug 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L4 lug 2
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L4 lug 3
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L4 lug 4
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L4 lug 5
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L4 lug 6
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L4 lug 7
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L4 lug 8
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L4 lug 9
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L4 rim
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L4 rim lip
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_L4 tyre
+21:17:02 | INFO: Primitives created: 2
+21:17:02 | INFO: Extracting primitive: WHEEL_R1 hub
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R1 lug 0
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R1 lug 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R1 lug 2
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R1 lug 3
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R1 lug 4
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R1 lug 5
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R1 lug 6
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R1 lug 7
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R1 lug 8
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R1 lug 9
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R1 rim
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R1 rim lip
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R1 tyre
+21:17:02 | INFO: Primitives created: 2
+21:17:02 | INFO: Extracting primitive: WHEEL_R2 hub
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R2 lug 0
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R2 lug 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R2 lug 2
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R2 lug 3
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R2 lug 4
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R2 lug 5
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R2 lug 6
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R2 lug 7
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R2 lug 8
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R2 lug 9
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R2 rim
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R2 rim lip
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R2 tyre
+21:17:02 | INFO: Primitives created: 2
+21:17:02 | INFO: Extracting primitive: WHEEL_R3 hub
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R3 lug 0
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R3 lug 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R3 lug 2
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R3 lug 3
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R3 lug 4
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R3 lug 5
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R3 lug 6
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R3 lug 7
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R3 lug 8
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R3 lug 9
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R3 rim
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R3 rim lip
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R3 tyre
+21:17:02 | INFO: Primitives created: 2
+21:17:02 | INFO: Extracting primitive: WHEEL_R4 hub
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R4 lug 0
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R4 lug 1
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R4 lug 2
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R4 lug 3
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R4 lug 4
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R4 lug 5
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R4 lug 6
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R4 lug 7
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R4 lug 8
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R4 lug 9
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R4 rim
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R4 rim lip
+21:17:02 | INFO: Primitives created: 1
+21:17:02 | INFO: Extracting primitive: WHEEL_R4 tyre
+21:17:02 | INFO: Primitives created: 2
+21:17:02 | INFO: Finished glTF 2.0 export in 0.6744182109832764 s
+D:\repos\Blender\creations\31_eitan_apc\tools\build_scene.py:149: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=bpy.data.materials.new('STUDIO / slate');mat.use_nodes=True;s=next(n for n in mat.node_tree.nodes if n.type=='BSDF_PRINCIPLED');s.inputs['Base Color'].default_value=(.075,.085,.088,1);s.inputs['Roughness'].default_value=.7;ground.data.materials.append(mat)
+00:03.109  reports          | WARNING Path 'C:\Users\Dimon\AppData\Local\Programs\blender-5.2.2-windows-x64\5.2\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Dots Stroke'
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+00:03.109  reports          | WARNING Path 'C:\Users\Dimon\AppData\Local\Programs\blender-5.2.2-windows-x64\5.2\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Material'
+00:13.984  render           | Saved: 'D:\repos\Blender\creations\31_eitan_apc\preview\eitan_E01_hero.png'
+00:25.250  render           | Saved: 'D:\repos\Blender\creations\31_eitan_apc\preview\eitan_E01_rear.png'
+00:38.125  render           | Saved: 'D:\repos\Blender\creations\31_eitan_apc\preview\eitan_E01_rear_detail.png'
+00:49.656  render           | Saved: 'D:\repos\Blender\creations\31_eitan_apc\preview\eitan_E01_boarding.png'
+01:06.828  render           | Saved: 'D:\repos\Blender\creations\31_eitan_apc\preview\eitan_E01_interior.png'
+01:18.828  render           | Saved: 'D:\repos\Blender\creations\31_eitan_apc\preview\eitan_E01_cutaway.png'
+01:30.781  render           | Saved: 'D:\repos\Blender\creations\31_eitan_apc\preview\eitan_E01_door.png'
+01:43.266  render           | Saved: 'D:\repos\Blender\creations\31_eitan_apc\preview\eitan_E01_hatches.png'
+01:54.141  render           | Saved: 'D:\repos\Blender\creations\31_eitan_apc\preview\eitan_E01_side.png'
+
+Info: Saved as "eitan_E01.blend"
+EITAN_E01_COMPLETE {"revision": "E01-R4", "source_parts": 560, "mesh_objects": 564, "groups": 28, "metres_per_blender_unit": 1, "seats": 12, "troop_seats": 9, "crew_seats": 3, "roof_openings": 3, "roof_lids": 4, "rear_openings": 2, "rear_ramp_open_deg": 118.72311373330247, "independent_door_in_ramp": true, "driven_telescoping_actuators": 2, "folding_seat_pans": 9, "pose_frames": {"1": "travel", "41": "boarding", "61": "travel", "81": "door", "101": "travel", "121": "service", "161": "travel"}, "rendered_views": ["hero", "rear", "rear_detail", "boarding", "interior", "cutaway", "door", "hatches", "side"], "runtime_registered": false, "offroad_driving_tested": false}
+
+Blender quit

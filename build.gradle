@@ -910,8 +910,8 @@ neoForge.runs {
             systemProperty 'interstice.studioSmoke', kind.toLowerCase()
             if (kind == 'Showcase') { jvmArgument '-XX:ActiveProcessorCount=6' }
             if (kind == 'Eitan') { systemProperty 'interstice.eitanPreview','true'; jvmArgument '-XX:ActiveProcessorCount=4' }
-            if (kind == 'EitanWorkstation') { systemProperty 'interstice.eitanWorkstationPhase',project.providers.gradleProperty('eitanWorkstationPhase').getOrElse('create'); jvmArgument '-XX:ActiveProcessorCount=4' }
-            if (kind == 'EitanDrive') { systemProperty 'interstice.eitanPhase',project.providers.gradleProperty('eitanPhase').getOrElse('chassis'); jvmArgument '-XX:ActiveProcessorCount=4' }
+            if (kind == 'EitanWorkstation') { systemProperty 'interstice.eitanWorkstationPhase',project.providers.gradleProperty('eitanWorkstationPhase').getOrElse('create'); systemProperty 'interstice.eitanExteriorR9',project.providers.gradleProperty('eitanExteriorR9').getOrElse('false'); jvmArgument '-XX:ActiveProcessorCount=4' }
+            if (kind == 'EitanDrive') { systemProperty 'interstice.eitanOwnerHandoff',project.providers.gradleProperty('eitanOwnerHandoff').getOrElse('false'); systemProperty 'interstice.eitanPhase',project.providers.gradleProperty('eitanPhase').getOrElse('chassis'); jvmArgument '-XX:ActiveProcessorCount=4' }
             if (kind == 'MarineAe2') systemProperty 'interstice.marinePhase', project.providers.gradleProperty('marinePhase').getOrElse('create')
             if (kind == 'MarineAe2' && (project.providers.gradleProperty('marinePhase').getOrElse('create') == 'vessel' || project.providers.gradleProperty('marinePhase').getOrElse('create').startsWith('wholeme-'))) systemProperty 'interstice.ne01Preview', 'true'
             if (kind == 'MarineAe2' && project.providers.gradleProperty('marinePhase').getOrElse('create').startsWith('wholeme-')) systemProperty 'interstice.ne01MePreview', 'true'

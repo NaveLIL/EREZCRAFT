@@ -2,17 +2,17 @@
 from pathlib import Path
 import json,math,csv
 ROOT=Path(__file__).resolve().parents[1]
-P={'revision':'E01-R8','length_m':8.,'width_m':3.,'nominal_height_m':3.,
+P={'revision':'E01-R9','length_m':8.35,'width_m':3.14,'nominal_height_m':3.12,
  'roof_z_m':2.60,'floor_z_m':.88,'ceiling_z_m':2.50,
- 'wheel_radius_m':.68,'wheel_width_m':.40,'wheel_x_m':1.26,
- 'axles_y_m':[-2.68,-.92,.84,2.60],
+ 'wheel_radius_m':.72,'wheel_width_m':.42,'wheel_x_m':1.34,
+ 'axles_y_m':[-2.80,-1.15,1.62,3.27],
  'ramp_hinge_m':[0,3.27,.88],'ramp_length_m':1.62,'ramp_width_m':1.40,
- 'rear_shoulder_aft_y_m':3.97,'rear_shoulder_top_z_m':2.77,
+ 'rear_shoulder_aft_y_m':4.15,'rear_shoulder_top_z_m':2.77,
  'rear_recess_status':'Photo-based adaptation: shoulders extend 0.70 m aft of the ramp hinge plane, about 0.59 m aft of the closed frame face. Estimated, not factory data.',
  'ramp_tip_open_z_m':.005,'troop_aisle_width_m':1.10,
  'unit_policy':'Model metres: 1 Blender unit = 1 m = 1 Minecraft block. Register measurements are mm.',
  'height_scope':'Body, folded mirrors and compact RCWS envelope; flexible antennas excluded.',
- 'dimension_status':'8x3x3m is a working nominal target from the owner-linked public overview, not a detailed manufacturer drawing.'}
+ 'dimension_status':'R9 game envelope is slightly larger than R8; source photographs guide proportions. Values are game adaptations, not manufacturer drawings.'}
 P['ramp_open_deg']=math.degrees(math.acos((P['ramp_tip_open_z_m']-P['ramp_hinge_m'][2])/math.hypot(P['ramp_length_m'],.11))-math.atan2(.11,P['ramp_length_m']))
 (ROOT/'source/parameters.json').write_text(json.dumps(P,indent=2)+'\n')
 parts=[]
@@ -22,7 +22,7 @@ groups=[{'id':'ROOT','parent':None,'pivot':[0,0,0],'role':'vehicle'},
  {'id':'INTERIOR','parent':'ROOT','pivot':[0,0,0],'role':'crew_and_troop_compartment'},
  {'id':'ANTENNAS','parent':'ROOT','pivot':[0,0,0],'role':'excluded_flexible_antenna_envelope'},
  {'id':'RAMP','parent':'ROOT','pivot':P['ramp_hinge_m'],'role':'rear_ramp','axis':'X','open_deg':-P['ramp_open_deg']},
- {'id':'RAMP_DOOR','parent':'RAMP','pivot':[-.36,3.35,1.075],'role':'door_in_ramp','axis':'Z','open_deg':95}]
+ {'id':'RAMP_DOOR','parent':'RAMP','pivot':[-.36,P['ramp_hinge_m'][1]+.08,1.075],'role':'door_in_ramp','axis':'Z','open_deg':95}]
 def group(id,parent,pivot,role,axis=None,angle=None):
     d=dict(id=id,parent=parent,pivot=pivot,role=role)
     if axis:d.update(axis=axis,open_deg=angle)
@@ -360,6 +360,11 @@ model={'revision':P['revision'],'unit':'m','geometry_authority':'source/eitan_E0
  'actuators':[{'id':'RAMP_ACTUATOR_'+str(side),'fixed_m':[side*.735,3.31+ramp_shift,1.94],'moving_closed_m':[side*.69,P['ramp_hinge_m'][1],1.33],'tube_length_m':.55,'rod_start_m':.40,'certainty':'Visual linkage adaptation; no force or real cylinder dimensions known.'} for side in [-1,1]],
  'certainty':'See source/sources.json and docs/ASSUMPTIONS.md. No manufacturing, armour or live weapon claim.',
  'game_integration':{'wheel_backend':'Create Offroad 1.3.2 + Sable 2.0.6 + Create 6.0.10','wheel_radius_adapter_required':True,'wheel_hub_positions_fractional':True,'runtime_registered':False}}
+# R9 keeps the working workstation while rebuilding the exterior shell.
+from exterior_r9 import apply
+apply(P,parts,groups,box,beam,cyl,ring,solid,panel)
+from paint_r9 import apply as apply_paint
+apply_paint(P,parts,palette)
 # Stable historical IDs survive additions to the workstation.
 id_path=ROOT/'source/part_ids.json';ids=json.loads(id_path.read_text());next_id=max(int(v[1:]) for v in ids.values())+1
 for part in parts:

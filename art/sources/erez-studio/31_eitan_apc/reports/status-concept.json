@@ -1,34 +1,39 @@
 {
   "schema_version": 1,
   "project_id": "31_eitan_apc",
-  "revision": "E01-R8",
+  "revision": "E01-R9",
   "level": "concept",
   "ready": true,
   "blockers": [],
   "requirements": [
     {
       "id": "DIM-L",
-      "text": "Nominal model length 8000mm, excluding deployed mechanisms",
+      "text": "R9 game envelope 8346mm; no smaller than verified R8, not an OEM dimension",
       "required": true,
       "status": "pass",
       "attempts": [
         {
           "evidence": "E01-R3-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: verification/model-inspection.json"
         },
         {
           "evidence": "E01-R4-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -36,27 +41,32 @@
     },
     {
       "id": "DIM-W",
-      "text": "Nominal model width 3000mm",
+      "text": "R9 game envelope 3160mm; no smaller than verified R8, not an OEM dimension",
       "required": true,
       "status": "pass",
       "attempts": [
         {
           "evidence": "E01-R3-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: verification/model-inspection.json"
         },
         {
           "evidence": "E01-R4-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -64,27 +74,32 @@
     },
     {
       "id": "DIM-H",
-      "text": "Nominal height 3000mm excluding flexible antennas",
+      "text": "R9 game envelope 3119mm; no smaller than verified R8, not an OEM dimension",
       "required": true,
       "status": "pass",
       "attempts": [
         {
           "evidence": "E01-R3-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: verification/model-inspection.json"
         },
         {
           "evidence": "E01-R4-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -99,20 +114,25 @@
         {
           "evidence": "E01-R3-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: verification/model-inspection.json"
         },
         {
           "evidence": "E01-R4-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -127,20 +147,25 @@
         {
           "evidence": "E01-R3-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: verification/model-inspection.json"
         },
         {
           "evidence": "E01-R4-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -155,20 +180,25 @@
         {
           "evidence": "E01-R3-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: verification/model-inspection.json"
         },
         {
           "evidence": "E01-R4-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -183,20 +213,25 @@
         {
           "evidence": "E01-R3-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: verification/model-inspection.json"
         },
         {
           "evidence": "E01-R4-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -211,20 +246,25 @@
         {
           "evidence": "E01-R3-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: verification/model-inspection.json"
         },
         {
           "evidence": "E01-R4-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Exact categorical comparison"
         }
@@ -239,20 +279,25 @@
         {
           "evidence": "E01-R3-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: verification/model-inspection.json"
         },
         {
           "evidence": "E01-R4-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Exact categorical comparison"
         }
@@ -260,27 +305,32 @@
     },
     {
       "id": "REAR-RECESS",
-      "text": "Photo-informed projecting aft shoulders: ramp outer face recessed at least 550mm; design estimate, not manufacturer dimension",
+      "text": "Owner-corrected integral sloped stern; closed ramp face recessed 730–820mm",
       "required": true,
       "status": "pass",
       "attempts": [
         {
           "evidence": "E01-R3-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: verification/model-inspection.json"
         },
         {
           "evidence": "E01-R4-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -288,27 +338,32 @@
     },
     {
       "id": "REAR-RISE",
-      "text": "Raised faceted aft shoulders above nominal 2600mm roof; photo-informed design estimate",
+      "text": "Flat upper stern, no local hump above nominal 2600mm roof",
       "required": true,
       "status": "pass",
       "attempts": [
         {
           "evidence": "E01-R3-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: verification/model-inspection.json"
         },
         {
           "evidence": "E01-R4-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -323,20 +378,25 @@
         {
           "evidence": "E01-R3-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: docs/ASSUMPTIONS.md; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: verification/model-inspection.json"
         },
         {
           "evidence": "E01-R4-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -351,15 +411,20 @@
         {
           "evidence": "E01-R4-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Exact categorical comparison"
         }
@@ -374,15 +439,20 @@
         {
           "evidence": "E01-R4-GEOMETRY",
           "status": "stale",
-          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/prepare_records.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -397,10 +467,15 @@
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -415,10 +490,15 @@
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -426,17 +506,22 @@
     },
     {
       "id": "GAME-NATIVE",
-      "text": "R8 native workstation, fresh drive, cold passenger and Complementary with DH. Historical R7 dedicated evidence is separate.",
+      "text": "R9 native hull, mechanisms, actual ramp boarding, stepped course, cameras/buttons and cold Complementary with DH. Historical R7 dedicated evidence is separate.",
       "required": true,
       "status": "pass",
       "attempts": [
         {
           "evidence": "E01-R7-GAME",
           "status": "stale",
-          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
         },
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Exact categorical comparison"
         }
@@ -450,8 +535,26 @@
       "attempts": [
         {
           "evidence": "E01-R8-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Missing source dependency hashes; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/COCKPIT_R8.json; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/game_integration.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: source/sources.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py; Changed/missing dependency: tools/verify_footwell.py; Changed/missing dependency: tools/verify_hatch_seal.py; Changed/missing dependency: tools/verify_model.py; Changed/missing dependency: tools/verify_roof_fit.py"
+        },
+        {
+          "evidence": "E01-R9-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
+        }
+      ]
+    },
+    {
+      "id": "PAINT-SEPARATION",
+      "text": "Original spotted exterior, solid cabin materials, atlas-compatible dimensions and world UV continuity",
+      "required": true,
+      "status": "pass",
+      "attempts": [
+        {
+          "evidence": "E01-R9-GAME",
+          "status": "pass",
+          "reason": "Exact categorical comparison"
         }
       ]
     }
@@ -471,8 +574,11 @@
         "Changed/missing dependency: source/eitan_E01.json",
         "Changed/missing dependency: source/game_integration.json",
         "Changed/missing dependency: source/parameters.json",
+        "Changed/missing dependency: source/sources.json",
         "Changed/missing dependency: tools/build_design.py",
-        "Changed/missing dependency: tools/build_scene.py"
+        "Changed/missing dependency: tools/build_scene.py",
+        "Changed/missing dependency: tools/verify_model.py",
+        "Changed/missing dependency: verification/model-inspection.json"
       ]
     },
     {
@@ -489,9 +595,12 @@
         "Changed/missing dependency: source/eitan_E01.json",
         "Changed/missing dependency: source/game_integration.json",
         "Changed/missing dependency: source/parameters.json",
+        "Changed/missing dependency: source/sources.json",
         "Changed/missing dependency: tools/build_design.py",
         "Changed/missing dependency: tools/build_scene.py",
-        "Changed/missing dependency: tools/prepare_records.py"
+        "Changed/missing dependency: tools/prepare_records.py",
+        "Changed/missing dependency: tools/verify_model.py",
+        "Changed/missing dependency: tools/verify_roof_fit.py"
       ]
     },
     {
@@ -499,6 +608,7 @@
       "usable": false,
       "reasons": [
         "Project definition changed",
+        "Missing source dependency hashes",
         "Changed/missing dependency: assembly/eitan_E01.blend",
         "Changed/missing dependency: exports/eitan_E01_boarding.glb",
         "Changed/missing dependency: exports/eitan_E01_closed.glb",
@@ -509,21 +619,56 @@
         "Changed/missing dependency: reports/ROOF_FIT.json",
         "Changed/missing dependency: reports/VEHICLE_EXPORT.json",
         "Changed/missing dependency: source/eitan_E01.json",
+        "Changed/missing dependency: source/game_integration.json",
         "Changed/missing dependency: source/parameters.json",
+        "Changed/missing dependency: source/sources.json",
         "Changed/missing dependency: tools/build_design.py",
         "Changed/missing dependency: tools/build_scene.py",
-        "Changed/missing dependency: tools/export_vehicle.py"
+        "Changed/missing dependency: tools/export_vehicle.py",
+        "Changed/missing dependency: tools/verify_footwell.py",
+        "Changed/missing dependency: tools/verify_hatch_seal.py",
+        "Changed/missing dependency: tools/verify_model.py",
+        "Changed/missing dependency: tools/verify_roof_fit.py"
       ]
     },
     {
       "id": "E01-R8-GAME",
+      "usable": false,
+      "reasons": [
+        "Project definition changed",
+        "Missing source dependency hashes",
+        "Changed/missing dependency: assembly/eitan_E01.blend",
+        "Changed/missing dependency: exports/eitan_E01_boarding.glb",
+        "Changed/missing dependency: exports/eitan_E01_closed.glb",
+        "Changed/missing dependency: reports/COCKPIT_R8.json",
+        "Changed/missing dependency: reports/FOOTWELL.json",
+        "Changed/missing dependency: reports/GAME_RUNTIME.json",
+        "Changed/missing dependency: reports/HATCH_SEAL.json",
+        "Changed/missing dependency: reports/MODEL_CHECK.json",
+        "Changed/missing dependency: reports/ROOF_FIT.json",
+        "Changed/missing dependency: reports/VEHICLE_EXPORT.json",
+        "Changed/missing dependency: source/eitan_E01.json",
+        "Changed/missing dependency: source/game_integration.json",
+        "Changed/missing dependency: source/parameters.json",
+        "Changed/missing dependency: source/sources.json",
+        "Changed/missing dependency: tools/build_design.py",
+        "Changed/missing dependency: tools/build_scene.py",
+        "Changed/missing dependency: tools/export_vehicle.py",
+        "Changed/missing dependency: tools/verify_footwell.py",
+        "Changed/missing dependency: tools/verify_hatch_seal.py",
+        "Changed/missing dependency: tools/verify_model.py",
+        "Changed/missing dependency: tools/verify_roof_fit.py"
+      ]
+    },
+    {
+      "id": "E01-R9-GAME",
       "usable": true,
       "reasons": []
     }
   ],
   "manufacturing_profile": "fdm_unqualified",
-  "basis_sha256": "222cbb89ff31d8a59deb23109eb607578e5294d4733df7f3b226bfb86f7161dc",
+  "basis_sha256": "60708b681573ec6be2d771ee33218439d9b0222482e4d4cd58f8a36c70a1c096",
   "tool_sha256": "f827ee741f4643bd11ddd5caeb986c88ac7460b7934256d5dcf5cbffb069279e",
-  "generated_at": "2026-10-30T08:11:40+00:00",
+  "generated_at": "2026-10-30T12:06:32+00:00",
   "scope": "Local evidence consistency gate; no certification, independent review, or authenticity guarantee"
 }

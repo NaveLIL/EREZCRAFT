@@ -1,0 +1,331 @@
+{
+  "revision": "E01-R8",
+  "passed": true,
+  "geometry_sha256": "3adcf74646568e06a84d2cf804c27663790872f7ae1682eda2de83723f72af1d",
+  "assembly_sha256": "0bd91cc95a51dcc097ee0fab7b5fa77fad2270ca563418b7a0ff191de2c6c9df",
+  "script_sha256": "e93dc14e7953c06e09df02f88f0aaf209b96dd8381da2ddb79ddc4e0da3fa73f",
+  "eye_m": [
+    -0.6000000238418579,
+    -1.9199999570846558,
+    2.1700000762939453
+  ],
+  "screen_rays": [
+    {
+      "screen": 0,
+      "u": -0.9,
+      "v": -0.85,
+      "distance_m": 0.7881170382502153,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.9,
+      "v": 0,
+      "distance_m": 0.7620941239771107,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.9,
+      "v": 0.85,
+      "distance_m": 0.7541673692916145,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.45,
+      "v": -0.85,
+      "distance_m": 0.741925070192965,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.45,
+      "v": 0,
+      "distance_m": 0.7142211125421767,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.45,
+      "v": 0.85,
+      "distance_m": 0.7057568736503947,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0,
+      "v": -0.85,
+      "distance_m": 0.7054346166107187,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0,
+      "v": 0,
+      "distance_m": 0.6762373741023637,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0,
+      "v": 0.85,
+      "distance_m": 0.667291505443202,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.45,
+      "v": -0.85,
+      "distance_m": 0.6802085353744892,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.45,
+      "v": 0,
+      "distance_m": 0.64987894212419,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.45,
+      "v": 0.85,
+      "distance_m": 0.640565068139257,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.9,
+      "v": -0.85,
+      "distance_m": 0.6675249237013285,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.9,
+      "v": 0,
+      "distance_m": 0.6365913222646167,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.9,
+      "v": 0.85,
+      "distance_m": 0.6270801214250119,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.9,
+      "v": -0.85,
+      "distance_m": 0.6847269610921151,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.9,
+      "v": 0,
+      "distance_m": 0.6546067514673151,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.9,
+      "v": 0.85,
+      "distance_m": 0.6453611129982856,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.45,
+      "v": -0.85,
+      "distance_m": 0.6648761224765917,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.45,
+      "v": 0,
+      "distance_m": 0.633813258033986,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.45,
+      "v": 0.85,
+      "distance_m": 0.6242597321335493,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0,
+      "v": -0.85,
+      "distance_m": 0.6581261332276632,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0,
+      "v": 0,
+      "distance_m": 0.6267288050324035,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0,
+      "v": 0.85,
+      "distance_m": 0.6170656060429386,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.45,
+      "v": -0.85,
+      "distance_m": 0.6648761224765917,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.45,
+      "v": 0,
+      "distance_m": 0.633813258033986,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.45,
+      "v": 0.85,
+      "distance_m": 0.6242597321335493,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.9,
+      "v": -0.85,
+      "distance_m": 0.6847269610921151,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.9,
+      "v": 0,
+      "distance_m": 0.6546067514673151,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.9,
+      "v": 0.85,
+      "distance_m": 0.6453611129982856,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.9,
+      "v": -0.85,
+      "distance_m": 0.6675249348628303,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.9,
+      "v": 0,
+      "distance_m": 0.6365913339684842,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.9,
+      "v": 0.85,
+      "distance_m": 0.6270801333063972,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.45,
+      "v": -0.85,
+      "distance_m": 0.6802085518045546,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.45,
+      "v": 0,
+      "distance_m": 0.64987895932104,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.45,
+      "v": 0.85,
+      "distance_m": 0.6405650855861508,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0,
+      "v": -0.85,
+      "distance_m": 0.7054346166107187,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0,
+      "v": 0,
+      "distance_m": 0.6762373741023637,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0,
+      "v": 0.85,
+      "distance_m": 0.667291505443202,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.45,
+      "v": -0.85,
+      "distance_m": 0.7419251103618754,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.45,
+      "v": 0,
+      "distance_m": 0.7142211542692006,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.45,
+      "v": 0.85,
+      "distance_m": 0.7057569158778566,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.9,
+      "v": -0.85,
+      "distance_m": 0.7881170382502153,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.9,
+      "v": 0,
+      "distance_m": 0.7620941239771107,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.9,
+      "v": 0.85,
+      "distance_m": 0.7541673692916145,
+      "blocker": null
+    }
+  ],
+  "blocked_rays": 0,
+  "scope": "45 centre/edge visibility rays at closed-rest pose; native projection, motion and interaction checked separately"
+}

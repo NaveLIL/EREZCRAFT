@@ -1,0 +1,77 @@
+{
+  "revision": "E01-R9",
+  "blender": "5.2.2 LTS",
+  "geometry_sha256": "f3dbf647fb052269474e81de46266f3ad702574ed72a6c6b188def47ffc8899c",
+  "assembly_sha256": "524599cd87f255fd9cb628b879997d2bd33155940d489f00be2e02fc9e5be805",
+  "script_sha256": "fc4fd2d8985edc8ad44dbb9e42d6548dd8ccaed362efa9531759630c7eb983b8",
+  "checks": {
+    "driver": {
+      "gasket_support_margins_mm": [
+        175.00007152557373,
+        1474.9999940395355,
+        35.00008583068848,
+        65.00005722045898
+      ],
+      "cutout_panel_margins_mm": [
+        220.00001430511463,
+        90.00004768371595,
+        1520.0000143051147,
+        120.0
+      ],
+      "lid_bottom_minus_roof_top_mm": 19.500017166137695
+    },
+    "commander": {
+      "gasket_support_margins_mm": [
+        180.00006675720215,
+        1460.0000083446503,
+        115.00000953674316,
+        504.9999952316284
+      ],
+      "cutout_panel_margins_mm": [
+        230.00001430511486,
+        155.00009536743153,
+        1510.000014305115,
+        544.999988079071
+      ],
+      "lid_bottom_minus_roof_top_mm": 17.50016212463379
+    },
+    "fore_roof_side_overlap_mm": [
+      21.666646003723145,
+      21.666646003723145
+    ],
+    "bow_main_side_offset_mm": 0.11348724365234375,
+    "bow_main_longitudinal_separation_mm": 0.0,
+    "troop_centre_sealed": true,
+    "troop_centre_clear_when_open": true,
+    "lid_surface_collision_samples_deg": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100,
+      105
+    ],
+    "lid_surface_intersections": []
+  },
+  "failures": [],
+  "passed": true,
+  "limitations": [
+    "Virtual game geometry. Named-panel sampling is not exhaustive continuous collision certification."
+  ]
+}

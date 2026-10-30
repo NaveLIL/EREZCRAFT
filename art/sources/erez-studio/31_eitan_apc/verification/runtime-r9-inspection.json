@@ -1,0 +1,127 @@
+{
+  "method": "inspection",
+  "result": "pass",
+  "observations": {
+    "DIM-L": {
+      "metric": "length_mm",
+      "value": 8348.623752593994,
+      "unit": "mm"
+    },
+    "DIM-W": {
+      "metric": "width_mm",
+      "value": 3159.9998474121094,
+      "unit": "mm"
+    },
+    "DIM-H": {
+      "metric": "height_mm",
+      "value": 3118.9412474632263,
+      "unit": "mm"
+    },
+    "RAMP-GROUND": {
+      "metric": "ramp_continuous_min_z_mm",
+      "value": 6.7671403174819345,
+      "unit": "mm"
+    },
+    "REAR-RECESS": {
+      "metric": "rear_recess_mm",
+      "value": 769.3819999694824,
+      "unit": "mm"
+    },
+    "REAR-RISE": {
+      "metric": "rear_shoulder_rise_mm",
+      "value": -9.536743172944284e-05,
+      "unit": "mm"
+    },
+    "BOW-JOINT": {
+      "metric": "bow_main_side_offset_mm",
+      "value": 0.11348724365234375,
+      "unit": "mm"
+    },
+    "SEATS": {
+      "metric": "seats",
+      "value": 12,
+      "unit": "count"
+    },
+    "WHEELS": {
+      "metric": "wheels",
+      "value": 8,
+      "unit": "count"
+    },
+    "SEAT-FOLD": {
+      "metric": "folded_pans_rising",
+      "value": 9,
+      "unit": "count"
+    },
+    "REAR-MOTION": {
+      "metric": "rear_sampled_surface_intersections",
+      "value": 0,
+      "unit": "count"
+    },
+    "HATCH-VISIBILITY": {
+      "metric": "roof_visibility_misses",
+      "value": 0,
+      "unit": "count"
+    },
+    "FOOTWELL-VISIBILITY": {
+      "metric": "footwell_visibility_misses",
+      "value": 0,
+      "unit": "count"
+    },
+    "STATE": {
+      "metric": "state_contract_passed",
+      "value": true,
+      "unit": "bool"
+    },
+    "EXPORT": {
+      "metric": "glb_round_trip_passed",
+      "value": true,
+      "unit": "bool"
+    },
+    "ROOF-FIT": {
+      "metric": "roof_fit_passed",
+      "value": true,
+      "unit": "bool"
+    },
+    "GAME-NATIVE": {
+      "metric": "game_native_passed",
+      "value": true,
+      "unit": "bool"
+    },
+    "PAINT-SEPARATION": {
+      "metric": "paint_assets_passed",
+      "value": true,
+      "unit": "bool"
+    },
+    "COCKPIT-VISIBILITY": {
+      "metric": "cockpit_visibility_misses",
+      "value": 0,
+      "unit": "count"
+    }
+  },
+  "dependencies": [
+    "reports/MODEL_CHECK.json",
+    "reports/ROOF_FIT.json",
+    "reports/HATCH_SEAL.json",
+    "reports/FOOTWELL.json",
+    "reports/VEHICLE_EXPORT.json",
+    "reports/COCKPIT_R8.json",
+    "reports/GAME_RUNTIME.json",
+    "reports/PAINT_R9_CHECK.json",
+    "assembly/eitan_E01.blend",
+    "exports/eitan_E01_closed.glb",
+    "exports/eitan_E01_boarding.glb"
+  ],
+  "details": {
+    "setup": "Blender 5.2.2 evaluated geometry and traced original reports; separate full-pack Java21 native processes with DH. Geometric report flags describe only their own scope."
+  },
+  "limitations": [
+    "Local isolated candidate with one real player/vehicle and DH; no new real-server multiplayer capacity claim.",
+    "Existing R7/R8 vehicles need a separate migration check for four additional cells before production delivery.",
+    "Camera A/B uses a 60 FPS cap and a bounded scene; triangle reduction alone does not prove a frame-time improvement.",
+    "Finite visibility rays and sampled panel intersections are not continuous mechanical certification.",
+    "User GLB is a local visual reference only; none of its meshes are shipped.",
+    "Pre-paint draft07 had one missing cold camera marker. The final candidate repeats create/cold with actual client block/ray diagnostics; all three markers are present. No camera production code was changed for that draft failure.",
+    "Virtual game model, no manufacturing, armour or physical vehicle certification.",
+    "Discrete collision samples are not a continuous clearance proof."
+  ]
+}

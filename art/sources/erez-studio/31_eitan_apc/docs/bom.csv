@@ -2,34 +2,31 @@ id,name,group,material,shape
 P0001,central floor,HULL,floor,box
 P0002,V belly -1,HULL,olive_dark,mesh
 P0003,raised wheelwell -1,HULL,olive_dark,box
-P0004,sloped modular side -1 0,HULL,olive_light,mesh
+P0004,sloped modular side -1 0,HULL,wheelwell,mesh
 P0005,armor fastener -1 0 -2.41 1.66,HULL,steel,cylinder
 P0006,armor fastener -1 0 -2.41 2.4,HULL,steel,cylinder
 P0007,armor fastener -1 0 -1.31 1.66,HULL,steel,cylinder
 P0008,armor fastener -1 0 -1.31 2.4,HULL,steel,cylinder
-P0009,sloped modular side -1 1,HULL,olive,mesh
+P0009,sloped modular side -1 1,HULL,wheelwell,mesh
 P0010,armor fastener -1 1 -1.0899999999999999 1.66,HULL,steel,cylinder
 P0011,armor fastener -1 1 -1.0899999999999999 2.4,HULL,steel,cylinder
 P0012,armor fastener -1 1 -0.11 1.66,HULL,steel,cylinder
 P0013,armor fastener -1 1 -0.11 2.4,HULL,steel,cylinder
-P0014,sloped modular side -1 2,HULL,olive_light,mesh
+P0014,sloped modular side -1 2,HULL,wheelwell,mesh
 P0015,armor fastener -1 2 0.11 1.66,HULL,steel,cylinder
 P0016,armor fastener -1 2 0.11 2.4,HULL,steel,cylinder
 P0017,armor fastener -1 2 1.0899999999999999 1.66,HULL,steel,cylinder
 P0018,armor fastener -1 2 1.0899999999999999 2.4,HULL,steel,cylinder
-P0019,sloped modular side -1 3,HULL,olive,mesh
+P0019,sloped modular side -1 3,HULL,wheelwell,mesh
 P0020,armor fastener -1 3 1.31 1.66,HULL,steel,cylinder
 P0021,armor fastener -1 3 1.31 2.4,HULL,steel,cylinder
 P0022,armor fastener -1 3 2.29 1.66,HULL,steel,cylinder
 P0023,armor fastener -1 3 2.29 2.4,HULL,steel,cylinder
-P0024,sloped modular side -1 4,HULL,olive_light,mesh
+P0024,sloped modular side -1 4,HULL,wheelwell,mesh
 P0025,armor fastener -1 4 2.51 1.66,HULL,steel,cylinder
 P0026,armor fastener -1 4 2.51 2.4,HULL,steel,cylinder
 P0027,armor fastener -1 4 2.92 1.66,HULL,steel,cylinder
 P0028,armor fastener -1 4 2.92 2.4,HULL,steel,cylinder
-P0029,wheel arch scallops -1,HULL,olive,mesh
-P0030,rubber mudflap -1 -3.43,HULL,rubber,box
-P0031,rubber mudflap -1 3.38,HULL,rubber,box
 P0032,interior liner -1,INTERIOR,ivory,box
 P0033,overhead service channel -1,INTERIOR,ivory,box
 P0034,vent outlet -1 0,INTERIOR,vent,cylinder
@@ -52,34 +49,31 @@ P0050,vent outlet -1 8,INTERIOR,vent,cylinder
 P0051,channel plate -1 8,INTERIOR,red_label,box
 P0052,V belly 1,HULL,olive_dark,mesh
 P0053,raised wheelwell 1,HULL,olive_dark,box
-P0054,sloped modular side 1 0,HULL,olive_light,mesh
+P0054,sloped modular side 1 0,HULL,wheelwell,mesh
 P0055,armor fastener 1 0 -2.41 1.66,HULL,steel,cylinder
 P0056,armor fastener 1 0 -2.41 2.4,HULL,steel,cylinder
 P0057,armor fastener 1 0 -1.31 1.66,HULL,steel,cylinder
 P0058,armor fastener 1 0 -1.31 2.4,HULL,steel,cylinder
-P0059,sloped modular side 1 1,HULL,olive,mesh
+P0059,sloped modular side 1 1,HULL,wheelwell,mesh
 P0060,armor fastener 1 1 -1.0899999999999999 1.66,HULL,steel,cylinder
 P0061,armor fastener 1 1 -1.0899999999999999 2.4,HULL,steel,cylinder
 P0062,armor fastener 1 1 -0.11 1.66,HULL,steel,cylinder
 P0063,armor fastener 1 1 -0.11 2.4,HULL,steel,cylinder
-P0064,sloped modular side 1 2,HULL,olive_light,mesh
+P0064,sloped modular side 1 2,HULL,wheelwell,mesh
 P0065,armor fastener 1 2 0.11 1.66,HULL,steel,cylinder
 P0066,armor fastener 1 2 0.11 2.4,HULL,steel,cylinder
 P0067,armor fastener 1 2 1.0899999999999999 1.66,HULL,steel,cylinder
 P0068,armor fastener 1 2 1.0899999999999999 2.4,HULL,steel,cylinder
-P0069,sloped modular side 1 3,HULL,olive,mesh
+P0069,sloped modular side 1 3,HULL,wheelwell,mesh
 P0070,armor fastener 1 3 1.31 1.66,HULL,steel,cylinder
 P0071,armor fastener 1 3 1.31 2.4,HULL,steel,cylinder
 P0072,armor fastener 1 3 2.29 1.66,HULL,steel,cylinder
 P0073,armor fastener 1 3 2.29 2.4,HULL,steel,cylinder
-P0074,sloped modular side 1 4,HULL,olive_light,mesh
+P0074,sloped modular side 1 4,HULL,wheelwell,mesh
 P0075,armor fastener 1 4 2.51 1.66,HULL,steel,cylinder
 P0076,armor fastener 1 4 2.51 2.4,HULL,steel,cylinder
 P0077,armor fastener 1 4 2.92 1.66,HULL,steel,cylinder
 P0078,armor fastener 1 4 2.92 2.4,HULL,steel,cylinder
-P0079,wheel arch scallops 1,HULL,olive,mesh
-P0080,rubber mudflap 1 -3.43,HULL,rubber,box
-P0081,rubber mudflap 1 3.38,HULL,rubber,box
 P0082,interior liner 1,INTERIOR,ivory,box
 P0083,overhead service channel 1,INTERIOR,ivory,box
 P0084,vent outlet 1 0,INTERIOR,vent,cylinder
@@ -100,19 +94,19 @@ P0098,vent outlet 1 7,INTERIOR,vent,cylinder
 P0099,channel plate 1 7,INTERIOR,red_label,box
 P0100,vent outlet 1 8,INTERIOR,vent,cylinder
 P0101,channel plate 1 8,INTERIOR,red_label,box
-P0102,main sloped glacis,HULL,olive_light,mesh
-P0103,lower nose,HULL,olive,mesh
+P0102,main sloped glacis,HULL,olive_dark,mesh
+P0103,lower nose,HULL,olive_dark,mesh
 P0104,front identification plate,HULL,olive_dark,box
-P0105,bow cheek -1,HULL,olive,mesh
-P0106,headlight recess -1,HULL,black,box
-P0107,headlight lens -1,HULL,lens,box
+P0105,bow cheek -1,HULL,wheelwell,mesh
+P0106,headlight recess -1,HULL,black,mesh
+P0107,headlight lens -1,HULL,lens,cylinder
 P0108,front towing eye -1,HULL,steel,ring
 P0109,folded mirror arm -1,HULL,steel,box
 P0110,folded mirror -1,HULL,olive_dark,box
 P0111,mirror glass -1,HULL,glass,box
-P0112,bow cheek 1,HULL,olive,mesh
-P0113,headlight recess 1,HULL,black,box
-P0114,headlight lens 1,HULL,lens,box
+P0112,bow cheek 1,HULL,wheelwell,mesh
+P0113,headlight recess 1,HULL,black,mesh
+P0114,headlight lens 1,HULL,lens,cylinder
 P0115,front towing eye 1,HULL,steel,ring
 P0116,folded mirror arm 1,HULL,steel,box
 P0117,folded mirror 1,HULL,olive_dark,box
@@ -128,14 +122,14 @@ P0126,hood service latch 0.0 -3.5,HULL,steel,box
 P0127,hood service latch 0.0 -2.83,HULL,steel,box
 P0128,hood service latch 0.93 -3.5,HULL,steel,box
 P0129,hood service latch 0.93 -2.83,HULL,steel,box
-P0130,roof centre fore,ROOF,olive,box
-P0131,glacis roof transition,ROOF,olive,box
-P0132,stepped roof transition,ROOF,olive,mesh
-P0133,crew roof,ROOF,olive_light,box
-P0134,troop roof,ROOF,olive,box
+P0130,roof centre fore,ROOF,olive_dark,box
+P0131,glacis roof transition,ROOF,olive_dark,box
+P0132,stepped roof transition,ROOF,olive_dark,mesh
+P0133,crew roof,ROOF,olive_dark,box
+P0134,troop roof,ROOF,olive_dark,box
 P0135,recessed aft roof lintel,HULL,olive_light,box
 P0136,driver hatch gasket,ROOF,black,box
-P0137,driver hatch lid,DRIVER_HATCH,olive_light,box
+P0137,driver hatch lid,DRIVER_HATCH,olive_dark,mesh
 P0138,driver hinge -1,DRIVER_HATCH,steel,cylinder
 P0139,driver hinge 1,DRIVER_HATCH,steel,cylinder
 P0140,driver grab handle,DRIVER_HATCH,steel,beam
@@ -146,7 +140,7 @@ P0144,driver periscope glass 1,ROOF,glass,box
 P0145,driver periscope body 2,ROOF,olive_dark,box
 P0146,driver periscope glass 2,ROOF,glass,box
 P0147,commander hatch gasket,ROOF,black,box
-P0148,commander hatch lid,COMMANDER_HATCH,olive_light,box
+P0148,commander hatch lid,COMMANDER_HATCH,olive_dark,mesh
 P0149,commander hinge -1,COMMANDER_HATCH,steel,cylinder
 P0150,commander hinge 1,COMMANDER_HATCH,steel,cylinder
 P0151,commander grab handle,COMMANDER_HATCH,steel,beam
@@ -156,56 +150,34 @@ P0154,commander periscope body 1,ROOF,olive_dark,box
 P0155,commander periscope glass 1,ROOF,glass,box
 P0156,commander periscope body 2,ROOF,olive_dark,box
 P0157,commander periscope glass 2,ROOF,glass,box
-P0158,troop hatch half -1,TROOP_HATCH_L,olive_light,box
+P0158,troop hatch half -1,TROOP_HATCH_L,olive_dark,mesh
 P0159,troop hatch handle -1,TROOP_HATCH_L,steel,beam
 P0160,"troop hatch hinge (-1, 1.08)",TROOP_HATCH_L,steel,cylinder
 P0161,"troop hatch hinge (-1, 1.92)",TROOP_HATCH_L,steel,cylinder
-P0162,troop hatch half 1,TROOP_HATCH_R,olive_light,box
+P0162,troop hatch half 1,TROOP_HATCH_R,olive_dark,mesh
 P0163,troop hatch handle 1,TROOP_HATCH_R,steel,beam
 P0164,"troop hatch hinge (1, 1.08)",TROOP_HATCH_R,steel,cylinder
 P0165,"troop hatch hinge (1, 1.92)",TROOP_HATCH_R,steel,cylinder
-P0166,projecting aft hull shoulder -1,HULL,olive,mesh
+P0166,projecting aft hull shoulder -1,HULL,wheelwell,mesh
 P0167,rear service cover -1,HULL,olive_light,box
 P0168,rear light surround -1,HULL,black,box
 P0169,rear red lamp -1,HULL,red,box
 P0170,service cover hinge -1 1.85,HULL,steel,box
 P0171,service cover hinge -1 2.37,HULL,steel,box
 P0172,service cover pull -1,HULL,steel,beam
-P0173,aft shoulder cap seam -1,HULL,olive_dark,box
-P0174,recess passage cheek -1,HULL,olive_dark,box
-P0175,lower aft corner -1,HULL,olive_dark,mesh
-P0176,lower corner access cover -1,HULL,olive,box
-P0177,towing socket -1,HULL,olive_dark,box
-P0178,towing clevis -1 -0.071,HULL,steel,box
-P0179,towing clevis -1 0.071,HULL,steel,box
-P0180,towing cross pin -1,HULL,steel,cylinder
-P0181,rear towing shackle -1,HULL,steel,ring
-P0182,rear skid bracket -1,HULL,olive_dark,box
-P0183,rear skid -1,HULL,olive_dark,box
 P0184,fixed ramp jamb -1,HULL,olive,box
 P0185,ramp side seal -1,HULL,black,box
-P0186,projecting aft hull shoulder 1,HULL,olive,mesh
+P0186,projecting aft hull shoulder 1,HULL,wheelwell,mesh
 P0187,rear service cover 1,HULL,olive_light,box
 P0188,rear light surround 1,HULL,black,box
 P0189,rear red lamp 1,HULL,red,box
 P0190,service cover hinge 1 1.85,HULL,steel,box
 P0191,service cover hinge 1 2.37,HULL,steel,box
 P0192,service cover pull 1,HULL,steel,beam
-P0193,aft shoulder cap seam 1,HULL,olive_dark,box
-P0194,recess passage cheek 1,HULL,olive_dark,box
-P0195,lower aft corner 1,HULL,olive_dark,mesh
-P0196,lower corner access cover 1,HULL,olive,box
-P0197,towing socket 1,HULL,olive_dark,box
-P0198,towing clevis 1 -0.071,HULL,steel,box
-P0199,towing clevis 1 0.071,HULL,steel,box
-P0200,towing cross pin 1,HULL,steel,cylinder
-P0201,rear towing shackle 1,HULL,steel,ring
-P0202,rear skid bracket 1,HULL,olive_dark,box
-P0203,rear skid 1,HULL,olive_dark,box
 P0204,fixed ramp jamb 1,HULL,olive,box
 P0205,ramp side seal 1,HULL,black,box
-P0206,continuous ramp frame,RAMP,olive,mesh
-P0207,ramp door leaf,RAMP_DOOR,olive_light,box
+P0206,continuous ramp frame,RAMP,olive_dark,mesh
+P0207,ramp door leaf,RAMP_DOOR,olive_dark,box
 P0208,door inner pad,RAMP_DOOR,ivory,box
 P0209,door hinge 1.24,RAMP_DOOR,steel,cylinder
 P0210,door hinge 2.12,RAMP_DOOR,steel,cylinder
@@ -489,17 +461,35 @@ P0487,CREW_OPERATOR back pad,INTERIOR,seat_pad,box
 P0488,CREW_OPERATOR headrest,INTERIOR,seat_pad,box
 P0489,sealed engine bay,INTERIOR,olive_dark,box
 P0490,engine partition liner,INTERIOR,ivory,box
-P0491,driver console,INTERIOR,ivory,box
+P0491,driver console,INTERIOR,equipment,box
+P0570,driver display support rail,INTERIOR,steel,box
 P0492,driver steering wheel,INTERIOR,black,ring
 P0493,steering spoke 0,INTERIOR,black,beam
 P0494,steering spoke 120,INTERIOR,black,beam
 P0495,steering spoke 240,INTERIOR,black,beam
 P0496,driver monitor 0,INTERIOR,black,mesh
 P0497,driver display 0,INTERIOR,screen,box
+P0571,driver monitor bracket 0,INTERIOR,steel,box
 P0498,driver monitor 1,INTERIOR,black,mesh
 P0499,driver display 1,INTERIOR,screen,box
+P0572,driver monitor bracket 1,INTERIOR,steel,box
 P0500,driver monitor 2,INTERIOR,black,mesh
 P0501,driver display 2,INTERIOR,screen,box
+P0573,driver monitor bracket 2,INTERIOR,steel,box
+P0574,driver brake pedal,INTERIOR,black,box
+P0575,driver brake pedal arm,INTERIOR,steel,beam
+P0576,driver accelerator pedal,INTERIOR,black,box
+P0577,driver accelerator pedal arm,INTERIOR,steel,beam
+P0586,driver ceiling lamp,INTERIOR,lamp,box
+P0587,driver ceiling lamp housing,INTERIOR,black,box
+P0578,driver heel rest,INTERIOR,rubber,box
+P0579,driver side console,INTERIOR,equipment,box
+P0580,driver side console switch plate,INTERIOR,black,box
+P0581,driver control engine,INTERIOR,olive_light,box
+P0582,driver control lights,INTERIOR,ivory,box
+P0583,driver control parking,INTERIOR,control_amber,box
+P0584,driver side console armrest,INTERIOR,seat_pad,box
+P0585,driver monitor cable trunk,INTERIOR,black,beam
 P0502,commander display bezel,INTERIOR,black,mesh
 P0503,commander display,INTERIOR,screen,box
 P0504,commander control shelf,INTERIOR,ivory,box
@@ -568,3 +558,45 @@ P0566,driver instruments,INTERIOR,screen,box
 P0567,steering column,INTERIOR,steel,cylinder
 P0568,steering hub,INTERIOR,steel,cylinder
 P0569,troop hatch gasket,ROOF,black,box
+P0588,inner side floor underlap -1,HULL,olive_dark,box
+P0589,roof side underlap -1,HULL,olive_dark,box
+P0590,inner side floor underlap 1,HULL,olive_dark,box
+P0591,roof side underlap 1,HULL,olive_dark,box
+P0592,bow underside shield,HULL,olive_dark,mesh
+P0593,headlight armored brow -1,HULL,olive_light,beam
+P0594,headlight armored outer rim -1,HULL,olive,beam
+P0595,headlight auxiliary lens -1 0,HULL,lens,cylinder
+P0596,headlight auxiliary lens -1 1,HULL,lens,cylinder
+P0597,lower headlight guard -1,HULL,black,cylinder
+P0598,lower headlight lens -1,HULL,lens,cylinder
+P0599,front recovery bracket -1,HULL,olive_dark,box
+P0600,headlight armored brow 1,HULL,olive_light,beam
+P0601,headlight armored outer rim 1,HULL,olive,beam
+P0602,headlight auxiliary lens 1 0,HULL,lens,cylinder
+P0603,headlight auxiliary lens 1 1,HULL,lens,cylinder
+P0604,lower headlight guard 1,HULL,black,cylinder
+P0605,lower headlight lens 1,HULL,lens,cylinder
+P0606,front recovery bracket 1,HULL,olive_dark,box
+P0618,rear lamp stack -1 0,HULL,control_amber,box
+P0619,rear lamp stack -1 1,HULL,lens,box
+P0620,rear shoulder hood -1,HULL,olive_dark,mesh
+P0624,rear recovery mount -1,HULL,olive_dark,box
+P0625,rear recovery eye -1,HULL,steel,ring
+P0621,rear lamp stack 1 0,HULL,control_amber,box
+P0622,rear lamp stack 1 1,HULL,lens,box
+P0623,rear shoulder hood 1,HULL,olive_dark,mesh
+P0626,rear recovery mount 1,HULL,olive_dark,box
+P0627,rear recovery eye 1,HULL,steel,ring
+P0607,aft passage floor extension,HULL,floor,box
+P0608,engine grille backing,HULL,black,box
+P0609,engine grille louvre 0,HULL,olive_dark,box
+P0610,engine grille louvre 1,HULL,olive_dark,box
+P0611,engine grille louvre 2,HULL,olive_dark,box
+P0612,engine grille louvre 3,HULL,olive_dark,box
+P0613,engine grille louvre 4,HULL,olive_dark,box
+P0614,engine grille louvre 5,HULL,olive_dark,box
+P0615,engine grille louvre 6,HULL,olive_dark,box
+P0616,engine grille edge -2.36,HULL,olive,box
+P0617,engine grille edge -1.4,HULL,olive,box
+P0628,wheel arch inner wall -1,HULL,wheelwell,box
+P0629,wheel arch inner wall 1,HULL,wheelwell,box

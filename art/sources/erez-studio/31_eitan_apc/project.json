@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "31_eitan_apc",
   "title": "Eitan APC E01 — Minecraft dimensional and articulated model",
-  "revision": "E01-R8",
+  "revision": "E01-R9",
   "purpose": "1:1 nominal Eitan game model, documented estimates, interior and prescribed opening kinematics. No real manufacturing or operational vehicle certification.",
   "units": {
     "length": "mm",
@@ -21,7 +21,7 @@
   "requirements": [
     {
       "id": "DIM-L",
-      "text": "Nominal model length 8000mm, excluding deployed mechanisms",
+      "text": "R9 game envelope 8346mm; no smaller than verified R8, not an OEM dimension",
       "method": "inspection",
       "required_for": [
         "concept"
@@ -30,13 +30,13 @@
         "metric": "length_mm",
         "unit": "mm",
         "operator": "between",
-        "lower": 7975,
-        "upper": 8025
+        "lower": 8300,
+        "upper": 8390
       }
     },
     {
       "id": "DIM-W",
-      "text": "Nominal model width 3000mm",
+      "text": "R9 game envelope 3160mm; no smaller than verified R8, not an OEM dimension",
       "method": "inspection",
       "required_for": [
         "concept"
@@ -45,13 +45,13 @@
         "metric": "width_mm",
         "unit": "mm",
         "operator": "between",
-        "lower": 2975,
-        "upper": 3025
+        "lower": 3120,
+        "upper": 3200
       }
     },
     {
       "id": "DIM-H",
-      "text": "Nominal height 3000mm excluding flexible antennas",
+      "text": "R9 game envelope 3119mm; no smaller than verified R8, not an OEM dimension",
       "method": "inspection",
       "required_for": [
         "concept"
@@ -60,8 +60,8 @@
         "metric": "height_mm",
         "unit": "mm",
         "operator": "between",
-        "lower": 2975,
-        "upper": 3025
+        "lower": 3080,
+        "upper": 3160
       }
     },
     {
@@ -150,7 +150,7 @@
     },
     {
       "id": "REAR-RECESS",
-      "text": "Photo-informed projecting aft shoulders: ramp outer face recessed at least 550mm; design estimate, not manufacturer dimension",
+      "text": "Owner-corrected integral sloped stern; closed ramp face recessed 730–820mm",
       "method": "inspection",
       "required_for": [
         "concept"
@@ -158,13 +158,14 @@
       "acceptance": {
         "metric": "rear_recess_mm",
         "unit": "mm",
-        "operator": "min",
-        "value": 550
+        "operator": "between",
+        "lower": 730,
+        "upper": 820
       }
     },
     {
       "id": "REAR-RISE",
-      "text": "Raised faceted aft shoulders above nominal 2600mm roof; photo-informed design estimate",
+      "text": "Flat upper stern, no local hump above nominal 2600mm roof",
       "method": "inspection",
       "required_for": [
         "concept"
@@ -172,8 +173,9 @@
       "acceptance": {
         "metric": "rear_shoulder_rise_mm",
         "unit": "mm",
-        "operator": "min",
-        "value": 140
+        "operator": "between",
+        "lower": -5,
+        "upper": 5
       }
     },
     {
@@ -248,7 +250,7 @@
     },
     {
       "id": "GAME-NATIVE",
-      "text": "R8 native workstation, fresh drive, cold passenger and Complementary with DH. Historical R7 dedicated evidence is separate.",
+      "text": "R9 native hull, mechanisms, actual ramp boarding, stepped course, cameras/buttons and cold Complementary with DH. Historical R7 dedicated evidence is separate.",
       "method": "inspection",
       "required_for": [
         "concept"
@@ -273,6 +275,20 @@
         "operator": "equals",
         "value": 0
       }
+    },
+    {
+      "id": "PAINT-SEPARATION",
+      "text": "Original spotted exterior, solid cabin materials, atlas-compatible dimensions and world UV continuity",
+      "method": "inspection",
+      "required_for": [
+        "concept"
+      ],
+      "acceptance": {
+        "metric": "paint_assets_passed",
+        "unit": "bool",
+        "operator": "equals",
+        "value": true
+      }
     }
   ],
   "assumptions": [
@@ -291,7 +307,7 @@
       "id": "GAME-ADAPTER",
       "description": "Runtime validation is separate from the geometric concept gate.",
       "state": "accepted",
-      "rationale": "Local full-pack DH driving, cold state, Complementary and one dedicated Survival driver over TCP/UDP passed. See source/game_integration.json; no many-player capacity or real manufacturing claim.",
+      "rationale": "R9 acceptance is separate from historical R7/R8 evidence. See the current R9 report; production and multiplayer migration remain outside this local candidate.",
       "required_for": [
         "concept"
       ]
@@ -430,17 +446,15 @@
       "id": "MC-EXPORTER",
       "path": "tools/export_minecraft.py",
       "role": "source",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "RECORDS",
       "path": "tools/prepare_records.py",
       "role": "source",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "ROOF-CHECK",
@@ -454,13 +468,12 @@
       "id": "MC-EXPORT",
       "path": "reports/MINECRAFT_EXPORT.json",
       "role": "report",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "GAME-RECORDER",
-      "path": "tools/record_runtime.py",
+      "path": "tools/record_exterior_r9.py",
       "role": "source",
       "required_for": [
         "concept"
@@ -476,7 +489,7 @@
     },
     {
       "id": "RUNTIME-BUILDER",
-      "path": "tools/build_runtime.py",
+      "path": "tools/build_runtime_r9.py",
       "role": "source",
       "required_for": [
         "concept"
@@ -537,6 +550,110 @@
       "required_for": [
         "concept"
       ]
+    },
+    {
+      "id": "R9-OVERLAY",
+      "path": "tools/exterior_r9.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R9-VERIFY",
+      "path": "tools/verify_exterior_r9.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R9-CHECK",
+      "path": "reports/EXTERIOR_R9.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R9-BUILD",
+      "path": "tools/build_runtime_r9.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R9-SHELL",
+      "path": "tools/shell_r9.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R9-RENDER",
+      "path": "tools/render_exterior_r9.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R9-RENDER-CHECK",
+      "path": "reports/RENDER_R9.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R9-PAINT",
+      "path": "tools/paint_r9.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R9-UV",
+      "path": "tools/paint_uv.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R9-PAINT-GENERATION",
+      "path": "materials/generation_r9.json",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R9-PAINT-ORIGINAL",
+      "path": "materials/exterior_camo_original.png",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R9-PAINT-IMPORT",
+      "path": "materials/paint_r9.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R9-PAINT-CHECK",
+      "path": "reports/PAINT_R9_CHECK.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
     }
   ],
   "calculations": [],
@@ -556,6 +673,10 @@
     {
       "id": "E01-R8-GAME",
       "record": "verification/evidence/E01-R8-GAME.json"
+    },
+    {
+      "id": "E01-R9-GAME",
+      "record": "verification/evidence/E01-R9-GAME.json"
     }
   ]
 }

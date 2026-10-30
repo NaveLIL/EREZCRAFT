@@ -1,0 +1,19 @@
+00:01.157  blend            | Read blend: "D:\repos\Blender\creations\31_eitan_apc\assembly\eitan_E01.blend"
+EITAN_COLLISION_GROUP REAR 33 32 21141
+EITAN_COLLISION_GROUP DRIVER_HATCH 17 16 2808
+EITAN_COLLISION_GROUP COMMANDER_HATCH 17 16 2237
+EITAN_COLLISION_GROUP TROOP_HATCH_L 17 16 3698
+EITAN_COLLISION_GROUP TROOP_HATCH_R 17 16 3340
+EITAN_COLLISION_GROUP TROOP_SEAT_L1 17 16 544
+EITAN_COLLISION_GROUP TROOP_SEAT_L2 17 16 542
+EITAN_COLLISION_GROUP TROOP_SEAT_L3 17 16 545
+EITAN_COLLISION_GROUP TROOP_SEAT_L4 17 16 490
+EITAN_COLLISION_GROUP TROOP_SEAT_L5 17 16 545
+EITAN_COLLISION_GROUP TROOP_SEAT_R1 17 16 542
+EITAN_COLLISION_GROUP TROOP_SEAT_R2 17 16 545
+EITAN_COLLISION_GROUP TROOP_SEAT_R3 17 16 490
+EITAN_COLLISION_GROUP TROOP_SEAT_R4 17 16 545
+EITAN_VEHICLE_EXPORT {"revision": "E01-R6", "runtime_revision": "vehicle-v1", "geometry_sha256": "3d3b0f0daa3e3bfbf81e90ba8031bd1dd33f53bd00c340939452018f4baddfe3", "assembly_sha256": "97c94deead97334abea3a59a0964259c045a724c2295c3afbb5d7308a13bb649", "steps": 16, "max_integer_snap_error_m": 4.4286251068115234e-05, "render_triangles_all_models": 66470, "collision_method": "Conservative 1/16 solids; swept samples include radius*half-angle bound; stock wheel contacts replace tyre solids.", "cells": 124, "bones": 36, "collision_groups": 14, "monitors": 6, "wheel_mounts": 8, "runtime_sha256": "a02f223626814a1df59d24da2cc887cd792b79b3442bb69ceb09e4410edf0afd", "script_sha256": "109f5feb6cda9b205588f13650af39787ca0e5fe5419ad146ab6f8611e98ab7a"}
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

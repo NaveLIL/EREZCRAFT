@@ -13,7 +13,7 @@ public final class EitanClearance {
         var body=c.body();if(body==null)return 0;
         double gap=Double.NEGATIVE_INFINITY;
         for(int side=-1;side<=1;side+=2)for(int end=-1;end<=1;end+=2){
-            double x=side*1.1,z=end*4.10;
+            double x=side*1.1,z=end<0?-4.25:4.45;
             var from=c.world(x,2,z);var to=c.world(x,-1,z);
             boolean loaded=true;for(int cx=((int)Math.floor(Math.min(from.x,to.x)))>>4;cx<=((int)Math.floor(Math.max(from.x,to.x)))>>4;cx++)for(int cz=((int)Math.floor(Math.min(from.z,to.z)))>>4;cz<=((int)Math.floor(Math.max(from.z,to.z)))>>4;cz++)if(!c.getLevel().hasChunkAt(new net.minecraft.core.BlockPos(cx<<4,0,cz<<4)))loaded=false;
             if(!loaded)continue;

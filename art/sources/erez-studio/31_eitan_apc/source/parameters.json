@@ -1,19 +1,19 @@
 {
-  "revision": "E01-R8",
-  "length_m": 8.0,
-  "width_m": 3.0,
-  "nominal_height_m": 3.0,
+  "revision": "E01-R9",
+  "length_m": 8.35,
+  "width_m": 3.14,
+  "nominal_height_m": 3.12,
   "roof_z_m": 2.6,
   "floor_z_m": 0.88,
   "ceiling_z_m": 2.5,
-  "wheel_radius_m": 0.68,
-  "wheel_width_m": 0.4,
-  "wheel_x_m": 1.26,
+  "wheel_radius_m": 0.72,
+  "wheel_width_m": 0.42,
+  "wheel_x_m": 1.34,
   "axles_y_m": [
-    -2.68,
-    -0.92,
-    0.84,
-    2.6
+    -2.8,
+    -1.15,
+    1.62,
+    3.27
   ],
   "ramp_hinge_m": [
     0,
@@ -22,14 +22,14 @@
   ],
   "ramp_length_m": 1.62,
   "ramp_width_m": 1.4,
-  "rear_shoulder_aft_y_m": 3.97,
-  "rear_shoulder_top_z_m": 2.77,
-  "rear_recess_status": "Photo-based adaptation: shoulders extend 0.70 m aft of the ramp hinge plane, about 0.59 m aft of the closed frame face. Estimated, not factory data.",
+  "rear_shoulder_aft_y_m": 4.15,
+  "rear_shoulder_top_z_m": 2.6,
+  "rear_recess_status": "Owner-corrected integral flat-top stern: ramp at last axle; rising underside and inclined aft cut, no separate beams or humps.",
   "ramp_tip_open_z_m": 0.005,
   "troop_aisle_width_m": 1.1,
   "unit_policy": "Model metres: 1 Blender unit = 1 m = 1 Minecraft block. Register measurements are mm.",
   "height_scope": "Body, folded mirrors and compact RCWS envelope; flexible antennas excluded.",
-  "dimension_status": "8x3x3m is a working nominal target from the owner-linked public overview, not a detailed manufacturer drawing.",
+  "dimension_status": "R9 game envelope is slightly larger than R8; source photographs guide proportions. Values are game adaptations, not manufacturer drawings.",
   "ramp_open_deg": 118.72311373330247,
   "driver_display_width_m": 0.42,
   "driver_display_height_m": 0.28,
@@ -41,5 +41,23 @@
   ],
   "driver_initial_pitch_deg": 15,
   "external_camera_sector_deg": 150,
-  "monitor_face_recess_m": 0.004
+  "monitor_face_recess_m": 0.004,
+  "driver_hatch_center_m": [
+    -0.65,
+    -1.99,
+    2.49
+  ],
+  "ride_height_increase_m": 0.1,
+  "reference_geometry_used_as": "Visual proportions only. No third-party triangles included.",
+  "driver_hatch_shift_y_m": 0.09,
+  "fore_floor_rise_m": {
+    "front_y": -3.95,
+    "front_z": 1.04,
+    "axle_y": -2.8,
+    "axle_z": 0.64,
+    "inner_offset": 0.12,
+    "flat_top": 0.875
+  },
+  "paint_style": "Original sand/olive spotted exterior; solid cabin and dark wheelwell materials. Owner authorized replacement of the old tiled steel pattern on 2026-10-30.",
+  "paint_uv": "Global uniform-scale box projection from closed vehicle coordinates; no per-panel or per-block repeat."
 }

@@ -51,6 +51,6 @@ def mass(c):return max(.005,sum((b[3]-b[0])*(b[4]-b[1])*(b[5]-b[2]) for b in c['
 (AS/'models/item/eitan_blueprint.json').write_text(json.dumps(dict(parent='minecraft:item/generated',textures={'layer0':'minecraft:item/paper'}))+'\n')
 (AS/'models/item/eitan_tire.json').write_text(json.dumps(dict(parent='minecraft:item/generated',textures={'layer0':'minecraft:item/black_dye'}))+'\n')
 manifest=dict(geometry_sha256=d['geometry_sha256'],assembly_sha256=d['assembly_sha256'],runtime_sha256=sha(src),revision=d['revision'],runtime_revision=d['runtime_revision'],cells=len(cells),bones=len(names),monitors=len(d['monitors']),
-              materials='R8 authored palette and verified CC0 steel/cloth patterns; see eitan-materials-r8.json; no manufacturer image pixels',native_drive_accepted=False)
+              materials=('R9 original generated external paint and authored solid interior colors; see eitan-materials-r9.json; no third-party vehicle image pixels' if 'exterior_camo' in palette else 'R8 authored palette and verified CC0 steel/cloth patterns; see eitan-materials-r8.json; no manufacturer image pixels'),native_drive_accepted=False)
 (AS/'provenance/eitan_vehicle.json').write_text(json.dumps(manifest,indent=2)+'\n')
 print(json.dumps(manifest))

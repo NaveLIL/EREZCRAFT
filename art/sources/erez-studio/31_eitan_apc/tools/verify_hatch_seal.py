@@ -12,7 +12,7 @@ for obj in [o for o in bpy.data.objects if o.type=='MESH' and o.get('component')
     ev=obj.evaluated_get(graph);mesh=ev.to_mesh();mesh.calc_loop_triangles();offset=len(vv)
     vv.extend([ev.matrix_world@p.co for p in mesh.vertices]);ff.extend([[offset+i for i in t.vertices] for t in mesh.loop_triangles]);ev.to_mesh_clear()
 bvh=BVHTree.FromPolygons(vv,ff,all_triangles=True)
-centres=[('driver',-.65,-2.08,2.36),('commander',-.64,-.92,2.50),('troop L',-.345,1.50,2.48),('troop R',.345,1.50,2.48)]
+centres=[('driver',*data['parameters']['driver_hatch_center_m'][:2],2.36),('commander',-.64,-.92,2.50),('troop L',-.345,1.50,2.48),('troop R',.345,1.50,2.48)]
 miss=[];count=0
 for name,x,y,z in centres:
     for dx,dy in [(0,0),(-.15,-.15),(-.15,.15),(.15,-.15),(.15,.15)]:

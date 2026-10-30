@@ -1,0 +1,365 @@
+{
+  "passed": true,
+  "date": "2026-10-30",
+  "source": {
+    "revision": "E01-R9",
+    "geometry_sha256": "f3dbf647fb052269474e81de46266f3ad702574ed72a6c6b188def47ffc8899c",
+    "assembly_sha256": "524599cd87f255fd9cb628b879997d2bd33155940d489f00be2e02fc9e5be805",
+    "runtime_sha256": "406f7106392f8ddc19674d7762c95a2309ab1b49329944d9f9ab976d3465f0c7"
+  },
+  "production_updated": false,
+  "chassis": {
+    "forward_distance_m": 19.067829289284088,
+    "turn_degrees": 82.78117299009614,
+    "reverse_distance_m": 12.339960353636759,
+    "physical_hubs_checked": 8,
+    "simultaneous_passenger_actors": 12,
+    "max_tilt_rad": 0.11800875937942547,
+    "peak_speed_m_s": 8.105263710021973
+  },
+  "comparison": {
+    "baseline_commit": "a5f47c0",
+    "baseline_revision": "E01-R8",
+    "baseline_triangles": 73118,
+    "triangles": 61634,
+    "triangle_change_percent": -15.706118876336884,
+    "old_cell_ids_preserved": true,
+    "wheel_storage_slots_preserved": true,
+    "seat_metadata_unchanged": true,
+    "added_cells": 4,
+    "cells": 128,
+    "bones": 36
+  },
+  "numerical_contracts": 4323,
+  "paint_asset_report": "docs/verification/EITAN_R9_PAINT.json",
+  "dimensions_m_xyz": [
+    3.1599998474121094,
+    8.348623752593994,
+    3.1189412474632263
+  ],
+  "native": {
+    "create": {
+      "dh_loaded": true,
+      "offroad_loaded": true,
+      "started_utc": "2026-10-30T11:51:48.357625900Z",
+      "phase": 113,
+      "mode": "create",
+      "owner_profile_used": false,
+      "geometry_sha256": "f3dbf647fb052269474e81de46266f3ad702574ed72a6c6b188def47ffc8899c",
+      "player_fov": 70,
+      "sensor_world_position": "(-2.7985055933593683E-4, 202.05068213334775, -4.079803601902336)",
+      "client_player_position": "(-0.6011138098131068, 200.65392630321847, -1.9179359623957266)",
+      "render_distance_option": 8,
+      "game_renderer_distance": 128.0,
+      "camera_fixture_diagnostics": [
+        {
+          "position": "-25, 200, -12",
+          "client_loaded": true,
+          "client_block_mid": "Block{minecraft:red_concrete}",
+          "ray_hit": "-24, 204, -12",
+          "ray_block": "Block{minecraft:red_concrete}",
+          "distance": 25.715652043048653
+        },
+        {
+          "position": "0, 200, -30",
+          "client_loaded": true,
+          "client_block_mid": "Block{minecraft:lime_concrete}",
+          "ray_hit": "0, 204, -29",
+          "ray_block": "Block{minecraft:lime_concrete}",
+          "distance": 25.54282331416469
+        },
+        {
+          "position": "25, 200, -12",
+          "client_loaded": true,
+          "client_block_mid": "Block{minecraft:blue_concrete}",
+          "ray_hit": "24, 204, -12",
+          "ray_block": "Block{minecraft:blue_concrete}",
+          "distance": 26.670634507920617
+        }
+      ],
+      "sensor_marker_pixels": [
+        59679,
+        2190,
+        89566
+      ],
+      "horizontal_sector_deg": 150,
+      "sensor_width": 1920,
+      "sensor_height": 480,
+      "complementary_enabled": false,
+      "all_three_screens_within_default_fov": true,
+      "last_native_hit": "net.minecraft.world.phys.BlockHitResult@536317a3",
+      "last_native_local_hit": [
+        -0.3785967342555523,
+        1.5275720907820585,
+        -1.75
+      ],
+      "three_native_monitor_clicks": true,
+      "native_engine_lights_parking_buttons": true,
+      "footwell_grass_pixels": 0,
+      "fixture_marker_blocks_removed": 216,
+      "native_drive_distance_m": 27.388032108354317,
+      "camera_off_on_off": {
+        "off_frames": 575,
+        "on_frames": 275,
+        "off_median_ms": 17.1156,
+        "on_median_ms": 16.9361,
+        "off_p95_ms": 24.3292,
+        "on_p95_ms": 26.9168,
+        "capture_cpu_mean_ms": 2.7986869000000003,
+        "capture_count": 1000
+      },
+      "r9_physical_hubs": [
+        {
+          "slot": 0,
+          "axle_z": -2.8,
+          "server_extension_proxy_y": 200.00000102478782
+        },
+        {
+          "slot": 1,
+          "axle_z": -1.15,
+          "server_extension_proxy_y": 200.0000010147519
+        },
+        {
+          "slot": 2,
+          "axle_z": 1.62,
+          "server_extension_proxy_y": 200.00000099790378
+        },
+        {
+          "slot": 3,
+          "axle_z": 3.27,
+          "server_extension_proxy_y": 200.00000098786785
+        },
+        {
+          "slot": 4,
+          "axle_z": -2.8,
+          "server_extension_proxy_y": 200.0000005502605
+        },
+        {
+          "slot": 5,
+          "axle_z": -1.15,
+          "server_extension_proxy_y": 200.00000054022462
+        },
+        {
+          "slot": 6,
+          "axle_z": 1.62,
+          "server_extension_proxy_y": 200.00000052337646
+        },
+        {
+          "slot": 7,
+          "axle_z": 3.27,
+          "server_extension_proxy_y": 200.00000051334055
+        }
+      ],
+      "r9_flat_belly_clearance_m": 0.7459308597320273,
+      "ramp_and_four_lids_open": true,
+      "independent_ramp_door_open": true,
+      "r9_boarded_by_walking": true,
+      "r9_boarding_ticks": 87,
+      "r9_driver_mounted_by_native_click": true,
+      "r9_obstacle_trace": [
+        {
+          "tick": 10,
+          "distance": 0.11421802778309445,
+          "y": 200.10602687373287,
+          "speed": 0.48723322,
+          "tilt": 0.0011996035996907227,
+          "lift": 0.0
+        },
+        {
+          "tick": 20,
+          "distance": 1.0593607140762182,
+          "y": 200.10600100969197,
+          "speed": 2.5067432,
+          "tilt": 0.000978617894826741,
+          "lift": 0.0
+        },
+        {
+          "tick": 30,
+          "distance": 3.25990894177865,
+          "y": 200.10594452528625,
+          "speed": 5.1124926,
+          "tilt": 0.0009050969713816151,
+          "lift": 0.0
+        },
+        {
+          "tick": 40,
+          "distance": 6.80330882285553,
+          "y": 200.44925993551578,
+          "speed": 7.3258104,
+          "tilt": 0.07920414261766194,
+          "lift": 0.056
+        },
+        {
+          "tick": 50,
+          "distance": 10.759129014108584,
+          "y": 200.8487285963782,
+          "speed": 7.931162,
+          "tilt": 0.11228598071068112,
+          "lift": 0.0
+        },
+        {
+          "tick": 60,
+          "distance": 14.768365386405165,
+          "y": 201.2634475608913,
+          "speed": 8.022323,
+          "tilt": 0.09315388649217349,
+          "lift": 0.0
+        },
+        {
+          "tick": 70,
+          "distance": 18.522525821041594,
+          "y": 200.95220453620166,
+          "speed": 7.8307242,
+          "tilt": 0.07438047975224762,
+          "lift": 0.0
+        },
+        {
+          "tick": 80,
+          "distance": 22.500116228984375,
+          "y": 200.3696180604792,
+          "speed": 8.110557,
+          "tilt": 0.11383693906923677,
+          "lift": 0.0
+        },
+        {
+          "tick": 90,
+          "distance": 26.680821465447618,
+          "y": 200.16337620584252,
+          "speed": 8.202002,
+          "tilt": 0.03780535190602316,
+          "lift": 0.0
+        }
+      ],
+      "r9_obstacle_distance_m": 29.161936342925756,
+      "r9_obstacle_ticks": 96,
+      "r9_obstacle_max_tilt_rad": 0.11680089985909088,
+      "saved_real_passenger": true,
+      "r9_exterior_mechanisms_and_terrain_passed": true,
+      "passed": true,
+      "error": "",
+      "peak_speed_m_s": 8.219289779663086,
+      "body_uuid": "80086b23-338f-4841-9fa1-ab506906542c",
+      "process_exit_code": 0,
+      "source_changed_during_run": false
+    },
+    "shader": {
+      "dh_loaded": true,
+      "offroad_loaded": true,
+      "started_utc": "2026-10-30T11:57:44.069073700Z",
+      "phase": 74,
+      "mode": "shader",
+      "owner_profile_used": false,
+      "geometry_sha256": "f3dbf647fb052269474e81de46266f3ad702574ed72a6c6b188def47ffc8899c",
+      "fixture_marker_blocks_removed": 216,
+      "cold_body_and_passenger_restored": true,
+      "player_fov": 70,
+      "sensor_world_position": "(0.4312957132895875, 202.05068213080247, -63.59037305952421)",
+      "client_player_position": "(-0.18262482165666427, 200.6539263021103, -61.432185227540096)",
+      "render_distance_option": 8,
+      "game_renderer_distance": 128.0,
+      "camera_fixture_diagnostics": [
+        {
+          "position": "-25, 200, -72",
+          "client_loaded": true,
+          "client_block_mid": "Block{minecraft:red_concrete}",
+          "ray_hit": "-24, 204, -72",
+          "ray_block": "Block{minecraft:red_concrete}",
+          "distance": 26.270341876446192
+        },
+        {
+          "position": "0, 200, -90",
+          "client_loaded": true,
+          "client_block_mid": "Block{minecraft:lime_concrete}",
+          "ray_hit": "0, 204, -89",
+          "ray_block": "Block{minecraft:lime_concrete}",
+          "distance": 26.025230959551763
+        },
+        {
+          "position": "25, 200, -72",
+          "client_loaded": true,
+          "client_block_mid": "Block{minecraft:blue_concrete}",
+          "ray_hit": "24, 204, -72",
+          "ray_block": "Block{minecraft:blue_concrete}",
+          "distance": 26.40078201448593
+        }
+      ],
+      "sensor_marker_pixels": [
+        66046,
+        2112,
+        115434
+      ],
+      "horizontal_sector_deg": 150,
+      "sensor_width": 1920,
+      "sensor_height": 480,
+      "complementary_enabled": true,
+      "all_three_screens_within_default_fov": true,
+      "last_native_hit": "net.minecraft.world.phys.BlockHitResult@5cee82de",
+      "last_native_local_hit": [
+        -0.06502433493733406,
+        1.4375,
+        -2.0357971265912056
+      ],
+      "three_native_monitor_clicks": true,
+      "native_engine_lights_parking_buttons": true,
+      "footwell_grass_pixels": 0,
+      "native_drive_distance_m": 26.97692284551113,
+      "camera_off_on_off": {
+        "off_frames": 290,
+        "on_frames": 142,
+        "off_median_ms": 34.5877,
+        "on_median_ms": 35.7129,
+        "off_p95_ms": 39.4328,
+        "on_p95_ms": 42.8054,
+        "capture_cpu_mean_ms": 3.696885982339956,
+        "capture_count": 906
+      },
+      "saved_real_passenger": true,
+      "passed": true,
+      "error": "",
+      "peak_speed_m_s": 8.218445777893066,
+      "body_uuid": "80086b23-338f-4841-9fa1-ab506906542c",
+      "process_exit_code": 0,
+      "source_changed_during_run": false
+    }
+  },
+  "images_sha256": {
+    "workstation-create-cabin-night-lights.png": "e667a81be0e62bfe82e51a7520aec568fa9ecc3eb53e7906ddd312f1273528a4",
+    "workstation-create-camera-0.png": "f4a00b21f4b8ab85c10c42389018001e8804f28c5e7f9df67d6a12db75c788c0",
+    "workstation-create-camera-1.png": "d8630c44b5237874b991a4de1f2a3790bd4afd9a9736809908d1331de04385ef",
+    "workstation-create-camera-2.png": "67e8ecee9e36c1cd070a4aff559ad46d1c9e5212b890752430383e0693ad2925",
+    "workstation-create-closed-hatch.png": "971fb91a26cb96f8b1a1e2472c67bfbeef9bf4fc7992c681b4bf59535c12e687",
+    "workstation-create-driver.png": "45f2c352d84ee1a9136975a56ac9c029525896ad50d6cb782ccf08995525c023",
+    "workstation-create-driving.png": "43ddeba8ea4e8d929470bb27fb38bf6b4da9dde84a815fbc384c44e609dafe94",
+    "workstation-create-exterior-night-lights.png": "3dba25376919446a827a2d9cc056210127232b238353b00f2d1b600e62da6518",
+    "workstation-create-exterior.png": "dba4a425b04e58d9e32ede730e8d0f237295a4a3eccdf5722baf420cfe08708f",
+    "workstation-create-footwell.png": "3672d7e811d09c968b759702d22c8dcb4a8e4622d4475ccca2783d1cbfa047d0",
+    "workstation-create-r9-closed-rear.png": "a3602a5b89da390f207a62fb528c1a5cff8053222cbddb5d27cbe4a12bb81590",
+    "workstation-create-r9-final-exterior.png": "691b8711a116a41bcc115fce6919ba35b02b356bac044eb6a1983d101c8794e9",
+    "workstation-create-r9-independent-door.png": "3a29d33edf1aa8917f335654ea6bc81acab99b544d8d2f61cf2b78aaf54ab692",
+    "workstation-create-r9-open-ramp-hatches.png": "b67825146946f6e86795c2aa562f7b41861b1b7c6d59d3dd4e27343450c6f1f7",
+    "workstation-create-r9-side.png": "cf2f03656b9cf098b3ad709079d025c75a48f5fc13dd4dfa159adf53bf4cb026",
+    "workstation-shader-cabin-night-lights.png": "054aa17cd0b44aa658eee276210ad747a95ca8c3dd5be6454f865d64a5fe168e",
+    "workstation-shader-camera-0.png": "5f70fca841f6dcf7c115a63d6016edf0dd22fc0efb5715d31d6ea8e5908aaaa7",
+    "workstation-shader-camera-1.png": "f4274c3bd4050853054d3e8525c29bea14a1c2438971f8c69ff4ed46035da466",
+    "workstation-shader-camera-2.png": "c549486a52981e0f4e713ab571c2c22ea05b085631f3249a0d28de5cec856f85",
+    "workstation-shader-closed-hatch.png": "40fe58addc7a3f17947e616e95b4c6611b36513146a252966d358c285d28cdfb",
+    "workstation-shader-driver.png": "a9cdddeb4611cdcae08a7d5a0ce2b71da1f57a8ae71252a3e879e20a208f8db2",
+    "workstation-shader-driving.png": "e46193ceadfb47f4fafa5bca3ed8fe1237c63adae8c930195a5573c08d04680e",
+    "workstation-shader-exterior-night-lights.png": "5a127768e94705b5496f6be914dafb7944d79bd23bd8db312be69376abf6eaab",
+    "workstation-shader-exterior.png": "6f2031606fd0a51c53692c26d4a64d11d4ad9ca20a2e0ffc498db7d34cb8e8a4",
+    "workstation-shader-footwell.png": "d2465dc84eee7c47968d4a29a439fa5df426849c47b06f0475d87fbbaebc60e1",
+    "workstation-create-sensor.png": "432aba841cdc37b1521278c69211a2e594e9c37983b5abe57298dfbc950ac122",
+    "workstation-shader-sensor.png": "87deaebe0fb9a52e5cbb1b960d47b76377fa6cca16268759423b5357c63dc8a4",
+    "eitan-drive-chassis-pilot.png": "d5768ec7e43c5162f1a3c3c1738c984a55d35817e5e9cb1eaff090ae0df95f52",
+    "eitan-drive-chassis-ramp.png": "f7445a8406eb5b84547a7968ce8bd7dd8daee4e7e512c5a4a4f4ed49d4cb45d5",
+    "eitan-drive-chassis-turn-left-footwell.png": "ba07395d95d6fed577b6c834f5022ba7a595cbe06c0936edab37dd06fb0dd2de"
+  },
+  "limits": [
+    "Local isolated candidate with one real player/vehicle and DH; no new real-server multiplayer capacity claim.",
+    "Existing R7/R8 vehicles need a separate migration check for four additional cells before production delivery.",
+    "Camera A/B uses a 60 FPS cap and a bounded scene; triangle reduction alone does not prove a frame-time improvement.",
+    "Finite visibility rays and sampled panel intersections are not continuous mechanical certification.",
+    "User GLB is a local visual reference only; none of its meshes are shipped.",
+    "Pre-paint draft07 had one missing cold camera marker. The final candidate repeats create/cold with actual client block/ray diagnostics; all three markers are present. No camera production code was changed for that draft failure."
+  ]
+}

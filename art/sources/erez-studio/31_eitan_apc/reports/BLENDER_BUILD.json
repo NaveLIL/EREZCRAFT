@@ -1,7 +1,7 @@
 {
-  "revision": "E01-R8",
-  "source_parts": 587,
-  "mesh_objects": 591,
+  "revision": "E01-R9",
+  "source_parts": 601,
+  "mesh_objects": 605,
   "groups": 28,
   "metres_per_blender_unit": 1,
   "seats": 12,
@@ -24,9 +24,7 @@
     "161": "travel"
   },
   "rendered_views": [
-    "driver",
-    "cutaway",
-    "hero"
+    ""
   ],
   "runtime_registered": false,
   "offroad_driving_tested": false

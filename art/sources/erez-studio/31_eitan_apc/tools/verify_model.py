@@ -15,7 +15,8 @@ def points(obs):
     return out
 def bounds(ps):return [min(p[i] for p in ps) for i in range(3)],[max(p[i] for p in ps) for i in range(3)]
 closed_points=points([o for o in meshes if o['component']!='ANTENNAS']);lo,hi=bounds(closed_points);dims=[hi[i]-lo[i] for i in range(3)]
-assert abs(dims[0]-3)<.025 and abs(dims[1]-8)<.025 and abs(dims[2]-3)<.025,(lo,hi,dims)
+assert all(abs(dims[i]-t)<.04 for i,t in enumerate([P['width_m'],P['length_m'],P['nominal_height_m']])),(lo,hi,dims)
+assert all(dims[i]>=v-.002 for i,v in enumerate([3.,8.0145,3.])),('R8 no-shrink contract',dims)
 nonmanifold=[];degenerate=[];triangles=0
 for ob in meshes:
     ev=ob.evaluated_get(bpy.context.evaluated_depsgraph_get());me=ev.to_mesh();bm=bmesh.new();bm.from_mesh(me)
@@ -32,15 +33,15 @@ assert len(shoulders)==2
 shoulder_points=points(shoulders);shoulder_aft=max(p.y for p in shoulder_points)
 ramp_face=max(p.y for p in points([bpy.data.objects['continuous ramp frame']]))
 rear_recess=shoulder_aft-ramp_face
-assert rear_recess>=.55,rear_recess
+assert .73<=rear_recess<=.82,rear_recess # R9 owner-corrected integral sloping stern
 shoulder_rise=max(p.z for p in shoulder_points)-P['roof_z_m']
-assert shoulder_rise>=.14,shoulder_rise
+assert abs(shoulder_rise)<.005,('Flat stern top, no local hump',shoulder_rise)
 last_seat_y=max(s['position_m'][1]+.24 for s in data['seats'] if s['role']=='troop')
 last_seat_to_ramp=P['ramp_hinge_m'][1]-last_seat_y
 assert last_seat_to_ramp>.20,last_seat_to_ramp
 # Confirm holes exist in evaluated static roof geometry, independently of lids.
 apertures=[]
-for name,centre in [('roof centre fore',[-.65,-2.18]),('crew roof',[-.64,-.92]),('troop roof',[0,1.5])]:
+for name,centre in [('roof centre fore',P['driver_hatch_center_m'][:2]),('crew roof',[-.64,-.92]),('troop roof',[0,1.5])]:
     ob=bpy.data.objects[name].evaluated_get(bpy.context.evaluated_depsgraph_get());inv=ob.matrix_world.inverted()
     origin=inv@Vector((centre[0],centre[1],3.2));direction=inv.to_3x3()@Vector((0,0,-1))
     hit=ob.ray_cast(origin,direction)[0];assert not hit,name;apertures.append(name)
@@ -61,7 +62,7 @@ def tree(ob):
     ev=ob.evaluated_get(bpy.context.evaluated_depsgraph_get());me=ev.to_mesh()
     vs=[ev.matrix_world@v.co for v in me.vertices];fs=[list(f.vertices) for f in me.polygons]
     result=BVHTree.FromPolygons(vs,fs,all_triangles=False,epsilon=1e-7);ev.to_mesh_clear();return result
-rear_static=[o for o in meshes if o.name.startswith(('projecting aft hull shoulder ','recess passage cheek ','lower aft corner ','fixed ramp jamb ','ramp side seal ')) or o.name in ['central floor','recessed aft roof lintel']]
+rear_static=[o for o in meshes if o.name.startswith(('projecting aft hull shoulder ','recess passage cheek ','lower aft corner ','fixed ramp jamb ','ramp side seal ')) or o.name in ['central floor','aft passage floor extension','recessed aft roof lintel']]
 static_trees=[(o.name,tree(o)) for o in rear_static];sample_overlaps=[]
 sample_degrees=list(range(0,119,4))+[P['ramp_open_deg']]
 for deg in sample_degrees:

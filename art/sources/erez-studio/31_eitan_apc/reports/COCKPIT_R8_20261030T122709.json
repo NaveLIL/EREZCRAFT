@@ -1,0 +1,436 @@
+{
+  "revision": "E01-R8",
+  "passed": false,
+  "geometry_sha256": "807e9ad8157450cebf15cb77a34a22e5dc5c5ee6a694a6d0eb182c5c82aabcff",
+  "assembly_sha256": "955bbb13031540617f492975e8704fcddc1427a7abe8cb8f9f04fe4c4f4d7a63",
+  "script_sha256": "d5af35285e46c0b2dfc59cf3b21cc34cf30e96ca8e463fa3466c80edc4aa470d",
+  "eye_m": [
+    -0.6000000238418579,
+    -1.9199999570846558,
+    2.1700000762939453
+  ],
+  "screen_rays": [
+    {
+      "screen": 0,
+      "u": -0.9,
+      "v": -0.85,
+      "distance_m": 0.866578008208256,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.9,
+      "v": 0,
+      "distance_m": 0.8344677623071795,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.9,
+      "v": 0.85,
+      "distance_m": 0.8185581427359923,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.45,
+      "v": -0.85,
+      "distance_m": 0.8287013495450489,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.45,
+      "v": 0,
+      "distance_m": 0.7950628457911666,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.45,
+      "v": 0.85,
+      "distance_m": 0.7783481968033292,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0,
+      "v": -0.85,
+      "distance_m": 0.8002470421079476,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0,
+      "v": 0,
+      "distance_m": 0.7653589552767265,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0,
+      "v": 0.85,
+      "distance_m": 0.7479808267139793,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.45,
+      "v": -0.85,
+      "distance_m": 0.7822436546334708,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.45,
+      "v": 0,
+      "distance_m": 0.7465146597583276,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.45,
+      "v": 0.85,
+      "distance_m": 0.7286872607254345,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.9,
+      "v": -0.85,
+      "distance_m": 0.7754193451989053,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.9,
+      "v": 0,
+      "distance_m": 0.7393606446981487,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.9,
+      "v": 0.85,
+      "distance_m": 0.7213564650281494,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.9,
+      "v": -0.85,
+      "distance_m": 0.707057983988945,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.9,
+      "v": 0,
+      "distance_m": 0.6673155136382447,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.9,
+      "v": 0.85,
+      "distance_m": 0.6473105757298578,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.45,
+      "v": -0.85,
+      "distance_m": 0.6878519024583535,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.45,
+      "v": 0,
+      "distance_m": 0.6469306313163252,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.45,
+      "v": 0.85,
+      "distance_m": 0.626274882495526,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0,
+      "v": -0.85,
+      "distance_m": 0.6813295742247393,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0,
+      "v": 0,
+      "distance_m": 0.6399913989523823,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0,
+      "v": 0.85,
+      "distance_m": 0.6191041733363402,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.45,
+      "v": -0.85,
+      "distance_m": 0.6878519024583535,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.45,
+      "v": 0,
+      "distance_m": 0.6469306313163252,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.45,
+      "v": 0.85,
+      "distance_m": 0.626274882495526,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.9,
+      "v": -0.85,
+      "distance_m": 0.707057983988945,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.9,
+      "v": 0,
+      "distance_m": 0.6673155136382447,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.9,
+      "v": 0.85,
+      "distance_m": 0.6473105757298578,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.9,
+      "v": -0.85,
+      "distance_m": 0.7754193548073586,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.9,
+      "v": 0,
+      "distance_m": 0.7393606547752073,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.9,
+      "v": 0.85,
+      "distance_m": 0.7213564753567191,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.45,
+      "v": -0.85,
+      "distance_m": 0.7822436689204142,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.45,
+      "v": 0,
+      "distance_m": 0.7465146747290595,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.45,
+      "v": 0.85,
+      "distance_m": 0.7286872760624267,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0,
+      "v": -0.85,
+      "distance_m": 0.8002470421079476,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0,
+      "v": 0,
+      "distance_m": 0.7653589552767265,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0,
+      "v": 0.85,
+      "distance_m": 0.7479808267139793,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.45,
+      "v": -0.85,
+      "distance_m": 0.8287013855077293,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.45,
+      "v": 0,
+      "distance_m": 0.7950628832754005,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.45,
+      "v": 0.85,
+      "distance_m": 0.7783482350925187,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.9,
+      "v": -0.85,
+      "distance_m": 0.866578008208256,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.9,
+      "v": 0,
+      "distance_m": 0.8344677623071795,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.9,
+      "v": 0.85,
+      "distance_m": 0.8185581427359923,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": -0.9,
+      "v": -0.85,
+      "distance_m": 0.9325450849372569,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": -0.9,
+      "v": 0,
+      "distance_m": 0.8856632740066203,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": -0.9,
+      "v": 0.85,
+      "distance_m": 0.8444147846610417,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": -0.45,
+      "v": -0.85,
+      "distance_m": 0.9623899879997858,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": -0.45,
+      "v": 0,
+      "distance_m": 0.9170352166006046,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": -0.45,
+      "v": 0.85,
+      "distance_m": 0.8772630632345952,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": 0,
+      "v": -0.85,
+      "distance_m": 0.9974316232831919,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": 0,
+      "v": 0,
+      "distance_m": 0.9537446946687742,
+      "blocker": "driver instruments mount"
+    },
+    {
+      "screen": 3,
+      "u": 0,
+      "v": 0.85,
+      "distance_m": 0.9155685863106385,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": 0.45,
+      "v": -0.85,
+      "distance_m": 1.037143412173373,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": 0.45,
+      "v": 0,
+      "distance_m": 0.9952012645179452,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": 0.45,
+      "v": 0.85,
+      "distance_m": 0.9586774486385631,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": 0.9,
+      "v": -0.85,
+      "distance_m": 1.0810108124221343,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": 0.9,
+      "v": 0,
+      "distance_m": 1.0408378721285332,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": 0.9,
+      "v": 0.85,
+      "distance_m": 1.005972350359134,
+      "blocker": "driver monitor 2"
+    }
+  ],
+  "blocked_rays": 2,
+  "scope": "60 centre/edge visibility rays at closed-rest pose; native projection, motion and interaction checked separately"
+}

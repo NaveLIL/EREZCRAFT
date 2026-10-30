@@ -1,14 +1,14 @@
 {
-  "geometry_sha256": "869186d625f38c47635afa58f10d3fd0f79d0580a97dbf41187a7b50746365b9",
-  "assembly_sha256": "edf4645d9dda7ae4b46ca44c9dfcef3de3495efb135fa4d4d36cc58b6c0945c6",
-  "runtime_sha256": "ac1fbe25aac6a9e857d7a720a30d8d8081971dbe1816fe95dde4c259ba6bd050",
-  "revision": "E01-R8",
+  "geometry_sha256": "f3dbf647fb052269474e81de46266f3ad702574ed72a6c6b188def47ffc8899c",
+  "assembly_sha256": "524599cd87f255fd9cb628b879997d2bd33155940d489f00be2e02fc9e5be805",
+  "runtime_sha256": "406f7106392f8ddc19674d7762c95a2309ab1b49329944d9f9ab976d3465f0c7",
+  "revision": "E01-R9",
   "runtime_revision": "vehicle-v1",
-  "cells": 124,
+  "cells": 128,
   "bones": 36,
   "monitors": 6,
-  "materials": "R8 authored palette and verified CC0 steel/cloth patterns; see eitan-materials-r8.json; no manufacturer image pixels",
+  "materials": "R9 original generated external paint and authored solid interior colors; see eitan-materials-r9.json; no third-party vehicle image pixels",
   "native_drive_accepted": true,
-  "native_acceptance_report": "docs/verification/EITAN_WORKSTATION_R8.json",
-  "native_acceptance_scope": "R8 local full-pack DH, three monitors/buttons, fresh forward drive, cold passenger, Complementary; no new production or multiplayer capacity claim"
+  "native_acceptance_report": "docs/verification/EITAN_EXTERIOR_R9.json",
+  "native_acceptance_scope": "R9 local full pack with DH: mechanisms, walking boarding, physical hubs, 0.5/1m stepped course, cameras/buttons, cold Complementary; production migration not tested"
 }

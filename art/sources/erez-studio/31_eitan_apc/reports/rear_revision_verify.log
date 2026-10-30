@@ -1,0 +1,9 @@
+00:01.375  blend            | Read blend: "D:\repos\Blender\creations\31_eitan_apc\assembly\eitan_E01.blend"
+Traceback (most recent call last):
+  File "D:\repos\Blender\creations\31_eitan_apc\tools\verify_model.py", line 74, in <module>
+    assert not sample_overlaps,sample_overlaps[:12]
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: [{'angle_deg': 0, 'moving': 'ramp side -0.53', 'fixed': 'recessed aft roof lintel'}, {'angle_deg': 0, 'moving': 'ramp side 0.53', 'fixed': 'recessed aft roof lintel'}, {'angle_deg': 0, 'moving': 'ramp top', 'fixed': 'recessed aft roof lintel'}, {'angle_deg': 92, 'moving': 'ramp side -0.53', 'fixed': 'central floor'}, {'angle_deg': 92, 'moving': 'ramp side 0.53', 'fixed': 'central floor'}, {'angle_deg': 92, 'moving': 'ramp sill', 'fixed': 'central floor'}, {'angle_deg': 96, 'moving': 'ramp side -0.53', 'fixed': 'central floor'}, {'angle_deg': 96, 'moving': 'ramp side 0.53', 'fixed': 'central floor'}, {'angle_deg': 96, 'moving': 'ramp sill', 'fixed': 'central floor'}, {'angle_deg': 100, 'moving': 'ramp side -0.53', 'fixed': 'central floor'}, {'angle_deg': 100, 'moving': 'ramp side 0.53', 'fixed': 'central floor'}, {'angle_deg': 100, 'moving': 'ramp sill', 'fixed': 'central floor'}]
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

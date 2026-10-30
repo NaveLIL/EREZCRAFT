@@ -1,0 +1,3485 @@
+EITAN_STAGE build_scene
+D:\repos\Blender\creations\31_eitan_apc\tools\build_scene.py:14: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world.use_nodes=True;bg=next(n for n in scene.world.node_tree.nodes if n.type=='BACKGROUND');bg.inputs['Color'].default_value=(.16,.17,.18,1);bg.inputs['Strength'].default_value=.5
+D:\repos\Blender\creations\31_eitan_apc\tools\build_scene.py:26: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  rgb=tuple(linear(int(color[i:i+2],16)/255) for i in (1,3,5));mat=bpy.data.materials.new('E01 / '+name);mat.use_nodes=True;mat.diffuse_color=(*rgb,1)
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+INFO Draco is available, use library at C:\Users\Dimon\AppData\Local\Programs\blender-5.2.2-windows-x64\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Users\Dimon\AppData\Local\Programs\blender-5.2.2-windows-x64\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+00:38:42 | INFO: Starting glTF 2.0 export
+00:38:42 | INFO: Extracting primitive: flexible antenna 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: flexible antenna -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: aft shoulder cap seam 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: aft shoulder cap seam -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 0 -1.31 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 0 -1.31 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 0 -2.41 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 0 -2.41 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 1 -0.11 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 1 -0.11 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 1 -1.0899999999999999 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 1 -1.0899999999999999 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 2 0.11 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 2 0.11 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 2 1.0899999999999999 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 2 1.0899999999999999 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 3 1.31 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 3 1.31 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 3 2.29 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 3 2.29 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 4 2.51 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 4 2.51 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 4 2.92 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener 1 4 2.92 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 0 -1.31 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 0 -1.31 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 0 -2.41 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 0 -2.41 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 1 -0.11 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 1 -0.11 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 1 -1.0899999999999999 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 1 -1.0899999999999999 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 2 0.11 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 2 0.11 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 2 1.0899999999999999 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 2 1.0899999999999999 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 3 1.31 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 3 1.31 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 3 2.29 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 3 2.29 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 4 2.51 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 4 2.51 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 4 2.92 1.66
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: armor fastener -1 4 2.92 2.4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: bow cheek 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: bow cheek -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: central floor
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: fixed ramp jamb 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: fixed ramp jamb -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: folded mirror 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: folded mirror -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: folded mirror arm 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: folded mirror arm -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: front identification plate
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: front towing eye 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: front towing eye -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: front wheelwell liner 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: front wheelwell liner -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: headlight lens 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: headlight lens -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: headlight recess 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: headlight recess -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: hood seam 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: hood seam 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: hood seam 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: hood seam 3
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: hood seam 4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: hood service latch 0.0 -2.83
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: hood service latch 0.0 -3.5
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: hood service latch 0.93 -2.83
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: hood service latch 0.93 -3.5
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: hood service latch -0.93 -2.83
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: hood service latch -0.93 -3.5
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: lower aft corner 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: lower aft corner -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: lower corner access cover 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: lower corner access cover -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: lower nose
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: main sloped glacis
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: mirror glass 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: mirror glass -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: projecting aft hull shoulder 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: projecting aft hull shoulder -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: raised wheelwell 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: raised wheelwell -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: ramp main hinge 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: ramp main hinge -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: ramp side seal 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: ramp side seal -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rear light surround 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rear light surround -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rear red lamp 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rear red lamp -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rear service cover 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rear service cover -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rear skid 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rear skid -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rear skid bracket 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rear skid bracket -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rear towing shackle 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rear towing shackle -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: recess passage cheek 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: recess passage cheek -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: recessed aft roof lintel
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rubber mudflap 1 3.38
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rubber mudflap 1 -3.43
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rubber mudflap -1 3.38
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: rubber mudflap -1 -3.43
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: sealed fore footwell floor
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: service cover hinge 1 1.85
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: service cover hinge 1 2.37
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: service cover hinge -1 1.85
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: service cover hinge -1 2.37
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: service cover pull 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: service cover pull -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: sloped modular side 1 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: sloped modular side 1 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: sloped modular side 1 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: sloped modular side 1 3
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: sloped modular side 1 4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: sloped modular side -1 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: sloped modular side -1 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: sloped modular side -1 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: sloped modular side -1 3
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: sloped modular side -1 4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: towing clevis 1 0.071
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: towing clevis 1 -0.071
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: towing clevis -1 0.071
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: towing clevis -1 -0.071
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: towing cross pin 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: towing cross pin -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: towing socket 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: towing socket -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: V belly 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: V belly -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: wheel arch scallops 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: wheel arch scallops -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L1 coil 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L1 coil 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L1 coil 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L1 coil 3
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L1 coil 4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L1 coil 5
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L1 damper
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L1 wishbone 0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L1 wishbone -0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L2 coil 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L2 coil 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L2 coil 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L2 coil 3
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L2 coil 4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L2 coil 5
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L2 damper
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L2 wishbone 0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L2 wishbone -0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L3 coil 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L3 coil 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L3 coil 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L3 coil 3
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L3 coil 4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L3 coil 5
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L3 damper
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L3 wishbone 0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L3 wishbone -0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L4 coil 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L4 coil 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L4 coil 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L4 coil 3
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L4 coil 4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L4 coil 5
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L4 damper
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L4 wishbone 0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_L4 wishbone -0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R1 coil 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R1 coil 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R1 coil 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R1 coil 3
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R1 coil 4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R1 coil 5
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R1 damper
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R1 wishbone 0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R1 wishbone -0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R2 coil 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R2 coil 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R2 coil 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R2 coil 3
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R2 coil 4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R2 coil 5
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R2 damper
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R2 wishbone 0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R2 wishbone -0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R3 coil 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R3 coil 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R3 coil 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R3 coil 3
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R3 coil 4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R3 coil 5
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R3 damper
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R3 wishbone 0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R3 wishbone -0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R4 coil 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R4 coil 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R4 coil 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R4 coil 3
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R4 coil 4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R4 coil 5
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R4 damper
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R4 wishbone 0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: WHEEL_R4 wishbone -0.16
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate 1 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate 1 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate 1 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate 1 3
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate 1 4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate 1 5
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate 1 6
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate 1 7
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate 1 8
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate -1 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate -1 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate -1 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate -1 3
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate -1 4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate -1 5
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate -1 6
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate -1 7
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: channel plate -1 8
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: commander control shelf
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: commander controller
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: commander display
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: commander display bezel
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_COMMANDER back
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_COMMANDER back pad
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_COMMANDER cushion
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_COMMANDER headrest
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_COMMANDER pedestal
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_DRIVER back
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_DRIVER back pad
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_DRIVER cushion
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_DRIVER headrest
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_DRIVER pedestal
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_OPERATOR back
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_OPERATOR back pad
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_OPERATOR cushion
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_OPERATOR headrest
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: CREW_OPERATOR pedestal
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: driver console
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: driver display 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: driver display 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: driver display 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: driver instruments
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: driver instruments case
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: driver instruments mount
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: driver monitor 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: driver monitor 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: driver monitor 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: driver steering wheel
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: electronics rack 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: electronics rack -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: engine partition liner
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: equipment bag
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: extinguisher 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: extinguisher -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: extinguisher top 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: extinguisher top -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: floor grip strip 0
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: floor grip strip 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: floor grip strip 2
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: floor grip strip 3
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: floor grip strip 4
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: floor grip strip 5
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: floor grip strip 6
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: floor grip strip 7
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: interior liner 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: interior liner -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: operator control shelf
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: operator controller
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: operator display
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: operator display bezel
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: overhead grab rail 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: overhead grab rail -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: overhead service channel 1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: overhead service channel -1
+00:38:42 | INFO: Primitives created: 1
+00:38:42 | INFO: Extracting primitive: radio unit (1, 0)
+00:38:42 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (1, 1)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (1, 2)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (1, 3)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (1, 4)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (-1, 0)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (-1, 1)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (-1, 2)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (-1, 3)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (-1, 4)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sealed engine bay
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: steering column
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: steering hub
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: steering spoke 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: steering spoke 120
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: steering spoke 240
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L1 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L1 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L1 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L1 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L1 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L1 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L1 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L2 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L2 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L2 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L2 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L2 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L2 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L2 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L3 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L3 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L3 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L3 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L3 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L3 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L3 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L4 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L4 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L4 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L4 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L4 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L4 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L4 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L5 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L5 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L5 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L5 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L5 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L5 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L5 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R1 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R1 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R1 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R1 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R1 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R1 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R1 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R2 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R2 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R2 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R2 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R2 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R2 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R2 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R3 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R3 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R3 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R3 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R3 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R3 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R3 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R4 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R4 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R4 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R4 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R4 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R4 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R4 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 8
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 8
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: continuous ramp frame
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (1, 0)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (1, 1)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (1, 2)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (1, 3)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (1, 4)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (-1, 0)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (-1, 1)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (-1, 2)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (-1, 3)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (-1, 4)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp handrail 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp handrail -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: door hinge 1.24
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: door hinge 2.12
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: door inner pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: door inside handle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: door outside handle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp door leaf
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: RAMP_ACTUATOR_1 rod
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: RAMP_ACTUATOR_1 tube
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: RAMP_ACTUATOR_-1 rod
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: RAMP_ACTUATOR_-1 tube
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: antenna socket 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: antenna socket -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander hatch gasket
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander periscope body 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander periscope body 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander periscope body 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander periscope glass 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander periscope glass 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander periscope glass 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander grab handle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander hatch lid
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander hinge 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander hinge -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: crew roof
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver hatch gasket
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver periscope body 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver periscope body 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver periscope body 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver periscope glass 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver periscope glass 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver periscope glass 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver grab handle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver hatch lid
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver hinge 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver hinge -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: glacis roof transition
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: interior ceiling lamp 1.1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: interior ceiling lamp 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: interior ceiling lamp -0.1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: optics lens
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: remote station base
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: remote station body
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: remote station optics
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: remote station receiver
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof centre fore
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof electronics 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof electronics -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof rack (1, 0.36)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof rack (1, -0.95)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof rack (-1, 0.36)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof rack (-1, -0.95)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof rack top 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof rack top -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sensor face 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sensor face -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: stepped roof transition
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop roof
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch centre underlap
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch half -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch handle -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch hinge (-1, 1.08)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch hinge (-1, 1.92)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch half 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch handle 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch hinge (1, 1.08)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch hinge (1, 1.92)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: visual barrel
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 hub
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 8
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 9
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 rim
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 rim lip
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 tyre
+00:38:43 | INFO: Primitives created: 2
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 hub
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 lug 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 lug 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 lug 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 lug 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 lug 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 lug 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 lug 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 lug 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 lug 8
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 lug 9
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 rim
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 rim lip
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 tyre
+00:38:43 | INFO: Primitives created: 2
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 hub
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 lug 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 lug 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 lug 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 lug 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 lug 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 lug 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 lug 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 lug 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 lug 8
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 lug 9
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 rim
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 rim lip
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 tyre
+00:38:43 | INFO: Primitives created: 2
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 hub
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 lug 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 lug 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 lug 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 lug 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 lug 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 lug 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 lug 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 lug 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 lug 8
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 lug 9
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 rim
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 rim lip
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 tyre
+00:38:43 | INFO: Primitives created: 2
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 hub
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 lug 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 lug 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 lug 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 lug 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 lug 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 lug 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 lug 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 lug 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 lug 8
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 lug 9
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 rim
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 rim lip
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 tyre
+00:38:43 | INFO: Primitives created: 2
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 hub
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 lug 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 lug 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 lug 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 lug 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 lug 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 lug 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 lug 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 lug 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 lug 8
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 lug 9
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 rim
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 rim lip
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 tyre
+00:38:43 | INFO: Primitives created: 2
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 hub
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 lug 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 lug 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 lug 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 lug 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 lug 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 lug 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 lug 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 lug 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 lug 8
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 lug 9
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 rim
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 rim lip
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 tyre
+00:38:43 | INFO: Primitives created: 2
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 hub
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 lug 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 lug 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 lug 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 lug 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 lug 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 lug 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 lug 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 lug 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 lug 8
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 lug 9
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 rim
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 rim lip
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 tyre
+00:38:43 | INFO: Primitives created: 2
+00:38:43 | INFO: Finished glTF 2.0 export in 0.798276424407959 s
+
+00:38:43 | INFO: Starting glTF 2.0 export
+00:38:43 | INFO: Extracting primitive: flexible antenna 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: flexible antenna -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: aft shoulder cap seam 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: aft shoulder cap seam -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 0 -1.31 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 0 -1.31 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 0 -2.41 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 0 -2.41 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 1 -0.11 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 1 -0.11 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 1 -1.0899999999999999 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 1 -1.0899999999999999 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 2 0.11 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 2 0.11 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 2 1.0899999999999999 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 2 1.0899999999999999 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 3 1.31 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 3 1.31 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 3 2.29 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 3 2.29 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 4 2.51 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 4 2.51 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 4 2.92 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener 1 4 2.92 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 0 -1.31 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 0 -1.31 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 0 -2.41 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 0 -2.41 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 1 -0.11 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 1 -0.11 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 1 -1.0899999999999999 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 1 -1.0899999999999999 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 2 0.11 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 2 0.11 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 2 1.0899999999999999 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 2 1.0899999999999999 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 3 1.31 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 3 1.31 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 3 2.29 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 3 2.29 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 4 2.51 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 4 2.51 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 4 2.92 1.66
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: armor fastener -1 4 2.92 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: bow cheek 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: bow cheek -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: central floor
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: fixed ramp jamb 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: fixed ramp jamb -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: folded mirror 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: folded mirror -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: folded mirror arm 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: folded mirror arm -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: front identification plate
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: front towing eye 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: front towing eye -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: front wheelwell liner 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: front wheelwell liner -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: headlight lens 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: headlight lens -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: headlight recess 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: headlight recess -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: hood seam 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: hood seam 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: hood seam 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: hood seam 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: hood seam 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: hood service latch 0.0 -2.83
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: hood service latch 0.0 -3.5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: hood service latch 0.93 -2.83
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: hood service latch 0.93 -3.5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: hood service latch -0.93 -2.83
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: hood service latch -0.93 -3.5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: lower aft corner 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: lower aft corner -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: lower corner access cover 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: lower corner access cover -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: lower nose
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: main sloped glacis
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: mirror glass 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: mirror glass -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: projecting aft hull shoulder 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: projecting aft hull shoulder -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: raised wheelwell 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: raised wheelwell -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp main hinge 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp main hinge -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp side seal 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp side seal -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rear light surround 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rear light surround -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rear red lamp 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rear red lamp -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rear service cover 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rear service cover -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rear skid 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rear skid -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rear skid bracket 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rear skid bracket -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rear towing shackle 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rear towing shackle -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: recess passage cheek 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: recess passage cheek -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: recessed aft roof lintel
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rubber mudflap 1 3.38
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rubber mudflap 1 -3.43
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rubber mudflap -1 3.38
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: rubber mudflap -1 -3.43
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sealed fore footwell floor
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: service cover hinge 1 1.85
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: service cover hinge 1 2.37
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: service cover hinge -1 1.85
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: service cover hinge -1 2.37
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: service cover pull 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: service cover pull -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sloped modular side 1 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sloped modular side 1 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sloped modular side 1 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sloped modular side 1 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sloped modular side 1 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sloped modular side -1 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sloped modular side -1 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sloped modular side -1 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sloped modular side -1 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sloped modular side -1 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: towing clevis 1 0.071
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: towing clevis 1 -0.071
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: towing clevis -1 0.071
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: towing clevis -1 -0.071
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: towing cross pin 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: towing cross pin -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: towing socket 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: towing socket -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: V belly 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: V belly -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: wheel arch scallops 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: wheel arch scallops -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 coil 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 coil 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 coil 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 coil 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 coil 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 coil 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 damper
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 wishbone 0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 wishbone -0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 coil 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 coil 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 coil 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 coil 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 coil 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 coil 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 damper
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 wishbone 0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L2 wishbone -0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 coil 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 coil 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 coil 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 coil 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 coil 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 coil 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 damper
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 wishbone 0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L3 wishbone -0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 coil 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 coil 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 coil 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 coil 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 coil 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 coil 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 damper
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 wishbone 0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L4 wishbone -0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 coil 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 coil 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 coil 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 coil 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 coil 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 coil 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 damper
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 wishbone 0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R1 wishbone -0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 coil 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 coil 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 coil 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 coil 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 coil 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 coil 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 damper
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 wishbone 0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R2 wishbone -0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 coil 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 coil 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 coil 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 coil 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 coil 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 coil 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 damper
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 wishbone 0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R3 wishbone -0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 coil 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 coil 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 coil 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 coil 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 coil 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 coil 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 damper
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 wishbone 0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_R4 wishbone -0.16
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate 1 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate 1 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate 1 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate 1 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate 1 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate 1 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate 1 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate 1 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate 1 8
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate -1 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate -1 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate -1 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate -1 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate -1 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate -1 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate -1 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate -1 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: channel plate -1 8
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander control shelf
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander controller
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander display
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander display bezel
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_COMMANDER back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_COMMANDER back pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_COMMANDER cushion
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_COMMANDER headrest
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_COMMANDER pedestal
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_DRIVER back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_DRIVER back pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_DRIVER cushion
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_DRIVER headrest
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_DRIVER pedestal
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_OPERATOR back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_OPERATOR back pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_OPERATOR cushion
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_OPERATOR headrest
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: CREW_OPERATOR pedestal
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver console
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver display 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver display 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver display 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver instruments
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver instruments case
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver instruments mount
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver monitor 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver monitor 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver monitor 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver steering wheel
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: electronics rack 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: electronics rack -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: engine partition liner
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: equipment bag
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: extinguisher 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: extinguisher -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: extinguisher top 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: extinguisher top -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: floor grip strip 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: floor grip strip 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: floor grip strip 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: floor grip strip 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: floor grip strip 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: floor grip strip 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: floor grip strip 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: floor grip strip 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: interior liner 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: interior liner -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: operator control shelf
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: operator controller
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: operator display
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: operator display bezel
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: overhead grab rail 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: overhead grab rail -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: overhead service channel 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: overhead service channel -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (1, 0)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (1, 1)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (1, 2)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (1, 3)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (1, 4)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (-1, 0)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (-1, 1)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (-1, 2)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (-1, 3)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: radio unit (-1, 4)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sealed engine bay
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: steering column
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: steering hub
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: steering spoke 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: steering spoke 120
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: steering spoke 240
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L1 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L1 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L1 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L1 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L1 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L1 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L1 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L2 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L2 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L2 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L2 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L2 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L2 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L2 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L3 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L3 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L3 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L3 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L3 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L3 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L3 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L4 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L4 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L4 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L4 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L4 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L4 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L4 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L5 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L5 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L5 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L5 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L5 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L5 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_L5 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R1 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R1 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R1 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R1 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R1 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R1 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R1 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R2 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R2 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R2 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R2 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R2 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R2 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R2 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R3 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R3 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R3 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R3 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R3 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R3 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R3 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R4 belt buckle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R4 olive pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R4 seat pan
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R4 harness 0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R4 harness -0.17
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R4 perforated back
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: TROOP_SEAT_R4 suspension rail
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet 1 8
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 5
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 6
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 7
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: vent outlet -1 8
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: continuous ramp frame
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (1, 0)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (1, 1)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (1, 2)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (1, 3)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (1, 4)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (-1, 0)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (-1, 1)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (-1, 2)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (-1, 3)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp grip (-1, 4)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp handrail 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp handrail -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: door hinge 1.24
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: door hinge 2.12
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: door inner pad
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: door inside handle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: door outside handle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: ramp door leaf
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: RAMP_ACTUATOR_1 rod
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: RAMP_ACTUATOR_1 tube
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: RAMP_ACTUATOR_-1 rod
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: RAMP_ACTUATOR_-1 tube
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: antenna socket 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: antenna socket -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander hatch gasket
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander periscope body 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander periscope body 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander periscope body 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander periscope glass 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander periscope glass 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander periscope glass 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander grab handle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander hatch lid
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander hinge 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: commander hinge -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: crew roof
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver hatch gasket
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver periscope body 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver periscope body 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver periscope body 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver periscope glass 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver periscope glass 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver periscope glass 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver grab handle
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver hatch lid
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver hinge 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: driver hinge -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: glacis roof transition
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: interior ceiling lamp 1.1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: interior ceiling lamp 2.4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: interior ceiling lamp -0.1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: optics lens
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: remote station base
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: remote station body
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: remote station optics
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: remote station receiver
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof centre fore
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof electronics 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof electronics -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof rack (1, 0.36)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof rack (1, -0.95)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof rack (-1, 0.36)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof rack (-1, -0.95)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof rack top 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: roof rack top -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sensor face 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: sensor face -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: stepped roof transition
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop roof
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch centre underlap
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch half -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch handle -1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch hinge (-1, 1.08)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch hinge (-1, 1.92)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch half 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch handle 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch hinge (1, 1.08)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: troop hatch hinge (1, 1.92)
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: visual barrel
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 hub
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 0
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 1
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 2
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 3
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 4
+00:38:43 | INFO: Primitives created: 1
+00:38:43 | INFO: Extracting primitive: WHEEL_L1 lug 5
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L1 lug 6
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L1 lug 7
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L1 lug 8
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L1 lug 9
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L1 rim
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L1 rim lip
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L1 tyre
+00:38:44 | INFO: Primitives created: 2
+00:38:44 | INFO: Extracting primitive: WHEEL_L2 hub
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L2 lug 0
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L2 lug 1
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L2 lug 2
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L2 lug 3
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L2 lug 4
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L2 lug 5
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L2 lug 6
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L2 lug 7
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L2 lug 8
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L2 lug 9
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L2 rim
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L2 rim lip
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L2 tyre
+00:38:44 | INFO: Primitives created: 2
+00:38:44 | INFO: Extracting primitive: WHEEL_L3 hub
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L3 lug 0
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L3 lug 1
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L3 lug 2
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L3 lug 3
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L3 lug 4
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L3 lug 5
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L3 lug 6
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L3 lug 7
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L3 lug 8
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L3 lug 9
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L3 rim
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L3 rim lip
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L3 tyre
+00:38:44 | INFO: Primitives created: 2
+00:38:44 | INFO: Extracting primitive: WHEEL_L4 hub
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L4 lug 0
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L4 lug 1
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L4 lug 2
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L4 lug 3
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L4 lug 4
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L4 lug 5
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L4 lug 6
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L4 lug 7
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L4 lug 8
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L4 lug 9
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L4 rim
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L4 rim lip
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_L4 tyre
+00:38:44 | INFO: Primitives created: 2
+00:38:44 | INFO: Extracting primitive: WHEEL_R1 hub
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R1 lug 0
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R1 lug 1
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R1 lug 2
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R1 lug 3
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R1 lug 4
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R1 lug 5
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R1 lug 6
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R1 lug 7
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R1 lug 8
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R1 lug 9
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R1 rim
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R1 rim lip
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R1 tyre
+00:38:44 | INFO: Primitives created: 2
+00:38:44 | INFO: Extracting primitive: WHEEL_R2 hub
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R2 lug 0
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R2 lug 1
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R2 lug 2
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R2 lug 3
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R2 lug 4
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R2 lug 5
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R2 lug 6
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R2 lug 7
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R2 lug 8
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R2 lug 9
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R2 rim
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R2 rim lip
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R2 tyre
+00:38:44 | INFO: Primitives created: 2
+00:38:44 | INFO: Extracting primitive: WHEEL_R3 hub
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R3 lug 0
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R3 lug 1
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R3 lug 2
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R3 lug 3
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R3 lug 4
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R3 lug 5
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R3 lug 6
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R3 lug 7
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R3 lug 8
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R3 lug 9
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R3 rim
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R3 rim lip
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R3 tyre
+00:38:44 | INFO: Primitives created: 2
+00:38:44 | INFO: Extracting primitive: WHEEL_R4 hub
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R4 lug 0
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R4 lug 1
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R4 lug 2
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R4 lug 3
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R4 lug 4
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R4 lug 5
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R4 lug 6
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R4 lug 7
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R4 lug 8
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R4 lug 9
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R4 rim
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R4 rim lip
+00:38:44 | INFO: Primitives created: 1
+00:38:44 | INFO: Extracting primitive: WHEEL_R4 tyre
+00:38:44 | INFO: Primitives created: 2
+00:38:44 | INFO: Finished glTF 2.0 export in 0.9333462715148926 s
+D:\repos\Blender\creations\31_eitan_apc\tools\build_scene.py:149: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=bpy.data.materials.new('STUDIO / slate');mat.use_nodes=True;s=next(n for n in mat.node_tree.nodes if n.type=='BSDF_PRINCIPLED');s.inputs['Base Color'].default_value=(.075,.085,.088,1);s.inputs['Roughness'].default_value=.7;ground.data.materials.append(mat)
+00:03.734  reports          | WARNING Path 'C:\Users\Dimon\AppData\Local\Programs\blender-5.2.2-windows-x64\5.2\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Dots Stroke'
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+00:03.734  reports          | WARNING Path 'C:\Users\Dimon\AppData\Local\Programs\blender-5.2.2-windows-x64\5.2\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Material'
+00:52.047  render           | Saved: 'D:\repos\Blender\creations\31_eitan_apc\preview\eitan_E01_driver.png'
+01:19.641  render           | Saved: 'D:\repos\Blender\creations\31_eitan_apc\preview\eitan_E01_cutaway.png'
+
+Info: Saved as "eitan_E01.blend"
+EITAN_E01_COMPLETE {"revision": "E01-R7", "source_parts": 568, "mesh_objects": 572, "groups": 28, "metres_per_blender_unit": 1, "seats": 12, "troop_seats": 9, "crew_seats": 3, "roof_openings": 3, "roof_lids": 4, "rear_openings": 2, "rear_ramp_open_deg": 118.72311373330247, "independent_door_in_ramp": true, "driven_telescoping_actuators": 2, "folding_seat_pans": 9, "pose_frames": {"1": "travel", "41": "boarding", "61": "travel", "81": "door", "101": "travel", "121": "service", "161": "travel"}, "rendered_views": ["driver", "cutaway"], "runtime_registered": false, "offroad_driving_tested": false}
+EITAN_STAGE verify_model
+01:19.672  blend            | Read blend: "D:\repos\Blender\creations\31_eitan_apc\assembly\eitan_E01.blend"
+00:40:01 | INFO: Data are loaded, start creating Blender stuff
+00:40:01 | INFO: Blender create Mesh node flexible antenna 1
+00:40:01 | INFO: Blender create Mesh node flexible antenna -1
+00:40:01 | INFO: Blender create Mesh node aft shoulder cap seam 1
+00:40:01 | INFO: Blender create Mesh node aft shoulder cap seam -1
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 0 -1.31 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 0 -1.31 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 0 -2.41 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 0 -2.41 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 1 -0.11 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 1 -0.11 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 1 -1.0899999999999999 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 1 -1.0899999999999999 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 2 0.11 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 2 0.11 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 2 1.0899999999999999 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 2 1.0899999999999999 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 3 1.31 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 3 1.31 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 3 2.29 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 3 2.29 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 4 2.51 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 4 2.51 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 4 2.92 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener 1 4 2.92 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 0 -1.31 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 0 -1.31 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 0 -2.41 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 0 -2.41 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 1 -0.11 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 1 -0.11 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 1 -1.0899999999999999 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 1 -1.0899999999999999 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 2 0.11 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 2 0.11 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 2 1.0899999999999999 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 2 1.0899999999999999 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 3 1.31 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 3 1.31 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 3 2.29 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 3 2.29 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 4 2.51 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 4 2.51 2.4
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 4 2.92 1.66
+00:40:01 | INFO: Blender create Mesh node armor fastener -1 4 2.92 2.4
+00:40:01 | INFO: Blender create Mesh node bow cheek 1
+00:40:01 | INFO: Blender create Mesh node bow cheek -1
+00:40:01 | INFO: Blender create Mesh node central floor
+00:40:01 | INFO: Blender create Mesh node fixed ramp jamb 1
+00:40:01 | INFO: Blender create Mesh node fixed ramp jamb -1
+00:40:01 | INFO: Blender create Mesh node folded mirror 1
+00:40:01 | INFO: Blender create Mesh node folded mirror -1
+00:40:01 | INFO: Blender create Mesh node folded mirror arm 1
+00:40:01 | INFO: Blender create Mesh node folded mirror arm -1
+00:40:01 | INFO: Blender create Mesh node front identification plate
+00:40:01 | INFO: Blender create Mesh node front towing eye 1
+00:40:01 | INFO: Blender create Mesh node front towing eye -1
+00:40:01 | INFO: Blender create Mesh node front wheelwell liner 1
+00:40:01 | INFO: Blender create Mesh node front wheelwell liner -1
+00:40:01 | INFO: Blender create Mesh node headlight lens 1
+00:40:01 | INFO: Blender create Mesh node headlight lens -1
+00:40:01 | INFO: Blender create Mesh node headlight recess 1
+00:40:01 | INFO: Blender create Mesh node headlight recess -1
+00:40:01 | INFO: Blender create Mesh node hood seam 0
+00:40:01 | INFO: Blender create Mesh node hood seam 1
+00:40:01 | INFO: Blender create Mesh node hood seam 2
+00:40:01 | INFO: Blender create Mesh node hood seam 3
+00:40:01 | INFO: Blender create Mesh node hood seam 4
+00:40:01 | INFO: Blender create Mesh node hood service latch 0.0 -2.83
+00:40:01 | INFO: Blender create Mesh node hood service latch 0.0 -3.5
+00:40:01 | INFO: Blender create Mesh node hood service latch 0.93 -2.83
+00:40:01 | INFO: Blender create Mesh node hood service latch 0.93 -3.5
+00:40:01 | INFO: Blender create Mesh node hood service latch -0.93 -2.83
+00:40:01 | INFO: Blender create Mesh node hood service latch -0.93 -3.5
+00:40:01 | INFO: Blender create Mesh node lower aft corner 1
+00:40:01 | INFO: Blender create Mesh node lower aft corner -1
+00:40:01 | INFO: Blender create Mesh node lower corner access cover 1
+00:40:01 | INFO: Blender create Mesh node lower corner access cover -1
+00:40:01 | INFO: Blender create Mesh node lower nose
+00:40:01 | INFO: Blender create Mesh node main sloped glacis
+00:40:01 | INFO: Blender create Mesh node mirror glass 1
+00:40:01 | INFO: Blender create Mesh node mirror glass -1
+00:40:01 | INFO: Blender create Mesh node projecting aft hull shoulder 1
+00:40:01 | INFO: Blender create Mesh node projecting aft hull shoulder -1
+00:40:01 | INFO: Blender create Mesh node raised wheelwell 1
+00:40:01 | INFO: Blender create Mesh node raised wheelwell -1
+00:40:01 | INFO: Blender create Mesh node ramp main hinge 1
+00:40:01 | INFO: Blender create Mesh node ramp main hinge -1
+00:40:01 | INFO: Blender create Mesh node ramp side seal 1
+00:40:01 | INFO: Blender create Mesh node ramp side seal -1
+00:40:01 | INFO: Blender create Mesh node rear light surround 1
+00:40:01 | INFO: Blender create Mesh node rear light surround -1
+00:40:01 | INFO: Blender create Mesh node rear red lamp 1
+00:40:01 | INFO: Blender create Mesh node rear red lamp -1
+00:40:01 | INFO: Blender create Mesh node rear service cover 1
+00:40:01 | INFO: Blender create Mesh node rear service cover -1
+00:40:01 | INFO: Blender create Mesh node rear skid 1
+00:40:01 | INFO: Blender create Mesh node rear skid -1
+00:40:01 | INFO: Blender create Mesh node rear skid bracket 1
+00:40:01 | INFO: Blender create Mesh node rear skid bracket -1
+00:40:01 | INFO: Blender create Mesh node rear towing shackle 1
+00:40:01 | INFO: Blender create Mesh node rear towing shackle -1
+00:40:01 | INFO: Blender create Mesh node recess passage cheek 1
+00:40:01 | INFO: Blender create Mesh node recess passage cheek -1
+00:40:01 | INFO: Blender create Mesh node recessed aft roof lintel
+00:40:01 | INFO: Blender create Mesh node rubber mudflap 1 3.38
+00:40:01 | INFO: Blender create Mesh node rubber mudflap 1 -3.43
+00:40:01 | INFO: Blender create Mesh node rubber mudflap -1 3.38
+00:40:01 | INFO: Blender create Mesh node rubber mudflap -1 -3.43
+00:40:01 | INFO: Blender create Mesh node sealed fore footwell floor
+00:40:01 | INFO: Blender create Mesh node service cover hinge 1 1.85
+00:40:01 | INFO: Blender create Mesh node service cover hinge 1 2.37
+00:40:01 | INFO: Blender create Mesh node service cover hinge -1 1.85
+00:40:01 | INFO: Blender create Mesh node service cover hinge -1 2.37
+00:40:01 | INFO: Blender create Mesh node service cover pull 1
+00:40:01 | INFO: Blender create Mesh node service cover pull -1
+00:40:01 | INFO: Blender create Mesh node sloped modular side 1 0
+00:40:01 | INFO: Blender create Mesh node sloped modular side 1 1
+00:40:01 | INFO: Blender create Mesh node sloped modular side 1 2
+00:40:01 | INFO: Blender create Mesh node sloped modular side 1 3
+00:40:01 | INFO: Blender create Mesh node sloped modular side 1 4
+00:40:01 | INFO: Blender create Mesh node sloped modular side -1 0
+00:40:01 | INFO: Blender create Mesh node sloped modular side -1 1
+00:40:01 | INFO: Blender create Mesh node sloped modular side -1 2
+00:40:01 | INFO: Blender create Mesh node sloped modular side -1 3
+00:40:01 | INFO: Blender create Mesh node sloped modular side -1 4
+00:40:01 | INFO: Blender create Mesh node towing clevis 1 0.071
+00:40:01 | INFO: Blender create Mesh node towing clevis 1 -0.071
+00:40:01 | INFO: Blender create Mesh node towing clevis -1 0.071
+00:40:01 | INFO: Blender create Mesh node towing clevis -1 -0.071
+00:40:01 | INFO: Blender create Mesh node towing cross pin 1
+00:40:01 | INFO: Blender create Mesh node towing cross pin -1
+00:40:01 | INFO: Blender create Mesh node towing socket 1
+00:40:01 | INFO: Blender create Mesh node towing socket -1
+00:40:01 | INFO: Blender create Mesh node V belly 1
+00:40:01 | INFO: Blender create Mesh node V belly -1
+00:40:01 | INFO: Blender create Mesh node wheel arch scallops 1
+00:40:01 | INFO: Blender create Mesh node wheel arch scallops -1
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 coil 0
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 coil 1
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 coil 2
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 coil 3
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 coil 4
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 coil 5
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 damper
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 wishbone 0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 wishbone -0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 coil 0
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 coil 1
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 coil 2
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 coil 3
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 coil 4
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 coil 5
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 damper
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 wishbone 0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 wishbone -0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 coil 0
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 coil 1
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 coil 2
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 coil 3
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 coil 4
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 coil 5
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 damper
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 wishbone 0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 wishbone -0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 coil 0
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 coil 1
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 coil 2
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 coil 3
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 coil 4
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 coil 5
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 damper
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 wishbone 0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 wishbone -0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 coil 0
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 coil 1
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 coil 2
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 coil 3
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 coil 4
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 coil 5
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 damper
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 wishbone 0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 wishbone -0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 coil 0
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 coil 1
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 coil 2
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 coil 3
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 coil 4
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 coil 5
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 damper
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 wishbone 0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 wishbone -0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_R3 coil 0
+00:40:01 | INFO: Blender create Mesh node WHEEL_R3 coil 1
+00:40:01 | INFO: Blender create Mesh node WHEEL_R3 coil 2
+00:40:01 | INFO: Blender create Mesh node WHEEL_R3 coil 3
+00:40:01 | INFO: Blender create Mesh node WHEEL_R3 coil 4
+00:40:01 | INFO: Blender create Mesh node WHEEL_R3 coil 5
+00:40:01 | INFO: Blender create Mesh node WHEEL_R3 damper
+00:40:01 | INFO: Blender create Mesh node WHEEL_R3 wishbone 0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_R3 wishbone -0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_R4 coil 0
+00:40:01 | INFO: Blender create Mesh node WHEEL_R4 coil 1
+00:40:01 | INFO: Blender create Mesh node WHEEL_R4 coil 2
+00:40:01 | INFO: Blender create Mesh node WHEEL_R4 coil 3
+00:40:01 | INFO: Blender create Mesh node WHEEL_R4 coil 4
+00:40:01 | INFO: Blender create Mesh node WHEEL_R4 coil 5
+00:40:01 | INFO: Blender create Mesh node WHEEL_R4 damper
+00:40:01 | INFO: Blender create Mesh node WHEEL_R4 wishbone 0.16
+00:40:01 | INFO: Blender create Mesh node WHEEL_R4 wishbone -0.16
+00:40:01 | INFO: Blender create Mesh node channel plate 1 0
+00:40:01 | INFO: Blender create Mesh node channel plate 1 1
+00:40:01 | INFO: Blender create Mesh node channel plate 1 2
+00:40:01 | INFO: Blender create Mesh node channel plate 1 3
+00:40:01 | INFO: Blender create Mesh node channel plate 1 4
+00:40:01 | INFO: Blender create Mesh node channel plate 1 5
+00:40:01 | INFO: Blender create Mesh node channel plate 1 6
+00:40:01 | INFO: Blender create Mesh node channel plate 1 7
+00:40:01 | INFO: Blender create Mesh node channel plate 1 8
+00:40:01 | INFO: Blender create Mesh node channel plate -1 0
+00:40:01 | INFO: Blender create Mesh node channel plate -1 1
+00:40:01 | INFO: Blender create Mesh node channel plate -1 2
+00:40:01 | INFO: Blender create Mesh node channel plate -1 3
+00:40:01 | INFO: Blender create Mesh node channel plate -1 4
+00:40:01 | INFO: Blender create Mesh node channel plate -1 5
+00:40:01 | INFO: Blender create Mesh node channel plate -1 6
+00:40:01 | INFO: Blender create Mesh node channel plate -1 7
+00:40:01 | INFO: Blender create Mesh node channel plate -1 8
+00:40:01 | INFO: Blender create Mesh node commander control shelf
+00:40:01 | INFO: Blender create Mesh node commander controller
+00:40:01 | INFO: Blender create Mesh node commander display
+00:40:01 | INFO: Blender create Mesh node commander display bezel
+00:40:01 | INFO: Blender create Mesh node CREW_COMMANDER back
+00:40:01 | INFO: Blender create Mesh node CREW_COMMANDER back pad
+00:40:01 | INFO: Blender create Mesh node CREW_COMMANDER cushion
+00:40:01 | INFO: Blender create Mesh node CREW_COMMANDER headrest
+00:40:01 | INFO: Blender create Mesh node CREW_COMMANDER pedestal
+00:40:01 | INFO: Blender create Mesh node CREW_DRIVER back
+00:40:01 | INFO: Blender create Mesh node CREW_DRIVER back pad
+00:40:01 | INFO: Blender create Mesh node CREW_DRIVER cushion
+00:40:01 | INFO: Blender create Mesh node CREW_DRIVER headrest
+00:40:01 | INFO: Blender create Mesh node CREW_DRIVER pedestal
+00:40:01 | INFO: Blender create Mesh node CREW_OPERATOR back
+00:40:01 | INFO: Blender create Mesh node CREW_OPERATOR back pad
+00:40:01 | INFO: Blender create Mesh node CREW_OPERATOR cushion
+00:40:01 | INFO: Blender create Mesh node CREW_OPERATOR headrest
+00:40:01 | INFO: Blender create Mesh node CREW_OPERATOR pedestal
+00:40:01 | INFO: Blender create Mesh node driver console
+00:40:01 | INFO: Blender create Mesh node driver display 0
+00:40:01 | INFO: Blender create Mesh node driver display 1
+00:40:01 | INFO: Blender create Mesh node driver display 2
+00:40:01 | INFO: Blender create Mesh node driver instruments
+00:40:01 | INFO: Blender create Mesh node driver instruments case
+00:40:01 | INFO: Blender create Mesh node driver instruments mount
+00:40:01 | INFO: Blender create Mesh node driver monitor 0
+00:40:01 | INFO: Blender create Mesh node driver monitor 1
+00:40:01 | INFO: Blender create Mesh node driver monitor 2
+00:40:01 | INFO: Blender create Mesh node driver steering wheel
+00:40:01 | INFO: Blender create Mesh node electronics rack 1
+00:40:01 | INFO: Blender create Mesh node electronics rack -1
+00:40:01 | INFO: Blender create Mesh node engine partition liner
+00:40:01 | INFO: Blender create Mesh node equipment bag
+00:40:01 | INFO: Blender create Mesh node extinguisher 1
+00:40:01 | INFO: Blender create Mesh node extinguisher -1
+00:40:01 | INFO: Blender create Mesh node extinguisher top 1
+00:40:01 | INFO: Blender create Mesh node extinguisher top -1
+00:40:01 | INFO: Blender create Mesh node floor grip strip 0
+00:40:01 | INFO: Blender create Mesh node floor grip strip 1
+00:40:01 | INFO: Blender create Mesh node floor grip strip 2
+00:40:01 | INFO: Blender create Mesh node floor grip strip 3
+00:40:01 | INFO: Blender create Mesh node floor grip strip 4
+00:40:01 | INFO: Blender create Mesh node floor grip strip 5
+00:40:01 | INFO: Blender create Mesh node floor grip strip 6
+00:40:01 | INFO: Blender create Mesh node floor grip strip 7
+00:40:01 | INFO: Blender create Mesh node interior liner 1
+00:40:01 | INFO: Blender create Mesh node interior liner -1
+00:40:01 | INFO: Blender create Mesh node operator control shelf
+00:40:01 | INFO: Blender create Mesh node operator controller
+00:40:01 | INFO: Blender create Mesh node operator display
+00:40:01 | INFO: Blender create Mesh node operator display bezel
+00:40:01 | INFO: Blender create Mesh node overhead grab rail 1
+00:40:01 | INFO: Blender create Mesh node overhead grab rail -1
+00:40:01 | INFO: Blender create Mesh node overhead service channel 1
+00:40:01 | INFO: Blender create Mesh node overhead service channel -1
+00:40:01 | INFO: Blender create Mesh node radio unit (1, 0)
+00:40:01 | INFO: Blender create Mesh node radio unit (1, 1)
+00:40:01 | INFO: Blender create Mesh node radio unit (1, 2)
+00:40:01 | INFO: Blender create Mesh node radio unit (1, 3)
+00:40:01 | INFO: Blender create Mesh node radio unit (1, 4)
+00:40:01 | INFO: Blender create Mesh node radio unit (-1, 0)
+00:40:01 | INFO: Blender create Mesh node radio unit (-1, 1)
+00:40:01 | INFO: Blender create Mesh node radio unit (-1, 2)
+00:40:01 | INFO: Blender create Mesh node radio unit (-1, 3)
+00:40:01 | INFO: Blender create Mesh node radio unit (-1, 4)
+00:40:01 | INFO: Blender create Mesh node sealed engine bay
+00:40:01 | INFO: Blender create Mesh node steering column
+00:40:01 | INFO: Blender create Mesh node steering hub
+00:40:01 | INFO: Blender create Mesh node steering spoke 0
+00:40:01 | INFO: Blender create Mesh node steering spoke 120
+00:40:01 | INFO: Blender create Mesh node steering spoke 240
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L1 belt buckle
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L1 olive pad
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L1 seat pan
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L1 harness 0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L1 harness -0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L1 perforated back
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L1 suspension rail
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L2 belt buckle
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L2 olive pad
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L2 seat pan
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L2 harness 0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L2 harness -0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L2 perforated back
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L2 suspension rail
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L3 belt buckle
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L3 olive pad
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L3 seat pan
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L3 harness 0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L3 harness -0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L3 perforated back
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L3 suspension rail
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L4 belt buckle
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L4 olive pad
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L4 seat pan
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L4 harness 0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L4 harness -0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L4 perforated back
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L4 suspension rail
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L5 belt buckle
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L5 olive pad
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L5 seat pan
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L5 harness 0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L5 harness -0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L5 perforated back
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_L5 suspension rail
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R1 belt buckle
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R1 olive pad
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R1 seat pan
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R1 harness 0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R1 harness -0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R1 perforated back
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R1 suspension rail
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R2 belt buckle
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R2 olive pad
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R2 seat pan
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R2 harness 0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R2 harness -0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R2 perforated back
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R2 suspension rail
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R3 belt buckle
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R3 olive pad
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R3 seat pan
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R3 harness 0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R3 harness -0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R3 perforated back
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R3 suspension rail
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R4 belt buckle
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R4 olive pad
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R4 seat pan
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R4 harness 0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R4 harness -0.17
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R4 perforated back
+00:40:01 | INFO: Blender create Mesh node TROOP_SEAT_R4 suspension rail
+00:40:01 | INFO: Blender create Mesh node vent outlet 1 0
+00:40:01 | INFO: Blender create Mesh node vent outlet 1 1
+00:40:01 | INFO: Blender create Mesh node vent outlet 1 2
+00:40:01 | INFO: Blender create Mesh node vent outlet 1 3
+00:40:01 | INFO: Blender create Mesh node vent outlet 1 4
+00:40:01 | INFO: Blender create Mesh node vent outlet 1 5
+00:40:01 | INFO: Blender create Mesh node vent outlet 1 6
+00:40:01 | INFO: Blender create Mesh node vent outlet 1 7
+00:40:01 | INFO: Blender create Mesh node vent outlet 1 8
+00:40:01 | INFO: Blender create Mesh node vent outlet -1 0
+00:40:01 | INFO: Blender create Mesh node vent outlet -1 1
+00:40:01 | INFO: Blender create Mesh node vent outlet -1 2
+00:40:01 | INFO: Blender create Mesh node vent outlet -1 3
+00:40:01 | INFO: Blender create Mesh node vent outlet -1 4
+00:40:01 | INFO: Blender create Mesh node vent outlet -1 5
+00:40:01 | INFO: Blender create Mesh node vent outlet -1 6
+00:40:01 | INFO: Blender create Mesh node vent outlet -1 7
+00:40:01 | INFO: Blender create Mesh node vent outlet -1 8
+00:40:01 | INFO: Blender create Mesh node continuous ramp frame
+00:40:01 | INFO: Blender create Mesh node ramp grip (1, 0)
+00:40:01 | INFO: Blender create Mesh node ramp grip (1, 1)
+00:40:01 | INFO: Blender create Mesh node ramp grip (1, 2)
+00:40:01 | INFO: Blender create Mesh node ramp grip (1, 3)
+00:40:01 | INFO: Blender create Mesh node ramp grip (1, 4)
+00:40:01 | INFO: Blender create Mesh node ramp grip (-1, 0)
+00:40:01 | INFO: Blender create Mesh node ramp grip (-1, 1)
+00:40:01 | INFO: Blender create Mesh node ramp grip (-1, 2)
+00:40:01 | INFO: Blender create Mesh node ramp grip (-1, 3)
+00:40:01 | INFO: Blender create Mesh node ramp grip (-1, 4)
+00:40:01 | INFO: Blender create Mesh node ramp handrail 1
+00:40:01 | INFO: Blender create Mesh node ramp handrail -1
+00:40:01 | INFO: Blender create Mesh node door hinge 1.24
+00:40:01 | INFO: Blender create Mesh node door hinge 2.12
+00:40:01 | INFO: Blender create Mesh node door inner pad
+00:40:01 | INFO: Blender create Mesh node door inside handle
+00:40:01 | INFO: Blender create Mesh node door outside handle
+00:40:01 | INFO: Blender create Mesh node ramp door leaf
+00:40:01 | INFO: Blender create Mesh node RAMP_ACTUATOR_1 rod
+00:40:01 | INFO: Blender create Mesh node RAMP_ACTUATOR_1 tube
+00:40:01 | INFO: Blender create Mesh node RAMP_ACTUATOR_-1 rod
+00:40:01 | INFO: Blender create Mesh node RAMP_ACTUATOR_-1 tube
+00:40:01 | INFO: Blender create Mesh node antenna socket 1
+00:40:01 | INFO: Blender create Mesh node antenna socket -1
+00:40:01 | INFO: Blender create Mesh node commander hatch gasket
+00:40:01 | INFO: Blender create Mesh node commander periscope body 0
+00:40:01 | INFO: Blender create Mesh node commander periscope body 1
+00:40:01 | INFO: Blender create Mesh node commander periscope body 2
+00:40:01 | INFO: Blender create Mesh node commander periscope glass 0
+00:40:01 | INFO: Blender create Mesh node commander periscope glass 1
+00:40:01 | INFO: Blender create Mesh node commander periscope glass 2
+00:40:01 | INFO: Blender create Mesh node commander grab handle
+00:40:01 | INFO: Blender create Mesh node commander hatch lid
+00:40:01 | INFO: Blender create Mesh node commander hinge 1
+00:40:01 | INFO: Blender create Mesh node commander hinge -1
+00:40:01 | INFO: Blender create Mesh node crew roof
+00:40:01 | INFO: Blender create Mesh node driver hatch gasket
+00:40:01 | INFO: Blender create Mesh node driver periscope body 0
+00:40:01 | INFO: Blender create Mesh node driver periscope body 1
+00:40:01 | INFO: Blender create Mesh node driver periscope body 2
+00:40:01 | INFO: Blender create Mesh node driver periscope glass 0
+00:40:01 | INFO: Blender create Mesh node driver periscope glass 1
+00:40:01 | INFO: Blender create Mesh node driver periscope glass 2
+00:40:01 | INFO: Blender create Mesh node driver grab handle
+00:40:01 | INFO: Blender create Mesh node driver hatch lid
+00:40:01 | INFO: Blender create Mesh node driver hinge 1
+00:40:01 | INFO: Blender create Mesh node driver hinge -1
+00:40:01 | INFO: Blender create Mesh node glacis roof transition
+00:40:01 | INFO: Blender create Mesh node interior ceiling lamp 1.1
+00:40:01 | INFO: Blender create Mesh node interior ceiling lamp 2.4
+00:40:01 | INFO: Blender create Mesh node interior ceiling lamp -0.1
+00:40:01 | INFO: Blender create Mesh node optics lens
+00:40:01 | INFO: Blender create Mesh node remote station base
+00:40:01 | INFO: Blender create Mesh node remote station body
+00:40:01 | INFO: Blender create Mesh node remote station optics
+00:40:01 | INFO: Blender create Mesh node remote station receiver
+00:40:01 | INFO: Blender create Mesh node roof centre fore
+00:40:01 | INFO: Blender create Mesh node roof electronics 1
+00:40:01 | INFO: Blender create Mesh node roof electronics -1
+00:40:01 | INFO: Blender create Mesh node roof rack (1, 0.36)
+00:40:01 | INFO: Blender create Mesh node roof rack (1, -0.95)
+00:40:01 | INFO: Blender create Mesh node roof rack (-1, 0.36)
+00:40:01 | INFO: Blender create Mesh node roof rack (-1, -0.95)
+00:40:01 | INFO: Blender create Mesh node roof rack top 1
+00:40:01 | INFO: Blender create Mesh node roof rack top -1
+00:40:01 | INFO: Blender create Mesh node sensor face 1
+00:40:01 | INFO: Blender create Mesh node sensor face -1
+00:40:01 | INFO: Blender create Mesh node stepped roof transition
+00:40:01 | INFO: Blender create Mesh node troop roof
+00:40:01 | INFO: Blender create Mesh node troop hatch centre underlap
+00:40:01 | INFO: Blender create Mesh node troop hatch half -1
+00:40:01 | INFO: Blender create Mesh node troop hatch handle -1
+00:40:01 | INFO: Blender create Mesh node troop hatch hinge (-1, 1.08)
+00:40:01 | INFO: Blender create Mesh node troop hatch hinge (-1, 1.92)
+00:40:01 | INFO: Blender create Mesh node troop hatch half 1
+00:40:01 | INFO: Blender create Mesh node troop hatch handle 1
+00:40:01 | INFO: Blender create Mesh node troop hatch hinge (1, 1.08)
+00:40:01 | INFO: Blender create Mesh node troop hatch hinge (1, 1.92)
+00:40:01 | INFO: Blender create Mesh node visual barrel
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 hub
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 lug 0
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 lug 1
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 lug 2
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 lug 3
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 lug 4
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 lug 5
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 lug 6
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 lug 7
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 lug 8
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 lug 9
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 rim
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 rim lip
+00:40:01 | INFO: Blender create Mesh node WHEEL_L1 tyre
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 hub
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 lug 0
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 lug 1
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 lug 2
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 lug 3
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 lug 4
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 lug 5
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 lug 6
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 lug 7
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 lug 8
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 lug 9
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 rim
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 rim lip
+00:40:01 | INFO: Blender create Mesh node WHEEL_L2 tyre
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 hub
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 lug 0
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 lug 1
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 lug 2
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 lug 3
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 lug 4
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 lug 5
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 lug 6
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 lug 7
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 lug 8
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 lug 9
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 rim
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 rim lip
+00:40:01 | INFO: Blender create Mesh node WHEEL_L3 tyre
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 hub
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 lug 0
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 lug 1
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 lug 2
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 lug 3
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 lug 4
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 lug 5
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 lug 6
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 lug 7
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 lug 8
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 lug 9
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 rim
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 rim lip
+00:40:01 | INFO: Blender create Mesh node WHEEL_L4 tyre
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 hub
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 lug 0
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 lug 1
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 lug 2
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 lug 3
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 lug 4
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 lug 5
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 lug 6
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 lug 7
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 lug 8
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 lug 9
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 rim
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 rim lip
+00:40:01 | INFO: Blender create Mesh node WHEEL_R1 tyre
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 hub
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 lug 0
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 lug 1
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 lug 2
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 lug 3
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 lug 4
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 lug 5
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 lug 6
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 lug 7
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 lug 8
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 lug 9
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 rim
+00:40:01 | INFO: Blender create Mesh node WHEEL_R2 rim lip
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 tyre
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 hub
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 lug 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 lug 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 lug 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 lug 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 lug 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 lug 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 lug 6
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 lug 7
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 lug 8
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 lug 9
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 rim
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 rim lip
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 tyre
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 hub
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 lug 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 lug 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 lug 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 lug 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 lug 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 lug 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 lug 6
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 lug 7
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 lug 8
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 lug 9
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 rim
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 rim lip
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 tyre
+00:40:02 | INFO: glTF import finished in 0.72s
+00:40:02 | INFO: Data are loaded, start creating Blender stuff
+00:40:02 | INFO: Blender create Mesh node flexible antenna 1
+00:40:02 | INFO: Blender create Mesh node flexible antenna -1
+00:40:02 | INFO: Blender create Mesh node aft shoulder cap seam 1
+00:40:02 | INFO: Blender create Mesh node aft shoulder cap seam -1
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 0 -1.31 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 0 -1.31 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 0 -2.41 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 0 -2.41 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 1 -0.11 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 1 -0.11 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 1 -1.0899999999999999 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 1 -1.0899999999999999 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 2 0.11 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 2 0.11 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 2 1.0899999999999999 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 2 1.0899999999999999 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 3 1.31 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 3 1.31 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 3 2.29 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 3 2.29 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 4 2.51 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 4 2.51 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 4 2.92 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener 1 4 2.92 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 0 -1.31 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 0 -1.31 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 0 -2.41 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 0 -2.41 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 1 -0.11 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 1 -0.11 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 1 -1.0899999999999999 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 1 -1.0899999999999999 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 2 0.11 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 2 0.11 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 2 1.0899999999999999 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 2 1.0899999999999999 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 3 1.31 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 3 1.31 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 3 2.29 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 3 2.29 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 4 2.51 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 4 2.51 2.4
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 4 2.92 1.66
+00:40:02 | INFO: Blender create Mesh node armor fastener -1 4 2.92 2.4
+00:40:02 | INFO: Blender create Mesh node bow cheek 1
+00:40:02 | INFO: Blender create Mesh node bow cheek -1
+00:40:02 | INFO: Blender create Mesh node central floor
+00:40:02 | INFO: Blender create Mesh node fixed ramp jamb 1
+00:40:02 | INFO: Blender create Mesh node fixed ramp jamb -1
+00:40:02 | INFO: Blender create Mesh node folded mirror 1
+00:40:02 | INFO: Blender create Mesh node folded mirror -1
+00:40:02 | INFO: Blender create Mesh node folded mirror arm 1
+00:40:02 | INFO: Blender create Mesh node folded mirror arm -1
+00:40:02 | INFO: Blender create Mesh node front identification plate
+00:40:02 | INFO: Blender create Mesh node front towing eye 1
+00:40:02 | INFO: Blender create Mesh node front towing eye -1
+00:40:02 | INFO: Blender create Mesh node front wheelwell liner 1
+00:40:02 | INFO: Blender create Mesh node front wheelwell liner -1
+00:40:02 | INFO: Blender create Mesh node headlight lens 1
+00:40:02 | INFO: Blender create Mesh node headlight lens -1
+00:40:02 | INFO: Blender create Mesh node headlight recess 1
+00:40:02 | INFO: Blender create Mesh node headlight recess -1
+00:40:02 | INFO: Blender create Mesh node hood seam 0
+00:40:02 | INFO: Blender create Mesh node hood seam 1
+00:40:02 | INFO: Blender create Mesh node hood seam 2
+00:40:02 | INFO: Blender create Mesh node hood seam 3
+00:40:02 | INFO: Blender create Mesh node hood seam 4
+00:40:02 | INFO: Blender create Mesh node hood service latch 0.0 -2.83
+00:40:02 | INFO: Blender create Mesh node hood service latch 0.0 -3.5
+00:40:02 | INFO: Blender create Mesh node hood service latch 0.93 -2.83
+00:40:02 | INFO: Blender create Mesh node hood service latch 0.93 -3.5
+00:40:02 | INFO: Blender create Mesh node hood service latch -0.93 -2.83
+00:40:02 | INFO: Blender create Mesh node hood service latch -0.93 -3.5
+00:40:02 | INFO: Blender create Mesh node lower aft corner 1
+00:40:02 | INFO: Blender create Mesh node lower aft corner -1
+00:40:02 | INFO: Blender create Mesh node lower corner access cover 1
+00:40:02 | INFO: Blender create Mesh node lower corner access cover -1
+00:40:02 | INFO: Blender create Mesh node lower nose
+00:40:02 | INFO: Blender create Mesh node main sloped glacis
+00:40:02 | INFO: Blender create Mesh node mirror glass 1
+00:40:02 | INFO: Blender create Mesh node mirror glass -1
+00:40:02 | INFO: Blender create Mesh node projecting aft hull shoulder 1
+00:40:02 | INFO: Blender create Mesh node projecting aft hull shoulder -1
+00:40:02 | INFO: Blender create Mesh node raised wheelwell 1
+00:40:02 | INFO: Blender create Mesh node raised wheelwell -1
+00:40:02 | INFO: Blender create Mesh node ramp main hinge 1
+00:40:02 | INFO: Blender create Mesh node ramp main hinge -1
+00:40:02 | INFO: Blender create Mesh node ramp side seal 1
+00:40:02 | INFO: Blender create Mesh node ramp side seal -1
+00:40:02 | INFO: Blender create Mesh node rear light surround 1
+00:40:02 | INFO: Blender create Mesh node rear light surround -1
+00:40:02 | INFO: Blender create Mesh node rear red lamp 1
+00:40:02 | INFO: Blender create Mesh node rear red lamp -1
+00:40:02 | INFO: Blender create Mesh node rear service cover 1
+00:40:02 | INFO: Blender create Mesh node rear service cover -1
+00:40:02 | INFO: Blender create Mesh node rear skid 1
+00:40:02 | INFO: Blender create Mesh node rear skid -1
+00:40:02 | INFO: Blender create Mesh node rear skid bracket 1
+00:40:02 | INFO: Blender create Mesh node rear skid bracket -1
+00:40:02 | INFO: Blender create Mesh node rear towing shackle 1
+00:40:02 | INFO: Blender create Mesh node rear towing shackle -1
+00:40:02 | INFO: Blender create Mesh node recess passage cheek 1
+00:40:02 | INFO: Blender create Mesh node recess passage cheek -1
+00:40:02 | INFO: Blender create Mesh node recessed aft roof lintel
+00:40:02 | INFO: Blender create Mesh node rubber mudflap 1 3.38
+00:40:02 | INFO: Blender create Mesh node rubber mudflap 1 -3.43
+00:40:02 | INFO: Blender create Mesh node rubber mudflap -1 3.38
+00:40:02 | INFO: Blender create Mesh node rubber mudflap -1 -3.43
+00:40:02 | INFO: Blender create Mesh node sealed fore footwell floor
+00:40:02 | INFO: Blender create Mesh node service cover hinge 1 1.85
+00:40:02 | INFO: Blender create Mesh node service cover hinge 1 2.37
+00:40:02 | INFO: Blender create Mesh node service cover hinge -1 1.85
+00:40:02 | INFO: Blender create Mesh node service cover hinge -1 2.37
+00:40:02 | INFO: Blender create Mesh node service cover pull 1
+00:40:02 | INFO: Blender create Mesh node service cover pull -1
+00:40:02 | INFO: Blender create Mesh node sloped modular side 1 0
+00:40:02 | INFO: Blender create Mesh node sloped modular side 1 1
+00:40:02 | INFO: Blender create Mesh node sloped modular side 1 2
+00:40:02 | INFO: Blender create Mesh node sloped modular side 1 3
+00:40:02 | INFO: Blender create Mesh node sloped modular side 1 4
+00:40:02 | INFO: Blender create Mesh node sloped modular side -1 0
+00:40:02 | INFO: Blender create Mesh node sloped modular side -1 1
+00:40:02 | INFO: Blender create Mesh node sloped modular side -1 2
+00:40:02 | INFO: Blender create Mesh node sloped modular side -1 3
+00:40:02 | INFO: Blender create Mesh node sloped modular side -1 4
+00:40:02 | INFO: Blender create Mesh node towing clevis 1 0.071
+00:40:02 | INFO: Blender create Mesh node towing clevis 1 -0.071
+00:40:02 | INFO: Blender create Mesh node towing clevis -1 0.071
+00:40:02 | INFO: Blender create Mesh node towing clevis -1 -0.071
+00:40:02 | INFO: Blender create Mesh node towing cross pin 1
+00:40:02 | INFO: Blender create Mesh node towing cross pin -1
+00:40:02 | INFO: Blender create Mesh node towing socket 1
+00:40:02 | INFO: Blender create Mesh node towing socket -1
+00:40:02 | INFO: Blender create Mesh node V belly 1
+00:40:02 | INFO: Blender create Mesh node V belly -1
+00:40:02 | INFO: Blender create Mesh node wheel arch scallops 1
+00:40:02 | INFO: Blender create Mesh node wheel arch scallops -1
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 coil 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 coil 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 coil 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 coil 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 coil 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 coil 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 damper
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 wishbone 0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 wishbone -0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 coil 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 coil 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 coil 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 coil 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 coil 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 coil 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 damper
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 wishbone 0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 wishbone -0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 coil 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 coil 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 coil 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 coil 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 coil 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 coil 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 damper
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 wishbone 0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 wishbone -0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 coil 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 coil 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 coil 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 coil 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 coil 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 coil 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 damper
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 wishbone 0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 wishbone -0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 coil 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 coil 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 coil 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 coil 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 coil 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 coil 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 damper
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 wishbone 0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 wishbone -0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 coil 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 coil 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 coil 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 coil 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 coil 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 coil 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 damper
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 wishbone 0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 wishbone -0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 coil 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 coil 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 coil 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 coil 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 coil 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 coil 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 damper
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 wishbone 0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_R3 wishbone -0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 coil 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 coil 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 coil 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 coil 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 coil 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 coil 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 damper
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 wishbone 0.16
+00:40:02 | INFO: Blender create Mesh node WHEEL_R4 wishbone -0.16
+00:40:02 | INFO: Blender create Mesh node channel plate 1 0
+00:40:02 | INFO: Blender create Mesh node channel plate 1 1
+00:40:02 | INFO: Blender create Mesh node channel plate 1 2
+00:40:02 | INFO: Blender create Mesh node channel plate 1 3
+00:40:02 | INFO: Blender create Mesh node channel plate 1 4
+00:40:02 | INFO: Blender create Mesh node channel plate 1 5
+00:40:02 | INFO: Blender create Mesh node channel plate 1 6
+00:40:02 | INFO: Blender create Mesh node channel plate 1 7
+00:40:02 | INFO: Blender create Mesh node channel plate 1 8
+00:40:02 | INFO: Blender create Mesh node channel plate -1 0
+00:40:02 | INFO: Blender create Mesh node channel plate -1 1
+00:40:02 | INFO: Blender create Mesh node channel plate -1 2
+00:40:02 | INFO: Blender create Mesh node channel plate -1 3
+00:40:02 | INFO: Blender create Mesh node channel plate -1 4
+00:40:02 | INFO: Blender create Mesh node channel plate -1 5
+00:40:02 | INFO: Blender create Mesh node channel plate -1 6
+00:40:02 | INFO: Blender create Mesh node channel plate -1 7
+00:40:02 | INFO: Blender create Mesh node channel plate -1 8
+00:40:02 | INFO: Blender create Mesh node commander control shelf
+00:40:02 | INFO: Blender create Mesh node commander controller
+00:40:02 | INFO: Blender create Mesh node commander display
+00:40:02 | INFO: Blender create Mesh node commander display bezel
+00:40:02 | INFO: Blender create Mesh node CREW_COMMANDER back
+00:40:02 | INFO: Blender create Mesh node CREW_COMMANDER back pad
+00:40:02 | INFO: Blender create Mesh node CREW_COMMANDER cushion
+00:40:02 | INFO: Blender create Mesh node CREW_COMMANDER headrest
+00:40:02 | INFO: Blender create Mesh node CREW_COMMANDER pedestal
+00:40:02 | INFO: Blender create Mesh node CREW_DRIVER back
+00:40:02 | INFO: Blender create Mesh node CREW_DRIVER back pad
+00:40:02 | INFO: Blender create Mesh node CREW_DRIVER cushion
+00:40:02 | INFO: Blender create Mesh node CREW_DRIVER headrest
+00:40:02 | INFO: Blender create Mesh node CREW_DRIVER pedestal
+00:40:02 | INFO: Blender create Mesh node CREW_OPERATOR back
+00:40:02 | INFO: Blender create Mesh node CREW_OPERATOR back pad
+00:40:02 | INFO: Blender create Mesh node CREW_OPERATOR cushion
+00:40:02 | INFO: Blender create Mesh node CREW_OPERATOR headrest
+00:40:02 | INFO: Blender create Mesh node CREW_OPERATOR pedestal
+00:40:02 | INFO: Blender create Mesh node driver console
+00:40:02 | INFO: Blender create Mesh node driver display 0
+00:40:02 | INFO: Blender create Mesh node driver display 1
+00:40:02 | INFO: Blender create Mesh node driver display 2
+00:40:02 | INFO: Blender create Mesh node driver instruments
+00:40:02 | INFO: Blender create Mesh node driver instruments case
+00:40:02 | INFO: Blender create Mesh node driver instruments mount
+00:40:02 | INFO: Blender create Mesh node driver monitor 0
+00:40:02 | INFO: Blender create Mesh node driver monitor 1
+00:40:02 | INFO: Blender create Mesh node driver monitor 2
+00:40:02 | INFO: Blender create Mesh node driver steering wheel
+00:40:02 | INFO: Blender create Mesh node electronics rack 1
+00:40:02 | INFO: Blender create Mesh node electronics rack -1
+00:40:02 | INFO: Blender create Mesh node engine partition liner
+00:40:02 | INFO: Blender create Mesh node equipment bag
+00:40:02 | INFO: Blender create Mesh node extinguisher 1
+00:40:02 | INFO: Blender create Mesh node extinguisher -1
+00:40:02 | INFO: Blender create Mesh node extinguisher top 1
+00:40:02 | INFO: Blender create Mesh node extinguisher top -1
+00:40:02 | INFO: Blender create Mesh node floor grip strip 0
+00:40:02 | INFO: Blender create Mesh node floor grip strip 1
+00:40:02 | INFO: Blender create Mesh node floor grip strip 2
+00:40:02 | INFO: Blender create Mesh node floor grip strip 3
+00:40:02 | INFO: Blender create Mesh node floor grip strip 4
+00:40:02 | INFO: Blender create Mesh node floor grip strip 5
+00:40:02 | INFO: Blender create Mesh node floor grip strip 6
+00:40:02 | INFO: Blender create Mesh node floor grip strip 7
+00:40:02 | INFO: Blender create Mesh node interior liner 1
+00:40:02 | INFO: Blender create Mesh node interior liner -1
+00:40:02 | INFO: Blender create Mesh node operator control shelf
+00:40:02 | INFO: Blender create Mesh node operator controller
+00:40:02 | INFO: Blender create Mesh node operator display
+00:40:02 | INFO: Blender create Mesh node operator display bezel
+00:40:02 | INFO: Blender create Mesh node overhead grab rail 1
+00:40:02 | INFO: Blender create Mesh node overhead grab rail -1
+00:40:02 | INFO: Blender create Mesh node overhead service channel 1
+00:40:02 | INFO: Blender create Mesh node overhead service channel -1
+00:40:02 | INFO: Blender create Mesh node radio unit (1, 0)
+00:40:02 | INFO: Blender create Mesh node radio unit (1, 1)
+00:40:02 | INFO: Blender create Mesh node radio unit (1, 2)
+00:40:02 | INFO: Blender create Mesh node radio unit (1, 3)
+00:40:02 | INFO: Blender create Mesh node radio unit (1, 4)
+00:40:02 | INFO: Blender create Mesh node radio unit (-1, 0)
+00:40:02 | INFO: Blender create Mesh node radio unit (-1, 1)
+00:40:02 | INFO: Blender create Mesh node radio unit (-1, 2)
+00:40:02 | INFO: Blender create Mesh node radio unit (-1, 3)
+00:40:02 | INFO: Blender create Mesh node radio unit (-1, 4)
+00:40:02 | INFO: Blender create Mesh node sealed engine bay
+00:40:02 | INFO: Blender create Mesh node steering column
+00:40:02 | INFO: Blender create Mesh node steering hub
+00:40:02 | INFO: Blender create Mesh node steering spoke 0
+00:40:02 | INFO: Blender create Mesh node steering spoke 120
+00:40:02 | INFO: Blender create Mesh node steering spoke 240
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L1 belt buckle
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L1 olive pad
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L1 seat pan
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L1 harness 0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L1 harness -0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L1 perforated back
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L1 suspension rail
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L2 belt buckle
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L2 olive pad
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L2 seat pan
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L2 harness 0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L2 harness -0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L2 perforated back
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L2 suspension rail
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L3 belt buckle
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L3 olive pad
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L3 seat pan
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L3 harness 0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L3 harness -0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L3 perforated back
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L3 suspension rail
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L4 belt buckle
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L4 olive pad
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L4 seat pan
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L4 harness 0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L4 harness -0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L4 perforated back
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L4 suspension rail
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L5 belt buckle
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L5 olive pad
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L5 seat pan
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L5 harness 0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L5 harness -0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L5 perforated back
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_L5 suspension rail
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R1 belt buckle
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R1 olive pad
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R1 seat pan
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R1 harness 0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R1 harness -0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R1 perforated back
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R1 suspension rail
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R2 belt buckle
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R2 olive pad
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R2 seat pan
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R2 harness 0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R2 harness -0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R2 perforated back
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R2 suspension rail
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R3 belt buckle
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R3 olive pad
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R3 seat pan
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R3 harness 0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R3 harness -0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R3 perforated back
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R3 suspension rail
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R4 belt buckle
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R4 olive pad
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R4 seat pan
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R4 harness 0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R4 harness -0.17
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R4 perforated back
+00:40:02 | INFO: Blender create Mesh node TROOP_SEAT_R4 suspension rail
+00:40:02 | INFO: Blender create Mesh node vent outlet 1 0
+00:40:02 | INFO: Blender create Mesh node vent outlet 1 1
+00:40:02 | INFO: Blender create Mesh node vent outlet 1 2
+00:40:02 | INFO: Blender create Mesh node vent outlet 1 3
+00:40:02 | INFO: Blender create Mesh node vent outlet 1 4
+00:40:02 | INFO: Blender create Mesh node vent outlet 1 5
+00:40:02 | INFO: Blender create Mesh node vent outlet 1 6
+00:40:02 | INFO: Blender create Mesh node vent outlet 1 7
+00:40:02 | INFO: Blender create Mesh node vent outlet 1 8
+00:40:02 | INFO: Blender create Mesh node vent outlet -1 0
+00:40:02 | INFO: Blender create Mesh node vent outlet -1 1
+00:40:02 | INFO: Blender create Mesh node vent outlet -1 2
+00:40:02 | INFO: Blender create Mesh node vent outlet -1 3
+00:40:02 | INFO: Blender create Mesh node vent outlet -1 4
+00:40:02 | INFO: Blender create Mesh node vent outlet -1 5
+00:40:02 | INFO: Blender create Mesh node vent outlet -1 6
+00:40:02 | INFO: Blender create Mesh node vent outlet -1 7
+00:40:02 | INFO: Blender create Mesh node vent outlet -1 8
+00:40:02 | INFO: Blender create Mesh node continuous ramp frame
+00:40:02 | INFO: Blender create Mesh node ramp grip (1, 0)
+00:40:02 | INFO: Blender create Mesh node ramp grip (1, 1)
+00:40:02 | INFO: Blender create Mesh node ramp grip (1, 2)
+00:40:02 | INFO: Blender create Mesh node ramp grip (1, 3)
+00:40:02 | INFO: Blender create Mesh node ramp grip (1, 4)
+00:40:02 | INFO: Blender create Mesh node ramp grip (-1, 0)
+00:40:02 | INFO: Blender create Mesh node ramp grip (-1, 1)
+00:40:02 | INFO: Blender create Mesh node ramp grip (-1, 2)
+00:40:02 | INFO: Blender create Mesh node ramp grip (-1, 3)
+00:40:02 | INFO: Blender create Mesh node ramp grip (-1, 4)
+00:40:02 | INFO: Blender create Mesh node ramp handrail 1
+00:40:02 | INFO: Blender create Mesh node ramp handrail -1
+00:40:02 | INFO: Blender create Mesh node door hinge 1.24
+00:40:02 | INFO: Blender create Mesh node door hinge 2.12
+00:40:02 | INFO: Blender create Mesh node door inner pad
+00:40:02 | INFO: Blender create Mesh node door inside handle
+00:40:02 | INFO: Blender create Mesh node door outside handle
+00:40:02 | INFO: Blender create Mesh node ramp door leaf
+00:40:02 | INFO: Blender create Mesh node RAMP_ACTUATOR_1 rod
+00:40:02 | INFO: Blender create Mesh node RAMP_ACTUATOR_1 tube
+00:40:02 | INFO: Blender create Mesh node RAMP_ACTUATOR_-1 rod
+00:40:02 | INFO: Blender create Mesh node RAMP_ACTUATOR_-1 tube
+00:40:02 | INFO: Blender create Mesh node antenna socket 1
+00:40:02 | INFO: Blender create Mesh node antenna socket -1
+00:40:02 | INFO: Blender create Mesh node commander hatch gasket
+00:40:02 | INFO: Blender create Mesh node commander periscope body 0
+00:40:02 | INFO: Blender create Mesh node commander periscope body 1
+00:40:02 | INFO: Blender create Mesh node commander periscope body 2
+00:40:02 | INFO: Blender create Mesh node commander periscope glass 0
+00:40:02 | INFO: Blender create Mesh node commander periscope glass 1
+00:40:02 | INFO: Blender create Mesh node commander periscope glass 2
+00:40:02 | INFO: Blender create Mesh node commander grab handle
+00:40:02 | INFO: Blender create Mesh node commander hatch lid
+00:40:02 | INFO: Blender create Mesh node commander hinge 1
+00:40:02 | INFO: Blender create Mesh node commander hinge -1
+00:40:02 | INFO: Blender create Mesh node crew roof
+00:40:02 | INFO: Blender create Mesh node driver hatch gasket
+00:40:02 | INFO: Blender create Mesh node driver periscope body 0
+00:40:02 | INFO: Blender create Mesh node driver periscope body 1
+00:40:02 | INFO: Blender create Mesh node driver periscope body 2
+00:40:02 | INFO: Blender create Mesh node driver periscope glass 0
+00:40:02 | INFO: Blender create Mesh node driver periscope glass 1
+00:40:02 | INFO: Blender create Mesh node driver periscope glass 2
+00:40:02 | INFO: Blender create Mesh node driver grab handle
+00:40:02 | INFO: Blender create Mesh node driver hatch lid
+00:40:02 | INFO: Blender create Mesh node driver hinge 1
+00:40:02 | INFO: Blender create Mesh node driver hinge -1
+00:40:02 | INFO: Blender create Mesh node glacis roof transition
+00:40:02 | INFO: Blender create Mesh node interior ceiling lamp 1.1
+00:40:02 | INFO: Blender create Mesh node interior ceiling lamp 2.4
+00:40:02 | INFO: Blender create Mesh node interior ceiling lamp -0.1
+00:40:02 | INFO: Blender create Mesh node optics lens
+00:40:02 | INFO: Blender create Mesh node remote station base
+00:40:02 | INFO: Blender create Mesh node remote station body
+00:40:02 | INFO: Blender create Mesh node remote station optics
+00:40:02 | INFO: Blender create Mesh node remote station receiver
+00:40:02 | INFO: Blender create Mesh node roof centre fore
+00:40:02 | INFO: Blender create Mesh node roof electronics 1
+00:40:02 | INFO: Blender create Mesh node roof electronics -1
+00:40:02 | INFO: Blender create Mesh node roof rack (1, 0.36)
+00:40:02 | INFO: Blender create Mesh node roof rack (1, -0.95)
+00:40:02 | INFO: Blender create Mesh node roof rack (-1, 0.36)
+00:40:02 | INFO: Blender create Mesh node roof rack (-1, -0.95)
+00:40:02 | INFO: Blender create Mesh node roof rack top 1
+00:40:02 | INFO: Blender create Mesh node roof rack top -1
+00:40:02 | INFO: Blender create Mesh node sensor face 1
+00:40:02 | INFO: Blender create Mesh node sensor face -1
+00:40:02 | INFO: Blender create Mesh node stepped roof transition
+00:40:02 | INFO: Blender create Mesh node troop roof
+00:40:02 | INFO: Blender create Mesh node troop hatch centre underlap
+00:40:02 | INFO: Blender create Mesh node troop hatch half -1
+00:40:02 | INFO: Blender create Mesh node troop hatch handle -1
+00:40:02 | INFO: Blender create Mesh node troop hatch hinge (-1, 1.08)
+00:40:02 | INFO: Blender create Mesh node troop hatch hinge (-1, 1.92)
+00:40:02 | INFO: Blender create Mesh node troop hatch half 1
+00:40:02 | INFO: Blender create Mesh node troop hatch handle 1
+00:40:02 | INFO: Blender create Mesh node troop hatch hinge (1, 1.08)
+00:40:02 | INFO: Blender create Mesh node troop hatch hinge (1, 1.92)
+00:40:02 | INFO: Blender create Mesh node visual barrel
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 hub
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 lug 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 lug 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 lug 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 lug 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 lug 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 lug 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 lug 6
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 lug 7
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 lug 8
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 lug 9
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 rim
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 rim lip
+00:40:02 | INFO: Blender create Mesh node WHEEL_L1 tyre
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 hub
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 lug 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 lug 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 lug 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 lug 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 lug 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 lug 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 lug 6
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 lug 7
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 lug 8
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 lug 9
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 rim
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 rim lip
+00:40:02 | INFO: Blender create Mesh node WHEEL_L2 tyre
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 hub
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 lug 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 lug 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 lug 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 lug 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 lug 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 lug 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 lug 6
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 lug 7
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 lug 8
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 lug 9
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 rim
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 rim lip
+00:40:02 | INFO: Blender create Mesh node WHEEL_L3 tyre
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 hub
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 lug 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 lug 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 lug 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 lug 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 lug 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 lug 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 lug 6
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 lug 7
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 lug 8
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 lug 9
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 rim
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 rim lip
+00:40:02 | INFO: Blender create Mesh node WHEEL_L4 tyre
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 hub
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 lug 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 lug 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 lug 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 lug 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 lug 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 lug 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 lug 6
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 lug 7
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 lug 8
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 lug 9
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 rim
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 rim lip
+00:40:02 | INFO: Blender create Mesh node WHEEL_R1 tyre
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 hub
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 lug 0
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 lug 1
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 lug 2
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 lug 3
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 lug 4
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 lug 5
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 lug 6
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 lug 7
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 lug 8
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 lug 9
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 rim
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 rim lip
+00:40:02 | INFO: Blender create Mesh node WHEEL_R2 tyre
+00:40:03 | INFO: Blender create Mesh node WHEEL_R3 hub
+00:40:03 | INFO: Blender create Mesh node WHEEL_R3 lug 0
+00:40:03 | INFO: Blender create Mesh node WHEEL_R3 lug 1
+00:40:03 | INFO: Blender create Mesh node WHEEL_R3 lug 2
+00:40:03 | INFO: Blender create Mesh node WHEEL_R3 lug 3
+00:40:03 | INFO: Blender create Mesh node WHEEL_R3 lug 4
+00:40:03 | INFO: Blender create Mesh node WHEEL_R3 lug 5
+00:40:03 | INFO: Blender create Mesh node WHEEL_R3 lug 6
+00:40:03 | INFO: Blender create Mesh node WHEEL_R3 lug 7
+00:40:03 | INFO: Blender create Mesh node WHEEL_R3 lug 8
+00:40:03 | INFO: Blender create Mesh node WHEEL_R3 lug 9
+00:40:03 | INFO: Blender create Mesh node WHEEL_R3 rim
+00:40:03 | INFO: Blender create Mesh node WHEEL_R3 rim lip
+00:40:03 | INFO: Blender create Mesh node WHEEL_R3 tyre
+00:40:03 | INFO: Blender create Mesh node WHEEL_R4 hub
+00:40:03 | INFO: Blender create Mesh node WHEEL_R4 lug 0
+00:40:03 | INFO: Blender create Mesh node WHEEL_R4 lug 1
+00:40:03 | INFO: Blender create Mesh node WHEEL_R4 lug 2
+00:40:03 | INFO: Blender create Mesh node WHEEL_R4 lug 3
+00:40:03 | INFO: Blender create Mesh node WHEEL_R4 lug 4
+00:40:03 | INFO: Blender create Mesh node WHEEL_R4 lug 5
+00:40:03 | INFO: Blender create Mesh node WHEEL_R4 lug 6
+00:40:03 | INFO: Blender create Mesh node WHEEL_R4 lug 7
+00:40:03 | INFO: Blender create Mesh node WHEEL_R4 lug 8
+00:40:03 | INFO: Blender create Mesh node WHEEL_R4 lug 9
+00:40:03 | INFO: Blender create Mesh node WHEEL_R4 rim
+00:40:03 | INFO: Blender create Mesh node WHEEL_R4 rim lip
+00:40:03 | INFO: Blender create Mesh node WHEEL_R4 tyre
+00:40:03 | INFO: glTF import finished in 0.71s
+EITAN_MODEL_CHECK_PASS {"dimensions_m_xyz": [3.0, 8.01449966430664, 3.0000264644622803], "seats": 12, "wheels": 8, "ramp_continuous_min_z_mm": 6.7671403174819345, "folded_pans_rising": 9, "actuator_endpoint_max_error_mm": 0.0002384185791015625, "passed": true}
+EITAN_STAGE verify_roof_fit
+01:22.391  blend            | Read blend: "D:\repos\Blender\creations\31_eitan_apc\assembly\eitan_E01.blend"
+ROOF_FIT {"revision": "E01-R7", "blender": "5.2.2 LTS", "geometry_sha256": "3133c8df7a98f529757df7085ebff91b4271a22c20af9fc1af989596d45baca6", "assembly_sha256": "9a0b18bf1169c3da5c233769ab9a71bcb0e59e1e33600abb9bf56da24d77093c", "script_sha256": "0d06ab30eb9bbcad428af31395d3798d55f982574c66361b72a2da964e232a10", "checks": {"driver": {"gasket_support_margins_mm": [175.00007152557373, 1474.9999940395355, 45.000314712524414, 154.99985218048096], "cutout_panel_margins_mm": [220.00001430511463, 100.00019073486311, 1520.0000143051147, 209.99988079071053], "lid_bottom_minus_roof_top_mm": 19.500017166137695}, "commander": {"gasket_support_margins_mm": [180.00006675720215, 1460.0000083446503, 115.00000953674316, 504.9999952316284], "cutout_panel_margins_mm": [230.00001430511486, 155.00009536743153, 1510.000014305115, 544.999988079071], "lid_bottom_minus_roof_top_mm": 17.50016212463379}, "fore_roof_side_overlap_mm": [21.250009536743164, 21.249890327453613], "bow_main_side_offset_mm": 0.00011920928955078125, "bow_main_longitudinal_separation_mm": 0.0, "troop_centre_sealed": true, "troop_centre_clear_when_open": true, "lid_surface_collision_samples_deg": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100, 105], "lid_surface_intersections": []}, "failures": [], "passed": true, "limitations": ["Virtual game geometry. Named-panel sampling is not exhaustive continuous collision certification."]}
+EITAN_STAGE verify_hatch_seal
+01:22.703  blend            | Read blend: "D:\repos\Blender\creations\31_eitan_apc\assembly\eitan_E01.blend"
+EITAN_HATCH_VISIBILITY 12960 49
+Traceback (most recent call last):
+  File "D:\repos\Blender\creations\31_eitan_apc\tools\build_runtime.py", line 8, in <module>
+    runpy.run_path(str(ROOT/'tools'/f'{name}.py'),run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\repos\Blender\creations\31_eitan_apc\tools\verify_hatch_seal.py", line 30, in <module>
+    assert not miss,miss[:12]
+           ^^^^^^^^
+AssertionError: [{'hatch': 'troop L', 'start': [-0.3449999988079071, 1.5, 2.4800000190734863], 'inclination': 65, 'azimuth': 180}, {'hatch': 'troop L', 'start': [-0.3449999988079071, 1.5, 2.4800000190734863], 'inclination': 80, 'azimuth': 50}, {'hatch': 'troop L', 'start': [-0.4950000047683716, 1.350000023841858, 2.4800000190734863], 'inclination': 50, 'azimuth': 160}, {'hatch': 'troop L', 'start': [-0.4950000047683716, 1.350000023841858, 2.4800000190734863], 'inclination': 50, 'azimuth': 200}, {'hatch': 'troop L', 'start': [-0.4950000047683716, 1.350000023841858, 2.4800000190734863], 'inclination': 60, 'azimuth': 130}, {'hatch': 'troop L', 'start': [-0.4950000047683716, 1.350000023841858, 2.4800000190734863], 'inclination': 75, 'azimuth': 300}, {'hatch': 'troop L', 'start': [-0.4950000047683716, 1.350000023841858, 2.4800000190734863], 'inclination': 80, 'azimuth': 60}, {'hatch': 'troop L', 'start': [-0.4950000047683716, 1.350000023841858, 2.4800000190734863], 'inclination': 80, 'azimuth': 70}, {'hatch': 'troop L', 'start': [-0.4950000047683716, 1.649999976158142, 2.4800000190734863], 'inclination': 50, 'azimuth': 160}, {'hatch': 'troop L', 'start': [-0.4950000047683716, 1.649999976158142, 2.4800000190734863], 'inclination': 50, 'azimuth': 200}, {'hatch': 'troop L', 'start': [-0.4950000047683716, 1.649999976158142, 2.4800000190734863], 'inclination': 60, 'azimuth': 230}, {'hatch': 'troop L', 'start': [-0.4950000047683716, 1.649999976158142, 2.4800000190734863], 'inclination': 75, 'azimuth': 60}]
+
+Blender quit

@@ -37,7 +37,8 @@ def snap(v):
         if abs(v[i]-round(v[i]))<.00005:
             max_snap=max(max_snap,abs(v[i]-round(v[i])));v[i]=round(v[i])
     return v
-TILED={'olive','olive_light','olive_dark','steel','floor','ivory','equipment','seat_pad'}
+from paint_uv import camo_uv
+TILED=set() # R9 plain colors need no repeating UV grid or animated tile splits.
 def faces(poly,material,origin,uv_origin=None):
     global triangles
     out=[]
@@ -45,7 +46,14 @@ def faces(poly,material,origin,uv_origin=None):
         tri=[poly[0],poly[k],poly[k+1]];v=[[round(p[i]-origin[i],7) for i in range(3)] for p in tri]
         if (Vector(v[1])-Vector(v[0])).cross(Vector(v[2])-Vector(v[0])).length<1e-10:continue
         face=dict(material=material,vertices=v+[v[-1]])
-        if material in TILED:
+        if material=='exterior_camo':
+            uv=[];normal=(Vector(tri[1])-Vector(tri[0])).cross(Vector(tri[2])-Vector(tri[0]))
+            for point in tri:
+                u,t=camo_uv(point,normal)
+                assert 0<=u<=1 and 0<=t<=1,(material,u,t)
+                uv.append([round(u,7),round(t,7)])
+            face['uv']=uv+[uv[-1]]
+        elif material in TILED:
             tile=origin if uv_origin is None else uv_origin;normal=(Vector(tri[1])-Vector(tri[0])).cross(Vector(tri[2])-Vector(tri[0]));axis=max(range(3),key=lambda i:abs(normal[i]));uv=[]
             for point in tri:
                 local=[point[i]-tile[i] for i in range(3)]
@@ -171,8 +179,9 @@ controller=[0,1,-2]
 mounts=[]
 for side in [-1,1]:
     for axle,y in enumerate(data['parameters']['axles_y_m']):
-        pos=[-1 if side<0 else 0,0,math.floor(y)]
-        mounts.append(dict(slot=len(mounts),bone=f'WHEEL_{"L" if side<0 else "R"}{axle+1}',pos=pos,hub=[side*1.26,.68,y],axle=axle,side=side))
+        # Persist the R7/R8 mount storage slots even when physical axle coordinates change.
+        pos=[-1 if side<0 else 0,0,[-3,-1,0,2][axle]]
+        mounts.append(dict(slot=len(mounts),bone=f'WHEEL_{"L" if side<0 else "R"}{axle+1}',pos=pos,hub=[side*data['parameters']['wheel_x_m'],data['parameters']['wheel_radius_m'],y],axle=axle,side=side))
         cell(pos)
 cell(controller)
 ordered=[]
@@ -183,6 +192,7 @@ for p in sorted(cells):
     if key not in stable_ids:stable_ids[key]=next_id;next_id+=1
 for p,c in sorted(cells.items(),key=lambda item:stable_ids[','.join(map(str,item[0]))]):
     c['id']=stable_ids[','.join(map(str,p))];c['groups']=[dict(index=i,states=states) for i,states in sorted(c['groups'].items())];ordered.append(c)
+id_path.write_text(json.dumps(stable_ids,indent=2)+'\n')
 assert len(ordered)<500
 result=dict(revision=data['revision'],runtime_revision='vehicle-v1',steps=N,geometry_sha256=sha(ROOT/'source/eitan_E01.json'),assembly_sha256=sha(ROOT/'assembly/eitan_E01.blend'),
             coordinate_map='Minecraft XYZ = Blender XZY; 1 metre = block',cells=ordered,bones=list(bones.values()),collision_groups=collision_groups,

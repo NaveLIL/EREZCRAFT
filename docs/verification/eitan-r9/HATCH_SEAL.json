@@ -1,0 +1,10 @@
+{
+  "revision": "E01-R9",
+  "passed": true,
+  "geometry_sha256": "f3dbf647fb052269474e81de46266f3ad702574ed72a6c6b188def47ffc8899c",
+  "assembly_sha256": "524599cd87f255fd9cb628b879997d2bd33155940d489f00be2e02fc9e5be805",
+  "script_sha256": "ecc69050e594098c5ee42986be65c778d6a27e5a772206f4e6128f6d894c5a06",
+  "closed_roof_visibility_rays": 12960,
+  "misses": [],
+  "scope": "Five virtual viewpoints per lid, upward fan to 85 degrees, 5/10 degree grid. Separate native closed-pose inspection; no continuous sealing or manufacturing certification."
+}

@@ -27,8 +27,12 @@ for name,color in palette.items():
     bs=next(n for n in mat.node_tree.nodes if n.type=='BSDF_PRINCIPLED');bs.inputs['Base Color'].default_value=(*rgb,1);bs.inputs['Roughness'].default_value=.78;bs.inputs['Metallic'].default_value=.12 if name in ['olive','olive_light','olive_dark','steel','floor','ivory'] else 0
     texture_path=ROOT/'textures'/(name+'.png')
     if texture_path.exists():
-        tex=mat.node_tree.nodes.new('ShaderNodeTexImage');tex.image=bpy.data.images.load(str(texture_path));tex.interpolation='Closest';tex.extension='REPEAT';tex.projection='BOX';tex.projection_blend=0
-        coords=mat.node_tree.nodes.new('ShaderNodeNewGeometry');mat.node_tree.links.new(coords.outputs['Position'],tex.inputs['Vector']);mat.node_tree.links.new(tex.outputs['Color'],bs.inputs['Base Color'])
+        tex=mat.node_tree.nodes.new('ShaderNodeTexImage');tex.image=bpy.data.images.load(str(texture_path));tex.interpolation='Closest';tex.extension='REPEAT';tex.projection='FLAT' if name=='exterior_camo' else 'BOX';tex.projection_blend=0
+        if name=='exterior_camo':
+            coords=mat.node_tree.nodes.new('ShaderNodeUVMap');coords.uv_map='camo_world';mat.node_tree.links.new(coords.outputs['UV'],tex.inputs['Vector'])
+        else:
+            coords=mat.node_tree.nodes.new('ShaderNodeNewGeometry');mat.node_tree.links.new(coords.outputs['Position'],tex.inputs['Vector'])
+        mat.node_tree.links.new(tex.outputs['Color'],bs.inputs['Base Color'])
     if name in ['glass','lens']:bs.inputs['Roughness'].default_value=.23;bs.inputs['Metallic'].default_value=.35
     if name in ['screen','lamp','lens']:bs.inputs['Emission Color'].default_value=(*rgb,1);bs.inputs['Emission Strength'].default_value=.3 if name=='lamp' else .1
     materials[name]=mat
@@ -59,6 +63,8 @@ def tyre(p):
         a=i*math.tau/n
         for band in [-1,0,1]:
             vs,fs=cube((.112,.12,.048));rot=Euler((-a,0,math.radians(band*14))).to_matrix().to_4x4();rot.translation=(band*.132,.655*math.sin(a),.655*math.cos(a));append_mesh(v,f,vs,fs,rot);idx.extend([1 if (i+band)%4 else 0]*len(fs))
+    sx=p['width']/.40;sr=p['radius']/.68
+    v=[(x*sx,y*sr,z*sr) for x,y,z in v]
     return v,f,idx
 def perforated(p):
     v=[];f=[];n=16;w=p['width']/2;h=p['height']/3;d=p['depth']
@@ -100,9 +106,33 @@ for p in data['parts']:
     elif shape=='seat_back':v,f=perforated(p)
     else:raise ValueError(shape)
     ob=make(p['name'],v,f,p['material'],p['group'],center,rot,p.get('bevel',0),p['id'],extras,indices)
+    if p.get('material_rules'):
+        rotation=ob.rotation_euler.to_matrix();slots={m.name.split(' / ')[-1]:i for i,m in enumerate(mesh_mat for mesh_mat in ob.data.materials)}
+        for rule in p['material_rules']:
+            key=rule['material']
+            if key not in slots:slots[key]=len(ob.data.materials);ob.data.materials.append(materials[key])
+            for poly in ob.data.polygons:
+                normal=rotation@poly.normal;position=center+rotation@poly.center
+                if rule.get('minimum_z',-1000)>position.z:continue
+                if max(normal.dot(Vector(a).normalized()) for a in rule['axes'])>=rule['min_dot']:poly.material_index=slots[key]
     for cut in p.get('cutouts',[]):
         vv,ff=cube(cut['size']);cutter=make('CUTTER',vv,ff,p['material'],'ROOT',cut['center']);mod=ob.modifiers.new('True aperture','BOOLEAN');mod.operation='DIFFERENCE';mod.object=cutter
         bpy.context.view_layer.objects.active=ob;bpy.ops.object.modifier_apply(modifier=mod.name);objects.remove(cutter);bpy.data.objects.remove(cutter,do_unlink=True)
+
+# One world-aligned projection across cells and articulated panels.
+from paint_uv import camo_uv
+bpy.context.view_layer.update()
+for ob in objects:
+    if not any(m.name.endswith(' / exterior_camo') for m in ob.data.materials):continue
+    uv=ob.data.uv_layers.new(name='camo_world')
+    for poly in ob.data.polygons:
+        if not ob.data.materials[poly.material_index].name.endswith(' / exterior_camo'):continue
+        for index in poly.loop_indices:
+            pos=ob.matrix_world@ob.data.vertices[ob.data.loops[index].vertex_index].co
+            normal=ob.matrix_world.to_3x3()@poly.normal
+            u,t=camo_uv((pos.x,pos.z,pos.y),(normal.x,normal.z,normal.y))
+            assert 0<=u<=1 and 0<=t<=1,(ob.name,u,t)
+            uv.data[index].uv=(u,1-t)
 
 # Native drivers keep telescoping cylinders attached for every ramp angle.
 for act in data['actuators']:
@@ -139,8 +169,8 @@ def select_vehicle():
     bpy.ops.object.select_all(action='DESELECT')
     for ob in coll.objects:ob.select_set(True)
     bpy.context.view_layer.objects.active=root
-select_vehicle();bpy.ops.export_scene.gltf(filepath=str(ROOT/'exports/eitan_E01_closed.glb'),export_format='GLB',use_selection=True,export_animations=False)
-scene.frame_set(41);pose('boarding');select_vehicle();bpy.ops.export_scene.gltf(filepath=str(ROOT/'exports/eitan_E01_boarding.glb'),export_format='GLB',use_selection=True,export_animations=False)
+select_vehicle();bpy.ops.export_scene.gltf(filepath=str(ROOT/'exports/eitan_E01_closed.glb'),export_format='GLB',use_selection=True,export_animations=False,export_apply=True)
+scene.frame_set(41);pose('boarding');select_vehicle();bpy.ops.export_scene.gltf(filepath=str(ROOT/'exports/eitan_E01_boarding.glb'),export_format='GLB',use_selection=True,export_animations=False,export_apply=True)
 scene.frame_set(1);pose('travel')
 stage=bpy.data.collections.new('STUDIO / not exported');scene.collection.children.link(stage)
 for j,y in enumerate([-2.22,-.1,1.1,2.4]):
@@ -161,7 +191,7 @@ for screen in bpy.data.screens:
     for a in screen.areas:
         if a.type=='VIEW_3D':a.spaces.active.region_3d.view_perspective='CAMERA';a.spaces.active.shading.type='MATERIAL'
 scene['scope']='Dimensional game model, articulated mechanism demonstrations. Not a manufactured or game-registered vehicle.'
-scene['geometry_authority']='source/eitan_E01.json';scene['nominal_size']='8 x 3 x 3 m excluding flexible antenna';scene['standing_player_clearance']=False
+scene['geometry_authority']='source/eitan_E01.json';scene['nominal_size']=f"{P['length_m']} x {P['width_m']} x {P['nominal_height_m']} m excluding flexible antenna";scene['standing_player_clearance']=False
 bpy.ops.file.pack_all();bpy.context.preferences.filepaths.save_version=0;bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'assembly/eitan_E01.blend'))
 for view in args.views.split(','):
     if not view:continue

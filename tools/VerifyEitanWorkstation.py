@@ -4,6 +4,7 @@ import argparse,hashlib,json,os,subprocess,time
 
 ROOT=Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser()
+p.add_argument('--exterior-r9',action='store_true')
 p.add_argument('--phase',choices=['create','shader'],default='create')
 p.add_argument('--run-root',required=True,type=Path)
 p.add_argument('--log',required=True,type=Path)
@@ -30,7 +31,7 @@ def hashes():
     return {str(f.relative_to(ROOT)).replace('\\','/'):hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(set(files)) if f.is_file()}
 before=hashes();started=time.time()
 env=dict(os.environ,JAVA_HOME=str(ROOT/'.verification/toolchain/jdk-21.0.12.1+1'))
-cmd=[env['JAVA_HOME']+'/bin/java.exe','-classpath','gradle/wrapper/gradle-wrapper.jar','org.gradle.wrapper.GradleWrapperMain','--no-daemon','--console=plain','-Pmod_version=0.7.0-preview.122-eitan-r8',f'-PintersticeRunRoot={run}',f'-PeitanWorkstationPhase={a.phase}',f'-PprogressionPackSource={ROOT}/.verification/vehicle-release-20261030/client121','runStudioEitanWorkstation']
+cmd=[env['JAVA_HOME']+'/bin/java.exe','-classpath','gradle/wrapper/gradle-wrapper.jar','org.gradle.wrapper.GradleWrapperMain','--no-daemon','--console=plain','-Pmod_version='+('0.7.0-preview.123-eitan-r9' if a.exterior_r9 else '0.7.0-preview.122-eitan-r8'),'-PeitanExteriorR9='+str(a.exterior_r9).lower(),f'-PintersticeRunRoot={run}',f'-PeitanWorkstationPhase={a.phase}',f'-PprogressionPackSource={ROOT}/.verification/vehicle-release-20261030/client121','runStudioEitanWorkstation']
 a.log.parent.mkdir(parents=True,exist_ok=True)
 with a.log.open('w',encoding='utf-8') as log:result=subprocess.run(cmd,cwd=ROOT,env=env,stdout=log,stderr=subprocess.STDOUT)
 after=hashes();proof=profile/f'eitan-workstation-{a.phase}.json'

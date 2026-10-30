@@ -1,0 +1,24 @@
+{
+  "revision": "E01-R9",
+  "geometry_sha256": "f3dbf647fb052269474e81de46266f3ad702574ed72a6c6b188def47ffc8899c",
+  "assembly_sha256": "524599cd87f255fd9cb628b879997d2bd33155940d489f00be2e02fc9e5be805",
+  "images_sha256": {
+    "r9-front.png": "7bb911286c3084718b2c6ab9f48b2e2df3772cdad874c341354a50bf268a18d8",
+    "r9-rear.png": "18a8154b3383d29ce0beb6225a8b57c353144f62ddd46668eb169e10818db79b",
+    "r9-top.png": "5fce7e99c7c2f44d3efa76410c7ffb9af7eeeeee95ec96b7cd7387643451bef5",
+    "r9-side.png": "9aae7fe9a56a82b55da991b41452af11390ac1a715a45f7f1240ef3a0c4636b8",
+    "r9-open.png": "1291644259b6c39d3417d4bc9259b58b449c94aa93b319ed0747f72b77d0bd77",
+    "r9-driver.png": "1a1c375de1060d233067ff78b0b53b1978b4c0ed99c7712f01ef03dadf2dde9f",
+    "r9-cutaway.png": "dd35271d2125b67ae8821902e0b4c9bd9ae5eadebf7da42a1d376bfee2dbb3f7"
+  },
+  "views": [
+    "r9-front.png",
+    "r9-rear.png",
+    "r9-top.png",
+    "r9-side.png",
+    "r9-open.png",
+    "r9-driver.png",
+    "r9-cutaway.png"
+  ],
+  "scope": "Blender studio previews, not Minecraft screenshots. Rendering does not save or modify the verified scene."
+}

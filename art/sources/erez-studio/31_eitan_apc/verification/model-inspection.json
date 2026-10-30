@@ -4,17 +4,17 @@
   "observations": {
     "DIM-L": {
       "metric": "length_mm",
-      "value": 8014.499664306641,
+      "value": 8348.623752593994,
       "unit": "mm"
     },
     "DIM-W": {
       "metric": "width_mm",
-      "value": 3000.0,
+      "value": 3159.9998474121094,
       "unit": "mm"
     },
     "DIM-H": {
       "metric": "height_mm",
-      "value": 3000.0264644622803,
+      "value": 3118.9412474632263,
       "unit": "mm"
     },
     "SEATS": {
@@ -49,12 +49,12 @@
     },
     "REAR-RECESS": {
       "metric": "rear_recess_mm",
-      "value": 589.9999141693115,
+      "value": 769.3819999694824,
       "unit": "mm"
     },
     "REAR-RISE": {
       "metric": "rear_shoulder_rise_mm",
-      "value": 167.39597320556632,
+      "value": -9.536743172944284e-05,
       "unit": "mm"
     },
     "REAR-MOTION": {

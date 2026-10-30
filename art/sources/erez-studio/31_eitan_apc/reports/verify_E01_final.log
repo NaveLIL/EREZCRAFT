@@ -1,0 +1,1085 @@
+00:06.750  blend            | Read blend: "D:\repos\Blender\creations\31_eitan_apc\assembly\eitan_E01.blend"
+13:35:37 | INFO: Data are loaded, start creating Blender stuff
+13:35:37 | INFO: Blender create Mesh node flexible antenna 1
+13:35:37 | INFO: Blender create Mesh node flexible antenna -1
+13:35:37 | INFO: Blender create Mesh node aft roof lintel
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 0 -1.31 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 0 -1.31 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 0 -2.41 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 0 -2.41 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 1 -0.11 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 1 -0.11 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 1 -1.0899999999999999 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 1 -1.0899999999999999 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 2 0.11 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 2 0.11 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 2 1.0899999999999999 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 2 1.0899999999999999 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 3 1.31 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 3 1.31 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 3 2.29 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 3 2.29 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 4 2.51 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 4 2.51 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 4 3.65 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener 1 4 3.65 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 0 -1.31 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 0 -1.31 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 0 -2.41 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 0 -2.41 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 1 -0.11 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 1 -0.11 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 1 -1.0899999999999999 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 1 -1.0899999999999999 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 2 0.11 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 2 0.11 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 2 1.0899999999999999 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 2 1.0899999999999999 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 3 1.31 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 3 1.31 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 3 2.29 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 3 2.29 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 4 2.51 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 4 2.51 2.4
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 4 3.65 1.66
+13:35:37 | INFO: Blender create Mesh node armor fastener -1 4 3.65 2.4
+13:35:37 | INFO: Blender create Mesh node bow cheek 1
+13:35:37 | INFO: Blender create Mesh node bow cheek -1
+13:35:37 | INFO: Blender create Mesh node central floor
+13:35:37 | INFO: Blender create Mesh node folded mirror 1
+13:35:37 | INFO: Blender create Mesh node folded mirror -1
+13:35:37 | INFO: Blender create Mesh node folded mirror arm 1
+13:35:37 | INFO: Blender create Mesh node folded mirror arm -1
+13:35:37 | INFO: Blender create Mesh node front identification plate
+13:35:37 | INFO: Blender create Mesh node front towing eye 1
+13:35:37 | INFO: Blender create Mesh node front towing eye -1
+13:35:37 | INFO: Blender create Mesh node headlight lens 1
+13:35:37 | INFO: Blender create Mesh node headlight lens -1
+13:35:37 | INFO: Blender create Mesh node headlight recess 1
+13:35:37 | INFO: Blender create Mesh node headlight recess -1
+13:35:37 | INFO: Blender create Mesh node hood seam 0
+13:35:37 | INFO: Blender create Mesh node hood seam 1
+13:35:37 | INFO: Blender create Mesh node hood seam 2
+13:35:37 | INFO: Blender create Mesh node hood seam 3
+13:35:37 | INFO: Blender create Mesh node hood seam 4
+13:35:37 | INFO: Blender create Mesh node hood service latch 0.0 -2.83
+13:35:37 | INFO: Blender create Mesh node hood service latch 0.0 -3.5
+13:35:37 | INFO: Blender create Mesh node hood service latch 0.93 -2.83
+13:35:37 | INFO: Blender create Mesh node hood service latch 0.93 -3.5
+13:35:37 | INFO: Blender create Mesh node hood service latch -0.93 -2.83
+13:35:37 | INFO: Blender create Mesh node hood service latch -0.93 -3.5
+13:35:37 | INFO: Blender create Mesh node lower nose
+13:35:37 | INFO: Blender create Mesh node main sloped glacis
+13:35:37 | INFO: Blender create Mesh node mirror glass 1
+13:35:37 | INFO: Blender create Mesh node mirror glass -1
+13:35:37 | INFO: Blender create Mesh node raised wheelwell 1
+13:35:37 | INFO: Blender create Mesh node raised wheelwell -1
+13:35:37 | INFO: Blender create Mesh node ramp main hinge 1
+13:35:37 | INFO: Blender create Mesh node ramp main hinge -1
+13:35:37 | INFO: Blender create Mesh node rear light surround 1
+13:35:37 | INFO: Blender create Mesh node rear light surround -1
+13:35:37 | INFO: Blender create Mesh node rear red lamp 1
+13:35:37 | INFO: Blender create Mesh node rear red lamp -1
+13:35:37 | INFO: Blender create Mesh node rear service pod 1
+13:35:37 | INFO: Blender create Mesh node rear service pod -1
+13:35:37 | INFO: Blender create Mesh node rear shoulder 1
+13:35:37 | INFO: Blender create Mesh node rear shoulder -1
+13:35:37 | INFO: Blender create Mesh node rear skid 1
+13:35:37 | INFO: Blender create Mesh node rear skid -1
+13:35:37 | INFO: Blender create Mesh node rear towing eye 1
+13:35:37 | INFO: Blender create Mesh node rear towing eye -1
+13:35:37 | INFO: Blender create Mesh node rubber mudflap 1 3.38
+13:35:37 | INFO: Blender create Mesh node rubber mudflap 1 -3.43
+13:35:37 | INFO: Blender create Mesh node rubber mudflap -1 3.38
+13:35:37 | INFO: Blender create Mesh node rubber mudflap -1 -3.43
+13:35:37 | INFO: Blender create Mesh node sloped modular side 1 0
+13:35:37 | INFO: Blender create Mesh node sloped modular side 1 1
+13:35:37 | INFO: Blender create Mesh node sloped modular side 1 2
+13:35:37 | INFO: Blender create Mesh node sloped modular side 1 3
+13:35:37 | INFO: Blender create Mesh node sloped modular side 1 4
+13:35:37 | INFO: Blender create Mesh node sloped modular side -1 0
+13:35:37 | INFO: Blender create Mesh node sloped modular side -1 1
+13:35:37 | INFO: Blender create Mesh node sloped modular side -1 2
+13:35:37 | INFO: Blender create Mesh node sloped modular side -1 3
+13:35:37 | INFO: Blender create Mesh node sloped modular side -1 4
+13:35:37 | INFO: Blender create Mesh node V belly 1
+13:35:37 | INFO: Blender create Mesh node V belly -1
+13:35:37 | INFO: Blender create Mesh node wheel arch scallops 1
+13:35:37 | INFO: Blender create Mesh node wheel arch scallops -1
+13:35:37 | INFO: Blender create Mesh node WHEEL_L1 coil 0
+13:35:37 | INFO: Blender create Mesh node WHEEL_L1 coil 1
+13:35:37 | INFO: Blender create Mesh node WHEEL_L1 coil 2
+13:35:37 | INFO: Blender create Mesh node WHEEL_L1 coil 3
+13:35:37 | INFO: Blender create Mesh node WHEEL_L1 coil 4
+13:35:37 | INFO: Blender create Mesh node WHEEL_L1 coil 5
+13:35:37 | INFO: Blender create Mesh node WHEEL_L1 damper
+13:35:37 | INFO: Blender create Mesh node WHEEL_L1 wishbone 0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_L1 wishbone -0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_L2 coil 0
+13:35:37 | INFO: Blender create Mesh node WHEEL_L2 coil 1
+13:35:37 | INFO: Blender create Mesh node WHEEL_L2 coil 2
+13:35:37 | INFO: Blender create Mesh node WHEEL_L2 coil 3
+13:35:37 | INFO: Blender create Mesh node WHEEL_L2 coil 4
+13:35:37 | INFO: Blender create Mesh node WHEEL_L2 coil 5
+13:35:37 | INFO: Blender create Mesh node WHEEL_L2 damper
+13:35:37 | INFO: Blender create Mesh node WHEEL_L2 wishbone 0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_L2 wishbone -0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_L3 coil 0
+13:35:37 | INFO: Blender create Mesh node WHEEL_L3 coil 1
+13:35:37 | INFO: Blender create Mesh node WHEEL_L3 coil 2
+13:35:37 | INFO: Blender create Mesh node WHEEL_L3 coil 3
+13:35:37 | INFO: Blender create Mesh node WHEEL_L3 coil 4
+13:35:37 | INFO: Blender create Mesh node WHEEL_L3 coil 5
+13:35:37 | INFO: Blender create Mesh node WHEEL_L3 damper
+13:35:37 | INFO: Blender create Mesh node WHEEL_L3 wishbone 0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_L3 wishbone -0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_L4 coil 0
+13:35:37 | INFO: Blender create Mesh node WHEEL_L4 coil 1
+13:35:37 | INFO: Blender create Mesh node WHEEL_L4 coil 2
+13:35:37 | INFO: Blender create Mesh node WHEEL_L4 coil 3
+13:35:37 | INFO: Blender create Mesh node WHEEL_L4 coil 4
+13:35:37 | INFO: Blender create Mesh node WHEEL_L4 coil 5
+13:35:37 | INFO: Blender create Mesh node WHEEL_L4 damper
+13:35:37 | INFO: Blender create Mesh node WHEEL_L4 wishbone 0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_L4 wishbone -0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_R1 coil 0
+13:35:37 | INFO: Blender create Mesh node WHEEL_R1 coil 1
+13:35:37 | INFO: Blender create Mesh node WHEEL_R1 coil 2
+13:35:37 | INFO: Blender create Mesh node WHEEL_R1 coil 3
+13:35:37 | INFO: Blender create Mesh node WHEEL_R1 coil 4
+13:35:37 | INFO: Blender create Mesh node WHEEL_R1 coil 5
+13:35:37 | INFO: Blender create Mesh node WHEEL_R1 damper
+13:35:37 | INFO: Blender create Mesh node WHEEL_R1 wishbone 0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_R1 wishbone -0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_R2 coil 0
+13:35:37 | INFO: Blender create Mesh node WHEEL_R2 coil 1
+13:35:37 | INFO: Blender create Mesh node WHEEL_R2 coil 2
+13:35:37 | INFO: Blender create Mesh node WHEEL_R2 coil 3
+13:35:37 | INFO: Blender create Mesh node WHEEL_R2 coil 4
+13:35:37 | INFO: Blender create Mesh node WHEEL_R2 coil 5
+13:35:37 | INFO: Blender create Mesh node WHEEL_R2 damper
+13:35:37 | INFO: Blender create Mesh node WHEEL_R2 wishbone 0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_R2 wishbone -0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_R3 coil 0
+13:35:37 | INFO: Blender create Mesh node WHEEL_R3 coil 1
+13:35:37 | INFO: Blender create Mesh node WHEEL_R3 coil 2
+13:35:37 | INFO: Blender create Mesh node WHEEL_R3 coil 3
+13:35:37 | INFO: Blender create Mesh node WHEEL_R3 coil 4
+13:35:37 | INFO: Blender create Mesh node WHEEL_R3 coil 5
+13:35:37 | INFO: Blender create Mesh node WHEEL_R3 damper
+13:35:37 | INFO: Blender create Mesh node WHEEL_R3 wishbone 0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_R3 wishbone -0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_R4 coil 0
+13:35:37 | INFO: Blender create Mesh node WHEEL_R4 coil 1
+13:35:37 | INFO: Blender create Mesh node WHEEL_R4 coil 2
+13:35:37 | INFO: Blender create Mesh node WHEEL_R4 coil 3
+13:35:37 | INFO: Blender create Mesh node WHEEL_R4 coil 4
+13:35:37 | INFO: Blender create Mesh node WHEEL_R4 coil 5
+13:35:37 | INFO: Blender create Mesh node WHEEL_R4 damper
+13:35:37 | INFO: Blender create Mesh node WHEEL_R4 wishbone 0.16
+13:35:37 | INFO: Blender create Mesh node WHEEL_R4 wishbone -0.16
+13:35:37 | INFO: Blender create Mesh node channel plate 1 0
+13:35:37 | INFO: Blender create Mesh node channel plate 1 1
+13:35:37 | INFO: Blender create Mesh node channel plate 1 2
+13:35:37 | INFO: Blender create Mesh node channel plate 1 3
+13:35:37 | INFO: Blender create Mesh node channel plate 1 4
+13:35:37 | INFO: Blender create Mesh node channel plate 1 5
+13:35:37 | INFO: Blender create Mesh node channel plate 1 6
+13:35:37 | INFO: Blender create Mesh node channel plate 1 7
+13:35:37 | INFO: Blender create Mesh node channel plate 1 8
+13:35:37 | INFO: Blender create Mesh node channel plate -1 0
+13:35:37 | INFO: Blender create Mesh node channel plate -1 1
+13:35:37 | INFO: Blender create Mesh node channel plate -1 2
+13:35:37 | INFO: Blender create Mesh node channel plate -1 3
+13:35:37 | INFO: Blender create Mesh node channel plate -1 4
+13:35:37 | INFO: Blender create Mesh node channel plate -1 5
+13:35:37 | INFO: Blender create Mesh node channel plate -1 6
+13:35:37 | INFO: Blender create Mesh node channel plate -1 7
+13:35:37 | INFO: Blender create Mesh node channel plate -1 8
+13:35:37 | INFO: Blender create Mesh node commander control shelf
+13:35:38 | INFO: Blender create Mesh node commander controller
+13:35:38 | INFO: Blender create Mesh node commander display
+13:35:38 | INFO: Blender create Mesh node commander display bezel
+13:35:38 | INFO: Blender create Mesh node CREW_COMMANDER back
+13:35:38 | INFO: Blender create Mesh node CREW_COMMANDER back pad
+13:35:38 | INFO: Blender create Mesh node CREW_COMMANDER cushion
+13:35:38 | INFO: Blender create Mesh node CREW_COMMANDER headrest
+13:35:38 | INFO: Blender create Mesh node CREW_COMMANDER pedestal
+13:35:38 | INFO: Blender create Mesh node CREW_DRIVER back
+13:35:38 | INFO: Blender create Mesh node CREW_DRIVER back pad
+13:35:38 | INFO: Blender create Mesh node CREW_DRIVER cushion
+13:35:38 | INFO: Blender create Mesh node CREW_DRIVER headrest
+13:35:38 | INFO: Blender create Mesh node CREW_DRIVER pedestal
+13:35:38 | INFO: Blender create Mesh node CREW_OPERATOR back
+13:35:38 | INFO: Blender create Mesh node CREW_OPERATOR back pad
+13:35:38 | INFO: Blender create Mesh node CREW_OPERATOR cushion
+13:35:38 | INFO: Blender create Mesh node CREW_OPERATOR headrest
+13:35:38 | INFO: Blender create Mesh node CREW_OPERATOR pedestal
+13:35:38 | INFO: Blender create Mesh node driver console
+13:35:38 | INFO: Blender create Mesh node driver display 0
+13:35:38 | INFO: Blender create Mesh node driver display 1
+13:35:38 | INFO: Blender create Mesh node driver display 2
+13:35:38 | INFO: Blender create Mesh node driver monitor 0
+13:35:38 | INFO: Blender create Mesh node driver monitor 1
+13:35:38 | INFO: Blender create Mesh node driver monitor 2
+13:35:38 | INFO: Blender create Mesh node driver steering wheel
+13:35:38 | INFO: Blender create Mesh node electronics rack 1
+13:35:38 | INFO: Blender create Mesh node electronics rack -1
+13:35:38 | INFO: Blender create Mesh node engine partition liner
+13:35:38 | INFO: Blender create Mesh node equipment bag
+13:35:38 | INFO: Blender create Mesh node extinguisher 1
+13:35:38 | INFO: Blender create Mesh node extinguisher -1
+13:35:38 | INFO: Blender create Mesh node extinguisher top 1
+13:35:38 | INFO: Blender create Mesh node extinguisher top -1
+13:35:38 | INFO: Blender create Mesh node floor grip strip 0
+13:35:38 | INFO: Blender create Mesh node floor grip strip 1
+13:35:38 | INFO: Blender create Mesh node floor grip strip 2
+13:35:38 | INFO: Blender create Mesh node floor grip strip 3
+13:35:38 | INFO: Blender create Mesh node floor grip strip 4
+13:35:38 | INFO: Blender create Mesh node floor grip strip 5
+13:35:38 | INFO: Blender create Mesh node floor grip strip 6
+13:35:38 | INFO: Blender create Mesh node floor grip strip 7
+13:35:38 | INFO: Blender create Mesh node interior liner 1
+13:35:38 | INFO: Blender create Mesh node interior liner -1
+13:35:38 | INFO: Blender create Mesh node operator control shelf
+13:35:38 | INFO: Blender create Mesh node operator controller
+13:35:38 | INFO: Blender create Mesh node operator display
+13:35:38 | INFO: Blender create Mesh node operator display bezel
+13:35:38 | INFO: Blender create Mesh node overhead grab rail 1
+13:35:38 | INFO: Blender create Mesh node overhead grab rail -1
+13:35:38 | INFO: Blender create Mesh node overhead service channel 1
+13:35:38 | INFO: Blender create Mesh node overhead service channel -1
+13:35:38 | INFO: Blender create Mesh node radio unit (1, 0)
+13:35:38 | INFO: Blender create Mesh node radio unit (1, 1)
+13:35:38 | INFO: Blender create Mesh node radio unit (1, 2)
+13:35:38 | INFO: Blender create Mesh node radio unit (1, 3)
+13:35:38 | INFO: Blender create Mesh node radio unit (1, 4)
+13:35:38 | INFO: Blender create Mesh node radio unit (-1, 0)
+13:35:38 | INFO: Blender create Mesh node radio unit (-1, 1)
+13:35:38 | INFO: Blender create Mesh node radio unit (-1, 2)
+13:35:38 | INFO: Blender create Mesh node radio unit (-1, 3)
+13:35:38 | INFO: Blender create Mesh node radio unit (-1, 4)
+13:35:38 | INFO: Blender create Mesh node sealed engine bay
+13:35:38 | INFO: Blender create Mesh node steering spoke 0
+13:35:38 | INFO: Blender create Mesh node steering spoke 120
+13:35:38 | INFO: Blender create Mesh node steering spoke 240
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L1 belt buckle
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L1 olive pad
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L1 seat pan
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L1 harness 0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L1 harness -0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L1 perforated back
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L1 suspension rail
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L2 belt buckle
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L2 olive pad
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L2 seat pan
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L2 harness 0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L2 harness -0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L2 perforated back
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L2 suspension rail
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L3 belt buckle
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L3 olive pad
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L3 seat pan
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L3 harness 0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L3 harness -0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L3 perforated back
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L3 suspension rail
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L4 belt buckle
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L4 olive pad
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L4 seat pan
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L4 harness 0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L4 harness -0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L4 perforated back
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L4 suspension rail
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L5 belt buckle
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L5 olive pad
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L5 seat pan
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L5 harness 0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L5 harness -0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L5 perforated back
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_L5 suspension rail
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R1 belt buckle
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R1 olive pad
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R1 seat pan
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R1 harness 0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R1 harness -0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R1 perforated back
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R1 suspension rail
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R2 belt buckle
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R2 olive pad
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R2 seat pan
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R2 harness 0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R2 harness -0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R2 perforated back
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R2 suspension rail
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R3 belt buckle
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R3 olive pad
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R3 seat pan
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R3 harness 0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R3 harness -0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R3 perforated back
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R3 suspension rail
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R4 belt buckle
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R4 olive pad
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R4 seat pan
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R4 harness 0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R4 harness -0.17
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R4 perforated back
+13:35:38 | INFO: Blender create Mesh node TROOP_SEAT_R4 suspension rail
+13:35:38 | INFO: Blender create Mesh node vent outlet 1 0
+13:35:38 | INFO: Blender create Mesh node vent outlet 1 1
+13:35:38 | INFO: Blender create Mesh node vent outlet 1 2
+13:35:38 | INFO: Blender create Mesh node vent outlet 1 3
+13:35:38 | INFO: Blender create Mesh node vent outlet 1 4
+13:35:38 | INFO: Blender create Mesh node vent outlet 1 5
+13:35:38 | INFO: Blender create Mesh node vent outlet 1 6
+13:35:38 | INFO: Blender create Mesh node vent outlet 1 7
+13:35:38 | INFO: Blender create Mesh node vent outlet 1 8
+13:35:38 | INFO: Blender create Mesh node vent outlet -1 0
+13:35:38 | INFO: Blender create Mesh node vent outlet -1 1
+13:35:38 | INFO: Blender create Mesh node vent outlet -1 2
+13:35:38 | INFO: Blender create Mesh node vent outlet -1 3
+13:35:38 | INFO: Blender create Mesh node vent outlet -1 4
+13:35:38 | INFO: Blender create Mesh node vent outlet -1 5
+13:35:38 | INFO: Blender create Mesh node vent outlet -1 6
+13:35:38 | INFO: Blender create Mesh node vent outlet -1 7
+13:35:38 | INFO: Blender create Mesh node vent outlet -1 8
+13:35:38 | INFO: Blender create Mesh node ramp grip (1, 0)
+13:35:38 | INFO: Blender create Mesh node ramp grip (1, 1)
+13:35:38 | INFO: Blender create Mesh node ramp grip (1, 2)
+13:35:38 | INFO: Blender create Mesh node ramp grip (1, 3)
+13:35:38 | INFO: Blender create Mesh node ramp grip (1, 4)
+13:35:38 | INFO: Blender create Mesh node ramp grip (-1, 0)
+13:35:38 | INFO: Blender create Mesh node ramp grip (-1, 1)
+13:35:38 | INFO: Blender create Mesh node ramp grip (-1, 2)
+13:35:38 | INFO: Blender create Mesh node ramp grip (-1, 3)
+13:35:38 | INFO: Blender create Mesh node ramp grip (-1, 4)
+13:35:38 | INFO: Blender create Mesh node ramp handrail 1
+13:35:38 | INFO: Blender create Mesh node ramp handrail -1
+13:35:38 | INFO: Blender create Mesh node ramp side 0.53
+13:35:38 | INFO: Blender create Mesh node ramp side -0.53
+13:35:38 | INFO: Blender create Mesh node ramp sill
+13:35:38 | INFO: Blender create Mesh node ramp top
+13:35:38 | INFO: Blender create Mesh node door hinge 1.24
+13:35:38 | INFO: Blender create Mesh node door hinge 2.12
+13:35:38 | INFO: Blender create Mesh node door inner pad
+13:35:38 | INFO: Blender create Mesh node door inside handle
+13:35:38 | INFO: Blender create Mesh node door outside handle
+13:35:38 | INFO: Blender create Mesh node ramp door leaf
+13:35:38 | INFO: Blender create Mesh node RAMP_ACTUATOR_1 rod
+13:35:38 | INFO: Blender create Mesh node RAMP_ACTUATOR_1 tube
+13:35:38 | INFO: Blender create Mesh node RAMP_ACTUATOR_-1 rod
+13:35:38 | INFO: Blender create Mesh node RAMP_ACTUATOR_-1 tube
+13:35:38 | INFO: Blender create Mesh node antenna socket 1
+13:35:38 | INFO: Blender create Mesh node antenna socket -1
+13:35:38 | INFO: Blender create Mesh node commander hatch gasket
+13:35:38 | INFO: Blender create Mesh node commander periscope body 0
+13:35:38 | INFO: Blender create Mesh node commander periscope body 1
+13:35:38 | INFO: Blender create Mesh node commander periscope body 2
+13:35:38 | INFO: Blender create Mesh node commander periscope glass 0
+13:35:38 | INFO: Blender create Mesh node commander periscope glass 1
+13:35:38 | INFO: Blender create Mesh node commander periscope glass 2
+13:35:38 | INFO: Blender create Mesh node commander grab handle
+13:35:38 | INFO: Blender create Mesh node commander hatch lid
+13:35:38 | INFO: Blender create Mesh node commander hinge 1
+13:35:38 | INFO: Blender create Mesh node commander hinge -1
+13:35:38 | INFO: Blender create Mesh node crew roof
+13:35:38 | INFO: Blender create Mesh node driver hatch gasket
+13:35:38 | INFO: Blender create Mesh node driver periscope body 0
+13:35:38 | INFO: Blender create Mesh node driver periscope body 1
+13:35:38 | INFO: Blender create Mesh node driver periscope body 2
+13:35:38 | INFO: Blender create Mesh node driver periscope glass 0
+13:35:38 | INFO: Blender create Mesh node driver periscope glass 1
+13:35:38 | INFO: Blender create Mesh node driver periscope glass 2
+13:35:38 | INFO: Blender create Mesh node driver grab handle
+13:35:38 | INFO: Blender create Mesh node driver hatch lid
+13:35:38 | INFO: Blender create Mesh node driver hinge 1
+13:35:38 | INFO: Blender create Mesh node driver hinge -1
+13:35:38 | INFO: Blender create Mesh node glacis roof transition
+13:35:38 | INFO: Blender create Mesh node interior ceiling lamp 1.1
+13:35:38 | INFO: Blender create Mesh node interior ceiling lamp 2.4
+13:35:38 | INFO: Blender create Mesh node interior ceiling lamp -0.1
+13:35:38 | INFO: Blender create Mesh node optics lens
+13:35:38 | INFO: Blender create Mesh node remote station base
+13:35:38 | INFO: Blender create Mesh node remote station body
+13:35:38 | INFO: Blender create Mesh node remote station optics
+13:35:38 | INFO: Blender create Mesh node remote station receiver
+13:35:38 | INFO: Blender create Mesh node roof centre fore
+13:35:38 | INFO: Blender create Mesh node roof electronics 1
+13:35:38 | INFO: Blender create Mesh node roof electronics -1
+13:35:38 | INFO: Blender create Mesh node roof rack (1, 0.36)
+13:35:38 | INFO: Blender create Mesh node roof rack (1, -0.95)
+13:35:38 | INFO: Blender create Mesh node roof rack (-1, 0.36)
+13:35:38 | INFO: Blender create Mesh node roof rack (-1, -0.95)
+13:35:38 | INFO: Blender create Mesh node roof rack top 1
+13:35:38 | INFO: Blender create Mesh node roof rack top -1
+13:35:38 | INFO: Blender create Mesh node sensor face 1
+13:35:38 | INFO: Blender create Mesh node sensor face -1
+13:35:38 | INFO: Blender create Mesh node stepped roof transition
+13:35:38 | INFO: Blender create Mesh node troop roof
+13:35:38 | INFO: Blender create Mesh node troop hatch half -1
+13:35:38 | INFO: Blender create Mesh node troop hatch handle -1
+13:35:38 | INFO: Blender create Mesh node troop hatch hinge (-1, 1.08)
+13:35:38 | INFO: Blender create Mesh node troop hatch hinge (-1, 1.92)
+13:35:38 | INFO: Blender create Mesh node troop hatch half 1
+13:35:38 | INFO: Blender create Mesh node troop hatch handle 1
+13:35:38 | INFO: Blender create Mesh node troop hatch hinge (1, 1.08)
+13:35:38 | INFO: Blender create Mesh node troop hatch hinge (1, 1.92)
+13:35:38 | INFO: Blender create Mesh node visual barrel
+13:35:38 | INFO: Blender create Mesh node WHEEL_L1 hub
+13:35:38 | INFO: Blender create Mesh node WHEEL_L1 lug 0
+13:35:38 | INFO: Blender create Mesh node WHEEL_L1 lug 1
+13:35:38 | INFO: Blender create Mesh node WHEEL_L1 lug 2
+13:35:38 | INFO: Blender create Mesh node WHEEL_L1 lug 3
+13:35:38 | INFO: Blender create Mesh node WHEEL_L1 lug 4
+13:35:38 | INFO: Blender create Mesh node WHEEL_L1 lug 5
+13:35:38 | INFO: Blender create Mesh node WHEEL_L1 lug 6
+13:35:38 | INFO: Blender create Mesh node WHEEL_L1 lug 7
+13:35:38 | INFO: Blender create Mesh node WHEEL_L1 lug 8
+13:35:38 | INFO: Blender create Mesh node WHEEL_L1 lug 9
+13:35:38 | INFO: Blender create Mesh node WHEEL_L1 rim
+13:35:38 | INFO: Blender create Mesh node WHEEL_L1 rim lip
+13:35:38 | INFO: Blender create Mesh node WHEEL_L1 tyre
+13:35:38 | INFO: Blender create Mesh node WHEEL_L2 hub
+13:35:38 | INFO: Blender create Mesh node WHEEL_L2 lug 0
+13:35:38 | INFO: Blender create Mesh node WHEEL_L2 lug 1
+13:35:38 | INFO: Blender create Mesh node WHEEL_L2 lug 2
+13:35:38 | INFO: Blender create Mesh node WHEEL_L2 lug 3
+13:35:38 | INFO: Blender create Mesh node WHEEL_L2 lug 4
+13:35:38 | INFO: Blender create Mesh node WHEEL_L2 lug 5
+13:35:38 | INFO: Blender create Mesh node WHEEL_L2 lug 6
+13:35:38 | INFO: Blender create Mesh node WHEEL_L2 lug 7
+13:35:38 | INFO: Blender create Mesh node WHEEL_L2 lug 8
+13:35:38 | INFO: Blender create Mesh node WHEEL_L2 lug 9
+13:35:38 | INFO: Blender create Mesh node WHEEL_L2 rim
+13:35:38 | INFO: Blender create Mesh node WHEEL_L2 rim lip
+13:35:38 | INFO: Blender create Mesh node WHEEL_L2 tyre
+13:35:38 | INFO: Blender create Mesh node WHEEL_L3 hub
+13:35:38 | INFO: Blender create Mesh node WHEEL_L3 lug 0
+13:35:38 | INFO: Blender create Mesh node WHEEL_L3 lug 1
+13:35:38 | INFO: Blender create Mesh node WHEEL_L3 lug 2
+13:35:38 | INFO: Blender create Mesh node WHEEL_L3 lug 3
+13:35:38 | INFO: Blender create Mesh node WHEEL_L3 lug 4
+13:35:38 | INFO: Blender create Mesh node WHEEL_L3 lug 5
+13:35:38 | INFO: Blender create Mesh node WHEEL_L3 lug 6
+13:35:38 | INFO: Blender create Mesh node WHEEL_L3 lug 7
+13:35:38 | INFO: Blender create Mesh node WHEEL_L3 lug 8
+13:35:38 | INFO: Blender create Mesh node WHEEL_L3 lug 9
+13:35:38 | INFO: Blender create Mesh node WHEEL_L3 rim
+13:35:38 | INFO: Blender create Mesh node WHEEL_L3 rim lip
+13:35:38 | INFO: Blender create Mesh node WHEEL_L3 tyre
+13:35:38 | INFO: Blender create Mesh node WHEEL_L4 hub
+13:35:38 | INFO: Blender create Mesh node WHEEL_L4 lug 0
+13:35:38 | INFO: Blender create Mesh node WHEEL_L4 lug 1
+13:35:38 | INFO: Blender create Mesh node WHEEL_L4 lug 2
+13:35:38 | INFO: Blender create Mesh node WHEEL_L4 lug 3
+13:35:38 | INFO: Blender create Mesh node WHEEL_L4 lug 4
+13:35:38 | INFO: Blender create Mesh node WHEEL_L4 lug 5
+13:35:38 | INFO: Blender create Mesh node WHEEL_L4 lug 6
+13:35:38 | INFO: Blender create Mesh node WHEEL_L4 lug 7
+13:35:38 | INFO: Blender create Mesh node WHEEL_L4 lug 8
+13:35:38 | INFO: Blender create Mesh node WHEEL_L4 lug 9
+13:35:38 | INFO: Blender create Mesh node WHEEL_L4 rim
+13:35:38 | INFO: Blender create Mesh node WHEEL_L4 rim lip
+13:35:38 | INFO: Blender create Mesh node WHEEL_L4 tyre
+13:35:38 | INFO: Blender create Mesh node WHEEL_R1 hub
+13:35:38 | INFO: Blender create Mesh node WHEEL_R1 lug 0
+13:35:38 | INFO: Blender create Mesh node WHEEL_R1 lug 1
+13:35:38 | INFO: Blender create Mesh node WHEEL_R1 lug 2
+13:35:38 | INFO: Blender create Mesh node WHEEL_R1 lug 3
+13:35:38 | INFO: Blender create Mesh node WHEEL_R1 lug 4
+13:35:38 | INFO: Blender create Mesh node WHEEL_R1 lug 5
+13:35:38 | INFO: Blender create Mesh node WHEEL_R1 lug 6
+13:35:38 | INFO: Blender create Mesh node WHEEL_R1 lug 7
+13:35:38 | INFO: Blender create Mesh node WHEEL_R1 lug 8
+13:35:39 | INFO: Blender create Mesh node WHEEL_R1 lug 9
+13:35:39 | INFO: Blender create Mesh node WHEEL_R1 rim
+13:35:39 | INFO: Blender create Mesh node WHEEL_R1 rim lip
+13:35:39 | INFO: Blender create Mesh node WHEEL_R1 tyre
+13:35:39 | INFO: Blender create Mesh node WHEEL_R2 hub
+13:35:39 | INFO: Blender create Mesh node WHEEL_R2 lug 0
+13:35:39 | INFO: Blender create Mesh node WHEEL_R2 lug 1
+13:35:39 | INFO: Blender create Mesh node WHEEL_R2 lug 2
+13:35:39 | INFO: Blender create Mesh node WHEEL_R2 lug 3
+13:35:39 | INFO: Blender create Mesh node WHEEL_R2 lug 4
+13:35:39 | INFO: Blender create Mesh node WHEEL_R2 lug 5
+13:35:39 | INFO: Blender create Mesh node WHEEL_R2 lug 6
+13:35:39 | INFO: Blender create Mesh node WHEEL_R2 lug 7
+13:35:39 | INFO: Blender create Mesh node WHEEL_R2 lug 8
+13:35:39 | INFO: Blender create Mesh node WHEEL_R2 lug 9
+13:35:39 | INFO: Blender create Mesh node WHEEL_R2 rim
+13:35:39 | INFO: Blender create Mesh node WHEEL_R2 rim lip
+13:35:39 | INFO: Blender create Mesh node WHEEL_R2 tyre
+13:35:39 | INFO: Blender create Mesh node WHEEL_R3 hub
+13:35:39 | INFO: Blender create Mesh node WHEEL_R3 lug 0
+13:35:39 | INFO: Blender create Mesh node WHEEL_R3 lug 1
+13:35:39 | INFO: Blender create Mesh node WHEEL_R3 lug 2
+13:35:39 | INFO: Blender create Mesh node WHEEL_R3 lug 3
+13:35:39 | INFO: Blender create Mesh node WHEEL_R3 lug 4
+13:35:39 | INFO: Blender create Mesh node WHEEL_R3 lug 5
+13:35:39 | INFO: Blender create Mesh node WHEEL_R3 lug 6
+13:35:39 | INFO: Blender create Mesh node WHEEL_R3 lug 7
+13:35:39 | INFO: Blender create Mesh node WHEEL_R3 lug 8
+13:35:39 | INFO: Blender create Mesh node WHEEL_R3 lug 9
+13:35:39 | INFO: Blender create Mesh node WHEEL_R3 rim
+13:35:39 | INFO: Blender create Mesh node WHEEL_R3 rim lip
+13:35:39 | INFO: Blender create Mesh node WHEEL_R3 tyre
+13:35:39 | INFO: Blender create Mesh node WHEEL_R4 hub
+13:35:39 | INFO: Blender create Mesh node WHEEL_R4 lug 0
+13:35:39 | INFO: Blender create Mesh node WHEEL_R4 lug 1
+13:35:39 | INFO: Blender create Mesh node WHEEL_R4 lug 2
+13:35:39 | INFO: Blender create Mesh node WHEEL_R4 lug 3
+13:35:39 | INFO: Blender create Mesh node WHEEL_R4 lug 4
+13:35:39 | INFO: Blender create Mesh node WHEEL_R4 lug 5
+13:35:39 | INFO: Blender create Mesh node WHEEL_R4 lug 6
+13:35:39 | INFO: Blender create Mesh node WHEEL_R4 lug 7
+13:35:39 | INFO: Blender create Mesh node WHEEL_R4 lug 8
+13:35:39 | INFO: Blender create Mesh node WHEEL_R4 lug 9
+13:35:39 | INFO: Blender create Mesh node WHEEL_R4 rim
+13:35:39 | INFO: Blender create Mesh node WHEEL_R4 rim lip
+13:35:39 | INFO: Blender create Mesh node WHEEL_R4 tyre
+13:35:39 | INFO: glTF import finished in 1.91s
+13:35:40 | INFO: Data are loaded, start creating Blender stuff
+13:35:40 | INFO: Blender create Mesh node flexible antenna 1
+13:35:40 | INFO: Blender create Mesh node flexible antenna -1
+13:35:40 | INFO: Blender create Mesh node aft roof lintel
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 0 -1.31 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 0 -1.31 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 0 -2.41 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 0 -2.41 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 1 -0.11 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 1 -0.11 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 1 -1.0899999999999999 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 1 -1.0899999999999999 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 2 0.11 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 2 0.11 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 2 1.0899999999999999 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 2 1.0899999999999999 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 3 1.31 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 3 1.31 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 3 2.29 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 3 2.29 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 4 2.51 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 4 2.51 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 4 3.65 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener 1 4 3.65 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 0 -1.31 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 0 -1.31 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 0 -2.41 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 0 -2.41 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 1 -0.11 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 1 -0.11 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 1 -1.0899999999999999 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 1 -1.0899999999999999 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 2 0.11 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 2 0.11 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 2 1.0899999999999999 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 2 1.0899999999999999 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 3 1.31 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 3 1.31 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 3 2.29 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 3 2.29 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 4 2.51 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 4 2.51 2.4
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 4 3.65 1.66
+13:35:40 | INFO: Blender create Mesh node armor fastener -1 4 3.65 2.4
+13:35:40 | INFO: Blender create Mesh node bow cheek 1
+13:35:40 | INFO: Blender create Mesh node bow cheek -1
+13:35:40 | INFO: Blender create Mesh node central floor
+13:35:40 | INFO: Blender create Mesh node folded mirror 1
+13:35:40 | INFO: Blender create Mesh node folded mirror -1
+13:35:40 | INFO: Blender create Mesh node folded mirror arm 1
+13:35:40 | INFO: Blender create Mesh node folded mirror arm -1
+13:35:40 | INFO: Blender create Mesh node front identification plate
+13:35:40 | INFO: Blender create Mesh node front towing eye 1
+13:35:40 | INFO: Blender create Mesh node front towing eye -1
+13:35:40 | INFO: Blender create Mesh node headlight lens 1
+13:35:40 | INFO: Blender create Mesh node headlight lens -1
+13:35:40 | INFO: Blender create Mesh node headlight recess 1
+13:35:40 | INFO: Blender create Mesh node headlight recess -1
+13:35:40 | INFO: Blender create Mesh node hood seam 0
+13:35:40 | INFO: Blender create Mesh node hood seam 1
+13:35:40 | INFO: Blender create Mesh node hood seam 2
+13:35:40 | INFO: Blender create Mesh node hood seam 3
+13:35:40 | INFO: Blender create Mesh node hood seam 4
+13:35:40 | INFO: Blender create Mesh node hood service latch 0.0 -2.83
+13:35:40 | INFO: Blender create Mesh node hood service latch 0.0 -3.5
+13:35:40 | INFO: Blender create Mesh node hood service latch 0.93 -2.83
+13:35:40 | INFO: Blender create Mesh node hood service latch 0.93 -3.5
+13:35:40 | INFO: Blender create Mesh node hood service latch -0.93 -2.83
+13:35:40 | INFO: Blender create Mesh node hood service latch -0.93 -3.5
+13:35:40 | INFO: Blender create Mesh node lower nose
+13:35:40 | INFO: Blender create Mesh node main sloped glacis
+13:35:40 | INFO: Blender create Mesh node mirror glass 1
+13:35:40 | INFO: Blender create Mesh node mirror glass -1
+13:35:40 | INFO: Blender create Mesh node raised wheelwell 1
+13:35:40 | INFO: Blender create Mesh node raised wheelwell -1
+13:35:40 | INFO: Blender create Mesh node ramp main hinge 1
+13:35:40 | INFO: Blender create Mesh node ramp main hinge -1
+13:35:40 | INFO: Blender create Mesh node rear light surround 1
+13:35:40 | INFO: Blender create Mesh node rear light surround -1
+13:35:40 | INFO: Blender create Mesh node rear red lamp 1
+13:35:40 | INFO: Blender create Mesh node rear red lamp -1
+13:35:40 | INFO: Blender create Mesh node rear service pod 1
+13:35:40 | INFO: Blender create Mesh node rear service pod -1
+13:35:40 | INFO: Blender create Mesh node rear shoulder 1
+13:35:40 | INFO: Blender create Mesh node rear shoulder -1
+13:35:40 | INFO: Blender create Mesh node rear skid 1
+13:35:40 | INFO: Blender create Mesh node rear skid -1
+13:35:40 | INFO: Blender create Mesh node rear towing eye 1
+13:35:40 | INFO: Blender create Mesh node rear towing eye -1
+13:35:40 | INFO: Blender create Mesh node rubber mudflap 1 3.38
+13:35:40 | INFO: Blender create Mesh node rubber mudflap 1 -3.43
+13:35:40 | INFO: Blender create Mesh node rubber mudflap -1 3.38
+13:35:40 | INFO: Blender create Mesh node rubber mudflap -1 -3.43
+13:35:40 | INFO: Blender create Mesh node sloped modular side 1 0
+13:35:40 | INFO: Blender create Mesh node sloped modular side 1 1
+13:35:40 | INFO: Blender create Mesh node sloped modular side 1 2
+13:35:40 | INFO: Blender create Mesh node sloped modular side 1 3
+13:35:40 | INFO: Blender create Mesh node sloped modular side 1 4
+13:35:40 | INFO: Blender create Mesh node sloped modular side -1 0
+13:35:40 | INFO: Blender create Mesh node sloped modular side -1 1
+13:35:40 | INFO: Blender create Mesh node sloped modular side -1 2
+13:35:40 | INFO: Blender create Mesh node sloped modular side -1 3
+13:35:40 | INFO: Blender create Mesh node sloped modular side -1 4
+13:35:40 | INFO: Blender create Mesh node V belly 1
+13:35:40 | INFO: Blender create Mesh node V belly -1
+13:35:40 | INFO: Blender create Mesh node wheel arch scallops 1
+13:35:40 | INFO: Blender create Mesh node wheel arch scallops -1
+13:35:40 | INFO: Blender create Mesh node WHEEL_L1 coil 0
+13:35:40 | INFO: Blender create Mesh node WHEEL_L1 coil 1
+13:35:40 | INFO: Blender create Mesh node WHEEL_L1 coil 2
+13:35:40 | INFO: Blender create Mesh node WHEEL_L1 coil 3
+13:35:40 | INFO: Blender create Mesh node WHEEL_L1 coil 4
+13:35:40 | INFO: Blender create Mesh node WHEEL_L1 coil 5
+13:35:40 | INFO: Blender create Mesh node WHEEL_L1 damper
+13:35:40 | INFO: Blender create Mesh node WHEEL_L1 wishbone 0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_L1 wishbone -0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_L2 coil 0
+13:35:40 | INFO: Blender create Mesh node WHEEL_L2 coil 1
+13:35:40 | INFO: Blender create Mesh node WHEEL_L2 coil 2
+13:35:40 | INFO: Blender create Mesh node WHEEL_L2 coil 3
+13:35:40 | INFO: Blender create Mesh node WHEEL_L2 coil 4
+13:35:40 | INFO: Blender create Mesh node WHEEL_L2 coil 5
+13:35:40 | INFO: Blender create Mesh node WHEEL_L2 damper
+13:35:40 | INFO: Blender create Mesh node WHEEL_L2 wishbone 0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_L2 wishbone -0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_L3 coil 0
+13:35:40 | INFO: Blender create Mesh node WHEEL_L3 coil 1
+13:35:40 | INFO: Blender create Mesh node WHEEL_L3 coil 2
+13:35:40 | INFO: Blender create Mesh node WHEEL_L3 coil 3
+13:35:40 | INFO: Blender create Mesh node WHEEL_L3 coil 4
+13:35:40 | INFO: Blender create Mesh node WHEEL_L3 coil 5
+13:35:40 | INFO: Blender create Mesh node WHEEL_L3 damper
+13:35:40 | INFO: Blender create Mesh node WHEEL_L3 wishbone 0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_L3 wishbone -0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_L4 coil 0
+13:35:40 | INFO: Blender create Mesh node WHEEL_L4 coil 1
+13:35:40 | INFO: Blender create Mesh node WHEEL_L4 coil 2
+13:35:40 | INFO: Blender create Mesh node WHEEL_L4 coil 3
+13:35:40 | INFO: Blender create Mesh node WHEEL_L4 coil 4
+13:35:40 | INFO: Blender create Mesh node WHEEL_L4 coil 5
+13:35:40 | INFO: Blender create Mesh node WHEEL_L4 damper
+13:35:40 | INFO: Blender create Mesh node WHEEL_L4 wishbone 0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_L4 wishbone -0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_R1 coil 0
+13:35:40 | INFO: Blender create Mesh node WHEEL_R1 coil 1
+13:35:40 | INFO: Blender create Mesh node WHEEL_R1 coil 2
+13:35:40 | INFO: Blender create Mesh node WHEEL_R1 coil 3
+13:35:40 | INFO: Blender create Mesh node WHEEL_R1 coil 4
+13:35:40 | INFO: Blender create Mesh node WHEEL_R1 coil 5
+13:35:40 | INFO: Blender create Mesh node WHEEL_R1 damper
+13:35:40 | INFO: Blender create Mesh node WHEEL_R1 wishbone 0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_R1 wishbone -0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_R2 coil 0
+13:35:40 | INFO: Blender create Mesh node WHEEL_R2 coil 1
+13:35:40 | INFO: Blender create Mesh node WHEEL_R2 coil 2
+13:35:40 | INFO: Blender create Mesh node WHEEL_R2 coil 3
+13:35:40 | INFO: Blender create Mesh node WHEEL_R2 coil 4
+13:35:40 | INFO: Blender create Mesh node WHEEL_R2 coil 5
+13:35:40 | INFO: Blender create Mesh node WHEEL_R2 damper
+13:35:40 | INFO: Blender create Mesh node WHEEL_R2 wishbone 0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_R2 wishbone -0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_R3 coil 0
+13:35:40 | INFO: Blender create Mesh node WHEEL_R3 coil 1
+13:35:40 | INFO: Blender create Mesh node WHEEL_R3 coil 2
+13:35:40 | INFO: Blender create Mesh node WHEEL_R3 coil 3
+13:35:40 | INFO: Blender create Mesh node WHEEL_R3 coil 4
+13:35:40 | INFO: Blender create Mesh node WHEEL_R3 coil 5
+13:35:40 | INFO: Blender create Mesh node WHEEL_R3 damper
+13:35:40 | INFO: Blender create Mesh node WHEEL_R3 wishbone 0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_R3 wishbone -0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_R4 coil 0
+13:35:40 | INFO: Blender create Mesh node WHEEL_R4 coil 1
+13:35:40 | INFO: Blender create Mesh node WHEEL_R4 coil 2
+13:35:40 | INFO: Blender create Mesh node WHEEL_R4 coil 3
+13:35:40 | INFO: Blender create Mesh node WHEEL_R4 coil 4
+13:35:40 | INFO: Blender create Mesh node WHEEL_R4 coil 5
+13:35:40 | INFO: Blender create Mesh node WHEEL_R4 damper
+13:35:40 | INFO: Blender create Mesh node WHEEL_R4 wishbone 0.16
+13:35:40 | INFO: Blender create Mesh node WHEEL_R4 wishbone -0.16
+13:35:40 | INFO: Blender create Mesh node channel plate 1 0
+13:35:40 | INFO: Blender create Mesh node channel plate 1 1
+13:35:40 | INFO: Blender create Mesh node channel plate 1 2
+13:35:40 | INFO: Blender create Mesh node channel plate 1 3
+13:35:40 | INFO: Blender create Mesh node channel plate 1 4
+13:35:40 | INFO: Blender create Mesh node channel plate 1 5
+13:35:40 | INFO: Blender create Mesh node channel plate 1 6
+13:35:40 | INFO: Blender create Mesh node channel plate 1 7
+13:35:40 | INFO: Blender create Mesh node channel plate 1 8
+13:35:40 | INFO: Blender create Mesh node channel plate -1 0
+13:35:40 | INFO: Blender create Mesh node channel plate -1 1
+13:35:40 | INFO: Blender create Mesh node channel plate -1 2
+13:35:40 | INFO: Blender create Mesh node channel plate -1 3
+13:35:40 | INFO: Blender create Mesh node channel plate -1 4
+13:35:40 | INFO: Blender create Mesh node channel plate -1 5
+13:35:40 | INFO: Blender create Mesh node channel plate -1 6
+13:35:40 | INFO: Blender create Mesh node channel plate -1 7
+13:35:40 | INFO: Blender create Mesh node channel plate -1 8
+13:35:40 | INFO: Blender create Mesh node commander control shelf
+13:35:40 | INFO: Blender create Mesh node commander controller
+13:35:40 | INFO: Blender create Mesh node commander display
+13:35:40 | INFO: Blender create Mesh node commander display bezel
+13:35:40 | INFO: Blender create Mesh node CREW_COMMANDER back
+13:35:40 | INFO: Blender create Mesh node CREW_COMMANDER back pad
+13:35:40 | INFO: Blender create Mesh node CREW_COMMANDER cushion
+13:35:40 | INFO: Blender create Mesh node CREW_COMMANDER headrest
+13:35:40 | INFO: Blender create Mesh node CREW_COMMANDER pedestal
+13:35:40 | INFO: Blender create Mesh node CREW_DRIVER back
+13:35:40 | INFO: Blender create Mesh node CREW_DRIVER back pad
+13:35:40 | INFO: Blender create Mesh node CREW_DRIVER cushion
+13:35:40 | INFO: Blender create Mesh node CREW_DRIVER headrest
+13:35:40 | INFO: Blender create Mesh node CREW_DRIVER pedestal
+13:35:40 | INFO: Blender create Mesh node CREW_OPERATOR back
+13:35:40 | INFO: Blender create Mesh node CREW_OPERATOR back pad
+13:35:40 | INFO: Blender create Mesh node CREW_OPERATOR cushion
+13:35:40 | INFO: Blender create Mesh node CREW_OPERATOR headrest
+13:35:40 | INFO: Blender create Mesh node CREW_OPERATOR pedestal
+13:35:40 | INFO: Blender create Mesh node driver console
+13:35:40 | INFO: Blender create Mesh node driver display 0
+13:35:40 | INFO: Blender create Mesh node driver display 1
+13:35:40 | INFO: Blender create Mesh node driver display 2
+13:35:40 | INFO: Blender create Mesh node driver monitor 0
+13:35:40 | INFO: Blender create Mesh node driver monitor 1
+13:35:40 | INFO: Blender create Mesh node driver monitor 2
+13:35:40 | INFO: Blender create Mesh node driver steering wheel
+13:35:40 | INFO: Blender create Mesh node electronics rack 1
+13:35:40 | INFO: Blender create Mesh node electronics rack -1
+13:35:40 | INFO: Blender create Mesh node engine partition liner
+13:35:40 | INFO: Blender create Mesh node equipment bag
+13:35:40 | INFO: Blender create Mesh node extinguisher 1
+13:35:40 | INFO: Blender create Mesh node extinguisher -1
+13:35:40 | INFO: Blender create Mesh node extinguisher top 1
+13:35:40 | INFO: Blender create Mesh node extinguisher top -1
+13:35:40 | INFO: Blender create Mesh node floor grip strip 0
+13:35:40 | INFO: Blender create Mesh node floor grip strip 1
+13:35:40 | INFO: Blender create Mesh node floor grip strip 2
+13:35:40 | INFO: Blender create Mesh node floor grip strip 3
+13:35:40 | INFO: Blender create Mesh node floor grip strip 4
+13:35:40 | INFO: Blender create Mesh node floor grip strip 5
+13:35:40 | INFO: Blender create Mesh node floor grip strip 6
+13:35:40 | INFO: Blender create Mesh node floor grip strip 7
+13:35:40 | INFO: Blender create Mesh node interior liner 1
+13:35:40 | INFO: Blender create Mesh node interior liner -1
+13:35:40 | INFO: Blender create Mesh node operator control shelf
+13:35:40 | INFO: Blender create Mesh node operator controller
+13:35:40 | INFO: Blender create Mesh node operator display
+13:35:40 | INFO: Blender create Mesh node operator display bezel
+13:35:40 | INFO: Blender create Mesh node overhead grab rail 1
+13:35:40 | INFO: Blender create Mesh node overhead grab rail -1
+13:35:40 | INFO: Blender create Mesh node overhead service channel 1
+13:35:40 | INFO: Blender create Mesh node overhead service channel -1
+13:35:40 | INFO: Blender create Mesh node radio unit (1, 0)
+13:35:40 | INFO: Blender create Mesh node radio unit (1, 1)
+13:35:40 | INFO: Blender create Mesh node radio unit (1, 2)
+13:35:40 | INFO: Blender create Mesh node radio unit (1, 3)
+13:35:40 | INFO: Blender create Mesh node radio unit (1, 4)
+13:35:40 | INFO: Blender create Mesh node radio unit (-1, 0)
+13:35:40 | INFO: Blender create Mesh node radio unit (-1, 1)
+13:35:40 | INFO: Blender create Mesh node radio unit (-1, 2)
+13:35:40 | INFO: Blender create Mesh node radio unit (-1, 3)
+13:35:40 | INFO: Blender create Mesh node radio unit (-1, 4)
+13:35:40 | INFO: Blender create Mesh node sealed engine bay
+13:35:40 | INFO: Blender create Mesh node steering spoke 0
+13:35:40 | INFO: Blender create Mesh node steering spoke 120
+13:35:40 | INFO: Blender create Mesh node steering spoke 240
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L1 belt buckle
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L1 olive pad
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L1 seat pan
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L1 harness 0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L1 harness -0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L1 perforated back
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L1 suspension rail
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L2 belt buckle
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L2 olive pad
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L2 seat pan
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L2 harness 0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L2 harness -0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L2 perforated back
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L2 suspension rail
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L3 belt buckle
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L3 olive pad
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L3 seat pan
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L3 harness 0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L3 harness -0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L3 perforated back
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L3 suspension rail
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L4 belt buckle
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L4 olive pad
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L4 seat pan
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L4 harness 0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L4 harness -0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L4 perforated back
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L4 suspension rail
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L5 belt buckle
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L5 olive pad
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L5 seat pan
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L5 harness 0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L5 harness -0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L5 perforated back
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_L5 suspension rail
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R1 belt buckle
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R1 olive pad
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R1 seat pan
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R1 harness 0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R1 harness -0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R1 perforated back
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R1 suspension rail
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R2 belt buckle
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R2 olive pad
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R2 seat pan
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R2 harness 0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R2 harness -0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R2 perforated back
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R2 suspension rail
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R3 belt buckle
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R3 olive pad
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R3 seat pan
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R3 harness 0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R3 harness -0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R3 perforated back
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R3 suspension rail
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R4 belt buckle
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R4 olive pad
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R4 seat pan
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R4 harness 0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R4 harness -0.17
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R4 perforated back
+13:35:40 | INFO: Blender create Mesh node TROOP_SEAT_R4 suspension rail
+13:35:40 | INFO: Blender create Mesh node vent outlet 1 0
+13:35:40 | INFO: Blender create Mesh node vent outlet 1 1
+13:35:40 | INFO: Blender create Mesh node vent outlet 1 2
+13:35:40 | INFO: Blender create Mesh node vent outlet 1 3
+13:35:40 | INFO: Blender create Mesh node vent outlet 1 4
+13:35:40 | INFO: Blender create Mesh node vent outlet 1 5
+13:35:40 | INFO: Blender create Mesh node vent outlet 1 6
+13:35:40 | INFO: Blender create Mesh node vent outlet 1 7
+13:35:40 | INFO: Blender create Mesh node vent outlet 1 8
+13:35:40 | INFO: Blender create Mesh node vent outlet -1 0
+13:35:40 | INFO: Blender create Mesh node vent outlet -1 1
+13:35:40 | INFO: Blender create Mesh node vent outlet -1 2
+13:35:40 | INFO: Blender create Mesh node vent outlet -1 3
+13:35:40 | INFO: Blender create Mesh node vent outlet -1 4
+13:35:40 | INFO: Blender create Mesh node vent outlet -1 5
+13:35:40 | INFO: Blender create Mesh node vent outlet -1 6
+13:35:40 | INFO: Blender create Mesh node vent outlet -1 7
+13:35:40 | INFO: Blender create Mesh node vent outlet -1 8
+13:35:40 | INFO: Blender create Mesh node ramp grip (1, 0)
+13:35:40 | INFO: Blender create Mesh node ramp grip (1, 1)
+13:35:40 | INFO: Blender create Mesh node ramp grip (1, 2)
+13:35:40 | INFO: Blender create Mesh node ramp grip (1, 3)
+13:35:40 | INFO: Blender create Mesh node ramp grip (1, 4)
+13:35:40 | INFO: Blender create Mesh node ramp grip (-1, 0)
+13:35:40 | INFO: Blender create Mesh node ramp grip (-1, 1)
+13:35:40 | INFO: Blender create Mesh node ramp grip (-1, 2)
+13:35:40 | INFO: Blender create Mesh node ramp grip (-1, 3)
+13:35:40 | INFO: Blender create Mesh node ramp grip (-1, 4)
+13:35:40 | INFO: Blender create Mesh node ramp handrail 1
+13:35:40 | INFO: Blender create Mesh node ramp handrail -1
+13:35:40 | INFO: Blender create Mesh node ramp side 0.53
+13:35:40 | INFO: Blender create Mesh node ramp side -0.53
+13:35:40 | INFO: Blender create Mesh node ramp sill
+13:35:40 | INFO: Blender create Mesh node ramp top
+13:35:40 | INFO: Blender create Mesh node door hinge 1.24
+13:35:40 | INFO: Blender create Mesh node door hinge 2.12
+13:35:40 | INFO: Blender create Mesh node door inner pad
+13:35:40 | INFO: Blender create Mesh node door inside handle
+13:35:40 | INFO: Blender create Mesh node door outside handle
+13:35:40 | INFO: Blender create Mesh node ramp door leaf
+13:35:40 | INFO: Blender create Mesh node RAMP_ACTUATOR_1 rod
+13:35:40 | INFO: Blender create Mesh node RAMP_ACTUATOR_1 tube
+13:35:40 | INFO: Blender create Mesh node RAMP_ACTUATOR_-1 rod
+13:35:40 | INFO: Blender create Mesh node RAMP_ACTUATOR_-1 tube
+13:35:40 | INFO: Blender create Mesh node antenna socket 1
+13:35:40 | INFO: Blender create Mesh node antenna socket -1
+13:35:40 | INFO: Blender create Mesh node commander hatch gasket
+13:35:40 | INFO: Blender create Mesh node commander periscope body 0
+13:35:40 | INFO: Blender create Mesh node commander periscope body 1
+13:35:40 | INFO: Blender create Mesh node commander periscope body 2
+13:35:40 | INFO: Blender create Mesh node commander periscope glass 0
+13:35:40 | INFO: Blender create Mesh node commander periscope glass 1
+13:35:40 | INFO: Blender create Mesh node commander periscope glass 2
+13:35:40 | INFO: Blender create Mesh node commander grab handle
+13:35:40 | INFO: Blender create Mesh node commander hatch lid
+13:35:40 | INFO: Blender create Mesh node commander hinge 1
+13:35:40 | INFO: Blender create Mesh node commander hinge -1
+13:35:40 | INFO: Blender create Mesh node crew roof
+13:35:40 | INFO: Blender create Mesh node driver hatch gasket
+13:35:40 | INFO: Blender create Mesh node driver periscope body 0
+13:35:40 | INFO: Blender create Mesh node driver periscope body 1
+13:35:40 | INFO: Blender create Mesh node driver periscope body 2
+13:35:40 | INFO: Blender create Mesh node driver periscope glass 0
+13:35:40 | INFO: Blender create Mesh node driver periscope glass 1
+13:35:40 | INFO: Blender create Mesh node driver periscope glass 2
+13:35:41 | INFO: Blender create Mesh node driver grab handle
+13:35:41 | INFO: Blender create Mesh node driver hatch lid
+13:35:41 | INFO: Blender create Mesh node driver hinge 1
+13:35:41 | INFO: Blender create Mesh node driver hinge -1
+13:35:41 | INFO: Blender create Mesh node glacis roof transition
+13:35:41 | INFO: Blender create Mesh node interior ceiling lamp 1.1
+13:35:41 | INFO: Blender create Mesh node interior ceiling lamp 2.4
+13:35:41 | INFO: Blender create Mesh node interior ceiling lamp -0.1
+13:35:41 | INFO: Blender create Mesh node optics lens
+13:35:41 | INFO: Blender create Mesh node remote station base
+13:35:41 | INFO: Blender create Mesh node remote station body
+13:35:41 | INFO: Blender create Mesh node remote station optics
+13:35:41 | INFO: Blender create Mesh node remote station receiver
+13:35:41 | INFO: Blender create Mesh node roof centre fore
+13:35:41 | INFO: Blender create Mesh node roof electronics 1
+13:35:41 | INFO: Blender create Mesh node roof electronics -1
+13:35:41 | INFO: Blender create Mesh node roof rack (1, 0.36)
+13:35:41 | INFO: Blender create Mesh node roof rack (1, -0.95)
+13:35:41 | INFO: Blender create Mesh node roof rack (-1, 0.36)
+13:35:41 | INFO: Blender create Mesh node roof rack (-1, -0.95)
+13:35:41 | INFO: Blender create Mesh node roof rack top 1
+13:35:41 | INFO: Blender create Mesh node roof rack top -1
+13:35:41 | INFO: Blender create Mesh node sensor face 1
+13:35:41 | INFO: Blender create Mesh node sensor face -1
+13:35:41 | INFO: Blender create Mesh node stepped roof transition
+13:35:41 | INFO: Blender create Mesh node troop roof
+13:35:41 | INFO: Blender create Mesh node troop hatch half -1
+13:35:41 | INFO: Blender create Mesh node troop hatch handle -1
+13:35:41 | INFO: Blender create Mesh node troop hatch hinge (-1, 1.08)
+13:35:41 | INFO: Blender create Mesh node troop hatch hinge (-1, 1.92)
+13:35:41 | INFO: Blender create Mesh node troop hatch half 1
+13:35:41 | INFO: Blender create Mesh node troop hatch handle 1
+13:35:41 | INFO: Blender create Mesh node troop hatch hinge (1, 1.08)
+13:35:41 | INFO: Blender create Mesh node troop hatch hinge (1, 1.92)
+13:35:41 | INFO: Blender create Mesh node visual barrel
+13:35:41 | INFO: Blender create Mesh node WHEEL_L1 hub
+13:35:41 | INFO: Blender create Mesh node WHEEL_L1 lug 0
+13:35:41 | INFO: Blender create Mesh node WHEEL_L1 lug 1
+13:35:41 | INFO: Blender create Mesh node WHEEL_L1 lug 2
+13:35:41 | INFO: Blender create Mesh node WHEEL_L1 lug 3
+13:35:41 | INFO: Blender create Mesh node WHEEL_L1 lug 4
+13:35:41 | INFO: Blender create Mesh node WHEEL_L1 lug 5
+13:35:41 | INFO: Blender create Mesh node WHEEL_L1 lug 6
+13:35:41 | INFO: Blender create Mesh node WHEEL_L1 lug 7
+13:35:41 | INFO: Blender create Mesh node WHEEL_L1 lug 8
+13:35:41 | INFO: Blender create Mesh node WHEEL_L1 lug 9
+13:35:41 | INFO: Blender create Mesh node WHEEL_L1 rim
+13:35:41 | INFO: Blender create Mesh node WHEEL_L1 rim lip
+13:35:41 | INFO: Blender create Mesh node WHEEL_L1 tyre
+13:35:41 | INFO: Blender create Mesh node WHEEL_L2 hub
+13:35:41 | INFO: Blender create Mesh node WHEEL_L2 lug 0
+13:35:41 | INFO: Blender create Mesh node WHEEL_L2 lug 1
+13:35:41 | INFO: Blender create Mesh node WHEEL_L2 lug 2
+13:35:41 | INFO: Blender create Mesh node WHEEL_L2 lug 3
+13:35:41 | INFO: Blender create Mesh node WHEEL_L2 lug 4
+13:35:41 | INFO: Blender create Mesh node WHEEL_L2 lug 5
+13:35:41 | INFO: Blender create Mesh node WHEEL_L2 lug 6
+13:35:41 | INFO: Blender create Mesh node WHEEL_L2 lug 7
+13:35:41 | INFO: Blender create Mesh node WHEEL_L2 lug 8
+13:35:41 | INFO: Blender create Mesh node WHEEL_L2 lug 9
+13:35:41 | INFO: Blender create Mesh node WHEEL_L2 rim
+13:35:41 | INFO: Blender create Mesh node WHEEL_L2 rim lip
+13:35:41 | INFO: Blender create Mesh node WHEEL_L2 tyre
+13:35:41 | INFO: Blender create Mesh node WHEEL_L3 hub
+13:35:41 | INFO: Blender create Mesh node WHEEL_L3 lug 0
+13:35:41 | INFO: Blender create Mesh node WHEEL_L3 lug 1
+13:35:41 | INFO: Blender create Mesh node WHEEL_L3 lug 2
+13:35:41 | INFO: Blender create Mesh node WHEEL_L3 lug 3
+13:35:41 | INFO: Blender create Mesh node WHEEL_L3 lug 4
+13:35:41 | INFO: Blender create Mesh node WHEEL_L3 lug 5
+13:35:41 | INFO: Blender create Mesh node WHEEL_L3 lug 6
+13:35:41 | INFO: Blender create Mesh node WHEEL_L3 lug 7
+13:35:41 | INFO: Blender create Mesh node WHEEL_L3 lug 8
+13:35:41 | INFO: Blender create Mesh node WHEEL_L3 lug 9
+13:35:41 | INFO: Blender create Mesh node WHEEL_L3 rim
+13:35:41 | INFO: Blender create Mesh node WHEEL_L3 rim lip
+13:35:41 | INFO: Blender create Mesh node WHEEL_L3 tyre
+13:35:41 | INFO: Blender create Mesh node WHEEL_L4 hub
+13:35:41 | INFO: Blender create Mesh node WHEEL_L4 lug 0
+13:35:41 | INFO: Blender create Mesh node WHEEL_L4 lug 1
+13:35:41 | INFO: Blender create Mesh node WHEEL_L4 lug 2
+13:35:41 | INFO: Blender create Mesh node WHEEL_L4 lug 3
+13:35:41 | INFO: Blender create Mesh node WHEEL_L4 lug 4
+13:35:41 | INFO: Blender create Mesh node WHEEL_L4 lug 5
+13:35:41 | INFO: Blender create Mesh node WHEEL_L4 lug 6
+13:35:41 | INFO: Blender create Mesh node WHEEL_L4 lug 7
+13:35:41 | INFO: Blender create Mesh node WHEEL_L4 lug 8
+13:35:41 | INFO: Blender create Mesh node WHEEL_L4 lug 9
+13:35:41 | INFO: Blender create Mesh node WHEEL_L4 rim
+13:35:41 | INFO: Blender create Mesh node WHEEL_L4 rim lip
+13:35:41 | INFO: Blender create Mesh node WHEEL_L4 tyre
+13:35:41 | INFO: Blender create Mesh node WHEEL_R1 hub
+13:35:41 | INFO: Blender create Mesh node WHEEL_R1 lug 0
+13:35:41 | INFO: Blender create Mesh node WHEEL_R1 lug 1
+13:35:41 | INFO: Blender create Mesh node WHEEL_R1 lug 2
+13:35:41 | INFO: Blender create Mesh node WHEEL_R1 lug 3
+13:35:41 | INFO: Blender create Mesh node WHEEL_R1 lug 4
+13:35:41 | INFO: Blender create Mesh node WHEEL_R1 lug 5
+13:35:41 | INFO: Blender create Mesh node WHEEL_R1 lug 6
+13:35:41 | INFO: Blender create Mesh node WHEEL_R1 lug 7
+13:35:41 | INFO: Blender create Mesh node WHEEL_R1 lug 8
+13:35:41 | INFO: Blender create Mesh node WHEEL_R1 lug 9
+13:35:41 | INFO: Blender create Mesh node WHEEL_R1 rim
+13:35:41 | INFO: Blender create Mesh node WHEEL_R1 rim lip
+13:35:41 | INFO: Blender create Mesh node WHEEL_R1 tyre
+13:35:41 | INFO: Blender create Mesh node WHEEL_R2 hub
+13:35:41 | INFO: Blender create Mesh node WHEEL_R2 lug 0
+13:35:41 | INFO: Blender create Mesh node WHEEL_R2 lug 1
+13:35:41 | INFO: Blender create Mesh node WHEEL_R2 lug 2
+13:35:41 | INFO: Blender create Mesh node WHEEL_R2 lug 3
+13:35:41 | INFO: Blender create Mesh node WHEEL_R2 lug 4
+13:35:41 | INFO: Blender create Mesh node WHEEL_R2 lug 5
+13:35:41 | INFO: Blender create Mesh node WHEEL_R2 lug 6
+13:35:41 | INFO: Blender create Mesh node WHEEL_R2 lug 7
+13:35:41 | INFO: Blender create Mesh node WHEEL_R2 lug 8
+13:35:41 | INFO: Blender create Mesh node WHEEL_R2 lug 9
+13:35:41 | INFO: Blender create Mesh node WHEEL_R2 rim
+13:35:41 | INFO: Blender create Mesh node WHEEL_R2 rim lip
+13:35:41 | INFO: Blender create Mesh node WHEEL_R2 tyre
+13:35:41 | INFO: Blender create Mesh node WHEEL_R3 hub
+13:35:41 | INFO: Blender create Mesh node WHEEL_R3 lug 0
+13:35:41 | INFO: Blender create Mesh node WHEEL_R3 lug 1
+13:35:41 | INFO: Blender create Mesh node WHEEL_R3 lug 2
+13:35:41 | INFO: Blender create Mesh node WHEEL_R3 lug 3
+13:35:41 | INFO: Blender create Mesh node WHEEL_R3 lug 4
+13:35:41 | INFO: Blender create Mesh node WHEEL_R3 lug 5
+13:35:41 | INFO: Blender create Mesh node WHEEL_R3 lug 6
+13:35:41 | INFO: Blender create Mesh node WHEEL_R3 lug 7
+13:35:41 | INFO: Blender create Mesh node WHEEL_R3 lug 8
+13:35:41 | INFO: Blender create Mesh node WHEEL_R3 lug 9
+13:35:41 | INFO: Blender create Mesh node WHEEL_R3 rim
+13:35:41 | INFO: Blender create Mesh node WHEEL_R3 rim lip
+13:35:41 | INFO: Blender create Mesh node WHEEL_R3 tyre
+13:35:41 | INFO: Blender create Mesh node WHEEL_R4 hub
+13:35:41 | INFO: Blender create Mesh node WHEEL_R4 lug 0
+13:35:41 | INFO: Blender create Mesh node WHEEL_R4 lug 1
+13:35:41 | INFO: Blender create Mesh node WHEEL_R4 lug 2
+13:35:41 | INFO: Blender create Mesh node WHEEL_R4 lug 3
+13:35:41 | INFO: Blender create Mesh node WHEEL_R4 lug 4
+13:35:41 | INFO: Blender create Mesh node WHEEL_R4 lug 5
+13:35:41 | INFO: Blender create Mesh node WHEEL_R4 lug 6
+13:35:41 | INFO: Blender create Mesh node WHEEL_R4 lug 7
+13:35:41 | INFO: Blender create Mesh node WHEEL_R4 lug 8
+13:35:41 | INFO: Blender create Mesh node WHEEL_R4 lug 9
+13:35:41 | INFO: Blender create Mesh node WHEEL_R4 rim
+13:35:41 | INFO: Blender create Mesh node WHEEL_R4 rim lip
+13:35:41 | INFO: Blender create Mesh node WHEEL_R4 tyre
+13:35:41 | INFO: glTF import finished in 1.79s
+EITAN_MODEL_CHECK_PASS {"dimensions_m_xyz": [3.0, 8.00950002670288, 3.0000264644622803], "seats": 12, "wheels": 8, "ramp_continuous_min_z_mm": 9.80564912499593, "folded_pans_rising": 9, "actuator_endpoint_max_error_mm": 0.0002457562461863554, "passed": true}
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

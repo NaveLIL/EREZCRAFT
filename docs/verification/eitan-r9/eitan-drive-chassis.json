@@ -1,0 +1,1265 @@
+{
+  "dh_loaded": true,
+  "offroad_loaded": true,
+  "started_utc": "2026-10-30T12:02:40.925481900Z",
+  "mode": "chassis",
+  "phase": 15,
+  "owner_profile_used": false,
+  "geometry_sha256": "f3dbf647fb052269474e81de46266f3ad702574ed72a6c6b188def47ffc8899c",
+  "samples": [
+    {
+      "x": -0.0010984198860337635,
+      "y": 200.33540896375217,
+      "z": 0.002214153691272258,
+      "speed": 0.00021356935,
+      "client_fps": 59,
+      "spring": 5,
+      "anchor": 0.9173715202271837,
+      "brake": true
+    },
+    {
+      "x": -0.0023669573441625763,
+      "y": 200.33419274034406,
+      "z": -0.07300432275197033,
+      "speed": 0.35611323,
+      "client_fps": 53,
+      "spring": 5,
+      "anchor": 0.9187752245128054,
+      "brake": false
+    },
+    {
+      "x": -0.04572954873010185,
+      "y": 200.40200391097926,
+      "z": -0.948069484226765,
+      "speed": 2.3434083,
+      "client_fps": 53,
+      "spring": 5,
+      "anchor": 0.9332950649917024,
+      "brake": false
+    },
+    {
+      "x": -0.06350140867861148,
+      "y": 200.56815670505492,
+      "z": -3.0194102420601765,
+      "speed": 4.768135,
+      "client_fps": 49,
+      "spring": 5,
+      "anchor": 0.9932950375735659,
+      "brake": false
+    },
+    {
+      "x": -0.022203288752481676,
+      "y": 200.75585174079188,
+      "z": -6.30261962576014,
+      "speed": 6.985562,
+      "client_fps": 49,
+      "spring": 5,
+      "anchor": 1.0532950101554293,
+      "brake": false
+    },
+    {
+      "x": 0.044143532840605904,
+      "y": 201.12518729617764,
+      "z": -10.175197352746112,
+      "speed": 7.7924924,
+      "client_fps": 47,
+      "spring": 5,
+      "anchor": 1.1132950013637442,
+      "brake": false
+    },
+    {
+      "x": 0.1109354954633673,
+      "y": 201.28995759989058,
+      "z": -14.077512518718704,
+      "speed": 7.8924,
+      "client_fps": 47,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": 0.15158215500418737,
+      "y": 200.67245775809937,
+      "z": -17.855866304584524,
+      "speed": 7.9703484,
+      "client_fps": 55,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": 0.16659460727146835,
+      "y": 200.4484538287562,
+      "z": -19.46444232416348,
+      "speed": 8.054938,
+      "client_fps": 55,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": 0.19584259496805742,
+      "y": 200.32875307093357,
+      "z": -20.962799890638145,
+      "speed": 0.7653395,
+      "client_fps": 55,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": true
+    },
+    {
+      "x": 0.19603348651169938,
+      "y": 200.33016753525558,
+      "z": -20.961194608291752,
+      "speed": 0.020899132,
+      "client_fps": 55,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": true
+    },
+    {
+      "x": 0.19590853990562535,
+      "y": 200.3301673423717,
+      "z": -20.955701383186753,
+      "speed": 0.011122797,
+      "client_fps": 55,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": true
+    },
+    {
+      "x": 0.19577990623990468,
+      "y": 200.33016734029624,
+      "z": -20.95020820518309,
+      "speed": 0.0109911645,
+      "client_fps": 58,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": true
+    },
+    {
+      "x": 0.19565122446324662,
+      "y": 200.33016734031233,
+      "z": -20.944715028062408,
+      "speed": 0.010989393,
+      "client_fps": 58,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": true
+    },
+    {
+      "x": 0.19552254268659075,
+      "y": 200.33016734032842,
+      "z": -20.93922185094174,
+      "speed": 0.010989369,
+      "client_fps": 56,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": true
+    },
+    {
+      "x": 0.19543715279697996,
+      "y": 200.33016249724278,
+      "z": -20.934908349342347,
+      "speed": 0.009160329,
+      "client_fps": 56,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": true
+    },
+    {
+      "x": 0.18688487719240224,
+      "y": 200.32512501712566,
+      "z": -21.042081286468395,
+      "speed": 0.4705833,
+      "client_fps": 59,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -0.038618541832638076,
+      "y": 200.27490701909886,
+      "z": -21.92648931244903,
+      "speed": 2.3817618,
+      "client_fps": 59,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -0.7961872700978105,
+      "y": 200.17907125742116,
+      "z": -23.883797044030345,
+      "speed": 4.8363914,
+      "client_fps": 57,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -2.4740942071798515,
+      "y": 200.11887835503046,
+      "z": -26.715091710977504,
+      "speed": 6.983167,
+      "client_fps": 57,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -5.017182215423629,
+      "y": 200.10553854457012,
+      "z": -29.538261971332524,
+      "speed": 7.7241693,
+      "client_fps": 56,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -8.216355328498382,
+      "y": 200.1054621257241,
+      "z": -31.845903938833168,
+      "speed": 7.940507,
+      "client_fps": 56,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -11.873315615914038,
+      "y": 200.10545171957278,
+      "z": -33.43482583849534,
+      "speed": 8.000513,
+      "client_fps": 56,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -15.797370799627767,
+      "y": 200.10543780873903,
+      "z": -34.20505659737121,
+      "speed": 8.017032,
+      "client_fps": 56,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -18.64702009025629,
+      "y": 200.10593167246896,
+      "z": -34.22105249783759,
+      "speed": 7.63056E-06,
+      "client_fps": 58,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": true
+    },
+    {
+      "x": -18.487358474205465,
+      "y": 200.10590924335415,
+      "z": -34.21152179921988,
+      "speed": 0.6361029,
+      "client_fps": 60,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -17.575747218095792,
+      "y": 200.10613610164324,
+      "z": -34.157629200954084,
+      "speed": 2.1594872,
+      "client_fps": 60,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -16.270407560387444,
+      "y": 200.10617013046402,
+      "z": -34.08144616992373,
+      "speed": 2.702572,
+      "client_fps": 59,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -14.859995595088508,
+      "y": 200.10618939712037,
+      "z": -33.99963986588282,
+      "speed": 2.841262,
+      "client_fps": 59,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -13.421636624593413,
+      "y": 200.1061864125725,
+      "z": -33.91610634516766,
+      "speed": 2.8876293,
+      "client_fps": 59,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -11.97590187031164,
+      "y": 200.1061856275633,
+      "z": -33.832357554861154,
+      "speed": 2.8979592,
+      "client_fps": 59,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -10.52817442476128,
+      "y": 200.10618541939917,
+      "z": -33.74860191108784,
+      "speed": 2.9008102,
+      "client_fps": 59,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -9.07993097014848,
+      "y": 200.106185363203,
+      "z": -33.66484626342918,
+      "speed": 2.9016147,
+      "client_fps": 59,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    },
+    {
+      "x": -7.631446915680784,
+      "y": 200.1061853485656,
+      "z": -33.58109059921162,
+      "speed": 2.9018044,
+      "client_fps": 59,
+      "spring": 5,
+      "anchor": 1.1468402383983034,
+      "brake": false
+    }
+  ],
+  "mass": 24.18173825624999,
+  "physical_hubs_checked": 8,
+  "boarded_by_walking": true,
+  "boarding_walk_ticks": 81,
+  "seat_hit_pos": "20481031, 129, 20481030",
+  "seat_hit_location": "(2.0481031624954797E7, 129.52854548014645, 2.048103025E7)",
+  "seat_client_pose": "CROUCHING",
+  "driver_mounted_by_native_click": true,
+  "forward_distance_m": 19.067829289284088,
+  "forward_ticks": 73,
+  "turn_degrees": 82.78117299009614,
+  "reverse_distance_m": 12.339960353636759,
+  "simultaneous_passenger_actors": 12,
+  "independent_hatches_checked": true,
+  "saved_real_driver_root_vehicle": true,
+  "saved_fuel": 12147,
+  "saved_lights": true,
+  "saved_motion": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "saved_x": -5.731581270378,
+  "saved_y": 200.10593167240393,
+  "saved_z": -33.47173876751065,
+  "saved": true,
+  "passed": true,
+  "error": "",
+  "peak_speed_m_s": 8.105263710021973,
+  "max_tilt_rad": 0.11800875937942547,
+  "max_front_wheel_rise_m": 0.0,
+  "view_trace": {
+    "frames": 2184,
+    "max_eye_residual_m": 0.0,
+    "rest_max_eye_residual_m": 0.0,
+    "phase_max_m": {
+      "5": 0.0,
+      "6": 0.0,
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "10": 0.0,
+      "11": 0.0,
+      "12": 0.0,
+      "13": 0.0,
+      "14": 0.0,
+      "15": 0.0
+    },
+    "series": [
+      {
+        "phase": 5,
+        "frame": 20,
+        "speed": 0.00013254938,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 5,
+        "frame": 40,
+        "speed": 4.223617E-06,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 5,
+        "frame": 60,
+        "speed": 2.0705133E-07,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 6,
+        "frame": 80,
+        "speed": 8.615595E-05,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 6,
+        "frame": 100,
+        "speed": 5.6003257E-05,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 6,
+        "frame": 120,
+        "speed": 0.00013254768,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 6,
+        "frame": 140,
+        "speed": 5.600137E-05,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 6,
+        "frame": 160,
+        "speed": 8.615595E-05,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 6,
+        "frame": 180,
+        "speed": 5.600137E-05,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 6,
+        "frame": 200,
+        "speed": 1.7844543E-06,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 6,
+        "frame": 220,
+        "speed": 8.747802E-08,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 6,
+        "frame": 240,
+        "speed": 2.3660577E-05,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 7,
+        "frame": 260,
+        "speed": 7.5393194E-07,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 7,
+        "frame": 280,
+        "speed": 0.14367378,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 7,
+        "frame": 300,
+        "speed": 1.2703805,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 7,
+        "frame": 320,
+        "speed": 3.188014,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 7,
+        "frame": 340,
+        "speed": 5.472969,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 7,
+        "frame": 360,
+        "speed": 7.054924,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 7,
+        "frame": 380,
+        "speed": 6.360745,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 7,
+        "frame": 400,
+        "speed": 7.9334254,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 7,
+        "frame": 420,
+        "speed": 7.794158,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 7,
+        "frame": 440,
+        "speed": 7.9909983,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 8,
+        "frame": 460,
+        "speed": 6.281146,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 8,
+        "frame": 480,
+        "speed": 0.43541178,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 8,
+        "frame": 500,
+        "speed": 0.034449734,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 8,
+        "frame": 520,
+        "speed": 0.012151962,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 8,
+        "frame": 540,
+        "speed": 0.009248441,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 8,
+        "frame": 560,
+        "speed": 0.009314139,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 8,
+        "frame": 580,
+        "speed": 0.011276686,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 8,
+        "frame": 600,
+        "speed": 0.010980741,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 8,
+        "frame": 620,
+        "speed": 0.010762302,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 8,
+        "frame": 640,
+        "speed": 0.0065765157,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 9,
+        "frame": 660,
+        "speed": 0.01259224,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 9,
+        "frame": 680,
+        "speed": 0.62951636,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 9,
+        "frame": 700,
+        "speed": 2.0764568,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 9,
+        "frame": 720,
+        "speed": 3.5888486,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 9,
+        "frame": 740,
+        "speed": 5.3857446,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 9,
+        "frame": 760,
+        "speed": 6.8455186,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 9,
+        "frame": 780,
+        "speed": 6.6847296,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 9,
+        "frame": 800,
+        "speed": 7.846549,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 9,
+        "frame": 820,
+        "speed": 8.02279,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 9,
+        "frame": 840,
+        "speed": 7.9938674,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 9,
+        "frame": 860,
+        "speed": 7.9532475,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 10,
+        "frame": 880,
+        "speed": 8.030841,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 10,
+        "frame": 900,
+        "speed": 2.191413,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 10,
+        "frame": 920,
+        "speed": 0.15063158,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 10,
+        "frame": 940,
+        "speed": 0.007564034,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 10,
+        "frame": 960,
+        "speed": 0.0003708831,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 10,
+        "frame": 980,
+        "speed": 1.8183156E-05,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 10,
+        "frame": 1000,
+        "speed": 1.3713534E-06,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 10,
+        "frame": 1020,
+        "speed": 6.722687E-08,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 10,
+        "frame": 1040,
+        "speed": 3.2956142E-09,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 10,
+        "frame": 1060,
+        "speed": 0.000289366,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 10,
+        "frame": 1080,
+        "speed": 2.1823664E-05,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 11,
+        "frame": 1100,
+        "speed": 0.021307046,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 11,
+        "frame": 1120,
+        "speed": 0.53962654,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 11,
+        "frame": 1140,
+        "speed": 1.8172243,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 11,
+        "frame": 1160,
+        "speed": 2.4473906,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 11,
+        "frame": 1180,
+        "speed": 2.2322066,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 11,
+        "frame": 1200,
+        "speed": 2.8259563,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 11,
+        "frame": 1220,
+        "speed": 2.87307,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 11,
+        "frame": 1240,
+        "speed": 2.8907676,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 11,
+        "frame": 1260,
+        "speed": 2.8982944,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 11,
+        "frame": 1280,
+        "speed": 2.9033995,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 11,
+        "frame": 1300,
+        "speed": 2.9034092,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 11,
+        "frame": 1320,
+        "speed": 2.903548,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 11,
+        "frame": 1340,
+        "speed": 2.9038455,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 11,
+        "frame": 1360,
+        "speed": 2.904677,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 12,
+        "frame": 1380,
+        "speed": 2.901807,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 12,
+        "frame": 1400,
+        "speed": 1.3639623,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 12,
+        "frame": 1420,
+        "speed": 0.19127895,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 12,
+        "frame": 1440,
+        "speed": 0.009376931,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 12,
+        "frame": 1460,
+        "speed": 0.00045967853,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 12,
+        "frame": 1480,
+        "speed": 7.6166056E-05,
+        "eye_residual_m": 0.0,
+        "rest": false
+      },
+      {
+        "phase": 12,
+        "frame": 1500,
+        "speed": 3.7338336E-06,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 12,
+        "frame": 1520,
+        "speed": 1.8304105E-07,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 12,
+        "frame": 1540,
+        "speed": 9.428916E-05,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 12,
+        "frame": 1560,
+        "speed": 7.1111835E-06,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 12,
+        "frame": 1580,
+        "speed": 3.4860645E-07,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 12,
+        "frame": 1600,
+        "speed": 5.9697162E-05,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 13,
+        "frame": 1620,
+        "speed": 3.9784958E-05,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 13,
+        "frame": 1640,
+        "speed": 1.9503493E-06,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 13,
+        "frame": 1660,
+        "speed": 2.5892896E-05,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 13,
+        "frame": 1680,
+        "speed": 0.0050456068,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 14,
+        "frame": 1700,
+        "speed": 0.00018757883,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 14,
+        "frame": 1720,
+        "speed": 9.298937E-06,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 14,
+        "frame": 1740,
+        "speed": 4.6024368E-07,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 14,
+        "frame": 1760,
+        "speed": 1.5650599E-08,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 14,
+        "frame": 1780,
+        "speed": 1.1566991E-09,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 14,
+        "frame": 1800,
+        "speed": 5.6704023E-11,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 14,
+        "frame": 1820,
+        "speed": 0.00022310842,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 1840,
+        "speed": 1.0937283E-05,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 1860,
+        "speed": 8.2487776E-07,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 1880,
+        "speed": 4.0437385E-08,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 1900,
+        "speed": 1.9823327E-09,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 1920,
+        "speed": 1.4950534E-10,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 1940,
+        "speed": 7.329092E-12,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 1960,
+        "speed": 3.5928877E-13,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 1980,
+        "speed": 2.7097158E-14,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 2000,
+        "speed": 1.3283645E-15,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 2020,
+        "speed": 6.511944E-17,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 2040,
+        "speed": 3.192304E-18,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 2060,
+        "speed": 2.4076004E-19,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 2080,
+        "speed": 1.18026056E-20,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 2100,
+        "speed": 5.785906E-22,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 2120,
+        "speed": 2.836383E-23,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 2140,
+        "speed": 2.1391687E-24,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 2160,
+        "speed": 1.0486692E-25,
+        "eye_residual_m": 0.0,
+        "rest": true
+      },
+      {
+        "phase": 15,
+        "frame": 2180,
+        "speed": 5.1408155E-27,
+        "eye_residual_m": 0.0,
+        "rest": true
+      }
+    ]
+  },
+  "fuel_ticks": 12147,
+  "controller": "20481032, 129, 20481030",
+  "origin": "20481032, 128, 20481032",
+  "body_uuid": "fbda9607-0096-4bea-b0d5-484e145f7c0c",
+  "process_exit_code": 0,
+  "runtime_source_sha256": {
+    "src/main/java/pro/erez/interstice/vehicle/EitanData.java": "6c8ac383864487cc51e54e4a362bd010e8d195e98842cf8d71cee1ae284ad4a5",
+    "src/main/java/pro/erez/interstice/mixin/EitanWheelContactMixin.java": "1f3f4ff6e559f7724a3d155ae388c4f819a968ed41b0dad966db849213d4582d",
+    "src/main/java/pro/erez/interstice/ship/SkatAssembly.java": "fccc0f392b70b04b120270dcc8fe489d5479ed69d0f78f2e4d3efe8953d26029",
+    "src/main/java/pro/erez/interstice/ship/SkatBlueprintItem.java": "85b3c664f35dbacf9b30d6e2b8ae2d74f51a70788b6757d47c4f65b08e3cb8c0",
+    "src/main/java/pro/erez/interstice/client/EitanCameras.java": "31340fa7d3727d6835beabbea2327c5a4da60d53691787a2a048f4df93393169",
+    "src/main/resources/interstice.mixins.json": "57f20a3e29df87a3ed13c524b654b4833eb565b521d9d4c69caf1b2429345093",
+    "src/main/java/pro/erez/interstice/mixin/EitanPassengerLoadMixin.java": "d727c2e1d4ecfb43af37527c53650ef07f7b54b0be8162258f18518844da2a97",
+    "src/main/java/pro/erez/interstice/vehicle/EitanPreview.java": "d67fae093cb1feb9dc0b10f51b5ba3be68c13cb0b6d285412ad034dadd553218",
+    "src/main/java/pro/erez/interstice/vehicle/EitanSeatEntity.java": "b8e68777174dcf38f560e779b3fa9429d86ab4bf4fe1f708d6224a346856ec83",
+    "src/main/java/pro/erez/interstice/vehicle/EitanPreviewData.java": "5fbecce8fdb7f7b994a853980dd4e270daaa0a395c3b8c4242031c2911a21d62",
+    "src/main/java/pro/erez/interstice/vehicle/VehiclesBootstrap.java": "14232f8c961ce246b37787d07331a929bc252fa7d2788f0bf91de1655adc59dc",
+    "src/main/java/pro/erez/interstice/ship/SkatSeatBlock.java": "5bff7d09fe0b1b970613777003c79c63a4a02e54373bbd6f4703616a82fad7b7",
+    "src/main/java/pro/erez/interstice/ship/SkatPlotLighting.java": "05b66bb47441e475323d090dfa7f2e93c5b66f6e597b12526863f87c646cfabb",
+    "src/main/java/pro/erez/interstice/mixin/EitanIrisCameraMixin.java": "8a304d5256a7d4b674bfb45afaadf9b01d11f3e78393f3ceee2e1f9d158756ea",
+    "src/main/java/pro/erez/interstice/vehicle/EitanVehicles.java": "fb676054e354bc0de8352aabf94843c2ac4a0ea4180a56dbb05a353b7cf0692b",
+    "src/main/java/pro/erez/interstice/client/VehicleHighlight.java": "d01eced22eab61c1a73cfb06503ffb841486c4944b19d0dddc70c9c3593e6a00",
+    "src/main/java/pro/erez/interstice/vehicle/EitanDynamics.java": "793d53fa000153302132c5398bf5a959d454443bc305f6d895d768ba318c738e",
+    "src/main/java/pro/erez/interstice/vehicle/EitanAssembly.java": "28b3acb9f22e38e83ab5f2c32c3a1400c4f5ecb7fb23c1a24a99fd7d9134894e",
+    "src/main/java/pro/erez/interstice/vehicle/VehicleMetrics.java": "64f551e092c0e63aebda1db60eef7d7bf6eec49c10bdd1e6bccc73d0da4c3400",
+    "src/main/java/pro/erez/interstice/vehicle/EitanController.java": "f3714fca6f7a6ca945584ed6b4f4ed7a12af0ad9b847d196141eb7d721169899",
+    "src/main/java/pro/erez/interstice/client/EitanVehicleModels.java": "536a7d0602468ae724426027ca63273fd063c80268569b6564c312e12acf4cc7",
+    "src/main/java/pro/erez/interstice/ship/SkatLampBlock.java": "25528f5b290c411bc81e54e48e17ef77b36b5158b0d66c38f898fb282cdc4880",
+    "src/main/java/pro/erez/interstice/ship/SkatCargoMenu.java": "64ecf2d2ff38475e5f9f540ad7560448e78335170059e6f73034617ccf5b9930",
+    "src/main/java/pro/erez/interstice/client/EitanScreen.java": "c79aa882090d342d09b2c6ac3827e499265be2e25dbe7c5c08b82c5888da2d51",
+    "src/main/java/pro/erez/interstice/vehicle/EitanBlock.java": "1fd441f4199231de547844f7e88eb50c7f607da1f6f9b3033c489d67440b2d78",
+    "src/main/java/pro/erez/interstice/client/SkatGlassSprite.java": "195edf9e82dca4cde493f9a09aef52be7d6d1e44445ba2488b75a3d78b0f0811",
+    "src/main/java/pro/erez/interstice/ship/SkatSeatEntity.java": "c797282a63459de2fcacab1ff391a6513e67d03822612cef2963a2043c1c902d",
+    "src/main/java/pro/erez/interstice/client/VehicleClientAccess.java": "18ec3aee67e2e1448667c562c9fd1fd307915db429b53b2c02d9785cf11d6f67",
+    "src/main/java/pro/erez/interstice/mixin/SkatChunkMapAccessor.java": "d525612d0665cdd0029a29eab9bd67755fd72ae82e35eac76e75b9452e2e3d8f",
+    "src/main/java/pro/erez/interstice/ship/SkatSpeedometer.java": "48a49bd795cb93c0bddbc6b7180ece1754493d3d14344cda7d094f3f549cdbd2",
+    "src/main/java/pro/erez/interstice/client/EitanRenderer.java": "af268dfe1428d61bc9a05c6fcd52e176ab758e430815dbe0d1ef02ef2d914195",
+    "src/main/java/pro/erez/interstice/mixin/EitanGameRendererAccess.java": "1f22aeca485f2d39223701d02d7a8eb2ed7356f51351fd699a2e7711584c3880",
+    "src/main/java/pro/erez/interstice/ship/SkatHelmEntity.java": "0841ca3e920c1d4fc9ac80f1de1ecaeb5a8d0c54f8b9d95552ce1a1c551bbade",
+    "src/main/java/pro/erez/interstice/client/SkatLightsClient.java": "6a47ba0a4450248f1693c1ed2f9f85fe20651eafe8e1a488856d05ed1342243b",
+    "src/main/java/pro/erez/interstice/mixin/EitanStepClearanceMixin.java": "86ea3f8d56def2bf1737d0b167adc0fb5e0f96fbcf018d302c2a40db454443e3",
+    "src/main/java/pro/erez/interstice/ship/SkatContainerBlock.java": "bc2d7b2dd757b4f70daf8673f52dd870d5166c524f8a7f5583ab4647816ad910",
+    "src/main/java/pro/erez/interstice/ship/SkatEngineEntity.java": "141e39be9fba044f755b2c3b7f7da7cfcb16ade2c0f60a91bc3732d775cadcad",
+    "src/main/java/pro/erez/interstice/client/SkatCargoScreen.java": "d124fd9bc4f2903d16854dde02b624bbc5837bf729e1aee6e83132c7c8afc0de",
+    "src/main/java/pro/erez/interstice/ship/SkatPropellerEntity.java": "592cd87dba63d73fecd901c56c3403c2f9e0761d9b2405f3fafafb6b63a762a3",
+    "src/main/java/pro/erez/interstice/client/EitanClient.java": "49851587eca842d5bd09d839d03c0dd4a625ef8c2173397083c0425684d7cd6d",
+    "src/main/java/pro/erez/interstice/ship/SkatPlayerLogin.java": "40f3b1c7bd4baf606e4458e08bd44913d31ec9918e94ee3dd0e8a447026f34f0",
+    "src/main/java/pro/erez/interstice/ship/SkatShips.java": "37069de30387d00d719a4b5ca76d8317bbf71b9f6a586fda1bd54c293dc097f0",
+    "src/main/java/pro/erez/interstice/client/SkatModels.java": "25185f584dc305abff6b01f9dfdeab999746d5fc7d2ed24cb3a440d152c3cdac",
+    "src/main/java/pro/erez/interstice/client/EitanModels.java": "baf6279834946da97b42eb2e5ab4d9fbd7796563afc24d8d678ddb49f38c8616",
+    "src/main/java/pro/erez/interstice/ship/SkatLighting.java": "66561d6df50dbe7e98c9d1c05dfc24ef2c2967e049d2e7b49345676f5b02eecd",
+    "src/main/java/pro/erez/interstice/ship/SkatEngineBlock.java": "eb69c7f3affb576aac0e87c36fc6c1a256827db4d8893405a012098560fbb527",
+    "src/main/java/pro/erez/interstice/Interstice.java": "a787154345f906636941209aee26ef8302273c55ea6950580df0b6fc76780b62",
+    "src/main/java/pro/erez/interstice/vehicle/EitanNetwork.java": "5e8ff04f6e06c00fa90e6371d5280cd49cc84c54dfd6eb18916965b8fa116e76",
+    "src/main/java/pro/erez/interstice/ship/SkatOpeningBlock.java": "874cc320d23a35a18966e71b0eb633be9c4c1659549f60359a79e9a61b2fcba5",
+    "src/main/java/pro/erez/interstice/client/EitanCameraOptics.java": "34fa23daa78dc1c06dbb0c2ffbd9ab48f69b3e765392a5598a42782bb95f7c0c",
+    "src/main/java/pro/erez/interstice/ship/SkatData.java": "b54efc218ad6a7d9cfe96afc6528806d2d30708e6a51098b564176d675b0009c",
+    "src/main/java/pro/erez/interstice/client/VehicleAccessScreen.java": "6368536a1ab9ba2325ef9addf73e6770c576bb82d5f50354e6c091733a9a773c",
+    "src/main/java/pro/erez/interstice/vehicle/EitanBlueprintItem.java": "deabd93f70d61f747c429ffe545b34cb07d16e4236d036231f36830e5f83a571",
+    "src/main/java/pro/erez/interstice/vehicle/VehicleSecurity.java": "bade16de62c639b34c5fb71e5f144a6efce407e612f998319898a2c462f47c31",
+    "src/main/java/pro/erez/interstice/ship/SkatNetwork.java": "91ef63c6d2d4113f255f19eeb4fb3a2be3ca2e589448e5e4cadb8795a07e64d3",
+    "src/main/java/pro/erez/interstice/vehicle/EitanWheelEntity.java": "2b8ba8c085ad3d96f789491992a068a15733e7a3d7321fbe3c24e83e3088cd2c",
+    "src/main/java/pro/erez/interstice/ship/SkatLightField.java": "dac890ee320c99b251157f3747cc41aea2da6c0b1506ae3a1ab6a9733689aa36",
+    "src/main/java/pro/erez/interstice/ship/SkatShelter.java": "f84bd42a03d2cade9eda91ae1544aa6bd1814db008abaec15ec4adf22af0cbe8",
+    "src/main/java/pro/erez/interstice/mixin/SkatPlotLightMixin.java": "63dcbee657d7a2be699cae09a23221be0e6102009579d2fdaa94835000897be5",
+    "src/main/java/pro/erez/interstice/vehicle/EitanTerrainContact.java": "018a7697901280768ee3796d2012749baa68eb6c275ee241c55f3b6924ffd9bb",
+    "src/main/java/pro/erez/interstice/mixin/EitanCameraProjectionMixin.java": "1ae29c22fa9eb20c2704920d0768116f756695b3a8381b4ec0626999cd99093c",
+    "src/main/java/pro/erez/interstice/mixin/SkatLightDiagnosticMixin.java": "772e6f02e16a76a433dfed6e6ff052c89545385f7a14970cf40cda40a6ab777f",
+    "src/main/java/pro/erez/interstice/ship/SkatCargoEntity.java": "7da46f2533b5b40b0261fbb44756a5defe4fbde23daaf117c4e484019410c2c0",
+    "src/main/java/pro/erez/interstice/vehicle/EitanWheelBlock.java": "f822c98e1437e685ffec06dcba0852b5c29732583a253e8c8172f59418b2c3dc",
+    "src/main/java/pro/erez/interstice/ship/SkatPropellerBlock.java": "57e153eb74a7c6290d0ab2d946da9948e262be141dc6f8ca208826005a6d9bf2",
+    "src/main/java/pro/erez/interstice/mixin/EitanCameraAccess.java": "be2a4315c4a6211cfe4d19f37247d13c71d57881a56b1402b953d8bd097798b4",
+    "src/main/java/pro/erez/interstice/mixin/EitanSensorSkyMixin.java": "b0a99bd14d76c84f4bced6187212d9ffd2ef186ff32c4fdabe9042bce75715a9",
+    "src/main/java/pro/erez/interstice/client/SkatClient.java": "5d6ad0d1128d230d8c876ca28592895fe98cf666d9497e9b1246c5e8ff99a616",
+    "src/main/java/pro/erez/interstice/client/SkatLightingScreen.java": "a0559192d203461040435644437981cc2035d0ed5a88023f882ad8bebd8fc4f4",
+    "src/main/java/pro/erez/interstice/mixin/EitanCameraViewMixin.java": "8c83b4ab31daf28e314b97aa09c7624e357b3a68b39203ae3b63ae160d2c3e83",
+    "src/main/java/pro/erez/interstice/ship/SkatBlock.java": "cee6bfe537ac2bd71962accc72e3c0ec8ee8d4c3fd979fe3596fbf90ba7eb8cf",
+    "src/main/java/pro/erez/interstice/mixin/EitanMinecraftAccess.java": "f1684a4549b34488b07d57ed1e6fd5d371f544fec0f30ece707e90bda725d1c1",
+    "src/main/java/pro/erez/interstice/mixin/SkatPlayerLoginMixin.java": "a3ede4347c8ce25724f32644c816eb3bd90320ae8688c07bf38499c2b3460644",
+    "src/main/java/pro/erez/interstice/vehicle/VehicleCommands.java": "264b806e6f610b7aa4d4a91a9ebd925c1ba2a9d708230059fcfefb0429400d52",
+    "src/main/java/pro/erez/interstice/mixin/EitanDhCameraMixin.java": "bdc24a77f0dfdf871ebaa1b19914cdd34fcf8ea16def008b45f3ebb8213914f4",
+    "src/main/java/pro/erez/interstice/mixin/EitanLevelRendererAccess.java": "bb70952dcd86b500b0985a4aac0a38a3fe21c4f07c504c79bd30c01c6129992b",
+    "src/main/java/pro/erez/interstice/vehicle/VehicleNetwork.java": "5c2f54f5d6b124f131a31ed71090a382fd3af72961428bd8e3b29c395b4f614c",
+    "src/main/java/pro/erez/interstice/vehicle/VehicleAccess.java": "2e7caf21e430a96aa4bea9069cf701739aa48ecaaf3ba9ea57898b6aaac6c9f6",
+    "src/main/java/pro/erez/interstice/ship/SkatPropulsion.java": "45207da09a668bbeb3c0db4d2d820a6f4fc81ba15c0f3826832f2f2f413669b2",
+    "src/main/java/pro/erez/interstice/vehicle/EitanClearance.java": "980e13ef791869efd5e383c40bea5002a49eda26489261ad468bd212f4eec385"
+  },
+  "source_changed_during_run": false
+}

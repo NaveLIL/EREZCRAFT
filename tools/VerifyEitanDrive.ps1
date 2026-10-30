@@ -1,4 +1,4 @@
-param([ValidateSet('chassis','full','fleet','reload','shader','fields','fields-reload','fields-route','fields-inspect')][string]$Phase='chassis',[string]$RunRoot='D:/repos/Minecraft/EREZCRAFT/.verification/eitan-drive-native-01',[switch]$WaitForClientExit)
+param([ValidateSet('chassis','full','fleet','reload','shader','fields','fields-reload','fields-route','fields-inspect')][string]$Phase='chassis',[string]$RunRoot='D:/repos/Minecraft/EREZCRAFT/.verification/eitan-drive-native-01',[switch]$WaitForClientExit,[string]$ModVersion='0.7.0-preview.120-vehicle-fleet',[string]$PackSource='')
 $ErrorActionPreference='Stop'
 $workspace=(Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..')).Path
 $parent=(Resolve-Path -LiteralPath (Split-Path -Parent $RunRoot)).Path
@@ -20,6 +20,7 @@ do{
 New-Item -ItemType Directory -Path $profile -Force | Out-Null
 'Automated driving verification. No owner saves.' | Set-Content -LiteralPath (Join-Path $profile 'eitan-automated-profile') -Encoding utf8
 $env:JAVA_HOME=Join-Path $workspace '.verification/toolchain/jdk-21.0.12.1+1'
+if(-not $PackSource){$PackSource=Join-Path $workspace '.verification/tide-release-20261028/client'}
 function Get-EitanSourceHashes {
     $taskHashes=@{}
     $taskSources=@(& rg --files (Join-Path $workspace 'src/main/java/pro/erez/interstice/ship') (Join-Path $workspace 'src/main/java/pro/erez/interstice/vehicle') (Join-Path $workspace 'src/main/java/pro/erez/interstice/client') (Join-Path $workspace 'src/main/java/pro/erez/interstice/mixin') -g 'Eitan*.java' -g 'Vehicle*.java' -g 'Skat*.java')
@@ -32,7 +33,7 @@ Push-Location -LiteralPath $workspace
 try{
     $sourceBefore=Get-EitanSourceHashes
     $startedAt=Get-Date
-    & "$env:JAVA_HOME/bin/java.exe" -classpath gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain --no-daemon --console=plain '-Pmod_version=0.7.0-preview.120-vehicle-fleet' "-PintersticeRunRoot=$target" "-PeitanPhase=$Phase" "-PprogressionPackSource=$workspace/.verification/tide-release-20261028/client" runStudioEitanDrive
+    & "$env:JAVA_HOME/bin/java.exe" -classpath gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain --no-daemon --console=plain "-Pmod_version=$ModVersion" "-PintersticeRunRoot=$target" "-PeitanPhase=$Phase" "-PprogressionPackSource=$PackSource" runStudioEitanDrive
     $code=$LASTEXITCODE
     $proof=Join-Path $profile "eitan-drive-$Phase.json"
     $fresh=(Test-Path -LiteralPath $proof) -and (Get-Item -LiteralPath $proof).LastWriteTime -ge $startedAt

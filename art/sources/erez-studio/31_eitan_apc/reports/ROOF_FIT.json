@@ -1,22 +1,22 @@
 {
-  "revision": "E01-R8",
+  "revision": "E01-R9",
   "blender": "5.2.2 LTS",
-  "geometry_sha256": "869186d625f38c47635afa58f10d3fd0f79d0580a97dbf41187a7b50746365b9",
-  "assembly_sha256": "edf4645d9dda7ae4b46ca44c9dfcef3de3495efb135fa4d4d36cc58b6c0945c6",
-  "script_sha256": "0d06ab30eb9bbcad428af31395d3798d55f982574c66361b72a2da964e232a10",
+  "geometry_sha256": "f3dbf647fb052269474e81de46266f3ad702574ed72a6c6b188def47ffc8899c",
+  "assembly_sha256": "524599cd87f255fd9cb628b879997d2bd33155940d489f00be2e02fc9e5be805",
+  "script_sha256": "fc4fd2d8985edc8ad44dbb9e42d6548dd8ccaed362efa9531759630c7eb983b8",
   "checks": {
     "driver": {
       "gasket_support_margins_mm": [
         175.00007152557373,
         1474.9999940395355,
-        45.000314712524414,
-        154.99985218048096
+        35.00008583068848,
+        65.00005722045898
       ],
       "cutout_panel_margins_mm": [
         220.00001430511463,
-        100.00019073486311,
+        90.00004768371595,
         1520.0000143051147,
-        209.99988079071053
+        120.0
       ],
       "lid_bottom_minus_roof_top_mm": 19.500017166137695
     },
@@ -36,10 +36,10 @@
       "lid_bottom_minus_roof_top_mm": 17.50016212463379
     },
     "fore_roof_side_overlap_mm": [
-      21.250009536743164,
-      21.249890327453613
+      21.666646003723145,
+      21.666646003723145
     ],
-    "bow_main_side_offset_mm": 0.00011920928955078125,
+    "bow_main_side_offset_mm": 0.11348724365234375,
     "bow_main_longitudinal_separation_mm": 0.0,
     "troop_centre_sealed": true,
     "troop_centre_clear_when_open": true,

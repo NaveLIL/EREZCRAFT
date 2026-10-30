@@ -1,0 +1,436 @@
+{
+  "revision": "E01-R8",
+  "passed": false,
+  "geometry_sha256": "fc7e5df029969ce656ce6a734e404b0b82e2e3aa189edf8e8a2d2647cd7458be",
+  "assembly_sha256": "4f5cdba0c8999347c650f8cf2e90d3ee3f38f2b6ad389af85c20ab31a144b6bb",
+  "script_sha256": "d5af35285e46c0b2dfc59cf3b21cc34cf30e96ca8e463fa3466c80edc4aa470d",
+  "eye_m": [
+    -0.6000000238418579,
+    -1.9199999570846558,
+    2.1700000762939453
+  ],
+  "screen_rays": [
+    {
+      "screen": 0,
+      "u": -0.9,
+      "v": -0.85,
+      "distance_m": 0.866578008208256,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.9,
+      "v": 0,
+      "distance_m": 0.8344677623071795,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.9,
+      "v": 0.85,
+      "distance_m": 0.8185581427359923,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.45,
+      "v": -0.85,
+      "distance_m": 0.8287013495450489,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.45,
+      "v": 0,
+      "distance_m": 0.7950628457911666,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": -0.45,
+      "v": 0.85,
+      "distance_m": 0.7783481968033292,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0,
+      "v": -0.85,
+      "distance_m": 0.8002470421079476,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0,
+      "v": 0,
+      "distance_m": 0.7653589552767265,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0,
+      "v": 0.85,
+      "distance_m": 0.7479808267139793,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.45,
+      "v": -0.85,
+      "distance_m": 0.7822436546334708,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.45,
+      "v": 0,
+      "distance_m": 0.7465146597583276,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.45,
+      "v": 0.85,
+      "distance_m": 0.7286872607254345,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.9,
+      "v": -0.85,
+      "distance_m": 0.7754193451989053,
+      "blocker": "driver display support rail"
+    },
+    {
+      "screen": 0,
+      "u": 0.9,
+      "v": 0,
+      "distance_m": 0.7393606446981487,
+      "blocker": null
+    },
+    {
+      "screen": 0,
+      "u": 0.9,
+      "v": 0.85,
+      "distance_m": 0.7213564650281494,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.9,
+      "v": -0.85,
+      "distance_m": 0.707057983988945,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.9,
+      "v": 0,
+      "distance_m": 0.6673155136382447,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.9,
+      "v": 0.85,
+      "distance_m": 0.6473105757298578,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.45,
+      "v": -0.85,
+      "distance_m": 0.6878519024583535,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.45,
+      "v": 0,
+      "distance_m": 0.6469306313163252,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": -0.45,
+      "v": 0.85,
+      "distance_m": 0.626274882495526,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0,
+      "v": -0.85,
+      "distance_m": 0.6813295742247393,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0,
+      "v": 0,
+      "distance_m": 0.6399913989523823,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0,
+      "v": 0.85,
+      "distance_m": 0.6191041733363402,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.45,
+      "v": -0.85,
+      "distance_m": 0.6878519024583535,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.45,
+      "v": 0,
+      "distance_m": 0.6469306313163252,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.45,
+      "v": 0.85,
+      "distance_m": 0.626274882495526,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.9,
+      "v": -0.85,
+      "distance_m": 0.707057983988945,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.9,
+      "v": 0,
+      "distance_m": 0.6673155136382447,
+      "blocker": null
+    },
+    {
+      "screen": 1,
+      "u": 0.9,
+      "v": 0.85,
+      "distance_m": 0.6473105757298578,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.9,
+      "v": -0.85,
+      "distance_m": 0.7754193548073586,
+      "blocker": "driver display support rail"
+    },
+    {
+      "screen": 2,
+      "u": -0.9,
+      "v": 0,
+      "distance_m": 0.7393606547752073,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.9,
+      "v": 0.85,
+      "distance_m": 0.7213564753567191,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.45,
+      "v": -0.85,
+      "distance_m": 0.7822436689204142,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.45,
+      "v": 0,
+      "distance_m": 0.7465146747290595,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": -0.45,
+      "v": 0.85,
+      "distance_m": 0.7286872760624267,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0,
+      "v": -0.85,
+      "distance_m": 0.8002470421079476,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0,
+      "v": 0,
+      "distance_m": 0.7653589552767265,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0,
+      "v": 0.85,
+      "distance_m": 0.7479808267139793,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.45,
+      "v": -0.85,
+      "distance_m": 0.8287013855077293,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.45,
+      "v": 0,
+      "distance_m": 0.7950628832754005,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.45,
+      "v": 0.85,
+      "distance_m": 0.7783482350925187,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.9,
+      "v": -0.85,
+      "distance_m": 0.866578008208256,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.9,
+      "v": 0,
+      "distance_m": 0.8344677623071795,
+      "blocker": null
+    },
+    {
+      "screen": 2,
+      "u": 0.9,
+      "v": 0.85,
+      "distance_m": 0.8185581427359923,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": -0.9,
+      "v": -0.85,
+      "distance_m": 0.8349960342080341,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": -0.9,
+      "v": 0,
+      "distance_m": 0.7918153017305992,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": -0.9,
+      "v": 0.85,
+      "distance_m": 0.7553822517187386,
+      "blocker": "driver display 1"
+    },
+    {
+      "screen": 3,
+      "u": -0.45,
+      "v": -0.85,
+      "distance_m": 0.8240367210431445,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": -0.45,
+      "v": 0,
+      "distance_m": 0.7802497116558984,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": -0.45,
+      "v": 0.85,
+      "distance_m": 0.743249949005087,
+      "blocker": "driver display 1"
+    },
+    {
+      "screen": 3,
+      "u": 0,
+      "v": -0.85,
+      "distance_m": 0.8203510820307373,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": 0,
+      "v": 0,
+      "distance_m": 0.7763562279653438,
+      "blocker": "driver monitor bracket 1"
+    },
+    {
+      "screen": 3,
+      "u": 0,
+      "v": 0.85,
+      "distance_m": 0.7391615972556533,
+      "blocker": "driver display 1"
+    },
+    {
+      "screen": 3,
+      "u": 0.45,
+      "v": -0.85,
+      "distance_m": 0.8240367210431445,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": 0.45,
+      "v": 0,
+      "distance_m": 0.7802497116558984,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": 0.45,
+      "v": 0.85,
+      "distance_m": 0.743249949005087,
+      "blocker": "driver display 1"
+    },
+    {
+      "screen": 3,
+      "u": 0.9,
+      "v": -0.85,
+      "distance_m": 0.8349960397848425,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": 0.9,
+      "v": 0,
+      "distance_m": 0.7918153076115324,
+      "blocker": null
+    },
+    {
+      "screen": 3,
+      "u": 0.9,
+      "v": 0.85,
+      "distance_m": 0.7553822578833167,
+      "blocker": "driver display 1"
+    }
+  ],
+  "blocked_rays": 8,
+  "scope": "60 centre/edge visibility rays at closed-rest pose; native projection, motion and interaction checked separately"
+}

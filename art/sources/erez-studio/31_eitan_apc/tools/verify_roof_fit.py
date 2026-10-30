@@ -38,7 +38,7 @@ for side in [-1,1]:
 checks['fore_roof_side_overlap_mm']=seams
 # Adjacent patches now meet instead of overlapping on the same outer plane.
 # Compare each patch just inside its common joint, avoiding bevel chamfers.
-a=ray('bow cheek 1',(2,-2.53,2.30),(-1,0,0));b=ray('sloped modular side 1 0',(2,-2.50,2.30),(-1,0,0))
+a=ray('bow cheek 1',(2,-2.46,2.30),(-1,0,0));b=ray('sloped modular side 1 0',(2,-2.44,2.30),(-1,0,0))
 offset=abs(a[0]-b[0])*1000;checks['bow_main_side_offset_mm']=offset
 if offset>1:fail.append('bow side mismatch')
 separation=bounds('sloped modular side 1 0')[0][1]-bounds('bow cheek 1')[1][1]

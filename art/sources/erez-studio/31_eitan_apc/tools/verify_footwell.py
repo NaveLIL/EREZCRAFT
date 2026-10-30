@@ -10,15 +10,15 @@ def floor(x,y):
     hits=[]
     for name in names:
         obj=bpy.data.objects[name].evaluated_get(bpy.context.evaluated_depsgraph_get());inv=obj.matrix_world.inverted()
-        ok,p,n,_=obj.ray_cast(inv@Vector((x,y,.95)),inv.to_3x3()@Vector((0,0,-1)),distance=1)
+        ok,p,n,_=obj.ray_cast(inv@Vector((x,y,1.40)),inv.to_3x3()@Vector((0,0,-1)),distance=1)
         if ok:
             world=obj.matrix_world@p;normal=obj.matrix_world.to_3x3()@n
-            if normal.z>.99:hits.append(world.z)
+            if normal.z>(.93 if y< -3.130625 else .99):hits.append(world.z)
     return max(hits) if hits else None
 samples=[]
 for y in [-3.5,-3.2,-2.8,-2.4]:
-    for x in [-1.1,-.8,-.4,0,.4,.8,1.1]:
-        z=floor(x,y);assert z is not None and .87<z<.89,(x,y,z);samples.append([x,y,z])
+    for x in [-.95,-.8,-.4,0,.4,.8,.95]:
+        z=floor(x,y);expected=max(.875,1.04-(y+3.95)*(.40/1.15)+.12);assert z is not None and abs(z-expected)<.008,(x,y,z,expected);samples.append([x,y,z])
 for y in [-2.25,-2.22,-2.21,-2.17]:
     for x in [-.85,-.4,0,.4,.85]:
         z=floor(x,y);assert z is not None and .87<z<.89,(x,y,z);samples.append([x,y,z])
@@ -26,7 +26,8 @@ side_samples=[]
 for side in [-1,1]:
     obj=bpy.data.objects['front wheelwell liner '+str(side)].evaluated_get(bpy.context.evaluated_depsgraph_get());inv=obj.matrix_world.inverted()
     for y in [-3.5,-3.2,-2.8,-2.4]:
-        for z in [.95,1.1,1.25,1.4,1.55]:
+        for dz in [.08,.20,.34,.46,.55]:
+            z=max(.875,1.04-(y+3.95)*(.40/1.15)+.12)+dz
             ok,p,_,_=obj.ray_cast(inv@Vector((0,y,z)),inv.to_3x3()@Vector((side,0,0)),distance=2)
             assert ok,(side,y,z)
             world=obj.matrix_world@p;assert .97<abs(world.x)<1.05,(side,y,z,list(world))

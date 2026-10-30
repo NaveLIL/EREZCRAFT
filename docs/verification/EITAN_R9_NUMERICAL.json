@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "utc": "2026-10-30T11:03:03.109659+00:00",
+  "process_exit_code": 0,
+  "stdout": "EITAN_NUMERICAL_CONTRACTS_PASSED 4323",
+  "checks": 4323,
+  "source_sha256": {
+    "src/main/java/pro/erez/interstice/vehicle/EitanDynamics.java": "793d53fa000153302132c5398bf5a959d454443bc305f6d895d768ba318c738e",
+    "src/main/java/pro/erez/interstice/client/EitanCameraOptics.java": "34fa23daa78dc1c06dbb0c2ffbd9ab48f69b3e765392a5598a42782bb95f7c0c",
+    "tools/CheckEitanDynamics.java": "951d2ce1821190e3483d6ae2589b2d6861a0026da63850f5588e4522e2db838d"
+  },
+  "scope": "Pure numerical contracts only; native motion, optics and contacts have separate checks."
+}

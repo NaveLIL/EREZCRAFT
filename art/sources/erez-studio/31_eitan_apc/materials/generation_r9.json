@@ -1,0 +1,18 @@
+{
+  "revision": "E01-R9",
+  "tool": "OpenAI built-in image_gen",
+  "prompt": "Use case: stylized-concept. Asset type: original seamless military vehicle paint texture for a Minecraft Eitan-inspired 8x8 APC exterior. Generate only a flat square repeating camouflage swatch, edge-to-edge, orthographic flat artwork, not a vehicle and not a mockup. Large irregular organic spotted shapes, restrained Sinai olive-gray base about 60%, muted sand/khaki patches about 25%, dark olive patches about 15%. Suggested colors #817E66, #A99C78, #505647. Broad branching blobs and spots of varying size, paint-like clean boundaries with minimal softness, readable from a distance. Each large patch roughly one sixth to one third of the tile width. Seamlessly tile on all four edges with no obvious repeat rhythm. Color-only albedo: absolutely no baked lighting, shadows, highlights, metal grain, scratches, rust, outlines, grid, checkerboard, panel lines, texture squares, numbers, symbols, logos, text, or watermark. The texture should look like sober sand-olive armored vehicle camouflage inspired by Israeli color families seen in games, not a copy of any War Thunder texture. No tiny digital pixels, no camouflage clothing weave, no decorative illustration. Opaque background.",
+  "reference_images": [],
+  "original": "exterior_camo_original.png",
+  "original_sha256": "3a6ec2be1441a9331651ed6e2737e0c3501a8712078f3225d943055b2cd25732",
+  "original_size": [
+    1254,
+    1254
+  ],
+  "runtime_size": [
+    512,
+    512
+  ],
+  "normalization": "Bilinear resampling by tools/GenerateEitanPaint.java for texture atlas mipmap compatibility; no repainting.",
+  "status": "Original game-inspired palette, not a claim of an official IDF camouflage or a copied War Thunder asset."
+}
