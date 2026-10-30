@@ -1,11 +1,11 @@
 {
-  "status": "E01-R12_offline_candidate_native_pending",
+  "status": "E01-R13_offline_candidate_native_pending",
   "preview_registry_flag": "interstice.eitanPreview",
   "minecraft_source": "D:/repos/Minecraft/EREZCRAFT/src/main/java/pro/erez/interstice/vehicle",
   "scale": "1 m = 1 block",
   "body_dimensions_m": [
-    8.348623752593994,
-    3.1599998474121094,
+    8.349381923675537,
+    3.937999963760376,
     3.1189412474632263
   ],
   "backend": {
@@ -16,42 +16,42 @@
   "wheel_radius_m": 0.72,
   "wheel_centres_m": [
     [
-      -1.34,
+      -1.74,
       -2.8,
       0.72
     ],
     [
-      -1.34,
+      -1.74,
       -1.15,
       0.72
     ],
     [
-      -1.34,
+      -1.74,
       1.62,
       0.72
     ],
     [
-      -1.34,
+      -1.74,
       3.27,
       0.72
     ],
     [
-      1.34,
+      1.74,
       -2.8,
       0.72
     ],
     [
-      1.34,
+      1.74,
       -1.15,
       0.72
     ],
     [
-      1.34,
+      1.74,
       1.62,
       0.72
     ],
     [
-      1.34,
+      1.74,
       3.27,
       0.72
     ]
@@ -90,9 +90,9 @@
     "policy": "Crouch through aisle/rear opening, then interact with any visible seat part. R9 grows the exterior while retaining the R8 workstation and twelve seat positions."
   },
   "required_work": [
-    "Apply the new rider/eye mixins in an authorised full client with DH",
-    "Native R12 rider/armour/arms and slope exit/walk",
-    "R12 cold persistence and shaders",
+    "Authorised full client with DH: verify new Eitan contact-stop mixin application, rough-terrain travel and steering",
+    "Native R13 rider/armour/arms and slope exit/walk",
+    "R13 cold persistence and shader modes",
     "Multiplayer/capacity before production delivery"
   ],
   "not_implemented": [
@@ -102,7 +102,7 @@
     "APS",
     "recipes and progression"
   ],
-  "revision": "E01-R12",
+  "revision": "E01-R13",
   "runtime_registry": "interstice:eitan_controller; conditional Create+Offroad+Sable",
   "runtime_report": "reports/GAME_RUNTIME.json",
   "implemented": [
@@ -113,18 +113,19 @@
     "12 passenger seats and 15 independently animated channels",
     "sweep-aware dynamic colliders and occupancy interlocks",
     "3 real exterior video sectors and fourth instrument screen",
-    "Original spotted exterior paint, plain cabin materials and closed inner wheel wells"
+    "Original spotted exterior paint, plain cabin materials and closed inner wheel wells",
+    "R13 geometry: recessed uniform dark liners and enclosed wheel envelopes; scoped 350 mm compression stop in server and client contact paths; native test pending"
   ],
   "open_validation": [
-    "Apply the new rider/eye mixins in an authorised full client with DH",
-    "Native R12 rider/armour/arms and slope exit/walk",
-    "R12 cold persistence and shaders",
+    "Authorised full client with DH: verify new Eitan contact-stop mixin application, rough-terrain travel and steering",
+    "Native R13 rider/armour/arms and slope exit/walk",
+    "R13 cold persistence and shader modes",
     "Multiplayer/capacity before production delivery"
   ],
-  "verification_report": "EREZCRAFT/docs/verification/EITAN_CABIN_R12.json",
+  "verification_report": "EREZCRAFT/docs/verification/EITAN_CABIN_R13.json",
   "historical_dedicated_report": "D:/repos/Minecraft/EREZCRAFT/docs/verification/EITAN_DRIVE.json",
   "validation": {
-    "report": "docs/verification/EITAN_CABIN_R12.json",
+    "report": "docs/verification/EITAN_CABIN_R13.json",
     "offline_geometry_passed": true,
     "native_accepted": false,
     "full_clients": 0,
@@ -139,5 +140,6 @@
     "real_player_count": 1,
     "simultaneous_seat_actors": 12,
     "production_updated": false
-  }
+  },
+  "dimensions_scope": "Full closed vehicle envelope, including tyres; not bare armour hull"
 }

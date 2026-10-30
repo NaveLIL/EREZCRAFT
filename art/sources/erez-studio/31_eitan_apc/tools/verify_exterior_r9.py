@@ -23,6 +23,6 @@ assert abs(gaps[0]-gaps[2])<1e-10 and gaps[1]>gaps[0]+.5,gaps
 shield=next(p for p in d['parts'] if p['name']=='bow underside shield');assert abs(max(v[1] for v in shield['vertices'])-ax[0])<.001,'Approach cut must end at front axle'
 assert abs(P['ramp_hinge_m'][1]-ax[-1])<.001,'Ramp hinge must align with the rear axle'
 for side in [-1,1]:
- part=next(p for p in d['parts'] if p['name']==f'projecting aft hull shoulder {side}');aft=part['vertices'][-6:];low=min(aft,key=lambda p:p[2]);high=max(aft,key=lambda p:p[2]);assert abs((high[1]-low[1])-.38)<.002,'Inclined stern cut required'
+ part=next(p for p in d['parts'] if p['name']==f'projecting aft hull shoulder {side}');aft=part['vertices'][-6:];low=min(aft,key=lambda p:p[2]);high=max(aft,key=lambda p:p[2]);assert abs((high[1]-low[1])/(high[2]-low[2])-.38/1.17)<.002,'Inclined stern cut required'
 report=dict(passed=True,revision=d['revision'],closed_shell_visibility_rays=count,misses=miss,axle_centres_m=ax,axle_gaps_m=gaps,reference_sha256='0e4d2a04bc857e1f147c4b44a158ef09bb8f4d3ee1077c9fb3b5d804b254ae46',geometry_sha256=hashlib.sha256((ROOT/'source/eitan_E01.json').read_bytes()).hexdigest(),assembly_sha256=hashlib.sha256((ROOT/'assembly/eitan_E01.blend').read_bytes()).hexdigest(),scope='Finite bow/rear line-of-sight fan in closed pose; not continuous watertight or dynamics certification.')
 (ROOT/'reports/EXTERIOR_R9.json').write_text(json.dumps(report,indent=2)+'\n');print('EXTERIOR_R9_VISIBILITY_PASS',count)

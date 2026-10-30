@@ -11,7 +11,7 @@ def apply(P,parts,palette):
             side=-1 if n.split()[-1]=='-1' or n.startswith('sloped modular side -1 ') else 1
             p['material']='wheelwell';r=[rule('exterior_camo',[[side,0,0]],.4)]
         elif n.startswith('projecting aft hull shoulder '):
-            side=int(n.split()[-1]);p['material']='wheelwell';r=[rule('exterior_camo',[[side,0,0],[0,1,0]],.4),rule('exterior_camo',[[0,0,1]],.65,2.55)]
+            side=int(n.split()[-1]);p['material']='wheelwell';r=[dict(rule('exterior_camo',[[side,0,0]],.4),minimum_abs_x=1.30),rule('exterior_camo',[[0,1,0]],.85,1.91),rule('exterior_camo',[[0,0,1]],.65,2.55)]
         elif n=='main sloped glacis':p['material']='olive_dark';r=[rule('exterior_camo',[[0,-1,1]],.6)]
         elif n=='lower nose':p['material']='olive_dark';r=[rule('exterior_camo',[[0,-1,0]],.5)]
         elif n in ['roof centre fore','crew roof','troop roof','glacis roof transition','stepped roof transition','driver hatch lid','commander hatch lid'] or n.startswith('troop hatch half '):

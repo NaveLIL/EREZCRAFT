@@ -65,7 +65,7 @@ for link in d['suspension_links']:
  a=Vector(link['fixed']);rest=Vector(link['moving'])-a;up=Vector((0,0,1));initial=up.rotation_difference(rest.normalized()).to_matrix()
  selected=[p for p in fixed if p['name'].startswith(link['name']+' ')]
  obstacles=[p for p in fixed if p['group']=='INTERIOR' or p['name'] in ['central floor','sealed fore footwell floor','raised wheelwell -1','raised wheelwell 1']]
- for travel in [-.2,-.1,0,.1,.2,.3,.4]:
+ for travel in ([-.8,-.5,-.2,0,.1,.2,P] if (P:=d['parameters'].get('wheel_compression_limit_m')) is not None else [-.2,-.1,0,.1,.2,.3,.4]):
   delta=rest+Vector((0,0,travel));scale=Matrix.Diagonal(Vector((1,1,delta.length/rest.length)));xf=up.rotation_difference(delta.normalized()).to_matrix()@scale@initial.transposed();suspension_samples+=1
   for p in selected:
    vs=[a+xf@(v-a) for v in p['v']];q=dict(v=vs,lo=Vector(tuple(min(v[k] for v in vs) for k in range(3))),hi=Vector(tuple(max(v[k] for v in vs) for k in range(3))),tree=BVHTree.FromPolygons(vs,p['f']))

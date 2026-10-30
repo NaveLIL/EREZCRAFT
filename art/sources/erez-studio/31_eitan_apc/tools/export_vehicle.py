@@ -15,7 +15,7 @@ R=16;N=16;SUB=4;HALF=math.sqrt(3)/(2*R)
 direction=Vector((1,.0271,.0137)).normalized()
 data=json.loads((ROOT/'source/eitan_E01.json').read_text())
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
-for report in ['MODEL_CHECK','ROOF_FIT']+(['CABIN_'+data['revision'].split('-')[-1]] if data['revision'] in ['E01-R11','E01-R12'] else [])+(['HATCH_SEAL'] if data['parameters'].get('monitor_face_recess_m') else [])+(['FOOTWELL'] if any(p['name']=='sealed fore footwell floor' for p in data['parts']) else []):
+for report in ['MODEL_CHECK','ROOF_FIT']+(['CABIN_'+data['revision'].split('-')[-1]] if data['revision'] in ['E01-R11','E01-R12','E01-R13'] else [])+(['HATCH_SEAL'] if data['parameters'].get('monitor_face_recess_m') else [])+(['FOOTWELL'] if any(p['name']=='sealed fore footwell floor' for p in data['parts']) else []):
     check=json.loads((ROOT/f'reports/{report}.json').read_text())
     assert check['passed'] and check['geometry_sha256']==sha(ROOT/'source/eitan_E01.json')
     assert check['assembly_sha256']==sha(ROOT/'assembly/eitan_E01.blend')
@@ -196,7 +196,7 @@ for p,c in sorted(cells.items(),key=lambda item:stable_ids[','.join(map(str,item
 id_path.write_text(json.dumps(stable_ids,indent=2)+'\n')
 assert len(ordered)<500
 result=dict(revision=data['revision'],runtime_revision='vehicle-v1',steps=N,geometry_sha256=sha(ROOT/'source/eitan_E01.json'),assembly_sha256=sha(ROOT/'assembly/eitan_E01.blend'),
-            seated_pose=data['parameters'].get('seated_pose'),coordinate_map='Minecraft XYZ = Blender XZY; 1 metre = block',cells=ordered,bones=list(bones.values()),collision_groups=collision_groups,
+            seated_pose=data['parameters'].get('seated_pose'),wheel_kinematics=dict(max_compression_m=data['parameters'].get('wheel_compression_limit_m'),max_droop_bound_m=1.17),coordinate_map='Minecraft XYZ = Blender XZY; 1 metre = block',cells=ordered,bones=list(bones.values()),collision_groups=collision_groups,
             steering_pivot=mc(next(p['center'] for p in data['parts'] if p['name']=='driver steering wheel')),groups=data['groups'],actuators=data['actuators'],suspension_links=data.get('suspension_links',[]),seats=data['seats'],monitors=monitors,controls=[dict(name=p['name'].removeprefix('driver control '),center=mc(p['center']),size=mc(p['size']),action={'engine':0,'lights':1,'parking':4}[p['name'].removeprefix('driver control ')]) for p in data['parts'] if p['name'].startswith('driver control ')],mounts=mounts,controller=controller,
             max_integer_snap_error_m=max_snap,render_triangles_all_models=triangles,
             collision_method='Conservative 1/16 solids; swept samples include radius*half-angle bound; stock wheel contacts replace tyre solids.')

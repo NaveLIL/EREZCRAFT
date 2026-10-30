@@ -41,4 +41,4 @@ for i,a in enumerate(avatars):
   dep=hit(a,b)
   if dep:pairs.append([a['name'],b['name'],dep])
 r=dict(revision=d['revision'],geometry_sha256=hashlib.sha256((ROOT/'source/eitan_E01.json').read_bytes()).hexdigest(),contacts=rows,passenger_contacts=pairs,feet=toe,scope='Neutral torso and rigid single-piece legs from the declared pose; armour, arms/items and dynamic animation remain native checks. Upholstery contact is retained for review, not silently suppressed.')
-(ROOT/'reports/SEATED_BODY_R12.json').write_text(json.dumps(r,indent=2)+'\n');print('R12_BODY_CONTACTS',len(rows),len(pairs))
+(ROOT/f"reports/SEATED_BODY_{d['revision'].split('-')[-1]}.json").write_text(json.dumps(r,indent=2)+'\n');print('R12_BODY_CONTACTS',len(rows),len(pairs))

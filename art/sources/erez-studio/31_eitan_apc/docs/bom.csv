@@ -460,8 +460,8 @@ P0558,antenna socket 1,ROOF,olive_dark,cylinder
 P0559,flexible antenna 1,ANTENNAS,black,beam
 P0560,troop hatch centre underlap,TROOP_HATCH_L,olive_dark,box
 P0561,sealed fore footwell floor,HULL,floor,mesh
-P0562,front wheelwell liner -1,HULL,floor,mesh
-P0563,front wheelwell liner 1,HULL,floor,mesh
+P0562,front wheelwell liner -1,HULL,wheelwell,mesh
+P0563,front wheelwell liner 1,HULL,wheelwell,mesh
 P0564,driver instruments mount,INTERIOR,steel,box
 P0565,driver instruments case,INTERIOR,black,mesh
 P0566,driver instruments,INTERIOR,screen,box
@@ -508,8 +508,8 @@ P0614,engine grille louvre 5,HULL,olive_dark,box
 P0615,engine grille louvre 6,HULL,olive_dark,box
 P0616,engine grille edge -2.36,HULL,olive,box
 P0617,engine grille edge -1.4,HULL,olive,box
-P0628,wheel arch inner wall -1,HULL,wheelwell,box
-P0629,wheel arch inner wall 1,HULL,wheelwell,box
+P0628,wheel arch inner wall -1,HULL,wheelwell,mesh
+P0629,wheel arch inner wall 1,HULL,wheelwell,mesh
 P0630,WHEEL_L1 link fore,HULL,wheelwell,beam
 P0631,WHEEL_L1 link aft,HULL,wheelwell,beam
 P0642,WHEEL_L2 link fore,HULL,wheelwell,beam

@@ -114,6 +114,7 @@ for p in data['parts']:
             for poly in ob.data.polygons:
                 normal=rotation@poly.normal;position=center+rotation@poly.center
                 if rule.get('minimum_z',-1000)>position.z:continue
+                if rule.get('minimum_abs_x',0)>abs(position.x):continue
                 if max(normal.dot(Vector(a).normalized()) for a in rule['axes'])>=rule['min_dot']:poly.material_index=slots[key]
     for cut in p.get('cutouts',[]):
         vv,ff=cube(cut['size']);cutter=make('CUTTER',vv,ff,p['material'],'ROOT',cut['center']);mod=ob.modifiers.new('True aperture','BOOLEAN');mod.operation='DIFFERENCE';mod.object=cutter

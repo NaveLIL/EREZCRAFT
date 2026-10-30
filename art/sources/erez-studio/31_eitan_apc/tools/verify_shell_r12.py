@@ -20,4 +20,4 @@ for pos in origins:
    a=math.radians(azimuth);dr=Vector((math.cos(e)*math.cos(a),math.cos(e)*math.sin(a),math.sin(e)));v,_,_,_=t.ray_cast(start,dr,20);count+=1
    if v is None:miss.append(dict(origin=pos,elevation=elev,azimuth=azimuth))
 r=dict(passed=not miss,revision=d['revision'],geometry_sha256=hashlib.sha256((ROOT/'source/eitan_E01.json').read_bytes()).hexdigest(),assembly_sha256=hashlib.sha256((ROOT/'assembly/eitan_E01.blend').read_bytes()).hexdigest(),viewpoints=len(origins),visibility_rays=count,miss_count=len(miss),miss_samples=miss[:50],scope='5 degree directional sampling from empty cabin viewpoints, excluding seats, loose equipment, wheels and actuators; not continuous sealing or native shader validation.')
-(ROOT/'reports/CABIN_SHELL_R12.json').write_text(json.dumps(r,indent=2)+'\n');print('CABIN_SHELL_R12',count,len(miss))
+(ROOT/f"reports/CABIN_SHELL_{d['revision'].split('-')[-1]}.json").write_text(json.dumps(r,indent=2)+'\n');print('CABIN_SHELL_R12',count,len(miss))

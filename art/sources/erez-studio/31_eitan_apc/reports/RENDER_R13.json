@@ -1,0 +1,12 @@
+{
+  "revision": "E01-R13",
+  "geometry_sha256": "21a02274886cc786fa62db200ca4186f22c97ec281e416edf6ac5439fd546201",
+  "assembly_sha256": "6c2ee085c0ffeedd32d92d9d6b6f93167f11309cedab1ced624a22dfc5eb9e81",
+  "images_sha256": {
+    "r13-front.png": "305147f91d8e91193238442fae36dccc705b01f657a9f793816882073fca6a7a",
+    "r13-wheelbays.png": "83aa1822ba3840812609674d2451ea49d52513dc64a2b4dd491b17dc148bdef1",
+    "r13-wheel-turn.png": "73d12f7420e9013e6d1431ee3c7f953e557f7c133e3b0d0ce70d65dc7ebbf5fb",
+    "r13-aisle.png": "23e34cc38eb37dda7155ca9e71dd6f203d532cc2188fa9813a00809a730f0cb4"
+  },
+  "scope": "Unmodified Blender studio renders, not Minecraft. Wheel-bay view hides wheels for lining inspection; wheel-turn view sets declared maximum compression and full steering. No scene file saved."
+}

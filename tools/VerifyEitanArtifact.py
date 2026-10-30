@@ -2,13 +2,13 @@
 from pathlib import Path
 import argparse,hashlib,json,zipfile
 ROOT=Path(__file__).resolve().parents[1]
-p=argparse.ArgumentParser();p.add_argument('jar',type=Path);p.add_argument('--exterior-r9',action='store_true');p.add_argument('--feedback-r10',action='store_true');p.add_argument('--offline-cabin-r11',action='store_true');p.add_argument('--offline-seating-r12',action='store_true');p.add_argument('--baseline-jar',type=Path);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('jar',type=Path);p.add_argument('--exterior-r9',action='store_true');p.add_argument('--feedback-r10',action='store_true');p.add_argument('--offline-cabin-r11',action='store_true');p.add_argument('--offline-seating-r12',action='store_true');p.add_argument('--offline-wheel-r13',action='store_true');p.add_argument('--baseline-jar',type=Path);a=p.parse_args()
 load=lambda p:json.loads(p.read_text(encoding='utf-8-sig'))
 digest=lambda b:hashlib.sha256(b).hexdigest()
-assert sum([a.feedback_r10,a.exterior_r9,a.offline_cabin_r11,a.offline_seating_r12])<=1
-if a.offline_cabin_r11 or a.offline_seating_r12:
- revision="E01-R12" if a.offline_seating_r12 else "E01-R11"
- acceptance=load(ROOT/('docs/verification/EITAN_CABIN_R12.json' if a.offline_seating_r12 else 'docs/verification/EITAN_CABIN_R11.json'));assert acceptance['passed'] and not acceptance['native_accepted']
+assert sum([a.feedback_r10,a.exterior_r9,a.offline_cabin_r11,a.offline_seating_r12,a.offline_wheel_r13])<=1
+if a.offline_cabin_r11 or a.offline_seating_r12 or a.offline_wheel_r13:
+ revision="E01-R13" if a.offline_wheel_r13 else "E01-R12" if a.offline_seating_r12 else "E01-R11"
+ acceptance=load(ROOT/('docs/verification/EITAN_CABIN_R13.json' if a.offline_wheel_r13 else 'docs/verification/EITAN_CABIN_R12.json' if a.offline_seating_r12 else 'docs/verification/EITAN_CABIN_R11.json'));assert acceptance['passed'] and not acceptance['native_accepted']
  vehicle=load(ROOT/'src/main/resources/data/interstice/eitan/vehicle.json');assert vehicle['revision']==revision and vehicle['geometry_sha256']==acceptance['geometry_sha256'] and vehicle['assembly_sha256']==acceptance['assembly_sha256']
  source_hashes={str(f.relative_to(ROOT)).replace('\\','/'):digest(f.read_bytes()) for f in (ROOT/'src/main/java').rglob('*Eitan*.java')}
 else:
@@ -38,6 +38,6 @@ with zipfile.ZipFile(a.jar) as archive:
   changed=[n for n in sorted(set(old)|set(new)) if old.get(n)!=new.get(n)]
   assert all('/Eitan' in n for n in changed),changed
   comparison=dict(baseline_sha256=digest(a.baseline_jar.read_bytes()),changed_classes=changed,non_eitan_classes_identical=True)
-report=dict(passed=True,scope=('Offline binary/resource identity only; no gameplay acceptance' if a.offline_cabin_r11 or a.offline_seating_r12 else 'Native-accepted artifact identity'),runtime_source_sha256=source_hashes,native_accepted=not(a.offline_cabin_r11 or a.offline_seating_r12),jar=str(a.jar.resolve()),sha256=digest(a.jar.read_bytes()),main_classes=classes,baseline_comparison=comparison,resource_files_checked=len(resources),smoke_harness_bundled=False,compile_only_apis_bundled=False,installed=False,published=False)
-(ROOT/('docs/verification/EITAN_R12_ARTIFACT.json' if a.offline_seating_r12 else 'docs/verification/EITAN_R11_ARTIFACT.json' if a.offline_cabin_r11 else 'docs/verification/EITAN_R10_ARTIFACT.json' if a.feedback_r10 else 'docs/verification/EITAN_R9_ARTIFACT.json' if a.exterior_r9 else 'docs/verification/EITAN_ARTIFACT.json')).write_text(json.dumps(report,indent=2)+chr(10))
+report=dict(passed=True,scope=('Offline binary/resource identity only; no gameplay acceptance' if a.offline_cabin_r11 or a.offline_seating_r12 or a.offline_wheel_r13 else 'Native-accepted artifact identity'),runtime_source_sha256=source_hashes,native_accepted=not(a.offline_cabin_r11 or a.offline_seating_r12 or a.offline_wheel_r13),jar=str(a.jar.resolve()),sha256=digest(a.jar.read_bytes()),main_classes=classes,baseline_comparison=comparison,resource_files_checked=len(resources),smoke_harness_bundled=False,compile_only_apis_bundled=False,installed=False,published=False)
+(ROOT/('docs/verification/EITAN_R13_ARTIFACT.json' if a.offline_wheel_r13 else 'docs/verification/EITAN_R12_ARTIFACT.json' if a.offline_seating_r12 else 'docs/verification/EITAN_R11_ARTIFACT.json' if a.offline_cabin_r11 else 'docs/verification/EITAN_R10_ARTIFACT.json' if a.feedback_r10 else 'docs/verification/EITAN_R9_ARTIFACT.json' if a.exterior_r9 else 'docs/verification/EITAN_ARTIFACT.json')).write_text(json.dumps(report,indent=2)+chr(10))
 print(json.dumps({k:v for k,v in report.items() if k not in ['main_classes','runtime_source_sha256']}))

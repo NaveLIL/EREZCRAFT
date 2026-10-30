@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "31_eitan_apc",
   "title": "Eitan APC E01 — Minecraft dimensional and articulated model",
-  "revision": "E01-R12",
+  "revision": "E01-R13",
   "purpose": "1:1 nominal Eitan game model, documented estimates, interior and prescribed opening kinematics. No real manufacturing or operational vehicle certification.",
   "units": {
     "length": "mm",
@@ -36,7 +36,7 @@
     },
     {
       "id": "DIM-W",
-      "text": "R10 3338mm wheel envelope after widening hubs; hull itself preserved, not an OEM dimension",
+      "text": "R13 3938 mm tyre envelope with full steering and clearance; a game adaptation, not an OEM dimension",
       "method": "inspection",
       "required_for": [
         "concept"
@@ -45,8 +45,8 @@
         "metric": "width_mm",
         "unit": "mm",
         "operator": "between",
-        "lower": 3310,
-        "upper": 3380
+        "lower": 3910,
+        "upper": 3980
       }
     },
     {
@@ -893,6 +893,46 @@
     {
       "id": "R12-MATERIALS-CHECK",
       "path": "reports/PAINT_R12_CHECK.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R13-OVERLAY",
+      "path": "tools/wheel_arch_r13.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R13-WHEEL-ENVELOPE",
+      "path": "reports/WHEEL_ENVELOPE_R13.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R13-VERIFY",
+      "path": "tools/verify_wheel_envelope_r13.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R13-CABIN",
+      "path": "reports/CABIN_R13.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R13-RENDER",
+      "path": "reports/RENDER_R13.json",
       "role": "report",
       "required_for": [
         "concept"

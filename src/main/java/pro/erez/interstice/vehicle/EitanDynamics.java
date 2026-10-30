@@ -3,6 +3,9 @@ package pro.erez.interstice.vehicle;
 /** Game chassis tuning in metres/seconds, not real vehicle specifications. */
 public final class EitanDynamics {
     public static final double RADIUS=.72,CRUISE=8.5,BOOST=12,REVERSE=3;
+    /** The physical jounce stop is shared by terrain contacts and authored arches. */
+    public static final double MAX_COMPRESSION=.35;
+    public static double terrainDistance(double distance,double anchor){return Math.max(distance,anchor-MAX_COMPRESSION);}
     public static int strength(double mass){return (int)Math.max(5,Math.min(180,Math.round(mass*9.81/(8*400*.20))));}
     public static double anchor(double mass,int strength){return Math.max(.80,Math.min(1.30,RADIUS+.65-.1083333333333333-.10-mass*9.81/(8*400*strength)));}
     public static double damping(double mass,int strength){return Math.max(1,Math.min(12,.8*2*Math.sqrt(400*strength*Math.max(.01,mass)/8)/(10*strength)));}

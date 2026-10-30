@@ -371,6 +371,8 @@ from seating_r12 import apply as apply_seating
 apply_seating(model)
 from rear_r12 import apply as apply_rear
 apply_rear(model,box)
+from wheel_arch_r13 import apply as apply_wheel_arch
+apply_wheel_arch(model)
 from paint_r9 import apply as apply_paint
 apply_paint(P,parts,palette)
 # Stable historical IDs survive additions to the workstation.

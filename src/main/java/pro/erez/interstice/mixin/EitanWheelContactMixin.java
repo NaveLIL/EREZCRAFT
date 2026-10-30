@@ -25,6 +25,11 @@ public abstract class EitanWheelContactMixin {
     private Vector3d interstice$chassisDamping(Vector3d velocity){if((Object)this instanceof EitanWheelEntity wheel)velocity.y*=wheel.dampingMultiplier();return velocity;}
     @ModifyExpressionValue(method="computeMaxExtensionToTerrain",at=@At(value="INVOKE",target="Ldev/ryanhcode/sable/companion/math/Pose3dc;transformPositionInverse(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;"))
     private Vec3 interstice$roundTerrain(Vec3 raw,@Local(argsOnly=true)org.joml.Vector3dc rolling,@Local(argsOnly=true)dev.ryanhcode.sable.companion.math.Pose3dc pose,@Local net.minecraft.world.phys.BlockHitResult hit,@Local(ordinal=0)Vec3 anchor){return (Object)this instanceof EitanWheelEntity wheel?pro.erez.interstice.vehicle.EitanTerrainContact.support(wheel,raw,rolling,pose,hit,anchor):raw;}
+    @ModifyExpressionValue(method="sable$physicsTick",at=@At(value="INVOKE",target="Ldev/ryanhcode/offroad/content/blocks/wheel_mount/WheelMountBlockEntity$TerrainCastResult;maxExtension()D"))
+    private double interstice$physicalCompressionStop(double distance){return interstice$stop(distance);}
+    @ModifyExpressionValue(method="computeMaxExtension",at=@At(value="FIELD",target="Ldev/ryanhcode/offroad/content/blocks/wheel_mount/WheelMountBlockEntity$TerrainCastResult;maxExtension:D"))
+    private double interstice$clientCompressionStop(double distance){return interstice$stop(distance);}
+    @Unique private double interstice$stop(double distance){if((Object)this instanceof EitanWheelEntity wheel){var c=wheel.controller();if(c!=null)return pro.erez.interstice.vehicle.EitanDynamics.terrainDistance(distance,c.suspensionAnchor);}return distance;}
     @Redirect(method={"sable$physicsTick","tick"},at=@At(value="INVOKE",target="Lnet/minecraft/world/level/Level;getSignal(Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;)I",remap=true))
     private int interstice$pedalBrake(Level level,BlockPos pos,Direction direction){return (Object)this instanceof EitanWheelEntity wheel?wheel.brakeSignal():level.getSignal(pos,direction);}
 }

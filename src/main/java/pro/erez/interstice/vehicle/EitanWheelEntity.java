@@ -28,6 +28,7 @@ public final class EitanWheelEntity extends WheelMountBlockEntity {
     @Override public ItemStack getHeldItem(){if(tire==null){tire=new ItemStack(EitanVehicles.TIRE.get());tire.set(OffroadDataComponents.TIRE,new TireLike((float)EitanDynamics.RADIUS));}return tire;}
     @Override public float getSpeed(){var c=controller();return c==null?0:-c.driveEffort;}
     @Override protected double computeYaw(){var c=controller();var m=mount();return c==null?0:EitanDynamics.steering(c.steer,c.speed,m.hub()[0],m.axle(),m.hub()[2]);}
+    @Override public double getLerpedExtension(float partial){double extension=super.getLerpedExtension(partial);var c=controller();return c==null?extension:EitanDynamics.terrainDistance(extension+EitanDynamics.RADIUS,c.suspensionAnchor)-EitanDynamics.RADIUS;}
     public double yaw(float partial){return getLerpedYaw(partial);}
     public int brakeSignal(){var c=controller();return c==null||c.brake?15:0;}
     public Vec3 physicalAnchor(){var c=controller();var o=origin();var m=mount();var v=new Vec3(o.getX()+m.hub()[0],o.getY()+(c==null?1.1:c.suspensionAnchor),o.getZ()+m.hub()[2]);lastPhysicalAnchor=v;remappedContacts++;return v;}

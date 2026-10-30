@@ -1,0 +1,63 @@
+{
+  "revision": "E01-R13",
+  "geometry_sha256": "21a02274886cc786fa62db200ca4186f22c97ec281e416edf6ac5439fd546201",
+  "assembly_sha256": "6c2ee085c0ffeedd32d92d9d6b6f93167f11309cedab1ced624a22dfc5eb9e81",
+  "passed": true,
+  "neutral_intersections": [],
+  "neutral_penetration_samples": [],
+  "wheels": [
+    {
+      "wheel": "WHEEL_L1",
+      "samples": 120,
+      "intersecting_poses": 0
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "samples": 120,
+      "intersecting_poses": 0
+    },
+    {
+      "wheel": "WHEEL_L3",
+      "samples": 24,
+      "intersecting_poses": 0
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "samples": 24,
+      "intersecting_poses": 0
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "samples": 120,
+      "intersecting_poses": 0
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "samples": 120,
+      "intersecting_poses": 0
+    },
+    {
+      "wheel": "WHEEL_R3",
+      "samples": 24,
+      "intersecting_poses": 0
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "samples": 24,
+      "intersecting_poses": 0
+    }
+  ],
+  "obstacle_pairs": 1088,
+  "intersecting_poses": 0,
+  "intersections": [],
+  "lining": {
+    "rays": 4500,
+    "missing": 229,
+    "backfacing_or_inside_origin": 243,
+    "first_hit_materials": {
+      "E01 / wheelwell": 4028
+    },
+    "other_material_examples": []
+  },
+  "scope": "Diagnostic discrete actual evaluated tyre/rim meshes vs fixed body. Suspension links excluded from fixed body; no native physics and no continuous envelope proof. Lining samples include open underside and end boundaries, so misses are diagnostic only."
+}
