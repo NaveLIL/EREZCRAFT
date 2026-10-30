@@ -19,6 +19,12 @@ public class VerifySkatPropulsion {
         check(SkatPropulsion.maximumImpulse(-10,45,-96,true)>0,"Impulse budget permits reverse braking");
         check(SkatPropulsion.maximumImpulse(0,45,112,false)>SkatPropulsion.maximumImpulse(0,45,80,false),"Impulse budget preserves steering");
         check(SkatPropulsion.maximumImpulse(0,0,96,false)==0,"Invalid mass fails closed");
+        check(SkatPropulsion.rudderImpulse(100,.05,1,0,14)<0,"Right rudder survives cruise governor");
+        check(SkatPropulsion.rudderImpulse(100,.05,-1,0,14)>0,"Left rudder survives cruise governor");
+        check(SkatPropulsion.rudderImpulse(100,.05,1,-1,14)>0,"Rudder counters excess yaw");
+        check(SkatPropulsion.rudderImpulse(100,.05,0,0,14)==0,"Neutral rudder adds no force");
+        check(SkatPropulsion.rudderImpulse(100,.05,1,0,0)==0,"No water authority at rest");
+        check(SkatPropulsion.rudderImpulse(100,.05,1,0,Double.NaN)==0,"Invalid rudder state fails closed");
         System.out.println("SKAT_PROPULSION_CONTRACTS "+checks+" passed; native force/motion acceptance is separate");
     }
 }

@@ -60,7 +60,8 @@
     "EitanIrisCameraMixin",
     "EitanDhCameraMixin",
     "EitanLevelRendererAccess",
-    "EitanHumanoidPoseMixin"
+    "EitanHumanoidPoseMixin",
+    "VehicleViewBobbingMixin"
   ],
   "injectors": {
     "defaultRequire": 1

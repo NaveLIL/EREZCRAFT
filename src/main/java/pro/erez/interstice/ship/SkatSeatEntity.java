@@ -16,17 +16,20 @@ import net.minecraft.network.RegistryFriendlyByteBuf;
  * vanilla tracking never receives virtual storage coordinates.
  */
 public final class SkatSeatEntity extends SeatEntity {
-    private UUID shipId;private BlockPos relative=BlockPos.ZERO;private int missing;
+    private UUID shipId;private BlockPos relative=BlockPos.ZERO;private int missing;private float lastHeading;private boolean hasHeading;
     public SkatSeatEntity(EntityType<?> type,Level level){super(type,level);noPhysics=true;setNoGravity(true);}
-    private dev.ryanhcode.sable.sublevel.SubLevel ship(){var c=SubLevelContainer.getContainer(level());return c==null||shipId==null?null:c.getSubLevel(shipId);}
+    public dev.ryanhcode.sable.sublevel.SubLevel ship(){var c=SubLevelContainer.getContainer(level());return c==null||shipId==null?null:c.getSubLevel(shipId);}
     private BlockPos anchor(dev.ryanhcode.sable.sublevel.SubLevel ship){return ship.getPlot().getCenterBlock().offset(relative);}
     public boolean controls(SkatHelmEntity helm){var body=ship();return body!=null&&helm.getLevel()==level()&&anchor(body).equals(helm.origin().offset(-2,4,-5));}
     private Vec3 world(dev.ryanhcode.sable.sublevel.SubLevel ship,double dx,double dy,double dz){var a=anchor(ship);var p=ship.logicalPose().transformPosition(new Vector3d(a.getX()+dx,a.getY()+dy,a.getZ()+dz),new Vector3d());return new Vec3(p.x,p.y,p.z);}
+    public Vector3d localEye(Entity rider,double height){var b=ship();var a=anchor(b);return new Vector3d(a.getX()+.5,a.getY()+.30+(getPassengerRidingPosition(rider).y-getY()-rider.getVehicleAttachmentPoint(this).y+.0625+SeatEntity.getCustomEntitySeatOffset(rider))+height,a.getZ()+.5);}
     @Override public void tick(){
         // Both actor and passenger remain in ordinary world space. Vanilla entity
         // tracking must never request chunks around the plot's 20-million origin.
         baseTick();setDeltaMovement(Vec3.ZERO);var body=ship();
         if(body==null||body.isRemoved()){if(!level().isClientSide&&++missing>100)discard();return;}missing=0;
+        var forward=body.logicalPose().transformNormal(new Vector3d(0,0,-1));float heading=(float)Math.toDegrees(Math.atan2(-forward.x,forward.z));
+        if(hasHeading){float delta=net.minecraft.util.Mth.wrapDegrees(heading-lastHeading);for(var rider:getPassengers()){rider.setYRot(rider.getYRot()+delta);rider.yRotO+=delta;rider.setYHeadRot(rider.getYHeadRot()+delta);}}lastHeading=heading;hasHeading=true;
         if(!level().isClientSide&&(!isVehicle()||!(level().getBlockState(anchor(body)).getBlock() instanceof SkatSeatBlock))){ejectPassengers();discard();return;}
         var p=world(body,.5,.30,.5);setPos(p.x,p.y,p.z);
     }

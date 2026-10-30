@@ -51,7 +51,7 @@ public final class SkatPropellerEntity extends AndesitePropellerBlockEntity {
         thrustSign=sign;lastForceTick=now;
         throttleRamp=sign==0?Math.max(0,throttleRamp-dt*2):Math.min(1,throttleRamp+dt/5);
         force*=throttleRamp;
-        if(force==0){lastAppliedImpulse=0;return;}
+        if(force==0&&getSpeed()==0){lastAppliedImpulse=0;return;}
         var handle=RigidBodyHandle.of(ship);if(!handle.isValid())return;
         var axis=ship.logicalPose().transformNormal(new Vector3d(direction.x,direction.y,direction.z));
         double along=handle.getLinearVelocity().dot(axis)*Math.signum(force);
@@ -77,6 +77,12 @@ public final class SkatPropellerEntity extends AndesitePropellerBlockEntity {
         // retain their real hub point; no world buoyancy/drag setting changes.
         if(wettedHull)point.y=worldPosition.getY()-SkatData.cell(SkatPropellerBlock.index(getBlockState(),"propeller")).pos().getY()+.5;
         var impulse=new Vector3d(direction.x,direction.y,direction.z).mul(Math.copySign(magnitude,force));
+        var origin=worldPosition.subtract(SkatData.cell(SkatPropellerBlock.index(getBlockState(),"propeller")).pos());
+        if(wettedHull&&getSpeed()!=0&&level.getBlockEntity(origin.offset(0,4,-6)) instanceof SkatHelmEntity helm){
+            var up=ship.logicalPose().transformNormal(new Vector3d(0,1,0));
+            double yawImpulse=SkatPropulsion.rudderImpulse(ship.getMassTracker().getInertiaTensor().m11(),dt,helm.rudder(),handle.getAngularVelocity().dot(up),handle.getLinearVelocity().length())*throttleRamp;
+            ship.getOrCreateQueuedForceGroup(ForceGroups.PROPULSION.get()).getForceTotal().applyAngularImpulse(new Vector3d(0,yawImpulse,0));
+        }
         ship.getOrCreateQueuedForceGroup(ForceGroups.PROPULSION.get()).applyAndRecordPointForce(point,impulse);
     }
 }

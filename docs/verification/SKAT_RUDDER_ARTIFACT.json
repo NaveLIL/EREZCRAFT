@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "mod_version": "0.7.0-preview.132-skat-rudder",
+  "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\skat-rudder-release\\interstice-0.7.0-preview.132-skat-rudder.jar",
+  "jar_sha256": "a155305e779aa1344a4efbdb6c37b3e0579a95d35d99dd79d538b34c2088f877",
+  "base_jar_sha256": "56554ad653fe56370eb10ce2e3ad3e64611b98d7abe7644067d395ae194e9edf",
+  "changed_entries": [
+    "META-INF/neoforge.mods.toml",
+    "pro/erez/interstice/ship/SkatPropellerEntity.class",
+    "pro/erez/interstice/ship/SkatPropulsion.class"
+  ],
+  "geometry_and_resources_unchanged": true,
+  "class_sha256": {
+    "pro/erez/interstice/ship/SkatPropellerEntity.class": "8ada14d97d8d4f615f49c6242c01a3bc87b4bd751a8cc40dba40e85d4ed57687",
+    "pro/erez/interstice/ship/SkatPropulsion.class": "85b10ea6c262a83428250994b409c2a59926a625e019ae66aa0df5ba7b197aa3"
+  },
+  "source_class_bindings_verified": true,
+  "raw_native_skat": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\skat-motion-torque\\studioSkat\\skat-thrust-create.json",
+  "right_yaw_degrees": -23.187675061074078,
+  "left_yaw_degrees": 32.93299823983925,
+  "native_max_tilt_degrees": 7.660400820032638,
+  "native_trial_passed": true
+}

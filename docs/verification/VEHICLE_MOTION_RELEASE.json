@@ -1,0 +1,667 @@
+{
+  "passed": true,
+  "pack": "0.1.0-alpha.30",
+  "sequence": 30,
+  "mod_version": "0.7.0-preview.132-skat-rudder",
+  "artifact": {
+    "passed": true,
+    "mod_version": "0.7.0-preview.132-skat-rudder",
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\skat-rudder-release\\interstice-0.7.0-preview.132-skat-rudder.jar",
+    "jar_sha256": "a155305e779aa1344a4efbdb6c37b3e0579a95d35d99dd79d538b34c2088f877",
+    "base_jar_sha256": "56554ad653fe56370eb10ce2e3ad3e64611b98d7abe7644067d395ae194e9edf",
+    "changed_entries": [
+      "META-INF/neoforge.mods.toml",
+      "pro/erez/interstice/ship/SkatPropellerEntity.class",
+      "pro/erez/interstice/ship/SkatPropulsion.class"
+    ],
+    "geometry_and_resources_unchanged": true
+  },
+  "server": {
+    "passed": true,
+    "mod_version": "0.7.0-preview.132-skat-rudder",
+    "jar_sha256": "a155305e779aa1344a4efbdb6c37b3e0579a95d35d99dd79d538b34c2088f877",
+    "dh_loaded": true,
+    "healthy": true,
+    "other_jars_unchanged": 66,
+    "settings_preserved": true,
+    "worlds_replaced": false,
+    "players": "There are 0 of a max of 10 players online: \n\u001b[0m",
+    "tps": "Overworld: 20.000 TPS (0.492 ms/tick)\n\u001b[0minterstice:islands_v5: 20.000 TPS (0.153 ms/tick)\n\u001b[0minterstice:islands_v6: 20.000 TPS (0.120 ms/tick)\n\u001b[0mThe Nether: 20.000 TPS (0.121 ms/tick)\n\u001b[0mThe End: 20.000 TPS (0.123 ms/tick)\n\u001b[0minterstice:chaotic_lab: 20.000 TPS (0.124 ms/tick)\n\u001b[0minterstice:relief_lab: 20.000 TPS (0.124 ms/tick)\n\u001b[0minterstice:islands: 20.000 TPS (0.125 ms/tick)\n\u001b[0minterstice:fluid_lab: 20.000 TPS (0.120 ms/tick)\n\u001b[0minterstice:islands_tall: 20.000 TPS (0.121 ms/tick)\n\u001b[0minterstice:islands_v2: 20.000 TPS (0.112 ms/tick)\n\u001b[0minterstice:islands_v3: 20.000 TPS (0.121 ms/tick)\n\u001b[0minterstice:islands_v4: 20.000 TPS (0.140 ms/tick)\n\u001b[0mSpatial Storage: 20.000 TPS (0.121 ms/tick)\n\u001b[0mOverall: 20.000 TPS (2.186 ms/tick)\n\u001b[0m"
+  },
+  "dedicated_cold": {
+    "passed": true,
+    "mod_version": "0.7.0-preview.132-skat-rudder",
+    "jar_sha256": "a155305e779aa1344a4efbdb6c37b3e0579a95d35d99dd79d538b34c2088f877",
+    "dh_loaded": true,
+    "body_uuid_preserved": true,
+    "probe_stopped": true,
+    "scope": "Cold reload of an unoccupied owned probe Eitan; native Skat driving accepted separately."
+  },
+  "delivery": {
+    "sourceSequence": 29,
+    "sequence": 30,
+    "releaseId": "techmagic-0-1-0-alpha-30-skat-rudder",
+    "oldCatalogSha256": "e9d8c2eaafa92b4395665b7d6f3aa6b9b357d016036aa609f196d333d2f95fc0",
+    "newCatalogSha256": "cd9c44c553f209a7870aa64c2879139aaa48944835cb6cbb447d162d95c16e32",
+    "files": 89,
+    "clientJars": 79,
+    "unchangedBaseFiles": 87,
+    "removed": [
+      "mods/interstice-0.7.0-preview.131-vehicle-motion.jar"
+    ],
+    "changed": [
+      {
+        "path": "config/erezcraft-pack.json",
+        "size": 186,
+        "sha256": "6642e07938e0c87a59583fa3668117cf999eb9c59627b683cb4f26909f62c46e",
+        "url": "https://files.erezcraft.com/blobs/6642e07938e0c87a59583fa3668117cf999eb9c59627b683cb4f26909f62c46e",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/interstice-0.7.0-preview.132-skat-rudder.jar",
+        "size": 28151936,
+        "sha256": "a155305e779aa1344a4efbdb6c37b3e0579a95d35d99dd79d538b34c2088f877",
+        "url": "https://files.erezcraft.com/blobs/a155305e779aa1344a4efbdb6c37b3e0579a95d35d99dd79d538b34c2088f877",
+        "policy": "managed"
+      }
+    ],
+    "stage": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\skat-rudder-release",
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "uploaded_files": 4,
+    "uploaded_bytes": 28184920,
+    "game_server_restarted": true,
+    "world_regenerated": false,
+    "player_worlds_replaced": false
+  },
+  "videos": {
+    "passed": true,
+    "gallery": "https://files.erezcraft.com/verification/vehicle-motion-20261031/index.html",
+    "videos": [
+      {
+        "name": "eitan",
+        "url": "https://files.erezcraft.com/verification/vehicle-motion-20261031/eitan-48c0d6cba8de3390.mp4",
+        "poster": "https://files.erezcraft.com/verification/vehicle-motion-20261031/eitan-00339e99a2e00965.png",
+        "sha256": "48c0d6cba8de3390fb7f6964dbd38a715d22849e4f40bedc596e32d2fbca5ba3",
+        "bytes": 1698716,
+        "original_source": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\eitan-drive-motion-shader\\studioEitanDrive\\driver-motion.mp4"
+      },
+      {
+        "name": "skat",
+        "url": "https://files.erezcraft.com/verification/vehicle-motion-20261031/skat-ec1a8a7f011365ad.mp4",
+        "poster": "https://files.erezcraft.com/verification/vehicle-motion-20261031/skat-bcb58aaa26a124b4.png",
+        "sha256": "ec1a8a7f011365ad8be05c537bc45c7d9f9561ad5c2ce534f2c30ace0795367d",
+        "bytes": 5402801,
+        "original_source": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\skat-motion-torque\\studioSkat\\driver-motion.mp4"
+      }
+    ],
+    "https_exact_bytes_verified": true,
+    "generated_frames": false
+  },
+  "network": {
+    "passed": true,
+    "server": {
+      "dh_loaded": true,
+      "dedicated": true,
+      "owner_profile_used": false,
+      "body_uuid": "4a4582a7-19e5-4151-bf3d-2bdf21bc667b",
+      "survival_driver": true,
+      "disconnect_brake_checked": true,
+      "passed": true,
+      "error": "",
+      "peak_m_s": 7.063089370727539,
+      "max_distance_m": 30.25057002052111,
+      "powered_ticks": 141,
+      "lights_changed": true,
+      "samples": [
+        {
+          "tick": 10,
+          "speed": 0.0009022572,
+          "distance": 0.00039381390901321433,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 20,
+          "speed": 0.00090653525,
+          "distance": 0.0008461668302771252,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 30,
+          "speed": 0.0019509521,
+          "distance": 0.002536689731067613,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 40,
+          "speed": 0.00076823926,
+          "distance": 0.0015338367209328562,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 50,
+          "speed": 0.000806452,
+          "distance": 0.0018965926332873697,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 60,
+          "speed": 0.0008913984,
+          "distance": 0.0023365711726309403,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 70,
+          "speed": 0.0009114014,
+          "distance": 0.002790466894831531,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 80,
+          "speed": 0.0014546579,
+          "distance": 0.0035869375289957245,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 90,
+          "speed": 0.00066634774,
+          "distance": 0.0034510394390739256,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 100,
+          "speed": 0.0008284407,
+          "distance": 0.0038360897705471244,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 110,
+          "speed": 0.00089741766,
+          "distance": 0.004279841355447887,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 120,
+          "speed": 0.000914257,
+          "distance": 0.004734783772915574,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 130,
+          "speed": 0.0018971586,
+          "distance": 0.005054135775793646,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 140,
+          "speed": 0.00065569667,
+          "distance": 0.00537447939938597,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 150,
+          "speed": 0.0008472662,
+          "distance": 0.005776706494776026,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 160,
+          "speed": 0.0009017646,
+          "distance": 0.0062233944606970805,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 170,
+          "speed": 0.00091563095,
+          "distance": 0.006679113895696444,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 180,
+          "speed": 0.00197391,
+          "distance": 0.006958015417489984,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 190,
+          "speed": 0.0006808406,
+          "distance": 0.007303077771298446,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 200,
+          "speed": 0.000860454,
+          "distance": 0.00771785366262322,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 210,
+          "speed": 0.0009042414,
+          "distance": 0.008166953388203967,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 220,
+          "speed": 0.0009164246,
+          "distance": 0.008623450475287944,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 230,
+          "speed": 0.0016966545,
+          "distance": 0.008914880228249716,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 240,
+          "speed": 0.00071741897,
+          "distance": 0.00923533003181288,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 250,
+          "speed": 0.00087200163,
+          "distance": 0.009659786458908252,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 260,
+          "speed": 0.0009054218,
+          "distance": 0.010110489607896954,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 270,
+          "speed": 0.0009168103,
+          "distance": 0.010567770063981817,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 280,
+          "speed": 0.0012408687,
+          "distance": 0.010846345523042627,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 290,
+          "speed": 0.00075468904,
+          "distance": 0.011170475471550654,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 300,
+          "speed": 0.0008821093,
+          "distance": 0.011602237891438884,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 310,
+          "speed": 0.0009061184,
+          "distance": 0.012054048342646548,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 320,
+          "speed": 0.0007565001,
+          "distance": 0.012489172198777536,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 330,
+          "speed": 0.00090950396,
+          "distance": 0.012761800185977973,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 340,
+          "speed": 0.00078736,
+          "distance": 0.013107742179035785,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 350,
+          "speed": 0.0008887632,
+          "distance": 0.01354501161195901,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 360,
+          "speed": 0.0009082502,
+          "distance": 0.013997860666352191,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 370,
+          "speed": 0.0019941253,
+          "distance": 0.014320577767978472,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 380,
+          "speed": 0.0007193068,
+          "distance": 0.014675923243184768,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 390,
+          "speed": 0.00081521244,
+          "distance": 0.015046701601981079,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 400,
+          "speed": 0.22337249,
+          "distance": 0.04372403249622452,
+          "driver": true,
+          "brake": false,
+          "effort": 2.5
+        },
+        {
+          "tick": 410,
+          "speed": 1.0427393,
+          "distance": 0.4341432809100058,
+          "driver": true,
+          "brake": false,
+          "effort": 5.0
+        },
+        {
+          "tick": 420,
+          "speed": 2.3306067,
+          "distance": 1.4128838892819837,
+          "driver": true,
+          "brake": false,
+          "effort": 7.285714
+        },
+        {
+          "tick": 430,
+          "speed": 3.685379,
+          "distance": 3.089918251947407,
+          "driver": true,
+          "brake": false,
+          "effort": 7.285714
+        },
+        {
+          "tick": 440,
+          "speed": 4.692665,
+          "distance": 5.316477584386947,
+          "driver": true,
+          "brake": false,
+          "effort": 7.285714
+        },
+        {
+          "tick": 450,
+          "speed": 5.4217086,
+          "distance": 7.940675126861459,
+          "driver": true,
+          "brake": false,
+          "effort": 7.285714
+        },
+        {
+          "tick": 460,
+          "speed": 5.9490056,
+          "distance": 10.852486214027191,
+          "driver": true,
+          "brake": false,
+          "effort": 7.285714
+        },
+        {
+          "tick": 470,
+          "speed": 6.3305564,
+          "distance": 13.972355789248097,
+          "driver": true,
+          "brake": false,
+          "effort": 7.285714
+        },
+        {
+          "tick": 480,
+          "speed": 6.606604,
+          "distance": 17.242775875068496,
+          "driver": true,
+          "brake": false,
+          "effort": 7.285714
+        },
+        {
+          "tick": 490,
+          "speed": 6.805773,
+          "distance": 20.621961349591736,
+          "driver": true,
+          "brake": false,
+          "effort": 7.285714
+        },
+        {
+          "tick": 500,
+          "speed": 6.9504724,
+          "distance": 24.079971197021415,
+          "driver": true,
+          "brake": false,
+          "effort": 7.285714
+        },
+        {
+          "tick": 510,
+          "speed": 7.0544577,
+          "distance": 27.59482452185317,
+          "driver": true,
+          "brake": false,
+          "effort": 7.285714
+        },
+        {
+          "tick": 520,
+          "speed": 2.6995935,
+          "distance": 29.643425625665632,
+          "driver": true,
+          "brake": true,
+          "effort": 4.785714
+        },
+        {
+          "tick": 530,
+          "speed": 0.6272514,
+          "distance": 30.11514418763713,
+          "driver": true,
+          "brake": true,
+          "effort": 2.2857141
+        },
+        {
+          "tick": 540,
+          "speed": 0.1410681,
+          "distance": 30.221247622402007,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 550,
+          "speed": 0.031158237,
+          "distance": 30.244869906212372,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 560,
+          "speed": 0.0062226183,
+          "distance": 30.249809383445204,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 570,
+          "speed": 0.0007603364,
+          "distance": 30.25056978064803,
+          "driver": true,
+          "brake": true,
+          "effort": 0.0
+        },
+        {
+          "tick": 580,
+          "speed": 0.00022104898,
+          "distance": 30.250569698232063,
+          "driver": true,
+          "brake": false,
+          "effort": 0.0
+        },
+        {
+          "tick": 590,
+          "speed": 0.00021443522,
+          "distance": 30.25056845852497,
+          "driver": true,
+          "brake": false,
+          "effort": 0.0
+        },
+        {
+          "tick": 600,
+          "speed": 0.0013581282,
+          "distance": 30.24998314957929,
+          "driver": true,
+          "brake": false,
+          "effort": 0.0
+        },
+        {
+          "tick": 610,
+          "speed": 0.0013895205,
+          "distance": 30.249294866953093,
+          "driver": true,
+          "brake": false,
+          "effort": 0.0
+        },
+        {
+          "tick": 620,
+          "speed": 0.0013899405,
+          "distance": 30.24860658463275,
+          "driver": true,
+          "brake": false,
+          "effort": 0.0
+        }
+      ],
+      "process_exit_code": 0
+    },
+    "client": {
+      "dedicated_driver_spawn": true,
+      "forward_distance_m": 26.54379514179677,
+      "camera_captures": 214,
+      "sable_udp_channel_active": true,
+      "lights_roundtrip": true,
+      "passed": true,
+      "error": "",
+      "peak_m_s": 7.11060905456543,
+      "real_tcp_dedicated": true,
+      "dh_loaded": true,
+      "owner_profile_used": false,
+      "process_exit_code": 0
+    }
+  },
+  "skat": {
+    "passed": true,
+    "driven_path_m": 355.84701824098016,
+    "signed_turn_radians": -0.4047012756983199,
+    "left_turn_radians": 0.5747892518386921,
+    "max_tilt_all_phases": 0.13369921633204312,
+    "reverse_signed_speed_mps": -4.708292811805913,
+    "reverse_final_speed_kmh": 16.95443744117073,
+    "pilot_failsafe": true,
+    "dh_loaded": true,
+    "natural_sea_route_density_checked": true,
+    "terrain_cleared_for_trial": false
+  },
+  "eitan_complementary": {
+    "passed": true,
+    "distance_m": 40.916956435335834,
+    "peak_mps": 7.223727226257324,
+    "iris_pack": "ComplementaryReimagined_r5.9.3.zip",
+    "original_zip_preserved": true
+  },
+  "camera_numeric": {
+    "cameraLocalX": 0.0,
+    "cameraLocalY": 1.430511474609375e-06,
+    "cameraLocalZ": 0.0,
+    "localPitch": 1.1291279450320602e-07,
+    "localYaw": 4.681718853295028e-09,
+    "localRoll": 1.3551866758185332e-09,
+    "projectedX": 9.000000000258801e-07,
+    "projectedY": 5.999999999062311e-07
+  },
+  "limits": [
+    "Prepared disposable scenes, not a Survival playthrough or ten-player capacity acceptance.",
+    "Video capture is limited to thirty frames per second and adds capture overhead; overall FPS uplift is not claimed.",
+    "Owner client profile was not updated automatically; full launcher restart is required.",
+    "Earlier failed scene setup and recorder runs are not counted as complete acceptance."
+  ]
+}

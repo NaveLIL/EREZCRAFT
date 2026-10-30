@@ -26,5 +26,13 @@ public final class SkatPropulsion {
         double limit=reverse?REVERSE_LIMIT_MPS:FORWARD_LIMIT_MPS;
         return mass*Math.max(0,limit-along)*Math.clamp(Math.abs(rpm)/192.0,0,2.0/3);
     }
+    /** A bounded yaw impulse in the hull frame, scaled by its actual inertia.
+     * Two powered propellers each contribute half; the speed governor cannot
+     * cancel steering and trim/centre-of-mass shifts cannot reverse its sign. */
+    public static double rudderImpulse(double inertia,double dt,double turn,double yawRate,double speed){
+        if(!Double.isFinite(inertia)||!Double.isFinite(dt)||!Double.isFinite(turn)||!Double.isFinite(yawRate)||!Double.isFinite(speed)||inertia<=0||dt<=0||Math.abs(turn)<.01)return 0;
+        double authority=Math.clamp(speed/2,0,1),target=-turn*(.18-.08*Math.clamp(speed/FORWARD_LIMIT_MPS,0,1));
+        return inertia*.5*Math.clamp(dt*2,0,.15)*Math.clamp(target-yawRate,-.25,.25)*authority;
+    }
     private SkatPropulsion(){}
 }

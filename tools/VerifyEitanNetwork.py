@@ -21,7 +21,7 @@ def wait_for_slot(exclude_server=False):
 wait_for_slot()
 subprocess.run([os.sys.executable,str(ROOT/'tools/PrepareEitanNetwork.py'),'--run-root',str(out)],check=True)
 env=os.environ.copy();env['JAVA_HOME']=str(ROOT/'.verification/toolchain/jdk-21.0.12.1+1');java=str(Path(env['JAVA_HOME'])/'bin/java.exe')
-base=[java,'-classpath','gradle/wrapper/gradle-wrapper.jar','org.gradle.wrapper.GradleWrapperMain','--no-daemon','--console=plain','-Pmod_version=0.7.0-preview.102-eitan-drive','-PintersticeRunRoot='+str(out),'-PprogressionPackSource='+str(ROOT/'.verification/tide-release-20261028/client')]
+base=[java,'-classpath','gradle/wrapper/gradle-wrapper.jar','org.gradle.wrapper.GradleWrapperMain','--offline','--no-daemon','--console=plain','-Pmod_version=0.7.0-preview.131-vehicle-motion','-PintersticeRunRoot='+str(out),'-PprogressionPackSource='+str(ROOT/'.verification/tide-release-20261028/client')]
 server=None
 with (out/'server-process.log').open('w',encoding='utf8') as slog,(out/'client-process.log').open('w',encoding='utf8') as clog:
     try:

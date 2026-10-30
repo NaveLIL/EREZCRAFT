@@ -57,6 +57,7 @@ public final class SkatHelmEntity extends BlockEntity {
         if(p.distanceToSqr(seat.x,seat.y,seat.z)>16)return;
         forward=f;turn=t;inputAt=level.getGameTime();
     }
+    public float rudder(){return pilot!=null&&level!=null&&level.getGameTime()-inputAt<=12&&Math.abs(forward)>.5?turn*Math.signum(forward):0;}
     private void upgradeDeckCargo(){if(layoutVersion>=4||level.isClientSide)return;for(var cargo:SkatData.CARGO){if(!cargo.deck())continue;var p=origin().offset(cargo.anchor());var state=level.getBlockState(p);if(state.getBlock()==SkatShips.PART.get()&&state.hasProperty(SkatData.CELL)&&level.getBlockEntity(p)==null){var c=SkatData.cell(state.getValue(SkatData.CELL));if(c.role().equals("cargo"))level.setBlock(p,SkatShips.state(c),3);}}layoutVersion=4;setChanged();}
     private void refuel(SkatEngineEntity engine){var cell=SkatData.CARGO.getFirst();if(level.getBlockEntity(origin().offset(cell.anchor())) instanceof SkatCargoEntity bunker)bunker.feed(engine);}
     public void process(){

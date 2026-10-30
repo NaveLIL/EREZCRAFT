@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "mod_version": "0.7.0-preview.131-vehicle-motion",
+  "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\vehicle-motion-release\\interstice-0.7.0-preview.131-vehicle-motion.jar",
+  "jar_sha256": "56554ad653fe56370eb10ce2e3ad3e64611b98d7abe7644067d395ae194e9edf",
+  "base_jar_sha256": "8ea5e61fc145c69e64be72d8a7cbe9039b76e6850ee7e16328804b4e8afe8e7c",
+  "changed_entries": [
+    "META-INF/neoforge.mods.toml",
+    "interstice.mixins.json",
+    "pro/erez/interstice/mixin/EitanCameraViewMixin.class",
+    "pro/erez/interstice/ship/SkatHelmEntity.class",
+    "pro/erez/interstice/ship/SkatPropellerEntity.class",
+    "pro/erez/interstice/ship/SkatPropulsion.class",
+    "pro/erez/interstice/ship/SkatSeatEntity.class"
+  ],
+  "geometry_and_resources_unchanged": true,
+  "added_entries": [
+    "pro/erez/interstice/mixin/VehicleViewBobbingMixin.class"
+  ],
+  "class_sha256": {
+    "pro/erez/interstice/mixin/EitanCameraViewMixin.class": "8dff948f3d676c60d85282f941e3648a95808556ee747c0a927a81e380b04ded",
+    "pro/erez/interstice/ship/SkatHelmEntity.class": "a3446742cbabbf8ed9c9267723533f718ac4b597637e8dc4ca7cf7317a290c20",
+    "pro/erez/interstice/ship/SkatPropellerEntity.class": "82f2f2c08b5c6691c0b58ab1ba1d9b2a9426f1829b7459fbe9f42bee820af78f",
+    "pro/erez/interstice/ship/SkatPropulsion.class": "65314812f102098fa45d9ddf87116159480fb3fb644c304113a51661d8b413da",
+    "pro/erez/interstice/ship/SkatSeatEntity.class": "46212b6c5ab72d9c9a1e329440d92e0c59d6dba60206599df383b40efd0f07f2",
+    "pro/erez/interstice/mixin/VehicleViewBobbingMixin.class": "8bc44e838bf8559d29aabed7057ee1e5e33f31c21f480b0ca83cec5a350fcf1c"
+  },
+  "smoke_classes_absent": true
+}
