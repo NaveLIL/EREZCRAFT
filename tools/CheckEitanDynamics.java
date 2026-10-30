@@ -9,7 +9,7 @@ public class CheckEitanDynamics {
         require(EitanDynamics.pose(0,0,16)==0&&EitanDynamics.pose(1,1,16)==16,"Stationary endpoints");
         require(EitanDynamics.pose(.5f,1,16)!=EitanDynamics.pose(.5f,0,16),"Correct swept interval when direction reverses at a boundary");
         require(EitanDynamics.RADIUS==.72,"R9 authored tyre radius matches physical contacts");
-        for(double mass:new double[]{.1,22.6393945125,100,1000,10000}){int s=EitanDynamics.strength(mass);require(s>=5&&s<=180,"Pinned Offroad slider limits");double a=EitanDynamics.anchor(mass,s);require(Double.isFinite(a)&&a>=.8&&a<=1.3,"Physical anchor range");require(EitanDynamics.damping(mass,s)>=1&&EitanDynamics.damping(mass,s)<=12,"Bounded damping");}
+        for(double mass:new double[]{.1,22.6393945125,100,1000,10000}){int s=EitanDynamics.strength(mass);require(s>=1&&s<=180,"Eitan-specific spring range");double a=EitanDynamics.anchor(mass,s);require(Double.isFinite(a)&&a>=.8&&a<=1.3,"Physical anchor range");require(EitanDynamics.damping(mass,s)>=1&&EitanDynamics.damping(mass,s)<=12,"Bounded damping");}
         require(EitanDynamics.seatHit(0,0,0,false),"Crew cushion is selectable");
         require(EitanDynamics.seatHit(.20,.70,.22,false),"Crew back and headrest are selectable");
         require(EitanDynamics.seatHit(.265,.43,0,true),"Inward troop back is selectable");

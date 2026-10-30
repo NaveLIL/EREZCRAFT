@@ -1,0 +1,51 @@
+{
+  "sourceSequence": 27,
+  "sequence": 28,
+  "releaseId": "techmagic-0-1-0-alpha-28-eitan-stability",
+  "oldCatalogSha256": "1db55057babf4922245a7a0c61027a6fd478c858eff474180faeac6546dc68b2",
+  "newCatalogSha256": "87ad3a588d1588b054573b51ce3ac285bf80d7b9d92aa9ee00596462c858b130",
+  "files": 89,
+  "clientJars": 79,
+  "unchangedBaseFiles": 87,
+  "removed": [
+    "mods/interstice-0.7.0-preview.129-eitan-r14.jar"
+  ],
+  "changed": [
+    {
+      "path": "config/erezcraft-pack.json",
+      "size": 173,
+      "sha256": "39bf30dc6849ccf2c538b505ccffd3903fdba84f38a19076e1659311f89a0804",
+      "url": "https://files.erezcraft.com/blobs/39bf30dc6849ccf2c538b505ccffd3903fdba84f38a19076e1659311f89a0804",
+      "policy": "managed"
+    },
+    {
+      "path": "mods/interstice-0.7.0-preview.130-eitan-stability.jar",
+      "size": 28148496,
+      "sha256": "8ea5e61fc145c69e64be72d8a7cbe9039b76e6850ee7e16328804b4e8afe8e7c",
+      "url": "https://files.erezcraft.com/blobs/8ea5e61fc145c69e64be72d8a7cbe9039b76e6850ee7e16328804b4e8afe8e7c",
+      "policy": "managed"
+    }
+  ],
+  "stage": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\eitan-stability-release",
+  "public_https_verified": true,
+  "signatures_verified": true,
+  "uploaded_files": 4,
+  "uploaded_bytes": 28181467,
+  "game_server_restarted": true,
+  "world_regenerated": false,
+  "player_worlds_replaced": false,
+  "server": {
+    "passed": true,
+    "mod_version": "0.7.0-preview.130-eitan-stability",
+    "jar_sha256": "8ea5e61fc145c69e64be72d8a7cbe9039b76e6850ee7e16328804b4e8afe8e7c",
+    "dh_loaded": true,
+    "healthy": true,
+    "other_jars_unchanged": 66,
+    "settings_preserved": true,
+    "worlds_replaced": false,
+    "players": "There are 1 of a max of 10 players online: _NaveL_IL\n\u001b[0m",
+    "tps": "Overworld: 20.000 TPS (0.598 ms/tick)\n\u001b[0minterstice:islands: 20.000 TPS (0.194 ms/tick)\n\u001b[0minterstice:islands_v2: 20.000 TPS (0.152 ms/tick)\n\u001b[0minterstice:fluid_lab: 20.000 TPS (0.128 ms/tick)\n\u001b[0minterstice:relief_lab: 20.000 TPS (0.133 ms/tick)\n\u001b[0minterstice:chaotic_lab: 20.000 TPS (0.132 ms/tick)\n\u001b[0mThe End: 20.000 TPS (0.152 ms/tick)\n\u001b[0minterstice:islands_v6: 20.000 TPS (15.879 ms/tick)\n\u001b[0minterstice:islands_v3: 20.000 TPS (0.312 ms/tick)\n\u001b[0mThe Nether: 20.000 TPS (0.149 ms/tick)\n\u001b[0minterstice:islands_tall: 20.000 TPS (0.138 ms/tick)\n\u001b[0minterstice:islands_v4: 20.000 TPS (0.139 ms/tick)\n\u001b[0minterstice:islands_v5: 20.000 TPS (0.153 ms/tick)\n\u001b[0mSpatial Storage: 20.000 TPS (0.125 ms/tick)\n\u001b[0mOverall: 20.000 TPS (19.389 ms/tick)\n\u001b[0m"
+  },
+  "native_client_accepted": false,
+  "main_vehicle_observation": "Same body loaded upright; initial angular velocity approximately 1.8e-7 rad/s. Later samples were during owner driving (occupants=1), not a stationary acceptance test."
+}

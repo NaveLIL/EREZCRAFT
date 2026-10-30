@@ -24,7 +24,7 @@ public final class EitanWheelEntity extends WheelMountBlockEntity {
     public EitanData.Mount mount(){return EitanData.MOUNTS.get(getBlockState().getValue(EitanWheelBlock.SLOT));}
     public BlockPos origin(){return worldPosition.subtract(mount().pos());}
     public EitanController controller(){if(controllerCache!=null&&!controllerCache.isRemoved()&&controllerCache.getLevel()==level)return controllerCache;VehicleMetrics.hit("eitan_controller_lookup");return controllerCache=level!=null&&level.getBlockEntity(origin().offset(EitanData.CONTROL)) instanceof EitanController c?c:null;}
-    @Override public void addBehaviours(List<BlockEntityBehaviour> b){super.addBehaviours(b);for(var v:b)if(v instanceof ScrollValueBehaviour s)suspension=s;}
+    @Override public void addBehaviours(List<BlockEntityBehaviour> b){super.addBehaviours(b);for(var v:b)if(v instanceof ScrollValueBehaviour s){suspension=s;s.between(1,180);s.value=1;}}
     @Override public ItemStack getHeldItem(){if(tire==null){tire=new ItemStack(EitanVehicles.TIRE.get());tire.set(OffroadDataComponents.TIRE,new TireLike((float)EitanDynamics.RADIUS));}return tire;}
     @Override public float getSpeed(){var c=controller();return c==null?0:-c.driveEffort;}
     @Override protected double computeYaw(){var c=controller();var m=mount();return c==null?0:EitanDynamics.steering(c.steer,c.speed,m.hub()[0],m.axle(),m.hub()[2]);}

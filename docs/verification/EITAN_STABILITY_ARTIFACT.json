@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "mod_version": "0.7.0-preview.130-eitan-stability",
+  "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\eitan-stability-release\\interstice-0.7.0-preview.130-eitan-stability.jar",
+  "jar_sha256": "8ea5e61fc145c69e64be72d8a7cbe9039b76e6850ee7e16328804b4e8afe8e7c",
+  "base_jar_sha256": "c1499880784776c52de3f802790fba0e9874ec6f29143084cdb3fdf7add47175",
+  "changed_entries": [
+    "META-INF/neoforge.mods.toml",
+    "interstice.mixins.json",
+    "pro/erez/interstice/vehicle/EitanController.class",
+    "pro/erez/interstice/vehicle/EitanDynamics.class",
+    "pro/erez/interstice/vehicle/EitanWheelEntity.class"
+  ],
+  "added_entries": [
+    "pro/erez/interstice/mixin/EitanSensorShadowMixin.class"
+  ],
+  "geometry_and_resources_unchanged": true,
+  "revision": "E01-R14",
+  "native_client_accepted": false
+}

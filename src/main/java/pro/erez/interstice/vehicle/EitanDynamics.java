@@ -6,7 +6,9 @@ public final class EitanDynamics {
     /** The physical jounce stop is shared by terrain contacts and authored arches. */
     public static final double MAX_COMPRESSION=.35;
     public static double terrainDistance(double distance,double anchor){return Math.max(distance,anchor-MAX_COMPRESSION);}
-    public static int strength(double mass){return (int)Math.max(5,Math.min(180,Math.round(mass*9.81/(8*400*.20))));}
+    // Stock Offroad starts at 5 for block-built vehicles. Our thin mesh chassis
+    // has much lower mass; eight springs at that minimum excite roll on landing.
+    public static int strength(double mass){return (int)Math.max(1,Math.min(180,Math.round(mass*9.81/(8*400*.20))));}
     public static double anchor(double mass,int strength){return Math.max(.80,Math.min(1.30,RADIUS+.65-.1083333333333333-.10-mass*9.81/(8*400*strength)));}
     public static double damping(double mass,int strength){return Math.max(1,Math.min(12,.8*2*Math.sqrt(400*strength*Math.max(.01,mass)/8)/(10*strength)));}
     public static double steering(double input,double speed,double wheelX,int axle,double wheelZ){if(axle>1||Math.abs(input)<.001)return 0;double angle=input*Math.toRadians(30)/(1+speed*speed/100),radius=5.245/Math.tan(angle);return Math.atan((2.445-wheelZ)/(radius+wheelX));}
