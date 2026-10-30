@@ -1,0 +1,105 @@
+{
+  "revision": "E01-R14",
+  "geometry_sha256": "17068d1fac1a2032ddc336dabc791b614cd4d96689ea2a0790543df12f8f5341",
+  "assembly_sha256": "0f768b781ef2513af424d3428d5dcbc8d55ca600ee94dfcb5314743aed07ebf4",
+  "passed": true,
+  "continuous_spin_enclosed": true,
+  "continuous_vertical_travel_m": [
+    -1.17,
+    0.35
+  ],
+  "yaw_inflation_margin_m": 0.012,
+  "angular_nodes": 226,
+  "wheels": [
+    {
+      "wheel": "WHEEL_L1",
+      "radius_m": 0.7352804967927498,
+      "half_width_m": 0.22899997234344482,
+      "yaw_min_deg": -25.852237741545366,
+      "yaw_max_deg": 35.53174970111817,
+      "yaw_nodes": 63,
+      "max_yaw_displacement_bound_m": 0.006653755390912563,
+      "polygon_sag_bound_m": 0.00040010333665051114,
+      "contacts": 0
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "radius_m": 0.7352804967927498,
+      "half_width_m": 0.22899997234344482,
+      "yaw_min_deg": -18.372033312013208,
+      "yaw_max_deg": 26.080584592498127,
+      "yaw_nodes": 46,
+      "max_yaw_displacement_bound_m": 0.006638779633066264,
+      "polygon_sag_bound_m": 0.00040010333665051114,
+      "contacts": 0
+    },
+    {
+      "wheel": "WHEEL_L3",
+      "radius_m": 0.7352806155562428,
+      "half_width_m": 0.22899997234344482,
+      "yaw_min_deg": 0.0,
+      "yaw_max_deg": 0.0,
+      "yaw_nodes": 2,
+      "max_yaw_displacement_bound_m": 0.0,
+      "polygon_sag_bound_m": 0.00040010340023797266,
+      "contacts": 0
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "radius_m": 0.735280734319736,
+      "half_width_m": 0.22899997234344482,
+      "yaw_min_deg": 0.0,
+      "yaw_max_deg": 0.0,
+      "yaw_nodes": 2,
+      "max_yaw_displacement_bound_m": 0.0,
+      "polygon_sag_bound_m": 0.00040010346382543424,
+      "contacts": 0
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "radius_m": 0.7352804967927498,
+      "half_width_m": 0.22899997234344482,
+      "yaw_min_deg": -35.53174970111817,
+      "yaw_max_deg": 25.852237741545366,
+      "yaw_nodes": 63,
+      "max_yaw_displacement_bound_m": 0.006653755390912563,
+      "polygon_sag_bound_m": 0.00040010333665051114,
+      "contacts": 0
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "radius_m": 0.7352804967927498,
+      "half_width_m": 0.22899997234344482,
+      "yaw_min_deg": -26.080584592498127,
+      "yaw_max_deg": 18.372033312013208,
+      "yaw_nodes": 46,
+      "max_yaw_displacement_bound_m": 0.006638779633066264,
+      "polygon_sag_bound_m": 0.00040010333665051114,
+      "contacts": 0
+    },
+    {
+      "wheel": "WHEEL_R3",
+      "radius_m": 0.7352806155562428,
+      "half_width_m": 0.22899997234344482,
+      "yaw_min_deg": 0.0,
+      "yaw_max_deg": 0.0,
+      "yaw_nodes": 2,
+      "max_yaw_displacement_bound_m": 0.0,
+      "polygon_sag_bound_m": 0.00040010340023797266,
+      "contacts": 0
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "radius_m": 0.735280734319736,
+      "half_width_m": 0.22899997234344482,
+      "yaw_min_deg": 0.0,
+      "yaw_max_deg": 0.0,
+      "yaw_nodes": 2,
+      "max_yaw_displacement_bound_m": 0.0,
+      "polygon_sag_bound_m": 0.00040010346382543424,
+      "contacts": 0
+    }
+  ],
+  "intersections": [],
+  "scope": "Conservative solid cylinder hull encloses all evaluated wheel vertices at every spin and all travel in the declared interval. Inflated yaw samples bound inter-node displacement and polygon sag. Against fixed rendered meshes, not a native Offroad/Sable solver or exported voxel-collision acceptance."
+}

@@ -1,14 +1,15 @@
 {
-  "revision": "E01-R13",
+  "revision": "E01-R14",
   "passed": false,
-  "native_accepted": false,
-  "geometry_sha256": "21a02274886cc786fa62db200ca4186f22c97ec281e416edf6ac5439fd546201",
-  "assembly_sha256": "6c2ee085c0ffeedd32d92d9d6b6f93167f11309cedab1ced624a22dfc5eb9e81",
-  "status": "R13 wheel envelope, uniform wheel-bay material, cabin regression, pure Java contact-stop contract and JAR identity passed offline. Native physics/mixin application pending; no Minecraft launch by owner instruction.",
-  "installed": false,
-  "published": false,
-  "jar_sha256": "63205f4bf0a5717057e0033c1b377e370740e8ad2d89477a6d610e289fc2e5ae",
-  "offline_artifact_report": "EREZCRAFT/docs/verification/EITAN_R13_ARTIFACT.json",
-  "offline_wheel_clearance_passed": true,
-  "offline_cabin_passed": true
+  "status": "Published alpha27; exact JAR and full dedicated static spawn/tick/cold acceptance passed. Full updated client visual/driving gates remain open; owner testing.",
+  "geometry_sha256": "17068d1fac1a2032ddc336dabc791b614cd4d96689ea2a0790543df12f8f5341",
+  "assembly_sha256": "0f768b781ef2513af424d3428d5dcbc8d55ca600ee94dfcb5314743aed07ebf4",
+  "jar_sha256": "c1499880784776c52de3f802790fba0e9874ec6f29143084cdb3fdf7add47175",
+  "installed": true,
+  "published": true,
+  "sequence": 27,
+  "dedicated_accepted": true,
+  "client_native_accepted": false,
+  "initial_owner_delivery_needed_righting": true,
+  "report": "EREZCRAFT/docs/verification/EITAN_R14_RELEASE.json"
 }

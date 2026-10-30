@@ -1,4 +1,6 @@
 package pro.erez.interstice.vehicle;
+
+import net.minecraft.server.level.ServerPlayer;
 import java.util.*;
 import com.mojang.brigadier.arguments.IntegerArgumentType;
 import net.minecraft.commands.Commands;
@@ -34,6 +36,6 @@ public final class VehicleCommands {
             .then(Commands.literal("adopt").then(Commands.argument("owner",UuidArgument.uuid()).executes(c->{var d=data(c.getSource().getServer());d.legacyOwner=UuidArgument.getUuid(c,"owner");d.setDirty();for(var e:loaded(c.getSource().getServer()))VehicleAccess.register(e);c.getSource().sendSuccess(()->net.minecraft.network.chat.Component.literal("Legacy vehicle ownership assigned; existing owners preserved"),false);return 1;})))
             .then(Commands.literal("profile").then(Commands.argument("seconds",IntegerArgumentType.integer(5,120)).executes(c->{VehicleMetrics.start(IntegerArgumentType.getInteger(c,"seconds"));return 1;})))
             .then(Commands.literal("stats").executes(c->{c.getSource().sendSuccess(()->net.minecraft.network.chat.Component.literal(VehicleMetrics.report()),false);return 1;}))
-            .then(Commands.literal("spawn").then(Commands.literal("eitan").then(Commands.argument("at",BlockPosArgument.blockPos()).executes(c->{EitanAssembly.create(c.getSource().getLevel(),BlockPosArgument.getBlockPos(c,"at"),data(c.getSource().getServer()).legacyOwner);return 1;}))).then(Commands.literal("skat").then(Commands.argument("at",BlockPosArgument.blockPos()).executes(c->{SkatAssembly.create(c.getSource().getLevel(),BlockPosArgument.getBlockPos(c,"at"),data(c.getSource().getServer()).legacyOwner);return 1;}))))));}
+            .then(Commands.literal("spawn").then(Commands.literal("eitan").then(Commands.argument("at",BlockPosArgument.blockPos()).executes(c->{EitanAssembly.create(c.getSource().getLevel(),BlockPosArgument.getBlockPos(c,"at"),c.getSource().getEntity() instanceof ServerPlayer p?p.getUUID():data(c.getSource().getServer()).legacyOwner);return 1;}).then(Commands.argument("owner",UuidArgument.uuid()).executes(c->{EitanAssembly.create(c.getSource().getLevel(),BlockPosArgument.getBlockPos(c,"at"),UuidArgument.getUuid(c,"owner"));return 1;})))).then(Commands.literal("skat").then(Commands.argument("at",BlockPosArgument.blockPos()).executes(c->{SkatAssembly.create(c.getSource().getLevel(),BlockPosArgument.getBlockPos(c,"at"),data(c.getSource().getServer()).legacyOwner);return 1;}))))));}
     private VehicleCommands(){}
 }

@@ -8,6 +8,7 @@ import dev.ryanhcode.sable.companion.math.BoundingBox3i;
 import dev.ryanhcode.sable.sublevel.ServerSubLevel;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.phys.AABB;
 import org.joml.Vector3d;
@@ -19,8 +20,21 @@ public final class EitanAssembly {
         var occupied=new AABB(origin).inflate(0).expandTowards(0,3,0).inflate(2,0,5);
         var container=SubLevelContainer.getContainer(level);
         if(container!=null)for(var body:container.getAllSubLevels()){var b=body.getPlot().getBoundingBox();AABB world=null;for(double x:new double[]{b.minX(),b.maxX()+1.})for(double y:new double[]{b.minY(),b.maxY()+1.})for(double z:new double[]{b.minZ(),b.maxZ()+1.}){var p=body.logicalPose().transformPosition(new Vector3d(x,y,z));var point=new AABB(p.x,p.y,p.z,p.x,p.y,p.z);world=world==null?point:world.minmax(point);}if(world!=null&&world.intersects(occupied))throw new IllegalArgumentException("Eitan overlaps an existing vehicle");}
-        if(!level.getEntities(null,occupied).isEmpty())throw new IllegalArgumentException("Eitan site contains entities");
+        // A blueprint user commonly stands inside the requested site. Reserve a
+        // checked exit for that creator, while retaining every other entity check.
+        ServerPlayer creator=owner==null?null:level.getPlayerByUUID(owner) instanceof ServerPlayer p?p:null;
+        double[] exit=null;
+        if(creator!=null&&creator.isCreative()&&occupied.intersects(creator.getBoundingBox())){
+            for(var point:EitanSpawnSite.exits(origin.getX(),origin.getY(),origin.getZ())){
+                var at=BlockPos.containing(point[0],point[1],point[2]);
+                var box=creator.getBoundingBox().move(point[0]-creator.getX(),point[1]-creator.getY(),point[2]-creator.getZ());
+                if(at.getY()<level.getMinBuildHeight()||at.getY()+2>=level.getMaxBuildHeight()||!level.hasChunkAt(at)||!level.hasChunkAt(BlockPos.containing(box.minX,box.minY,box.minZ))||!level.hasChunkAt(BlockPos.containing(box.maxX,box.maxY,box.maxZ)))continue;
+                if(!occupied.intersects(box)&&level.noCollision(creator,box)&&level.getEntities(creator,box).isEmpty()&&dev.ryanhcode.sable.mixinhelpers.CanFallAtleastHelper.canFallAtleastWithSubLevels(level,box.inflate(.051,0,.051))==null){exit=point;break;}
+            }
+        }
+        for(var entity:level.getEntities(null,occupied))if(entity!=creator||exit==null)throw new IllegalArgumentException("Eitan site contains entities");
         for(var c:EitanData.CELLS){if(deferred(c))continue;var p=origin.offset(c.pos());if(p.getY()<level.getMinBuildHeight()||p.getY()>=level.getMaxBuildHeight()||!level.hasChunkAt(p)||!level.getBlockState(p).isAir()||level.getBlockEntity(p)!=null)throw new IllegalArgumentException("Clear loaded Eitan site required: "+p);}
+        if(exit!=null){if(!creator.teleportTo(level,exit[0],exit[1],exit[2],Set.of(),creator.getYRot(),creator.getXRot()))throw new IllegalArgumentException("No safe creator exit");creator.resetFallDistance();}
         var positions=new ArrayList<BlockPos>();var chunks=new HashSet<net.minecraft.world.level.ChunkPos>();
         try{for(var c:EitanData.CELLS){if(deferred(c))continue;var p=origin.offset(c.pos());if(!level.setBlock(p,EitanVehicles.state(c),3))throw new IllegalStateException("Eitan block placement rejected");positions.add(p);chunks.add(new net.minecraft.world.level.ChunkPos(p));}
             if(!(level.getBlockEntity(origin.offset(EitanData.CONTROL)) instanceof EitanController controller))throw new IllegalStateException("Eitan controller missing");if(owner!=null)controller.security.claim(owner);controller.fuelTicks=12800;controller.setChanged();

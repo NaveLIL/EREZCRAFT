@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "mod_version": "0.7.0-preview.129-eitan-r14",
+  "jar_sha256": "c1499880784776c52de3f802790fba0e9874ec6f29143084cdb3fdf7add47175",
+  "geometry_sha256": "17068d1fac1a2032ddc336dabc791b614cd4d96689ea2a0790543df12f8f5341",
+  "assembly_sha256": "0f768b781ef2513af424d3428d5dcbc8d55ca600ee94dfcb5314743aed07ebf4",
+  "eitan_classes_checked": 58,
+  "unchanged_non_eitan_classes": 684,
+  "scoped_eitan_resources_checked": 481,
+  "only_shared_class_delta": "VehicleCommands: explicit owner for a new Eitan",
+  "worldgen_and_skat_unchanged": true,
+  "client_native_accepted": false
+}

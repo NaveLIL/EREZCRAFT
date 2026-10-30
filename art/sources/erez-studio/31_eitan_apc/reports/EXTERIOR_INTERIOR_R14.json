@@ -1,0 +1,10 @@
+{
+  "revision": "E01-R14",
+  "passed": true,
+  "geometry_sha256": "17068d1fac1a2032ddc336dabc791b614cd4d96689ea2a0790543df12f8f5341",
+  "assembly_sha256": "0f768b781ef2513af424d3428d5dcbc8d55ca600ee94dfcb5314743aed07ebf4",
+  "rays": 115240,
+  "exposed_interior_count": 0,
+  "samples": [],
+  "scope": "10 mm transverse side-grid first-hit ownership without tyres/links masking interior equipment, covering Y -3.5..3.19 and Z1.0..1.85; finite sampling, not a continuous all-angle guarantee."
+}

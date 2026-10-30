@@ -1,8 +1,8 @@
 {
-  "revision": "E01-R13",
+  "revision": "E01-R14",
   "passed": true,
-  "geometry_sha256": "21a02274886cc786fa62db200ca4186f22c97ec281e416edf6ac5439fd546201",
-  "assembly_sha256": "6c2ee085c0ffeedd32d92d9d6b6f93167f11309cedab1ced624a22dfc5eb9e81",
+  "geometry_sha256": "17068d1fac1a2032ddc336dabc791b614cd4d96689ea2a0790543df12f8f5341",
+  "assembly_sha256": "0f768b781ef2513af424d3428d5dcbc8d55ca600ee94dfcb5314743aed07ebf4",
   "script_sha256": "3c38b0bd711f4812ebc63a237ff0f6a324195263fca72591e7b766bd0c476ebb",
   "eye_m": [
     -0.6000000238418579,
@@ -14,315 +14,315 @@
       "screen": 0,
       "u": -0.9,
       "v": -0.85,
-      "distance_m": 0.8350646450932945,
+      "distance_m": 0.7706768288068091,
       "blocker": null
     },
     {
       "screen": 0,
       "u": -0.9,
       "v": 0,
-      "distance_m": 0.818744343260796,
+      "distance_m": 0.759257597825594,
       "blocker": null
     },
     {
       "screen": 0,
       "u": -0.9,
       "v": 0.85,
-      "distance_m": 0.8195569643358444,
+      "distance_m": 0.7663702798125056,
       "blocker": null
     },
     {
       "screen": 0,
       "u": -0.45,
       "v": -0.85,
-      "distance_m": 0.7956892885494858,
+      "distance_m": 0.7375224909646372,
       "blocker": null
     },
     {
       "screen": 0,
       "u": -0.45,
       "v": 0,
-      "distance_m": 0.7785440142016052,
+      "distance_m": 0.7255816632708237,
       "blocker": null
     },
     {
       "screen": 0,
       "u": -0.45,
       "v": 0.85,
-      "distance_m": 0.7793985503059275,
+      "distance_m": 0.7330211838677391,
       "blocker": null
     },
     {
       "screen": 0,
       "u": 0,
       "v": -0.85,
-      "distance_m": 0.7660096902631982,
+      "distance_m": 0.7153998580387619,
       "blocker": null
     },
     {
       "screen": 0,
       "u": 0,
       "v": 0,
-      "distance_m": 0.7481845920051302,
+      "distance_m": 0.703083410612178,
       "blocker": null
     },
     {
       "screen": 0,
       "u": 0,
       "v": 0.85,
-      "distance_m": 0.7490737626453855,
+      "distance_m": 0.7107584598174399,
       "blocker": null
     },
     {
       "screen": 0,
       "u": 0.45,
       "v": -0.85,
-      "distance_m": 0.7471818067839515,
+      "distance_m": 0.7053473835529958,
       "blocker": null
     },
     {
       "screen": 0,
       "u": 0.45,
       "v": 0,
-      "distance_m": 0.7288964196137149,
+      "distance_m": 0.6928522619442248,
       "blocker": null
     },
     {
       "screen": 0,
       "u": 0.45,
       "v": 0.85,
-      "distance_m": 0.7298090905815883,
+      "distance_m": 0.7006393956988398,
       "blocker": null
     },
     {
       "screen": 0,
       "u": 0.9,
       "v": -0.85,
-      "distance_m": 0.7400342411559756,
+      "distance_m": 0.7078793139428137,
       "blocker": null
     },
     {
       "screen": 0,
       "u": 0.9,
       "v": 0,
-      "distance_m": 0.7215677488774446,
+      "distance_m": 0.6954296862403275,
       "blocker": null
     },
     {
       "screen": 0,
       "u": 0.9,
       "v": 0.85,
-      "distance_m": 0.7224896777047373,
+      "distance_m": 0.7031882780794395,
       "blocker": null
     },
     {
       "screen": 1,
       "u": -0.9,
       "v": -0.85,
-      "distance_m": 0.6680617560503765,
+      "distance_m": 0.6404951337569263,
       "blocker": null
     },
     {
       "screen": 1,
       "u": -0.9,
       "v": 0,
-      "distance_m": 0.6475460200123813,
+      "distance_m": 0.626708338673162,
       "blocker": null
     },
     {
       "screen": 1,
       "u": -0.9,
       "v": 0.85,
-      "distance_m": 0.6485731772157306,
+      "distance_m": 0.6353067351181486,
       "blocker": null
     },
     {
       "screen": 1,
       "u": -0.45,
       "v": -0.85,
-      "distance_m": 0.6477003604215283,
+      "distance_m": 0.6313186773440097,
       "blocker": null
     },
     {
       "screen": 1,
       "u": -0.45,
       "v": 0,
-      "distance_m": 0.6265182319988303,
+      "distance_m": 0.6173269779942891,
       "blocker": null
     },
     {
       "screen": 1,
       "u": -0.45,
       "v": 0.85,
-      "distance_m": 0.6275798062372405,
+      "distance_m": 0.6260542338196974,
       "blocker": null
     },
     {
       "screen": 1,
       "u": 0,
       "v": -0.85,
-      "distance_m": 0.6407694639165212,
+      "distance_m": 0.6362020357384819,
       "blocker": null
     },
     {
       "screen": 1,
       "u": 0,
       "v": 0,
-      "distance_m": 0.6193503402958849,
+      "distance_m": 0.6223201392161115,
       "blocker": null
     },
     {
       "screen": 1,
       "u": 0,
       "v": 0.85,
-      "distance_m": 0.6204241792471185,
+      "distance_m": 0.6309783368689983,
       "blocker": null
     },
     {
       "screen": 1,
       "u": 0.45,
       "v": -0.85,
-      "distance_m": 0.6477003604215283,
+      "distance_m": 0.6548307347489037,
       "blocker": null
     },
     {
       "screen": 1,
       "u": 0.45,
       "v": 0,
-      "distance_m": 0.6265182319988303,
+      "distance_m": 0.6413521782671054,
       "blocker": null
     },
     {
       "screen": 1,
       "u": 0.45,
       "v": 0.85,
-      "distance_m": 0.6275798062372405,
+      "distance_m": 0.6497568179649734,
       "blocker": null
     },
     {
       "screen": 1,
       "u": 0.9,
       "v": -0.85,
-      "distance_m": 0.6680617560503765,
+      "distance_m": 0.6860860391664376,
       "blocker": null
     },
     {
       "screen": 1,
       "u": 0.9,
       "v": 0,
-      "distance_m": 0.6475460200123813,
+      "distance_m": 0.6732335245182479,
       "blocker": null
     },
     {
       "screen": 1,
       "u": 0.9,
       "v": 0.85,
-      "distance_m": 0.6485731772157306,
+      "distance_m": 0.6812449518780077,
       "blocker": null
     },
     {
       "screen": 2,
       "u": -0.9,
       "v": -0.85,
-      "distance_m": 0.7400342512238618,
+      "distance_m": 0.7632452353528835,
       "blocker": null
     },
     {
       "screen": 2,
       "u": -0.9,
       "v": 0,
-      "distance_m": 0.72156775920299,
+      "distance_m": 0.751713119936755,
       "blocker": null
     },
     {
       "screen": 2,
       "u": -0.9,
       "v": 0.85,
-      "distance_m": 0.7224896880171069,
+      "distance_m": 0.7588965150855925,
       "blocker": null
     },
     {
       "screen": 2,
       "u": -0.45,
       "v": -0.85,
-      "distance_m": 0.7471818217413163,
+      "distance_m": 0.7793467787728081,
       "blocker": null
     },
     {
       "screen": 2,
       "u": -0.45,
       "v": 0,
-      "distance_m": 0.728896434946306,
+      "distance_m": 0.7680564608020195,
       "blocker": null
     },
     {
       "screen": 2,
       "u": -0.45,
       "v": 0.85,
-      "distance_m": 0.729809105895005,
+      "distance_m": 0.7750884032829616,
       "blocker": null
     },
     {
       "screen": 2,
       "u": 0,
       "v": -0.85,
-      "distance_m": 0.7660096902631982,
+      "distance_m": 0.8062752076115483,
       "blocker": null
     },
     {
       "screen": 2,
       "u": 0,
       "v": 0,
-      "distance_m": 0.7481845920051302,
+      "distance_m": 0.7953672332986926,
       "blocker": null
     },
     {
       "screen": 2,
       "u": 0,
       "v": 0.85,
-      "distance_m": 0.7490737626453855,
+      "distance_m": 0.8021597981257997,
       "blocker": null
     },
     {
       "screen": 2,
       "u": 0.45,
       "v": -0.85,
-      "distance_m": 0.7956893260042085,
+      "distance_m": 0.842993793654688,
       "blocker": null
     },
     {
       "screen": 2,
       "u": 0.45,
       "v": 0,
-      "distance_m": 0.7785440524811644,
+      "distance_m": 0.8325670312572403,
       "blocker": null
     },
     {
       "screen": 2,
       "u": 0.45,
       "v": 0.85,
-      "distance_m": 0.7793985885435168,
+      "distance_m": 0.8390585006187001,
       "blocker": null
     },
     {
       "screen": 2,
       "u": 0.9,
       "v": -0.85,
-      "distance_m": 0.8350646450932945,
+      "distance_m": 0.8882894416220003,
       "blocker": null
     },
     {
       "screen": 2,
       "u": 0.9,
       "v": 0,
-      "distance_m": 0.818744343260796,
+      "distance_m": 0.8784005108680759,
       "blocker": null
     },
     {
       "screen": 2,
       "u": 0.9,
       "v": 0.85,
-      "distance_m": 0.8195569643358444,
+      "distance_m": 0.8845556870074962,
       "blocker": null
     },
     {

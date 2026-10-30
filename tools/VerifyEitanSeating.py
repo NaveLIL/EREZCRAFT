@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parents[1];JDK=ROOT/'.verification/toolchain/jdk-2
 subprocess.run([str(JDK/'javac.exe'),'-d',str(OUT),str(ROOT/'src/main/java/pro/erez/interstice/vehicle/EitanSeatedPose.java'),str(ROOT/'tools/ReadEitanSeatedPose.java')],check=True,cwd=ROOT)
 runtime=json.loads(subprocess.check_output([str(JDK/'java.exe'),'-Xmx64m','-cp',str(OUT),'ReadEitanSeatedPose'],cwd=ROOT))
 restore_checks=runtime.pop('_restore_checks');assert restore_checks==1004
-vehicle=json.loads((ROOT/'src/main/resources/data/interstice/eitan/vehicle.json').read_text());assert vehicle['revision'] in ['E01-R12','E01-R13'];pose=vehicle['seated_pose'];assert all(abs(pose[k]-v)<1e-6 for k,v in runtime.items()),(pose,runtime)
+vehicle=json.loads((ROOT/'src/main/resources/data/interstice/eitan/vehicle.json').read_text());assert vehicle['revision'] in ['E01-R12','E01-R13','E01-R14'];pose=vehicle['seated_pose'];assert all(abs(pose[k]-v)<1e-6 for k,v in runtime.items()),(pose,runtime)
 assert .23<pose['head_drop_m']<.26 and 1.35<pose['eye_height_m']<1.40
 mix=json.loads((ROOT/'src/main/resources/interstice.mixins.json').read_text());assert mix['mixins'].count('EitanSeatedEyeMixin')==1 and mix['client'].count('EitanHumanoidPoseMixin')==1
 old=subprocess.check_output(['git','show','460e1f87600beca03b8d8212bca560a6e9c2d971:src/main/resources/data/interstice/eitan/vehicle.json'],cwd=ROOT);previous=json.loads(old)

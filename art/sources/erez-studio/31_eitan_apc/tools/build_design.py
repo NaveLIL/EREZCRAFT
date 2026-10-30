@@ -373,6 +373,8 @@ from rear_r12 import apply as apply_rear
 apply_rear(model,box)
 from wheel_arch_r13 import apply as apply_wheel_arch
 apply_wheel_arch(model)
+from exterior_fit_r14 import apply as apply_exterior_fit
+apply_exterior_fit(model)
 from paint_r9 import apply as apply_paint
 apply_paint(P,parts,palette)
 # Stable historical IDs survive additions to the workstation.

@@ -1,5 +1,5 @@
 {
-  "status": "E01-R13_offline_candidate_native_pending",
+  "status": "E01-R14_alpha27_published_owner_client_validation_pending",
   "preview_registry_flag": "interstice.eitanPreview",
   "minecraft_source": "D:/repos/Minecraft/EREZCRAFT/src/main/java/pro/erez/interstice/vehicle",
   "scale": "1 m = 1 block",
@@ -102,7 +102,7 @@
     "APS",
     "recipes and progression"
   ],
-  "revision": "E01-R13",
+  "revision": "E01-R14",
   "runtime_registry": "interstice:eitan_controller; conditional Create+Offroad+Sable",
   "runtime_report": "reports/GAME_RUNTIME.json",
   "implemented": [
@@ -114,23 +114,24 @@
     "sweep-aware dynamic colliders and occupancy interlocks",
     "3 real exterior video sectors and fourth instrument screen",
     "Original spotted exterior paint, plain cabin materials and closed inner wheel wells",
-    "R13 geometry: recessed uniform dark liners and enclosed wheel envelopes; scoped 350 mm compression stop in server and client contact paths; native test pending"
+    "R14: uniform recessed wheel bays, bow profile closure, surface-mounted grille and fasteners, protected interior fit, creator-safe blueprint placement"
   ],
   "open_validation": [
-    "Authorised full client with DH: verify new Eitan contact-stop mixin application, rough-terrain travel and steering",
-    "Native R13 rider/armour/arms and slope exit/walk",
-    "R13 cold persistence and shader modes",
-    "Multiplayer/capacity before production delivery"
+    "Owner full updated alpha27 client: visual/shader and occupied driving checks",
+    "Sustained rough-terrain stability, boarding and slope walking; initial delivery needed righting",
+    "Real ten-player capacity"
   ],
-  "verification_report": "EREZCRAFT/docs/verification/EITAN_CABIN_R13.json",
+  "verification_report": "EREZCRAFT/docs/verification/EITAN_R14_RELEASE.json",
   "historical_dedicated_report": "D:/repos/Minecraft/EREZCRAFT/docs/verification/EITAN_DRIVE.json",
   "validation": {
-    "report": "docs/verification/EITAN_CABIN_R13.json",
+    "report": "docs/verification/EITAN_R14_RELEASE.json",
     "offline_geometry_passed": true,
-    "native_accepted": false,
+    "dedicated_spawn_tick_cold_passed": true,
+    "client_native_accepted": false,
     "full_clients": 0,
-    "production_updated": false,
-    "owner_prohibits_minecraft_launches": true
+    "production_updated": true,
+    "publication_sequence": 27,
+    "owner_prohibits_minecraft_client_launches": true
   },
   "historical_R9_validation": {
     "report": "docs/verification/EITAN_EXTERIOR_R9.json",

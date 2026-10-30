@@ -1,0 +1,17 @@
+{
+  "revision": "E01-R14",
+  "runtime_revision": "vehicle-v1",
+  "geometry_sha256": "17068d1fac1a2032ddc336dabc791b614cd4d96689ea2a0790543df12f8f5341",
+  "assembly_sha256": "0f768b781ef2513af424d3428d5dcbc8d55ca600ee94dfcb5314743aed07ebf4",
+  "steps": 16,
+  "max_integer_snap_error_m": 2.6464462280273438e-05,
+  "render_triangles_all_models": 75354,
+  "collision_method": "Conservative 1/16 solids; swept samples include radius*half-angle bound; stock wheel contacts replace tyre solids.",
+  "cells": 128,
+  "bones": 44,
+  "collision_groups": 14,
+  "monitors": 8,
+  "wheel_mounts": 8,
+  "runtime_sha256": "96b6061b3db5da78903645e104d38db0665a3d48b3d0ece698382934d7f576d8",
+  "script_sha256": "5b5d4769cc40b686f61aaa1557c6823e130512e1a4fc88e5feab327dba806663"
+}

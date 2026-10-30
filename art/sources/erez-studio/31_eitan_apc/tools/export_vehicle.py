@@ -15,7 +15,7 @@ R=16;N=16;SUB=4;HALF=math.sqrt(3)/(2*R)
 direction=Vector((1,.0271,.0137)).normalized()
 data=json.loads((ROOT/'source/eitan_E01.json').read_text())
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
-for report in ['MODEL_CHECK','ROOF_FIT']+(['CABIN_'+data['revision'].split('-')[-1]] if data['revision'] in ['E01-R11','E01-R12','E01-R13'] else [])+(['HATCH_SEAL'] if data['parameters'].get('monitor_face_recess_m') else [])+(['FOOTWELL'] if any(p['name']=='sealed fore footwell floor' for p in data['parts']) else []):
+for report in ['MODEL_CHECK','ROOF_FIT']+(['CABIN_'+data['revision'].split('-')[-1]] if data['revision'] in ['E01-R11','E01-R12','E01-R13','E01-R14'] else [])+(['HATCH_SEAL'] if data['parameters'].get('monitor_face_recess_m') else [])+(['FOOTWELL'] if any(p['name']=='sealed fore footwell floor' for p in data['parts']) else []):
     check=json.loads((ROOT/f'reports/{report}.json').read_text())
     assert check['passed'] and check['geometry_sha256']==sha(ROOT/'source/eitan_E01.json')
     assert check['assembly_sha256']==sha(ROOT/'assembly/eitan_E01.blend')

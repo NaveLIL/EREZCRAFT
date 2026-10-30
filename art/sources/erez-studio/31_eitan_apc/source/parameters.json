@@ -1,5 +1,5 @@
 {
-  "revision": "E01-R13",
+  "revision": "E01-R14",
   "length_m": 8.35,
   "width_m": 3.94,
   "nominal_height_m": 3.12,
@@ -82,6 +82,7 @@
   "rear_wall_revision": "R12 interior overlaps: close side/top/threshold and door header sightlines; preserve outward opening and source stern contour.",
   "wheel_compression_limit_m": 0.35,
   "wheel_arch_revision": "R13 physical 350 mm compression stop; unchanged tyre diameter and steering; 300 mm wider per side track, recessed lower liner and real crown clearance.",
+  "exterior_fit_revision": "R14 bow side sheets, supported grille/fasteners and plain continuous bay side; wheel envelope and full cabin gates required.",
   "paint_style": "Original sand/olive spotted exterior; solid cabin and dark wheelwell materials. Owner authorized replacement of the old tiled steel pattern on 2026-10-30.",
   "paint_uv": "Global uniform-scale box projection from closed vehicle coordinates; no per-panel or per-block repeat."
 }

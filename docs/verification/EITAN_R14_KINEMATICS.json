@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "revision": "E01-R14",
+  "geometry_sha256": "17068d1fac1a2032ddc336dabc791b614cd4d96689ea2a0790543df12f8f5341",
+  "assembly_sha256": "0f768b781ef2513af424d3428d5dcbc8d55ca600ee94dfcb5314743aed07ebf4",
+  "runtime": {
+    "checks": 96921,
+    "maximum_compression_m": 0.35,
+    "radius_m": 0.72
+  },
+  "offroad_sha256": "8513726bc5a8383e11f4691f4dbe62d7d03bfc5f2835ec1ca1fbeffefe743f77",
+  "physics_getter_site_present": true,
+  "client_field_site_present": true,
+  "native_accepted": false,
+  "scope": "Executed pure Java compression/interpolation arithmetic, exported parameter identity and actual pinned Offroad bytecode call sites; does not apply mixins or run a physics solver."
+}

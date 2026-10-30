@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "revision": "E01-R13",
+  "revision": "E01-R14",
   "closed_shell_visibility_rays": 1400,
   "misses": [],
   "axle_centres_m": [
@@ -15,7 +15,7 @@
     1.65
   ],
   "reference_sha256": "0e4d2a04bc857e1f147c4b44a158ef09bb8f4d3ee1077c9fb3b5d804b254ae46",
-  "geometry_sha256": "21a02274886cc786fa62db200ca4186f22c97ec281e416edf6ac5439fd546201",
-  "assembly_sha256": "6c2ee085c0ffeedd32d92d9d6b6f93167f11309cedab1ced624a22dfc5eb9e81",
+  "geometry_sha256": "17068d1fac1a2032ddc336dabc791b614cd4d96689ea2a0790543df12f8f5341",
+  "assembly_sha256": "0f768b781ef2513af424d3428d5dcbc8d55ca600ee94dfcb5314743aed07ebf4",
   "scope": "Finite bow/rear line-of-sight fan in closed pose; not continuous watertight or dynamics certification."
 }

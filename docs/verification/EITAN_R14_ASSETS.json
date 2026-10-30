@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "revision": "E01-R14",
+  "geometry_sha256": "17068d1fac1a2032ddc336dabc791b614cd4d96689ea2a0790543df12f8f5341",
+  "assembly_sha256": "0f768b781ef2513af424d3428d5dcbc8d55ca600ee94dfcb5314743aed07ebf4",
+  "textures": [
+    {
+      "material": "ivory",
+      "width": 64,
+      "height": 64,
+      "sha256": "08512f8c047c94730186b74795e386dd2b8e6a1a425017756c62a089d3b64f76"
+    },
+    {
+      "material": "floor",
+      "width": 64,
+      "height": 64,
+      "sha256": "a8bfe0cb09293103f7b76dee16260e2bb1b0c39c7214ab066520777a41227490"
+    },
+    {
+      "material": "seat_pad",
+      "width": 64,
+      "height": 64,
+      "sha256": "efc66defff139bc9ee62c7aa7f2319d4de22963075c76b8399494edc0a2c014e"
+    },
+    {
+      "material": "rubber",
+      "width": 64,
+      "height": 64,
+      "sha256": "2bd742db5dfd12edcb5866c9f423f2b66f39176b9537494f12dbfb3d8aba6deb"
+    },
+    {
+      "material": "rubber_dust",
+      "width": 64,
+      "height": 64,
+      "sha256": "083ed35ace933ead2cf08daef1a1eb810df034a5204f6ec3a780a14469d4f5ff"
+    },
+    {
+      "material": "olive_dark",
+      "width": 64,
+      "height": 64,
+      "sha256": "34878c7c81a02aa87724230d6320fa1eb27404b1d83b22ad8f07acabc57588c4"
+    },
+    {
+      "material": "equipment",
+      "width": 64,
+      "height": 64,
+      "sha256": "9dd9eaa1db8d4ddd86de4fcc0c68f7c1249363175c6c19c39c63523765707b4b"
+    },
+    {
+      "material": "strap",
+      "width": 64,
+      "height": 64,
+      "sha256": "9d7b711d483ec1146d7387392d4d6cd9482b3ec380a14b831a11ee87ac5c8c91"
+    },
+    {
+      "material": "ramp_lamp",
+      "width": 16,
+      "height": 16,
+      "sha256": "a1cf54a74d56bbb2c22d19776d01d74b96ba30799f3e62a0335b7b070e41ac64"
+    }
+  ],
+  "exterior_sha256": "e962cc06653d8f19aaabdb4ff0b8a10c2a4e11f6470939cea3bc03c9a298e7ed",
+  "exterior_unchanged": true,
+  "shared_camera_displays": 7,
+  "instruments": 1,
+  "ramp_light_cells": [
+    [
+      -1,
+      2,
+      3
+    ],
+    [
+      0,
+      2,
+      3
+    ]
+  ],
+  "scope": "Imported asset contracts; actual display pixels and world light require native checks."
+}

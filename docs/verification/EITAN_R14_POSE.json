@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "revision": "E01-R14",
+  "geometry_sha256": "17068d1fac1a2032ddc336dabc791b614cd4d96689ea2a0790543df12f8f5341",
+  "assembly_sha256": "0f768b781ef2513af424d3428d5dcbc8d55ca600ee94dfcb5314743aed07ebf4",
+  "pose": {
+    "feet_drop_m": 0.540000021,
+    "head_y_pixels": 4.199999809,
+    "head_drop_m": 0.246093735,
+    "eye_height_m": 1.373906255,
+    "body_forward_pixels": 4.0,
+    "leg_z_pixels": 0.0,
+    "leg_pitch_rad": -0.920000017,
+    "low_crew_leg_pitch_rad": -1.0,
+    "troop_leg_pitch_rad": -1.399999976,
+    "troop_leg_y_pixels": 11.800000191,
+    "troop_leg_z_pixels": 1.370000005,
+    "leg_yaw_rad": 0.059999999,
+    "leg_roll_rad": 0.01
+  },
+  "driver_eye_z_m": 2.0539062340000003,
+  "persistent_storage_ids_unchanged": true,
+  "cells": 128,
+  "bones": 44,
+  "seats": 12,
+  "mixins_registered": true,
+  "normal_pose_restore_checks": 1004,
+  "native_accepted": false,
+  "scope": "Java constants match exported authored pose, stable registry and mixin registration. Does not apply mixins in a game or verify native animation."
+}

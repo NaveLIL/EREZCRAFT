@@ -1,0 +1,48 @@
+{
+  "revision": "E01-R14",
+  "passed": true,
+  "geometry_sha256": "17068d1fac1a2032ddc336dabc791b614cd4d96689ea2a0790543df12f8f5341",
+  "assembly_sha256": "0f768b781ef2513af424d3428d5dcbc8d55ca600ee94dfcb5314743aed07ebf4",
+  "bead_overlaps": [
+    {
+      "wheel": "WHEEL_L1",
+      "radial_overlap_mm": 16.764705882353013
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "radial_overlap_mm": 16.764705882353013
+    },
+    {
+      "wheel": "WHEEL_L3",
+      "radial_overlap_mm": 16.764705882353013
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "radial_overlap_mm": 16.764705882353013
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "radial_overlap_mm": 16.764705882353013
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "radial_overlap_mm": 16.764705882353013
+    },
+    {
+      "wheel": "WHEEL_R3",
+      "radial_overlap_mm": 16.764705882353013
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "radial_overlap_mm": 16.764705882353013
+    }
+  ],
+  "link_endpoint_samples": 112,
+  "actuator_clearance_samples": 60,
+  "actuator_seat_surface_intersections": [],
+  "actuator_extension_range_m": [
+    0.030951708570594594,
+    0.4582251659300255
+  ],
+  "scope": "Evaluated geometry and numerical endpoints. Ground traction, player collision, display rendering and world lighting require the native checks."
+}

@@ -1,0 +1,87 @@
+{
+  "revision": "E01-R14",
+  "passed": true,
+  "geometry_sha256": "17068d1fac1a2032ddc336dabc791b614cd4d96689ea2a0790543df12f8f5341",
+  "assembly_sha256": "0f768b781ef2513af424d3428d5dcbc8d55ca600ee94dfcb5314743aed07ebf4",
+  "fitting_count": 52,
+  "direct_body_contacts": [
+    "armor fastener -1 0 -1.31 1.66",
+    "armor fastener -1 0 -1.31 2.4",
+    "armor fastener -1 0 -2.41 1.66",
+    "armor fastener -1 0 -2.41 2.4",
+    "armor fastener -1 1 -0.11 1.66",
+    "armor fastener -1 1 -0.11 2.4",
+    "armor fastener -1 1 -1.0899999999999999 1.66",
+    "armor fastener -1 1 -1.0899999999999999 2.4",
+    "armor fastener -1 2 0.11 1.66",
+    "armor fastener -1 2 0.11 2.4",
+    "armor fastener -1 2 1.0899999999999999 1.66",
+    "armor fastener -1 2 1.0899999999999999 2.4",
+    "armor fastener -1 3 1.31 1.66",
+    "armor fastener -1 3 1.31 2.4",
+    "armor fastener -1 3 2.29 1.66",
+    "armor fastener -1 3 2.29 2.4",
+    "armor fastener -1 4 2.51 1.66",
+    "armor fastener -1 4 2.51 2.4",
+    "armor fastener -1 4 2.92 1.66",
+    "armor fastener -1 4 2.92 2.4",
+    "armor fastener 1 0 -1.31 1.66",
+    "armor fastener 1 0 -1.31 2.4",
+    "armor fastener 1 0 -2.41 1.66",
+    "armor fastener 1 0 -2.41 2.4",
+    "armor fastener 1 1 -0.11 1.66",
+    "armor fastener 1 1 -0.11 2.4",
+    "armor fastener 1 1 -1.0899999999999999 1.66",
+    "armor fastener 1 1 -1.0899999999999999 2.4",
+    "armor fastener 1 2 0.11 1.66",
+    "armor fastener 1 2 0.11 2.4",
+    "armor fastener 1 2 1.0899999999999999 1.66",
+    "armor fastener 1 2 1.0899999999999999 2.4",
+    "armor fastener 1 3 1.31 1.66",
+    "armor fastener 1 3 1.31 2.4",
+    "armor fastener 1 3 2.29 1.66",
+    "armor fastener 1 3 2.29 2.4",
+    "armor fastener 1 4 2.51 1.66",
+    "armor fastener 1 4 2.51 2.4",
+    "armor fastener 1 4 2.92 1.66",
+    "armor fastener 1 4 2.92 2.4",
+    "engine grille backing",
+    "engine grille edge -1.4",
+    "engine grille edge -2.36",
+    "engine grille lower crossbar",
+    "engine grille upper crossbar"
+  ],
+  "assembly_connections": [
+    [
+      "engine grille louvre 0",
+      "engine grille backing"
+    ],
+    [
+      "engine grille louvre 1",
+      "engine grille backing"
+    ],
+    [
+      "engine grille louvre 2",
+      "engine grille backing"
+    ],
+    [
+      "engine grille louvre 3",
+      "engine grille backing"
+    ],
+    [
+      "engine grille louvre 4",
+      "engine grille backing"
+    ],
+    [
+      "engine grille louvre 5",
+      "engine grille backing"
+    ],
+    [
+      "engine grille louvre 6",
+      "engine grille backing"
+    ]
+  ],
+  "unmounted": [],
+  "proximity_m": 0.003,
+  "scope": "Evaluated surface contact or <=3 mm joining gap for side fasteners and grille assembly to actual armour sheets, not material strength or manufacturing tolerance."
+}
