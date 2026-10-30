@@ -1,7 +1,7 @@
 {
-  "revision": "E01-R7",
-  "source_parts": 569,
-  "mesh_objects": 573,
+  "revision": "E01-R8",
+  "source_parts": 587,
+  "mesh_objects": 591,
   "groups": 28,
   "metres_per_blender_unit": 1,
   "seats": 12,
@@ -25,7 +25,8 @@
   },
   "rendered_views": [
     "driver",
-    "cutaway"
+    "cutaway",
+    "hero"
   ],
   "runtime_registered": false,
   "offroad_driving_tested": false

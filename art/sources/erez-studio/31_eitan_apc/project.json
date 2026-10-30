@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "31_eitan_apc",
   "title": "Eitan APC E01 — Minecraft dimensional and articulated model",
-  "revision": "E01-R7",
+  "revision": "E01-R8",
   "purpose": "1:1 nominal Eitan game model, documented estimates, interior and prescribed opening kinematics. No real manufacturing or operational vehicle certification.",
   "units": {
     "length": "mm",
@@ -248,7 +248,7 @@
     },
     {
       "id": "GAME-NATIVE",
-      "text": "Fresh drive, cold reload, Complementary and one dedicated TCP/UDP driver passed with DH",
+      "text": "R8 native workstation, fresh drive, cold passenger and Complementary with DH. Historical R7 dedicated evidence is separate.",
       "method": "inspection",
       "required_for": [
         "concept"
@@ -258,6 +258,20 @@
         "unit": "bool",
         "operator": "equals",
         "value": true
+      }
+    },
+    {
+      "id": "COCKPIT-VISIBILITY",
+      "text": "60 screen and 3 console rays from driver eye are unobstructed at rest",
+      "method": "inspection",
+      "required_for": [
+        "concept"
+      ],
+      "acceptance": {
+        "metric": "cockpit_visibility_misses",
+        "unit": "count",
+        "operator": "equals",
+        "value": 0
       }
     }
   ],
@@ -515,6 +529,14 @@
       "required_for": [
         "concept"
       ]
+    },
+    {
+      "id": "R8-COCKPIT",
+      "path": "reports/COCKPIT_R8.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
     }
   ],
   "calculations": [],
@@ -530,6 +552,10 @@
     {
       "id": "E01-R7-GAME",
       "record": "verification/evidence/E01-R7-GAME.json"
+    },
+    {
+      "id": "E01-R8-GAME",
+      "record": "verification/evidence/E01-R8-GAME.json"
     }
   ]
 }

@@ -3,6 +3,7 @@ package pro.erez.interstice.client;
 import com.mojang.blaze3d.pipeline.*;
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.*;
+import com.mojang.math.Axis;
 import net.minecraft.client.*;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.renderer.*;
@@ -30,7 +31,7 @@ public final class EitanCameras {
     public static String failure="";
     private static final ResourceLocation TEXTURE=ResourceLocation.fromNamespaceAndPath("interstice","eitan_camera");
     private static final ResourceLocation BLACK=ResourceLocation.fromNamespaceAndPath("interstice","textures/block/eitan/black.png");
-    private static final com.google.gson.JsonArray MONITORS=EitanData.metadata("monitors");
+    private static final com.google.gson.JsonArray MONITORS=EitanData.metadata("monitors"),CONTROLS=EitanData.metadata("controls");
     private static EitanController active,renderedController;private static boolean renderedRear;private static long touched,lastCapture,lastCost;private static boolean frameReady,registered,rear;
     private static TextureTarget target;private static Object vanillaPipeline;public static boolean irisSettingsPreserved;
     public static boolean chassisOnly(){return System.getProperty("interstice.eitanPhase","").equals("chassis");}
@@ -54,7 +55,7 @@ public final class EitanCameras {
     public static void reset(){active=renderedController=null;benchmarkPaused=false;frameReady=false;rear=false;if(target!=null){target.destroyBuffers();target=null;}lastCapture=0;failure="";}
     public static void frame(RenderFrameEvent.Pre event){var mc=Minecraft.getInstance();if(CAPTURING||benchmarkPaused||chassisOnly()||mc.level==null||mc.player==null||active==null||active.isRemoved()||!active.powered()||System.nanoTime()-touched>700_000_000L||!failure.isEmpty())return;
         long now=System.nanoTime(),interval=Math.max(EitanClient.vehicle()==active?33_333_333L:66_666_667L,Math.min(400_000_000L,lastCost*8));if(now-lastCapture<interval)return;lastCapture=now;
-        if(target==null){target=new TextureTarget(1536,384,true,Minecraft.ON_OSX);target.setClearColor(0,0,0,1);target.setFilterMode(9729);frameReady=false;}
+        if(target==null){target=new TextureTarget(EitanCameraOptics.SENSOR_WIDTH,EitanCameraOptics.SENSOR_HEIGHT,true,Minecraft.ON_OSX);target.setClearColor(0,0,0,1);target.setFilterMode(9729);frameReady=false;}
         if(!registered){mc.getTextureManager().register(TEXTURE,new AbstractTexture(){@Override public void load(ResourceManager resources){}@Override public int getId(){return target==null?0:target.getColorTextureId();}@Override public void close(){}});registered=true;}
         var lr=(EitanLevelRendererAccess)mc.levelRenderer;var sections=lr.interstice$sections().clone();var translucent=lr.interstice$translucent();var items=lr.interstice$items();var weather=lr.interstice$weather();var particles=lr.interstice$particles();var clouds=lr.interstice$clouds();var transparency=lr.interstice$transparency();
         var access=(EitanMinecraftAccess)mc;var renderer=(EitanGameRendererAccess)mc.gameRenderer;var camera=(EitanCameraAccess)mc.gameRenderer.getMainCamera();
@@ -80,12 +81,22 @@ public final class EitanCameras {
                 org.lwjgl.opengl.GL11.glColorMask(mask.get(0)!=0,mask.get(1)!=0,mask.get(2)!=0,mask.get(3)!=0);}
         }
     }
-    public static void displays(EitanController c,PoseStack stack,MultiBufferSource buffers){if(CAPTURING)return;touch(c);var mc=Minecraft.getInstance();for(var v:MONITORS){var m=v.getAsJsonObject();var a=EitanData.vector(m.getAsJsonArray("min"));var b=EitanData.vector(m.getAsJsonArray("max"));String name=m.get("name").getAsString();boolean video=name.startsWith("driver display")&&c.powered()&&matches(c)&&!renderedRear;int sector=video?Integer.parseInt(name.substring(name.length()-1)):0;var vertex=buffers.getBuffer(video?RenderType.entitySolid(TEXTURE):RenderType.entityCutoutNoCull(BLACK));float z=(float)b[2]+.0015f;
+    public static void displays(EitanController c,PoseStack stack,MultiBufferSource buffers){if(CAPTURING)return;touch(c);var mc=Minecraft.getInstance();for(var v:MONITORS){var m=v.getAsJsonObject();var a=EitanData.vector(m.getAsJsonArray("min"));var b=EitanData.vector(m.getAsJsonArray("max"));stack.pushPose();if(m.has("corners")){var corner=EitanData.vector(m.getAsJsonArray("corners").get(0).getAsJsonArray());stack.translate(corner[0],corner[1],corner[2]);stack.mulPose(Axis.YP.rotationDegrees(m.get("yaw_deg").getAsFloat()));a=new double[]{0,0,0};b=new double[]{m.get("width_m").getAsDouble(),m.get("height_m").getAsDouble(),-.0015};}String name=m.get("name").getAsString();boolean video=name.startsWith("driver display")&&c.powered()&&matches(c)&&!renderedRear;int sector=video?Integer.parseInt(name.substring(name.length()-1)):0;var vertex=buffers.getBuffer(video?RenderType.entitySolid(TEXTURE):RenderType.entityCutoutNoCull(BLACK));float z=(float)b[2]+.0015f;
             if(video){for(int i=0;i<EitanCameraOptics.STRIPS;i++){var lo=EitanCameraOptics.SAMPLES[sector][i];var hi=EitanCameraOptics.SAMPLES[sector][i+1];float x0=(float)(a[0]+(b[0]-a[0])*i/EitanCameraOptics.STRIPS),x1=(float)(a[0]+(b[0]-a[0])*(i+1)/EitanCameraOptics.STRIPS);
                 vertex(vertex,stack,x0,(float)a[1],z,lo.u(),lo.bottom());vertex(vertex,stack,x1,(float)a[1],z,hi.u(),hi.bottom());vertex(vertex,stack,x1,(float)b[1],z,hi.u(),hi.top());vertex(vertex,stack,x0,(float)b[1],z,lo.u(),lo.top());
             }}else{vertex(vertex,stack,(float)a[0],(float)a[1],z,0,0);vertex(vertex,stack,(float)b[0],(float)a[1],z,1,0);vertex(vertex,stack,(float)b[0],(float)b[1],z,1,1);vertex(vertex,stack,(float)a[0],(float)b[1],z,0,1);}
             if(!video){if(name.equals("driver instruments")&&c.powered()){instrument(c,a,b,z,stack,buffers);}else{stack.pushPose();stack.translate(a[0]+.006,b[1]-.015,z+.001);float scale=(float)(b[0]-a[0])/120;stack.scale(scale,-scale,scale);String[] rows=!c.powered()?new String[]{"EITAN E01",Component.translatable("interstice.eitan.power_off").getString()}:name.startsWith("driver display")?new String[]{Component.translatable("interstice.eitan.external_camera").getString(),Component.translatable("interstice.eitan.view_"+name.substring(name.length()-1)).getString(),Component.translatable(failure.isEmpty()?"interstice.eitan.camera_pending":"interstice.eitan.camera_unavailable").getString()}:new String[]{"EITAN E01",String.format(java.util.Locale.ROOT,"%.1f km/h",c.speed*3.6),Component.translatable("interstice.eitan.fuel").getString()+" "+c.fuelTicks/20+"s",Integer.bitCount(c.occupiedMask)+" / 12"};for(int i=0;i<rows.length;i++)mc.font.drawInBatch(rows[i],0,i*11,0xffbddad3,false,stack.last().pose(),buffers,net.minecraft.client.gui.Font.DisplayMode.POLYGON_OFFSET,0,LightTexture.FULL_BRIGHT);stack.popPose();}}else{stack.pushPose();float scale=(float)(b[0]-a[0])/160;stack.translate(a[0],b[1]-.008,z+.001);stack.scale(scale,-scale,scale);String label=Component.translatable("interstice.eitan.view_"+sector).getString();mc.font.drawInBatch(label,(160-mc.font.width(label))/2f,0,0xffe3c889,false,stack.last().pose(),buffers,net.minecraft.client.gui.Font.DisplayMode.POLYGON_OFFSET,0,LightTexture.FULL_BRIGHT);stack.popPose();}
-        }}
+            stack.popPose();
+        }controls(c,stack,buffers);}
+    private static void controls(EitanController c,PoseStack stack,MultiBufferSource buffers){
+        var definitions=CONTROLS;if(definitions==null)return;
+        var vertex=buffers.getBuffer(RenderType.entitySolid(ResourceLocation.fromNamespaceAndPath("interstice","textures/block/eitan/lamp.png")));
+        for(var value:definitions){var control=value.getAsJsonObject();var p=EitanData.vector(control.getAsJsonArray("center"));String name=control.get("name").getAsString();boolean enabled=switch(name){case "engine"->c.powered();case "lights"->c.powered()&&c.lights;default->c.parking();};int colour=enabled?(name.equals("parking")?0xffe3c889:0xffa7c9b5):0xff353c38;
+            float x=(float)p[0],y=(float)p[1]+.019f,z=(float)p[2];
+            for(float[] q:new float[][]{{x-.018f,y,z-.020f},{x-.018f,y,z-.008f},{x+.018f,y,z-.008f},{x+.018f,y,z-.020f}})vertex.addVertex(stack.last(),q[0],q[1],q[2]).setColor(colour).setUv(.5f,.5f).setOverlay(0).setLight(LightTexture.FULL_BRIGHT).setNormal(stack.last(),0,1,0);
+            stack.pushPose();stack.translate(x-.05,y+.001,z+.006);stack.mulPose(Axis.XP.rotationDegrees(-90));stack.scale(.0012f,-.0012f,.0012f);text(Component.translatable("interstice.eitan."+name).getString(),0,0,0xffe3c889,stack,buffers);stack.popPose();
+        }
+    }
     private static void instrument(EitanController c,double[] a,double[] b,float z,PoseStack stack,MultiBufferSource buffers){
         var font=Minecraft.getInstance().font;stack.pushPose();float scale=(float)(b[0]-a[0])/160;stack.translate(a[0]+.004,b[1]-.01,z+.001);stack.scale(scale,-scale,scale);
         text("EITAN E01",3,0,0xffbddad3,stack,buffers);

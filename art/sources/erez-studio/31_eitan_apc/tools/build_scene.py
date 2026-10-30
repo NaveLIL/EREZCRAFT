@@ -21,10 +21,14 @@ for g in data['groups']:
 root=groups['ROOT'];root['units']='1 coordinate unit = 1 metre = 1 Minecraft block';root['geometry_authority']='source/eitan_E01.json';root['runtime_registered']=False
 materials={}
 def linear(c):return c/12.92 if c<=.04045 else ((c+.055)/1.055)**2.4
-palette=dict(data['palette'],rubber_dust='#535447')
+palette=dict(data['palette']);palette.setdefault('rubber_dust','#353A34')
 for name,color in palette.items():
     rgb=tuple(linear(int(color[i:i+2],16)/255) for i in (1,3,5));mat=bpy.data.materials.new('E01 / '+name);mat.use_nodes=True;mat.diffuse_color=(*rgb,1)
     bs=next(n for n in mat.node_tree.nodes if n.type=='BSDF_PRINCIPLED');bs.inputs['Base Color'].default_value=(*rgb,1);bs.inputs['Roughness'].default_value=.78;bs.inputs['Metallic'].default_value=.12 if name in ['olive','olive_light','olive_dark','steel','floor','ivory'] else 0
+    texture_path=ROOT/'textures'/(name+'.png')
+    if texture_path.exists():
+        tex=mat.node_tree.nodes.new('ShaderNodeTexImage');tex.image=bpy.data.images.load(str(texture_path));tex.interpolation='Closest';tex.extension='REPEAT';tex.projection='BOX';tex.projection_blend=0
+        coords=mat.node_tree.nodes.new('ShaderNodeNewGeometry');mat.node_tree.links.new(coords.outputs['Position'],tex.inputs['Vector']);mat.node_tree.links.new(tex.outputs['Color'],bs.inputs['Base Color'])
     if name in ['glass','lens']:bs.inputs['Roughness'].default_value=.23;bs.inputs['Metallic'].default_value=.35
     if name in ['screen','lamp','lens']:bs.inputs['Emission Color'].default_value=(*rgb,1);bs.inputs['Emission Strength'].default_value=.3 if name=='lamp' else .1
     materials[name]=mat
@@ -139,7 +143,7 @@ select_vehicle();bpy.ops.export_scene.gltf(filepath=str(ROOT/'exports/eitan_E01_
 scene.frame_set(41);pose('boarding');select_vehicle();bpy.ops.export_scene.gltf(filepath=str(ROOT/'exports/eitan_E01_boarding.glb'),export_format='GLB',use_selection=True,export_animations=False)
 scene.frame_set(1);pose('travel')
 stage=bpy.data.collections.new('STUDIO / not exported');scene.collection.children.link(stage)
-for j,y in enumerate([-.1,1.1,2.4]):
+for j,y in enumerate([-2.22,-.1,1.1,2.4]):
     lamp=bpy.data.lights.new('Interior inspection light '+str(j),'AREA');lamp.energy=12;lamp.shape='RECTANGLE';lamp.size=.28;lamp.size_y=.09
     lo=bpy.data.objects.new(lamp.name,lamp);stage.objects.link(lo);lo.location=(0,y,2.46)
 def stage_link(ob):
@@ -158,11 +162,11 @@ for screen in bpy.data.screens:
         if a.type=='VIEW_3D':a.spaces.active.region_3d.view_perspective='CAMERA';a.spaces.active.shading.type='MATERIAL'
 scene['scope']='Dimensional game model, articulated mechanism demonstrations. Not a manufactured or game-registered vehicle.'
 scene['geometry_authority']='source/eitan_E01.json';scene['nominal_size']='8 x 3 x 3 m excluding flexible antenna';scene['standing_player_clearance']=False
-bpy.context.preferences.filepaths.save_version=0;bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'assembly/eitan_E01.blend'))
+bpy.ops.file.pack_all();bpy.context.preferences.filepaths.save_version=0;bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'assembly/eitan_E01.blend'))
 for view in args.views.split(','):
     if not view:continue
     for ob in objects:ob.hide_render=False
-    scene.frame_set(1);pose('travel');cam.type='ORTHO'
+    scene.frame_set(1);pose('travel');cam.type='ORTHO';scene.render.resolution_y=round(args.resolution*.75)
     if view=='hero':aim((10,-13,7),(0,0,1.55),10.6)
     elif view=='rear':aim((-10,13,7),(0,0,1.55),10.6)
     elif view=='rear_detail':aim((-5.5,11.5,4.8),(0,2.25,1.75),5.6)
@@ -170,7 +174,10 @@ for view in args.views.split(','):
     elif view=='door':scene.frame_set(81);pose('door');aim((6,12,5),(0,1.0,1.4),8.5)
     elif view=='hatches':scene.frame_set(41);pose('boarding');aim((6,-6,11),(0,-.1,1.5),9.1)
     elif view=='side':aim((16,0,3),(0,0,1.6),9.8)
-    elif view=='driver':aim((-.68,-2.21,2.17),(-.65,-2.745,1.85),4,False)
+    elif view=='driver':
+        aim(tuple(P['driver_eye_m']),(-.60,-2.56,2.00),4,False)
+        cam.lens=36/(2*math.tan(math.radians(70)/2)*(16/9))
+        scene.render.resolution_y=round(args.resolution*9/16)
     elif view=='interior':
         scene.frame_set(41);pose('boarding');aim((0,5.1,1.85),(0,-.55,1.68),4,False)
     elif view=='cutaway':

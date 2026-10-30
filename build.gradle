@@ -900,7 +900,7 @@ neoForge {
 }
 // Explicit studio checks keep the normal progression/persistence harness independent.
 neoForge.runs {
-    ['Tools', 'Worktools', 'Engineer', 'TideIndicator', 'EngineerSystems', 'Spiders', 'SpiderBehaviour', 'LowerOcean', 'LowerOceanDh', 'ToxinWaves', 'Skat', 'MarineAe2', 'Lozhnokoren', 'Eitan', 'EitanDrive', 'EitanNetwork', 'Showcase'].each { kind ->
+    ['Tools', 'Worktools', 'Engineer', 'TideIndicator', 'EngineerSystems', 'Spiders', 'SpiderBehaviour', 'LowerOcean', 'LowerOceanDh', 'ToxinWaves', 'Skat', 'MarineAe2', 'Lozhnokoren', 'Eitan', 'EitanDrive', 'EitanNetwork', 'EitanWorkstation', 'Showcase'].each { kind ->
         register('studio' + kind) {
             client()
             jvmArgument '-Xms2G'
@@ -910,6 +910,7 @@ neoForge.runs {
             systemProperty 'interstice.studioSmoke', kind.toLowerCase()
             if (kind == 'Showcase') { jvmArgument '-XX:ActiveProcessorCount=6' }
             if (kind == 'Eitan') { systemProperty 'interstice.eitanPreview','true'; jvmArgument '-XX:ActiveProcessorCount=4' }
+            if (kind == 'EitanWorkstation') { systemProperty 'interstice.eitanWorkstationPhase',project.providers.gradleProperty('eitanWorkstationPhase').getOrElse('create'); jvmArgument '-XX:ActiveProcessorCount=4' }
             if (kind == 'EitanDrive') { systemProperty 'interstice.eitanPhase',project.providers.gradleProperty('eitanPhase').getOrElse('chassis'); jvmArgument '-XX:ActiveProcessorCount=4' }
             if (kind == 'MarineAe2') systemProperty 'interstice.marinePhase', project.providers.gradleProperty('marinePhase').getOrElse('create')
             if (kind == 'MarineAe2' && (project.providers.gradleProperty('marinePhase').getOrElse('create') == 'vessel' || project.providers.gradleProperty('marinePhase').getOrElse('create').startsWith('wholeme-'))) systemProperty 'interstice.ne01Preview', 'true'
@@ -1276,7 +1277,7 @@ tasks.named('runProgressionReload') {
     }
 }
 
-['progressionCreate', 'progressionReload', 'studioTools', 'studioWorktools', 'studioEngineer', 'studioTideIndicator', 'studioEngineerSystems', 'studioSpiders', 'studioSpiderBehaviour', 'studioLowerOcean', 'studioLowerOceanDh', 'studioToxinWaves', 'studioSkat', 'studioMarineAe2', 'studioLozhnokoren', 'studioEitan', 'studioEitanDrive', 'studioEitanNetwork', 'studioShowcase'].each { runName -> tasks.named('prepare' + runName.capitalize() + 'Run') {
+['progressionCreate', 'progressionReload', 'studioTools', 'studioWorktools', 'studioEngineer', 'studioTideIndicator', 'studioEngineerSystems', 'studioSpiders', 'studioSpiderBehaviour', 'studioLowerOcean', 'studioLowerOceanDh', 'studioToxinWaves', 'studioSkat', 'studioMarineAe2', 'studioLozhnokoren', 'studioEitan', 'studioEitanDrive', 'studioEitanNetwork', 'studioEitanWorkstation', 'studioShowcase'].each { runName -> tasks.named('prepare' + runName.capitalize() + 'Run') {
     outputs.upToDateWhen { false }
     doLast {
         if (!providers.gradleProperty('intersticeRunRoot').isPresent()) throw new GradleException('New isolated verification root required')
@@ -1286,6 +1287,12 @@ tasks.named('runProgressionReload') {
         def skatResume = runName == 'studioSkat' && !(providers.gradleProperty('skatPhase').getOrElse('create') in ['create','thrust-create'])
         if (skatResume && ((new File(target,'skat-owner-profile').exists() && providers.gradleProperty('skatPhase').getOrElse('create') != 'review') || !new File(target,'skat-create.json').isFile())) throw new GradleException('Only a verified automated Skat world may be resumed')
         def eitanReview=runName=='studioEitanDrive' && providers.gradleProperty('eitanPhase').getOrElse('chassis')=='review'
+        def workstationReload=runName=='studioEitanWorkstation' && providers.gradleProperty('eitanWorkstationPhase').getOrElse('create')=='shader'
+        if(workstationReload){
+            def proof=new File(target,'eitan-workstation-create.json');def prior=proof.isFile()?new groovy.json.JsonSlurper().parse(proof):null
+            if(!new File(target,'eitan-workstation-automated-profile').isFile() || new File(target,'eitan-owner-profile').exists() || prior?.passed!=true || prior?.process_exit_code!=0)throw new GradleException('Successful owned workstation scene required')
+            new File(target,'config/iris.properties').text='enableShaders=true\nshaderPack=ComplementaryReimagined_r5.9.3.zip\n'
+        }
         def eitanReload=runName=='studioEitanDrive' && providers.gradleProperty('eitanPhase').getOrElse('chassis') in ['reload','shader','review','fields-reload','fields-route','fields-inspect']
         if(eitanReload){
             def phase=providers.gradleProperty('eitanPhase').getOrElse('chassis')
@@ -1337,11 +1344,12 @@ tasks.named('runProgressionReload') {
                 }
             }
         }
-        if (runName != 'progressionReload' && !(runName == 'studioShowcase' && new File(target,'showcase-automated-profile').isFile()) && !engineerReload && !lozhnokorenReview && !oceanResume && !skatResume && !marineReload && !marineFullReload && !eitanReload) {
+        if (runName != 'progressionReload' && !(runName == 'studioShowcase' && new File(target,'showcase-automated-profile').isFile()) && !engineerReload && !lozhnokorenReview && !oceanResume && !skatResume && !marineReload && !marineFullReload && !eitanReload && !workstationReload) {
             if (new File(target,'saves').exists()) throw new GradleException('New progression profile required')
             ['config','defaultconfigs','resourcepacks','shaderpacks'].each { folder -> copy { from new File(source,folder); into new File(target,folder) } }
             new File(target,'options.txt').text='onboardAccessibility:false\nlang:ru_ru\ntutorialStep:none\nrenderDistance:3\nsimulationDistance:5\nguiScale:2\nmaxFps:60\nfullscreen:false\npauseOnLostFocus:false\nresourcePacks:["mod_resources","file/erezcraft-ru-mc1.21.1.zip"]\n'
             if(runName=='studioEitanDrive' && providers.gradleProperty('eitanPhase').getOrElse('chassis')!='chassis') new File(target,'options.txt').text=new File(target,'options.txt').text.replace('renderDistance:3','renderDistance:8')+'graphicsMode:2\n'
+            if(runName=='studioEitanWorkstation') { new File(target,'options.txt').text=new File(target,'options.txt').text.replace('renderDistance:3','renderDistance:8')+'graphicsMode:2\nfov:0.0\nviewBobbing:false\n'; new File(target,'config/iris.properties').text='enableShaders=false\nshaderPack=ComplementaryReimagined_r5.9.3.zip\n' }
             if(runName=='studioShowcase') { new File(target,'options.txt').text += 'renderDistance:10\nsimulationDistance:6\ngamma:1.0\ngraphicsMode:2\nfov:0.0\n'; new File(target,'config/iris.properties').text='enableShaders=false\nshaderPack=ComplementaryReimagined_r5.9.3.zip\n' }
             new File(target,'config/fml.toml').text='earlyWindowControl = false\n'
         }

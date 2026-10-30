@@ -49,6 +49,7 @@ public final class EitanController extends BlockEntity {
     public boolean seatOccupied(int index){var actor=seatActors.get(index);return actor!=null&&!actor.isRemoved()&&actor.isVehicle();}
     public boolean readySeat(int index,UUID rider){if(seatOccupied(index)||boarding.entrySet().stream().anyMatch(e->e.getValue().seat()==index&&!e.getKey().equals(rider)))return false;int channel=EitanData.CHANNELS.indexOf(EitanData.SEATS.get(index).id());return channel<0||progress[channel]<.001&&target[channel]<.001;}
     public String brakeStatus(){return progress[0]>.001||progress[1]>.001||target[0]>.001||target[1]>.001?"rear_open":!powered()?"engine_off":parking?"parked":brake?"braking":"ready";}
+    public boolean parking(){return parking;}
     public boolean powered(){return engine&&fuelTicks>0;}
     public void input(ServerPlayer p,int f,int t,boolean braking,boolean sprint){if(!pilot(p)||!VehicleAccess.require(p,this)||f< -1||f>1||t< -1||t>1)return;forward=f;turn=t;brakePedal=braking;boost=sprint;lastInput=level.getGameTime();if(f!=0&&fuelTicks>0){engine=true;parking=false;}}
     public int[] collisionStates(){if(collisionCache!=null)return collisionCache;var result=new int[EitanData.GROUPS.size()];int n=EitanData.STEPS;
@@ -74,8 +75,17 @@ public final class EitanController extends BlockEntity {
         else return;setChanged();sync();
     }
     public InteractionResult interact(Player p,Vec3 point){if(!(p instanceof ServerPlayer player)||!nearby(p)||!VehicleAccess.require(p,this))return InteractionResult.FAIL;
+        var controls=EitanData.metadata("controls");
+        if(controls!=null)for(var value:controls){var control=value.getAsJsonObject();var center=EitanData.vector(control.getAsJsonArray("center"));var size=EitanData.vector(control.getAsJsonArray("size"));
+            if(Math.abs(point.x-center[0])<=size[0]/2+.04&&Math.abs(point.y-center[1])<=size[1]/2+.06&&Math.abs(point.z-center[2])<=size[2]/2+.04){action(player,control.get("action").getAsInt(),0);return InteractionResult.CONSUME;}
+        }
         com.google.gson.JsonObject chosen=null;double monitorDistance=Double.POSITIVE_INFINITY;
-        for(var value:EitanData.metadata("monitors")){var m=value.getAsJsonObject();var a=EitanData.vector(m.getAsJsonArray("min"));var b=EitanData.vector(m.getAsJsonArray("max"));if(point.x<a[0]-.03||point.x>b[0]+.03||point.y<a[1]-.03||point.y>b[1]+.03||point.z<a[2]-.14||point.z>b[2]+.14)continue;double d=Math.pow(point.x-(a[0]+b[0])*.5,2)+Math.pow(point.y-(a[1]+b[1])*.5,2);if(d<monitorDistance){monitorDistance=d;chosen=m;}}
+        for(var value:EitanData.metadata("monitors")){var m=value.getAsJsonObject();double d;
+            if(m.has("corners")){var a=EitanData.vector(m.getAsJsonArray("corners").get(0).getAsJsonArray());double yaw=Math.toRadians(m.get("yaw_deg").getAsDouble()),dx=point.x-a[0],dy=point.y-a[1],dz=point.z-a[2];double u=dx*Math.cos(yaw)-dz*Math.sin(yaw),depth=dx*Math.sin(yaw)+dz*Math.cos(yaw),width=m.get("width_m").getAsDouble(),height=m.get("height_m").getAsDouble();
+                if(u<-.03||u>width+.03||dy<-.03||dy>height+.03||Math.abs(depth)>.14)continue;d=Math.pow(u-width*.5,2)+Math.pow(dy-height*.5,2)+depth*depth;
+            }else{var a=EitanData.vector(m.getAsJsonArray("min"));var b=EitanData.vector(m.getAsJsonArray("max"));if(point.x<a[0]-.03||point.x>b[0]+.03||point.y<a[1]-.03||point.y>b[1]+.03||point.z<a[2]-.14||point.z>b[2]+.14)continue;d=Math.pow(point.x-(a[0]+b[0])*.5,2)+Math.pow(point.y-(a[1]+b[1])*.5,2);}
+            if(d<monitorDistance){monitorDistance=d;chosen=m;}
+        }
         if(chosen!=null){String name=chosen.get("name").getAsString();EitanNetwork.open(player,this,name.startsWith("driver display")?Integer.parseInt(name.substring(name.length()-1)):-1);return InteractionResult.CONSUME;}
         for(var seat:EitanData.SEATS){double d=point.distanceToSqr(new Vec3(seat.x(),seat.y()+.15,seat.z()));if(d<.42*.42){if(p.isShiftKeyDown()&&seat.index()>=3){mechanism(p,EitanData.CHANNELS.indexOf(seat.id()),target[EitanData.CHANNELS.indexOf(seat.id())]<.5);return InteractionResult.CONSUME;}int channel=EitanData.CHANNELS.indexOf(seat.id());if(channel>=0&&(progress[channel]>.03||target[channel]>.03)){if(mechanism(p,channel,false)){boarding.put(p.getUUID(),new Boarding(seat.index(),level.getGameTime()+80));message(p,"interstice.eitan.seat_unfolding");}sync();return InteractionResult.CONSUME;}if(EitanSeatEntity.mount(this,seat.index(),p)){if(seat.index()==0&&fuelTicks>0)engine=true;sync();}return InteractionResult.CONSUME;}}
         if(point.z>3.1&&point.y>.8&&point.y<2.6&&Math.abs(point.x)<.85){int channel=p.isShiftKeyDown()?0:1;mechanism(p,channel,target[channel]<.5);return InteractionResult.CONSUME;}

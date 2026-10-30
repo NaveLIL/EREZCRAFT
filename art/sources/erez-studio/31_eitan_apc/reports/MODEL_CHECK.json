@@ -1,10 +1,10 @@
 {
-  "revision": "E01-R7",
+  "revision": "E01-R8",
   "passed": true,
-  "assembly_sha256": "3649d0f8e9131a9af6064817185eb7cf92082de270ee1e81439fa3b20d5e3407",
-  "geometry_sha256": "a92c45770ba02dbde6b399dc127355156e7485a725a1da95c2c3e8f655f1801c",
-  "mesh_objects": 573,
-  "evaluated_triangles": 54088,
+  "assembly_sha256": "edf4645d9dda7ae4b46ca44c9dfcef3de3495efb135fa4d4d36cc58b6c0945c6",
+  "geometry_sha256": "869186d625f38c47635afa58f10d3fd0f79d0580a97dbf41187a7b50746365b9",
+  "mesh_objects": 591,
+  "evaluated_triangles": 54784,
   "nonmanifold_meshes": [],
   "zero_area_meshes": [],
   "bounds_min_m": [
@@ -109,7 +109,7 @@
   },
   "exports": {
     "eitan_E01_closed.glb": {
-      "meshes": 573,
+      "meshes": 591,
       "bounds_min": [
         -1.5,
         -4.0,
@@ -122,7 +122,7 @@
       ]
     },
     "eitan_E01_boarding.glb": {
-      "meshes": 573,
+      "meshes": 591,
       "bounds_min": [
         -1.5,
         -4.0,

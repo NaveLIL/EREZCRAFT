@@ -2,7 +2,7 @@
 from pathlib import Path
 import json,math,csv
 ROOT=Path(__file__).resolve().parents[1]
-P={'revision':'E01-R7','length_m':8.,'width_m':3.,'nominal_height_m':3.,
+P={'revision':'E01-R8','length_m':8.,'width_m':3.,'nominal_height_m':3.,
  'roof_z_m':2.60,'floor_z_m':.88,'ceiling_z_m':2.50,
  'wheel_radius_m':.68,'wheel_width_m':.40,'wheel_x_m':1.26,
  'axles_y_m':[-2.68,-.92,.84,2.60],
@@ -228,18 +228,37 @@ def crew_seat(n,x,y,z,role):
     box(n+' back pad','INTERIOR','seat_pad',(x,y+.158,z+.34),(.41,.028,.45),.018)
     box(n+' headrest','INTERIOR','seat_pad',(x,y+.21,z+.72),(.29,.13,.18),.025)
     seats.append({'id':n,'role':role,'position_m':[x,y,z],'facing':'forward','certainty':'Role count confirmed; exact placement adapted from public photos.'})
-crew_seat('CREW_DRIVER',-.68,-2.37,1.17,'driver')
+crew_seat('CREW_DRIVER',-.60,-2.08,1.17,'driver')
 crew_seat('CREW_COMMANDER',-.64,-1.08,1.23,'commander')
 crew_seat('CREW_OPERATOR',.65,-.30,1.23,'remote_station_operator')
 box('sealed engine bay','INTERIOR','olive_dark',(.65,-2.18,1.54),(1.03,1.72,1.27),.025)
 box('engine partition liner','INTERIOR','ivory',(.65,-1.30,1.65),(1.08,.05,1.45),.012)
-box('driver console','INTERIOR','ivory',(-.65,-2.89,1.45),(.90,.24,.46),.02)
-ring('driver steering wheel','INTERIOR','black',(-.67,-2.69,1.58),.18,.03,.035,axis='Y',segments=20)
+# R8: eye-level wraparound displays, open knee space and a separate side console.
+P.update(driver_display_width_m=.42,driver_display_height_m=.28,driver_display_yaw_deg=20,
+         driver_eye_m=[-.60,-1.92,2.17],driver_initial_pitch_deg=15,external_camera_sector_deg=150)
+box('driver console','INTERIOR','equipment',(-.60,-2.67,1.46),(.82,.16,.22),.018)
+box('driver display support rail','INTERIOR','steel',(-.60,-2.68,1.78),(1.02,.055,.055),.006)
+ring('driver steering wheel','INTERIOR','black',(-.60,-2.36,1.55),.18,.026,.032,axis='Y',segments=20)
 for a in [0,120,240]:
-    t=math.radians(a);beam('steering spoke '+str(a),'INTERIOR','steel',(-.67,-2.69,1.58),(-.67+.15*math.cos(t),-2.69,1.58+.15*math.sin(t)),.018)
+    t=math.radians(a);beam('steering spoke '+str(a),'INTERIOR','steel',(-.60,-2.36,1.55),(-.60+.15*math.cos(t),-2.36,1.55+.15*math.sin(t)),.014)
 for i in range(3):
-    x=-.92+i*.27;box('driver monitor '+str(i),'INTERIOR','black',(x,-2.78,1.85),(.25,.05,.19),.012)
-    box('driver display '+str(i),'INTERIOR','screen',(x,-2.748,1.85),(.215,.008,.15),.003)
+    x=-.60+(i-1)*.44;y=-2.56 if i==1 else -2.55;angle=(i-1)*20
+    box('driver monitor '+str(i),'INTERIOR','black',(x,y,2.00),(.454,.050,.314),.009,rot=(0,0,angle))
+    box('driver display '+str(i),'INTERIOR','screen',(x,y+.020,2.00),(.420,.002,.280),.0005,rot=(0,0,angle))
+    box('driver monitor bracket '+str(i),'INTERIOR','steel',(x,y-.06,1.84),(.055,.065,.16),.005)
+# Dedicated pedals leave the centre knee/leg volume unobstructed.
+for name,x,width in [('brake',-.75,.16),('accelerator',-.46,.105)]:
+    box('driver '+name+' pedal','INTERIOR','black',(x,-2.84,.99),(width,.21,.035),.004,rot=(18,0,0))
+    beam('driver '+name+' pedal arm','INTERIOR','steel',(x,-2.93,.90),(x,-2.84,.99),.018)
+box('driver ceiling lamp','INTERIOR','lamp',(-.60,-2.02,2.415),(.30,.10,.025),.003)
+box('driver ceiling lamp housing','INTERIOR','black',(-.60,-2.02,2.438),(.34,.14,.025),.004)
+box('driver heel rest','INTERIOR','rubber',(-.60,-2.62,.91),(.46,.10,.035),.004)
+box('driver side console','INTERIOR','equipment',(-.045,-2.22,1.27),(.22,.66,.18),.014)
+box('driver side console switch plate','INTERIOR','black',(-.045,-2.22,1.367),(.19,.54,.018),.004)
+for name,y,mat in [('engine',-2.40,'olive_light'),('lights',-2.22,'ivory'),('parking',-2.04,'control_amber')]:
+    box('driver control '+name,'INTERIOR',mat,(-.045,y,1.392),(.11,.085,.035),.004)
+box('driver side console armrest','INTERIOR','seat_pad',(-.045,-1.84,1.32),(.20,.16,.085),.012)
+beam('driver monitor cable trunk','INTERIOR','black',(-.08,-2.91,1.76),(-.08,-2.65,1.37),.018)
 for name,x,y in [('commander',-.65,-1.50),('operator',.65,-.73)]:
     box(name+' display bezel','INTERIOR','black',(x,y,1.86),(.40,.055,.27),.015)
     box(name+' display','INTERIOR','screen',(x,y+.033,1.86),(.35,.01,.22),.005)
@@ -296,16 +315,16 @@ for side in [-1,1]:
     ff=[list(range(nn-1,-1,-1)),list(range(2*nn,3*nn))]+[[k*nn+i,k*nn+(i+1)%nn,(k+1)*nn+(i+1)%nn,(k+1)*nn+i] for k in range(2) for i in range(nn)]
     solid('front wheelwell liner '+str(side),'HULL','floor',vv,ff,.004)
 # Separate instruments are below/right of the panorama; no fourth world pass.
-box('driver instruments mount','INTERIOR','steel',(-.18,-2.82,1.50),(.10,.22,.04),.004)
-box('driver instruments case','INTERIOR','black',(-.22,-2.73,1.50),(.28,.05,.21),.012)
-box('driver instruments','INTERIOR','screen',(-.22,-2.698,1.50),(.25,.008,.174),.002)
+box('driver instruments mount','INTERIOR','steel',(-.12,-2.60,1.70),(.10,.22,.04),.004)
+box('driver instruments case','INTERIOR','black',(-.12,-2.45,1.70),(.38,.05,.23),.012)
+box('driver instruments','INTERIOR','screen',(-.12,-2.418,1.70),(.346,.002,.196),.002)
 
 # Real recessed monitor bezels. The live overlay remains behind the front rim.
 for display in [p for p in parts if p['name'] in ['driver display 0','driver display 1','driver display 2','commander display','operator display','driver instruments']]:
     candidates=[p for p in parts if p['shape']=='box' and p['material']=='black' and p['size'][0]>display['size'][0] and p['size'][2]>display['size'][2]]
     case=min(candidates,key=lambda p:sum((p['center'][i]-display['center'][i])**2 for i in range(3)))
     cx,cy,cz=case['center'];w,d,h=case['size'];front=d/2;inside=front-.010
-    x0=display['center'][0]-cx-display['size'][0]/2-.0015;x1=display['center'][0]-cx+display['size'][0]/2+.0015
+    x0=-display['size'][0]/2-.0015;x1=display['size'][0]/2+.0015
     z0=display['center'][2]-cz-display['size'][2]/2-.0015;z1=display['center'][2]-cz+display['size'][2]/2+.0015
     outer=[(-w/2,-h/2),(w/2,-h/2),(w/2,h/2),(-w/2,h/2)];inner=[(x0,z0),(x1,z0),(x1,z1),(x0,z1)]
     vv=[(x,y,z) for ring,y in [(outer,front),(outer,-d/2),(inner,front),(inner,inside)] for x,z in ring]
@@ -313,7 +332,7 @@ for display in [p for p in parts if p['name'] in ['driver display 0','driver dis
     for i in range(4):
         j=(i+1)%4;ff.extend([(i,j,4+j,4+i),(i,8+i,8+j,j),(8+i,12+i,12+j,8+j)])
     case.update(shape='mesh',vertices=vv,faces=ff,bevel=.003);case.pop('size')
-    display['center']=list(display['center']);display['size']=list(display['size']);display['center'][1]=cy+front-.005;display['size'][1]=.002;display['bevel']=.0005
+    display['center']=list(display['center']);display['size']=list(display['size']);angle=math.radians(case['rotation'][2]);display['center']=[cx-math.sin(angle)*(front-.005),cy+math.cos(angle)*(front-.005),cz];display['rotation']=list(case['rotation']);display['size'][1]=.002;display['bevel']=.0005
 # Keep the wheel and spokes forward of the panel, with a visible column and hub.
 for p in parts:
     if p['name']=='driver steering wheel':
@@ -321,8 +340,8 @@ for p in parts:
     elif p['name'].startswith('steering spoke '):
         p['material']='black'
         for key in ['a','b']:p[key]=list(p[key]);p[key][1]+=.06;p[key][2]+=.03
-cyl('steering column','INTERIOR','steel',(-.67,-2.70,1.61),.027,.16,axis='Y',segments=12)
-cyl('steering hub','INTERIOR','steel',(-.67,-2.604,1.61),.045,.032,axis='Y',segments=16)
+cyl('steering column','INTERIOR','steel',(-.60,-2.40,1.58),.027,.22,axis='Y',segments=12)
+cyl('steering hub','INTERIOR','steel',(-.60,-2.274,1.58),.045,.032,axis='Y',segments=16)
 P['monitor_face_recess_m']=.004
 
 # Fixed compressible seat for both troop lids; the full roof opening remains.
@@ -333,14 +352,21 @@ box('troop hatch gasket','ROOF','black',(0,1.50,2.62),(1.42,1.40,.04),.004)
 parts[-1]['cutouts']=[dict(center=(0,1.50,2.62),size=(1.30,1.20,.30))]
 
 palette={'olive':'#77745D','olive_light':'#88846C','olive_dark':'#575844','dust':'#9F9477',
- 'rubber':'#34352E','black':'#242A28','steel':'#73756C','ivory':'#BEBEAA','floor':'#777D72',
- 'seat_pad':'#7B7A58','strap':'#43483B','equipment':'#676C57','screen':'#537B73',
- 'glass':'#344D4B','red':'#A74638','red_label':'#794B43','vent':'#505850','lens':'#DCE7D8','lamp':'#E8E7CF'}
+ 'rubber':'#252927','rubber_dust':'#353A34','black':'#202725','steel':'#73756C','ivory':'#BEBEAA','floor':'#555D59',
+ 'seat_pad':'#646C57','strap':'#43483B','equipment':'#676C57','screen':'#537B73',
+ 'control_amber':'#C2A465','glass':'#344D4B','red':'#A74638','red_label':'#794B43','vent':'#505850','lens':'#DCE7D8','lamp':'#E8E7CF'}
 model={'revision':P['revision'],'unit':'m','geometry_authority':'source/eitan_E01.json','parameters':P,'groups':groups,'parts':parts,'seats':seats,'palette':palette,
  'interlocks':['RAMP_DOOR may open only while RAMP is closed. RAMP motion requires RAMP_DOOR closed.'],
  'actuators':[{'id':'RAMP_ACTUATOR_'+str(side),'fixed_m':[side*.735,3.31+ramp_shift,1.94],'moving_closed_m':[side*.69,P['ramp_hinge_m'][1],1.33],'tube_length_m':.55,'rod_start_m':.40,'certainty':'Visual linkage adaptation; no force or real cylinder dimensions known.'} for side in [-1,1]],
  'certainty':'See source/sources.json and docs/ASSUMPTIONS.md. No manufacturing, armour or live weapon claim.',
  'game_integration':{'wheel_backend':'Create Offroad 1.3.2 + Sable 2.0.6 + Create 6.0.10','wheel_radius_adapter_required':True,'wheel_hub_positions_fractional':True,'runtime_registered':False}}
+# Stable historical IDs survive additions to the workstation.
+id_path=ROOT/'source/part_ids.json';ids=json.loads(id_path.read_text());next_id=max(int(v[1:]) for v in ids.values())+1
+for part in parts:
+    if part['name'] not in ids:ids[part['name']]=f'P{next_id:04}';next_id+=1
+    part['id']=ids[part['name']]
+id_path.write_text(json.dumps(ids,indent=2)+'\n')
+(ROOT/'source/parameters.json').write_text(json.dumps(P,indent=2)+'\n')
 (ROOT/'source/eitan_E01.json').write_text(json.dumps(model,indent=2)+'\n')
 with (ROOT/'docs/bom.csv').open('w',newline='',encoding='utf8') as f:
     w=csv.writer(f);w.writerow(['id','name','group','material','shape']);w.writerows([[p['id'],p['name'],p['group'],p['material'],p['shape']] for p in parts])

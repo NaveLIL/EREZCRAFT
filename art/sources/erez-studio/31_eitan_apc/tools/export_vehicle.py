@@ -37,13 +37,22 @@ def snap(v):
         if abs(v[i]-round(v[i]))<.00005:
             max_snap=max(max_snap,abs(v[i]-round(v[i])));v[i]=round(v[i])
     return v
-def faces(poly,material,origin):
+TILED={'olive','olive_light','olive_dark','steel','floor','ivory','equipment','seat_pad'}
+def faces(poly,material,origin,uv_origin=None):
     global triangles
     out=[]
     for k in range(1,len(poly)-1):
         tri=[poly[0],poly[k],poly[k+1]];v=[[round(p[i]-origin[i],7) for i in range(3)] for p in tri]
         if (Vector(v[1])-Vector(v[0])).cross(Vector(v[2])-Vector(v[0])).length<1e-10:continue
-        out.append(dict(material=material,vertices=v+[v[-1]]));triangles+=1
+        face=dict(material=material,vertices=v+[v[-1]])
+        if material in TILED:
+            tile=origin if uv_origin is None else uv_origin;normal=(Vector(tri[1])-Vector(tri[0])).cross(Vector(tri[2])-Vector(tri[0]));axis=max(range(3),key=lambda i:abs(normal[i]));uv=[]
+            for point in tri:
+                local=[point[i]-tile[i] for i in range(3)]
+                u,t=(local[2],1-local[1]) if axis==0 else (local[0],local[2]) if axis==1 else (local[0],1-local[1])
+                uv.append([round(max(0,min(1,u)),7),round(max(0,min(1,t)),7)])
+            face['uv']=uv+[uv[-1]]
+        out.append(face);triangles+=1
     return out
 def render_group(ob):
     if ob.name in ['driver steering wheel','steering hub'] or ob.name.startswith('steering spoke '):return 'STEERING_WHEEL'
@@ -59,7 +68,9 @@ for ob in meshes:
     verts=[snap(ev.matrix_world@v.co) for v in me.vertices]
     if is_monitor:
         lo=[min(v[i] for v in verts) for i in range(3)];hi=[max(v[i] for v in verts) for i in range(3)]
-        monitors.append(dict(name=ob.name,min=mc(lo),max=mc(hi)))
+        part=next(p for p in data['parts'] if p['name']==ob.name);w,depth,h=part['size'];normal=ev.matrix_world.to_3x3()@Vector((0,1,0));normal.normalize()
+        corners=[mc(ev.matrix_world@Vector((x,depth/2,z))+normal*.0015) for x,z in [(-w/2,-h/2),(w/2,-h/2),(w/2,h/2),(-w/2,h/2)]]
+        monitors.append(dict(name=ob.name,min=mc(lo),max=mc(hi),corners=corners,width_m=w,height_m=h,yaw_deg=-part.get('rotation',[0,0,0])[2]))
         ev.to_mesh_clear();continue
     group=render_group(ob)
     if group:
@@ -68,7 +79,11 @@ for ob in meshes:
     for tri in me.loop_triangles:
         material=me.materials[me.polygons[tri.polygon_index].material_index].name.split(' / ')[-1]
         poly=[mc(verts[i]) for i in reversed(tri.vertices)]
-        if group:target.extend(faces(poly,material,[0,0,0]))
+        if group:
+            if material in TILED:
+                for piece in split(poly):
+                    tile=tuple(math.floor(sum(v[i] for v in piece)/len(piece)+1e-8) for i in range(3));target.extend(faces(piece,material,[0,0,0],tile))
+            else:target.extend(faces(poly,material,[0,0,0]))
         else:
             for p in split(poly):
                 origin=tuple(math.floor(sum(v[i] for v in p)/len(p)+1e-8) for i in range(3))
@@ -161,12 +176,17 @@ for side in [-1,1]:
         cell(pos)
 cell(controller)
 ordered=[]
-for p,c in sorted(cells.items()):
-    c['id']=len(ordered);c['groups']=[dict(index=i,states=states) for i,states in sorted(c['groups'].items())];ordered.append(c)
+id_path=ROOT/'source/runtime_cell_ids.json';stable_ids=json.loads(id_path.read_text());next_id=max(stable_ids.values())+1
+for key in list(stable_ids):cell(tuple(map(int,key.split(','))))
+for p in sorted(cells):
+    key=','.join(map(str,p))
+    if key not in stable_ids:stable_ids[key]=next_id;next_id+=1
+for p,c in sorted(cells.items(),key=lambda item:stable_ids[','.join(map(str,item[0]))]):
+    c['id']=stable_ids[','.join(map(str,p))];c['groups']=[dict(index=i,states=states) for i,states in sorted(c['groups'].items())];ordered.append(c)
 assert len(ordered)<500
 result=dict(revision=data['revision'],runtime_revision='vehicle-v1',steps=N,geometry_sha256=sha(ROOT/'source/eitan_E01.json'),assembly_sha256=sha(ROOT/'assembly/eitan_E01.blend'),
             coordinate_map='Minecraft XYZ = Blender XZY; 1 metre = block',cells=ordered,bones=list(bones.values()),collision_groups=collision_groups,
-            steering_pivot=mc(next(p['center'] for p in data['parts'] if p['name']=='driver steering wheel')),groups=data['groups'],actuators=data['actuators'],seats=data['seats'],monitors=monitors,mounts=mounts,controller=controller,
+            steering_pivot=mc(next(p['center'] for p in data['parts'] if p['name']=='driver steering wheel')),groups=data['groups'],actuators=data['actuators'],seats=data['seats'],monitors=monitors,controls=[dict(name=p['name'].removeprefix('driver control '),center=mc(p['center']),size=mc(p['size']),action={'engine':0,'lights':1,'parking':4}[p['name'].removeprefix('driver control ')]) for p in data['parts'] if p['name'].startswith('driver control ')],mounts=mounts,controller=controller,
             max_integer_snap_error_m=max_snap,render_triangles_all_models=triangles,
             collision_method='Conservative 1/16 solids; swept samples include radius*half-angle bound; stock wheel contacts replace tyre solids.')
 out=OUT/'eitan_vehicle.json';out.write_text(json.dumps(result,separators=(',',':'))+'\n')

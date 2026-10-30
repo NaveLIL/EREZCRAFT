@@ -14,6 +14,8 @@ public class CheckEitanDynamics {
         require(EitanDynamics.CRUISE>4.3&&EitanDynamics.REVERSE>0&&EitanDynamics.BOOST>EitanDynamics.CRUISE,"Driving speed tiers");
         for(int sector=0;sector<3;sector++){var samples=EitanCameraOptics.SAMPLES[sector];for(int i=0;i<samples.length;i++){var p=samples[i];require(Float.isFinite(p.u())&&p.u()>=-.00001&&p.u()<=1.00001&&p.bottom()>0&&p.top()<1,"All monitor samples inside sensor texture");if(i>0)require(p.u()>samples[i-1].u(),"No mirrored or folded camera view");}if(sector<2)require(Math.abs(samples[32].u()-EitanCameraOptics.SAMPLES[sector+1][0].u())<.00001,"Adjacent angular views meet without gaps");}
         require(Math.abs(EitanCameraOptics.SAMPLES[1][16].u()-.5)<.00001,"Forward view is centred");
+        require(EitanCameraOptics.HORIZONTAL_FOV==150,"Panorama exposes the requested wider 150-degree sector");
+        for(int sector=0;sector<3;sector++)for(int edge:new int[]{0,EitanCameraOptics.STRIPS}){double u=EitanCameraOptics.SAMPLES[sector][edge].u();double angle=Math.toDegrees(Math.atan((2*u-1)*Math.tan(Math.toRadians(EitanCameraOptics.HORIZONTAL_FOV/2))));require(Math.abs(angle-(-75+sector*50+(edge==0?0:50)))<.0001,"Physical sector boundary has the intended azimuth");}
         double previous=0,maxRise=0;for(int i=0;i<=680;i++){double gap=.68-i*.001,height=Math.max(0,EitanDynamics.circleSupport(.5,0,gap,gap+1,.68));require(height+1e-9>=previous,"Continuous wheel ascent is monotonic");maxRise=Math.max(maxRise,height-previous);previous=height;}
         require(Math.abs(previous-.5)<1e-8&&maxRise<.005,"No half-block jump at first tyre contact");
         require(Math.abs(EitanDynamics.circleSupport(0,0,-1,1,.68))<1e-9,"Flat terrain unchanged");

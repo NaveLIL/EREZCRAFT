@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project_id": "31_eitan_apc",
-  "revision": "E01-R7",
+  "revision": "E01-R8",
   "level": "concept",
   "ready": true,
   "blockers": [],
@@ -24,6 +24,11 @@
         },
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -47,6 +52,11 @@
         },
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -70,6 +80,11 @@
         },
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -93,6 +108,11 @@
         },
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -116,6 +136,11 @@
         },
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -139,6 +164,11 @@
         },
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -162,6 +192,11 @@
         },
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -185,6 +220,11 @@
         },
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Exact categorical comparison"
         }
@@ -208,6 +248,11 @@
         },
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Exact categorical comparison"
         }
@@ -231,6 +276,11 @@
         },
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -254,6 +304,11 @@
         },
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -277,6 +332,11 @@
         },
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -295,6 +355,11 @@
         },
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Exact categorical comparison"
         }
@@ -313,6 +378,11 @@
         },
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -326,6 +396,11 @@
       "attempts": [
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -339,6 +414,11 @@
       "attempts": [
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Interval containment; project policy, not a probability guarantee"
         }
@@ -346,14 +426,32 @@
     },
     {
       "id": "GAME-NATIVE",
-      "text": "Fresh drive, cold reload, Complementary and one dedicated TCP/UDP driver passed with DH",
+      "text": "R8 native workstation, fresh drive, cold passenger and Complementary with DH. Historical R7 dedicated evidence is separate.",
       "required": true,
       "status": "pass",
       "attempts": [
         {
           "evidence": "E01-R7-GAME",
+          "status": "stale",
+          "reason": "Project definition changed; Changed/missing dependency: assembly/eitan_E01.blend; Changed/missing dependency: exports/eitan_E01_boarding.glb; Changed/missing dependency: exports/eitan_E01_closed.glb; Changed/missing dependency: reports/FOOTWELL.json; Changed/missing dependency: reports/GAME_RUNTIME.json; Changed/missing dependency: reports/HATCH_SEAL.json; Changed/missing dependency: reports/MODEL_CHECK.json; Changed/missing dependency: reports/ROOF_FIT.json; Changed/missing dependency: reports/VEHICLE_EXPORT.json; Changed/missing dependency: source/eitan_E01.json; Changed/missing dependency: source/parameters.json; Changed/missing dependency: tools/build_design.py; Changed/missing dependency: tools/build_scene.py; Changed/missing dependency: tools/export_vehicle.py"
+        },
+        {
+          "evidence": "E01-R8-GAME",
           "status": "pass",
           "reason": "Exact categorical comparison"
+        }
+      ]
+    },
+    {
+      "id": "COCKPIT-VISIBILITY",
+      "text": "60 screen and 3 console rays from driver eye are unobstructed at rest",
+      "required": true,
+      "status": "pass",
+      "attempts": [
+        {
+          "evidence": "E01-R8-GAME",
+          "status": "pass",
+          "reason": "Interval containment; project policy, not a probability guarantee"
         }
       ]
     }
@@ -398,13 +496,34 @@
     },
     {
       "id": "E01-R7-GAME",
+      "usable": false,
+      "reasons": [
+        "Project definition changed",
+        "Changed/missing dependency: assembly/eitan_E01.blend",
+        "Changed/missing dependency: exports/eitan_E01_boarding.glb",
+        "Changed/missing dependency: exports/eitan_E01_closed.glb",
+        "Changed/missing dependency: reports/FOOTWELL.json",
+        "Changed/missing dependency: reports/GAME_RUNTIME.json",
+        "Changed/missing dependency: reports/HATCH_SEAL.json",
+        "Changed/missing dependency: reports/MODEL_CHECK.json",
+        "Changed/missing dependency: reports/ROOF_FIT.json",
+        "Changed/missing dependency: reports/VEHICLE_EXPORT.json",
+        "Changed/missing dependency: source/eitan_E01.json",
+        "Changed/missing dependency: source/parameters.json",
+        "Changed/missing dependency: tools/build_design.py",
+        "Changed/missing dependency: tools/build_scene.py",
+        "Changed/missing dependency: tools/export_vehicle.py"
+      ]
+    },
+    {
+      "id": "E01-R8-GAME",
       "usable": true,
       "reasons": []
     }
   ],
   "manufacturing_profile": "fdm_unqualified",
-  "basis_sha256": "0394be50e714bd787c4efe9031a976bdc2a20739ac71deebb0f381bd42f8874d",
+  "basis_sha256": "222cbb89ff31d8a59deb23109eb607578e5294d4733df7f3b226bfb86f7161dc",
   "tool_sha256": "f827ee741f4643bd11ddd5caeb986c88ac7460b7934256d5dcf5cbffb069279e",
-  "generated_at": "2026-10-29T21:29:11+00:00",
+  "generated_at": "2026-10-30T08:11:40+00:00",
   "scope": "Local evidence consistency gate; no certification, independent review, or authenticity guarantee"
 }
