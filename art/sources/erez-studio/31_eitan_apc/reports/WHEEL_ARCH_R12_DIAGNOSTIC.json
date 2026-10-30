@@ -1,0 +1,5202 @@
+{
+  "revision": "E01-R12",
+  "geometry_sha256": "fdb43bbfb2efd4d84b0e3857533a6c9055d0cfe60f13524669a3763d4964de65",
+  "assembly_sha256": "bb368acfc3ed55d56281a45917868f0d3fe52b5caf3e335736de82a96af3850f",
+  "passed": false,
+  "neutral_intersections": [
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "projecting aft hull shoulder -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "projecting aft hull shoulder 1"
+      ]
+    }
+  ],
+  "neutral_penetration_samples": [
+    {
+      "wheel": "WHEEL_L4",
+      "obstacle": "projecting aft hull shoulder -1",
+      "sampled_inside_depth_m": 0.08137895166873932,
+      "point_m": [
+        -1.2291055917739868,
+        3.2227022647857666,
+        1.438941240310669
+      ],
+      "nearest_surface_m": [
+        -1.2862011194229126,
+        3.222195863723755,
+        1.3809552192687988
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "obstacle": "projecting aft hull shoulder 1",
+      "sampled_inside_depth_m": 0.08137886226177216,
+      "point_m": [
+        1.2291055917739868,
+        3.2227022647857666,
+        1.438941240310669
+      ],
+      "nearest_surface_m": [
+        1.2862012386322021,
+        3.222196340560913,
+        1.380955457687378
+      ]
+    }
+  ],
+  "wheels": [
+    {
+      "wheel": "WHEEL_L1",
+      "samples": 90,
+      "intersecting_poses": 78
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "samples": 90,
+      "intersecting_poses": 78
+    },
+    {
+      "wheel": "WHEEL_L3",
+      "samples": 18,
+      "intersecting_poses": 6
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "samples": 18,
+      "intersecting_poses": 15
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "samples": 90,
+      "intersecting_poses": 78
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "samples": 90,
+      "intersecting_poses": 78
+    },
+    {
+      "wheel": "WHEEL_R3",
+      "samples": 18,
+      "intersecting_poses": 6
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "samples": 18,
+      "intersecting_poses": 15
+    }
+  ],
+  "obstacle_pairs": 3847,
+  "intersecting_poses": 354,
+  "intersections": [
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "WHEEL_L1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "WHEEL_L1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "WHEEL_L1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek -1",
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek -1",
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek -1",
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek -1",
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek -1",
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -1,
+      "yaw_deg": -26.489642448579183,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek -1",
+        "bow underside shield",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "raised wheelwell -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "raised wheelwell -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "raised wheelwell -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "raised wheelwell -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "raised wheelwell -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "raised wheelwell -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "raised wheelwell -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "raised wheelwell -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "raised wheelwell -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "raised wheelwell -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "raised wheelwell -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "raised wheelwell -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": -0.5,
+      "yaw_deg": -14.01404029199115,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "sloped modular side -1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "raised wheelwell -1",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "raised wheelwell -1",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "raised wheelwell -1",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "raised wheelwell -1",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "raised wheelwell -1",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "raised wheelwell -1",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "raised wheelwell -1",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "raised wheelwell -1",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "raised wheelwell -1",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 0.5,
+      "yaw_deg": 16.131244667146238,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "front wheelwell liner -1",
+        "sealed fore footwell floor",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "V belly -1",
+        "WHEEL_L1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "V belly -1",
+        "WHEEL_L1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "front wheelwell liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "V belly -1",
+        "WHEEL_L1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "V belly -1",
+        "WHEEL_L1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "V belly -1",
+        "WHEEL_L1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "V belly -1",
+        "WHEEL_L1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "sloped modular side -1 0",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "sloped modular side -1 0",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek -1",
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "sloped modular side -1 0",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek -1",
+        "driver console arch support",
+        "driver display rail foot",
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "sloped modular side -1 0",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek -1",
+        "driver console arch support",
+        "driver display rail foot",
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "sloped modular side -1 0",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L1",
+      "steering_input": 1,
+      "yaw_deg": 34.45419921213568,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek -1",
+        "driver console arch support",
+        "driver display rail foot",
+        "front wheelwell liner -1",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sealed fore footwell floor",
+        "sloped modular side -1 0",
+        "V belly -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -1,
+      "yaw_deg": -18.85916463541592,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": -0.5,
+      "yaw_deg": -9.70770199440334,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "sloped modular side -1 0",
+        "sloped modular side -1 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "sloped modular side -1 0",
+        "sloped modular side -1 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "sloped modular side -1 0",
+        "sloped modular side -1 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "sloped modular side -1 0",
+        "sloped modular side -1 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "sloped modular side -1 0",
+        "sloped modular side -1 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "sloped modular side -1 0",
+        "sloped modular side -1 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 0.5,
+      "yaw_deg": 11.212924266450816,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "central floor",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "central floor",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "central floor",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "central floor",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "central floor",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "central floor",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "central floor",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "central floor",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "central floor",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "central floor",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "central floor",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "central floor",
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L2",
+      "steering_input": 1,
+      "yaw_deg": 25.186015537520703,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap -1",
+        "interior liner -1",
+        "raised wheelwell -1",
+        "sloped modular side -1 0",
+        "sloped modular side -1 1",
+        "V belly -1",
+        "wheel arch inner wall -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L3",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "sloped modular side -1 3"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L3",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "sloped modular side -1 3"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L3",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "sloped modular side -1 3"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L3",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "sloped modular side -1 2",
+        "sloped modular side -1 3"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L3",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "sloped modular side -1 2",
+        "sloped modular side -1 3"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L3",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "sloped modular side -1 2",
+        "sloped modular side -1 3"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "projecting aft hull shoulder -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "projecting aft hull shoulder -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "projecting aft hull shoulder -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "projecting aft hull shoulder -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "projecting aft hull shoulder -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "projecting aft hull shoulder -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "projecting aft hull shoulder -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "projecting aft hull shoulder -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "projecting aft hull shoulder -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "projecting aft hull shoulder -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "projecting aft hull shoulder -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "projecting aft hull shoulder -1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "projecting aft hull shoulder -1",
+        "sloped modular side -1 4"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "projecting aft hull shoulder -1",
+        "sloped modular side -1 4"
+      ]
+    },
+    {
+      "wheel": "WHEEL_L4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "projecting aft hull shoulder -1",
+        "sloped modular side -1 4"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed fore footwell floor",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed fore footwell floor",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "front wheelwell liner 1",
+        "sealed fore footwell floor",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "V belly 1",
+        "WHEEL_R1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "V belly 1",
+        "WHEEL_R1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "V belly 1",
+        "WHEEL_R1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "V belly 1",
+        "WHEEL_R1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "V belly 1",
+        "WHEEL_R1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "V belly 1",
+        "WHEEL_R1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "sloped modular side 1 0",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "sloped modular side 1 0",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "sloped modular side 1 0",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "sloped modular side 1 0",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "sloped modular side 1 0",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -1,
+      "yaw_deg": -34.45419921213568,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "sloped modular side 1 0",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": -0.5,
+      "yaw_deg": -16.131244667146238,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "V belly 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "raised wheelwell 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "raised wheelwell 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "raised wheelwell 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "raised wheelwell 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "raised wheelwell 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "raised wheelwell 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "raised wheelwell 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "raised wheelwell 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "raised wheelwell 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "raised wheelwell 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "raised wheelwell 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "raised wheelwell 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 0.5,
+      "yaw_deg": 14.01404029199115,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek 1",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "WHEEL_R1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "WHEEL_R1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "WHEEL_R1 spring top pad"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek 1",
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek 1",
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek 1",
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "bow cheek 1",
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "bow cheek 1",
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R1",
+      "steering_input": 1,
+      "yaw_deg": 26.489642448579183,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "bow cheek 1",
+        "bow underside shield",
+        "front wheelwell liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sealed fore footwell floor",
+        "sloped modular side 1 0"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "central floor",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "central floor",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "central floor",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "central floor",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "central floor",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "central floor",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "central floor",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "central floor",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "central floor",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "central floor",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "central floor",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "central floor",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "engine grille edge -1.4",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "engine grille edge -1.4",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -1,
+      "yaw_deg": -25.186015537520703,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "engine grille edge -1.4",
+        "equipment bag",
+        "equipment bag floor plinth",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "engine grille edge -1.4",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "engine grille edge -1.4",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": -0.5,
+      "yaw_deg": -11.212924266450816,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "engine grille edge -1.4",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "sloped modular side 1 0",
+        "sloped modular side 1 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "sloped modular side 1 0",
+        "sloped modular side 1 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "sloped modular side 1 0",
+        "sloped modular side 1 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "engine grille edge -1.4",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "engine grille edge -1.4",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "engine grille edge -1.4",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "engine grille backing",
+        "engine grille edge -1.4",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "engine grille backing",
+        "engine grille edge -1.4",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 0.5,
+      "yaw_deg": 9.70770199440334,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "engine grille backing",
+        "engine grille edge -1.4",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": -0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": -0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": -0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "inner side floor underlap 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "engine grille backing",
+        "engine grille edge -1.4",
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "engine grille backing",
+        "engine grille edge -1.4",
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R2",
+      "steering_input": 1,
+      "yaw_deg": 18.85916463541592,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "engine grille backing",
+        "engine grille edge -1.4",
+        "engine partition liner",
+        "inner side floor underlap 1",
+        "interior liner 1",
+        "raised wheelwell 1",
+        "sealed engine bay",
+        "sloped modular side 1 0",
+        "sloped modular side 1 1",
+        "V belly 1",
+        "wheel arch inner wall 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R3",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "sloped modular side 1 3"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R3",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "sloped modular side 1 3"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R3",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "sloped modular side 1 3"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R3",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "sloped modular side 1 2",
+        "sloped modular side 1 3"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R3",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "sloped modular side 1 2",
+        "sloped modular side 1 3"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R3",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "sloped modular side 1 2",
+        "sloped modular side 1 3"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0,
+      "spin_deg": 0,
+      "obstacles": [
+        "projecting aft hull shoulder 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "projecting aft hull shoulder 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "projecting aft hull shoulder 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.1,
+      "spin_deg": 0,
+      "obstacles": [
+        "projecting aft hull shoulder 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.1,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "projecting aft hull shoulder 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.1,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "projecting aft hull shoulder 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.2,
+      "spin_deg": 0,
+      "obstacles": [
+        "projecting aft hull shoulder 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.2,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "projecting aft hull shoulder 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.2,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "projecting aft hull shoulder 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 0,
+      "obstacles": [
+        "projecting aft hull shoulder 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "projecting aft hull shoulder 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.3,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "projecting aft hull shoulder 1"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 0,
+      "obstacles": [
+        "projecting aft hull shoulder 1",
+        "sloped modular side 1 4"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 11.25,
+      "obstacles": [
+        "projecting aft hull shoulder 1",
+        "sloped modular side 1 4"
+      ]
+    },
+    {
+      "wheel": "WHEEL_R4",
+      "steering_input": 0,
+      "yaw_deg": 0.0,
+      "travel_m": 0.4,
+      "spin_deg": 22.5,
+      "obstacles": [
+        "projecting aft hull shoulder 1",
+        "sloped modular side 1 4"
+      ]
+    }
+  ],
+  "lining": {
+    "rays": 4500,
+    "missing": 247,
+    "backfacing_or_inside_origin": 220,
+    "first_hit_materials": {
+      "E01 / wheelwell": 3911,
+      "E01 / exterior_camo": 122
+    },
+    "other_material_examples": [
+      {
+        "y": 3.2,
+        "z": 1.15,
+        "side": -1,
+        "hit": [
+          0.18355266749858856,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -1.0514473915100098,
+            3.200000047683716,
+            1.149999976158142
+          ],
+          -0.414958655834198
+        ]
+      },
+      {
+        "y": 3.2,
+        "z": 1.2000000000000002,
+        "side": -1,
+        "hit": [
+          0.13277283310890198,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -1.1022272109985352,
+            3.200000047683716,
+            1.2000000476837158
+          ],
+          -0.414958655834198
+        ]
+      },
+      {
+        "y": 3.2,
+        "z": 1.25,
+        "side": -1,
+        "hit": [
+          0.08199308067560196,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -1.153006911277771,
+            3.200000047683716,
+            1.25
+          ],
+          -0.414958655834198
+        ]
+      },
+      {
+        "y": 3.2,
+        "z": 1.3,
+        "side": -1,
+        "hit": [
+          0.03121332637965679,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -1.2037867307662964,
+            3.200000047683716,
+            1.2999999523162842
+          ],
+          -0.414958655834198
+        ]
+      },
+      {
+        "y": 3.25,
+        "z": 1.05,
+        "side": -1,
+        "hit": [
+          0.2846689522266388,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -0.9503310918807983,
+            3.25,
+            1.0499999523162842
+          ],
+          -0.414958655834198
+        ]
+      },
+      {
+        "y": 3.25,
+        "z": 1.1,
+        "side": -1,
+        "hit": [
+          0.23388910293579102,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -1.0011109113693237,
+            3.25,
+            1.100000023841858
+          ],
+          -0.414958655834198
+        ]
+      },
+      {
+        "y": 3.25,
+        "z": 1.15,
+        "side": -1,
+        "hit": [
+          0.1831093579530716,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -1.0518906116485596,
+            3.25,
+            1.149999976158142
+          ],
+          -0.414958655834198
+        ]
+      },
+      {
+        "y": 3.25,
+        "z": 1.2000000000000002,
+        "side": -1,
+        "hit": [
+          0.1323295384645462,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -1.102670431137085,
+            3.25,
+            1.2000000476837158
+          ],
+          -0.414958655834198
+        ]
+      },
+      {
+        "y": 3.25,
+        "z": 1.25,
+        "side": -1,
+        "hit": [
+          0.08154978603124619,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -1.1534502506256104,
+            3.25,
+            1.25
+          ],
+          -0.414958655834198
+        ]
+      },
+      {
+        "y": 3.25,
+        "z": 1.3,
+        "side": -1,
+        "hit": [
+          0.030770031735301018,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -1.2042299509048462,
+            3.25,
+            1.2999999523162842
+          ],
+          -0.414958655834198
+        ]
+      },
+      {
+        "y": 3.3000000000000007,
+        "z": 1.05,
+        "side": -1,
+        "hit": [
+          0.31577762961387634,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -0.919222354888916,
+            3.299999952316284,
+            1.0499999523162842
+          ],
+          -0.55295729637146
+        ]
+      },
+      {
+        "y": 3.3000000000000007,
+        "z": 1.1,
+        "side": -1,
+        "hit": [
+          0.2649925947189331,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -0.9700074195861816,
+            3.299999952316284,
+            1.100000023841858
+          ],
+          -0.55295729637146
+        ]
+      },
+      {
+        "y": 3.3000000000000007,
+        "z": 1.15,
+        "side": -1,
+        "hit": [
+          0.21420806646347046,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -1.020792007446289,
+            3.299999952316284,
+            1.149999976158142
+          ],
+          -0.55295729637146
+        ]
+      },
+      {
+        "y": 3.3000000000000007,
+        "z": 1.2000000000000002,
+        "side": -1,
+        "hit": [
+          0.16342350840568542,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -1.071576476097107,
+            3.299999952316284,
+            1.2000000476837158
+          ],
+          -0.55295729637146
+        ]
+      },
+      {
+        "y": 3.3000000000000007,
+        "z": 1.25,
+        "side": -1,
+        "hit": [
+          0.11263851076364517,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -1.1223615407943726,
+            3.299999952316284,
+            1.25
+          ],
+          -0.55295729637146
+        ]
+      },
+      {
+        "y": 3.3000000000000007,
+        "z": 1.3,
+        "side": -1,
+        "hit": [
+          0.06185394898056984,
+          "projecting aft hull shoulder -1",
+          "E01 / exterior_camo",
+          [
+            -1.1731460094451904,
+            3.299999952316284,
+            1.2999999523162842
+          ],
+          -0.55295729637146
+        ]
+      }
+    ]
+  },
+  "scope": "Diagnostic discrete actual evaluated tyre/rim meshes vs fixed body. Suspension links excluded from fixed body; no native physics and no continuous envelope proof. Lining samples include open underside and end boundaries, so misses are diagnostic only."
+}

@@ -9,5 +9,10 @@
   "installed": false,
   "published": false,
   "jar_sha256": "7f4564ecdfb0056b24a379ddf6b017209af8488a09272b895ff01dee0fb5db2c",
-  "offline_artifact_report": "EREZCRAFT/docs/verification/EITAN_R12_ARTIFACT.json"
+  "offline_artifact_report": "EREZCRAFT/docs/verification/EITAN_R12_ARTIFACT.json",
+  "known_offline_defects": {
+    "wheel_arch_clearance_passed": false,
+    "report": "EREZCRAFT/docs/EITAN_WHEEL_ARCH_R12.md",
+    "geometry_unchanged": true
+  }
 }
