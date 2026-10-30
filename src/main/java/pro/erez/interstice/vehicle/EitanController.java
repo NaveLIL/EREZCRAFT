@@ -34,7 +34,7 @@ public final class EitanController extends BlockEntity {
     private int forward,turn,ticks;private boolean brakePedal,boost,parking=true;
     private long lastInput=-1000,lastSpeedTick=-1;private Vector3d lastPosition;
     private int[] lastCollision=new int[EitanData.GROUPS.size()];
-    private boolean lastLit,lightingDirty=true;private double mass;
+    private boolean lastLit,lastRampLit,lightingDirty=true;private double mass;
     public double damping(){return EitanDynamics.damping(mass,suspensionStrength); }
     public EitanController(BlockPos p,BlockState s){super(EitanVehicles.CONTROL_ENTITY.get(),p,s);}
     public BlockPos origin(){return worldPosition.subtract(EitanData.CONTROL);}
@@ -86,7 +86,7 @@ public final class EitanController extends BlockEntity {
             }else{var a=EitanData.vector(m.getAsJsonArray("min"));var b=EitanData.vector(m.getAsJsonArray("max"));if(point.x<a[0]-.03||point.x>b[0]+.03||point.y<a[1]-.03||point.y>b[1]+.03||point.z<a[2]-.14||point.z>b[2]+.14)continue;d=Math.pow(point.x-(a[0]+b[0])*.5,2)+Math.pow(point.y-(a[1]+b[1])*.5,2);}
             if(d<monitorDistance){monitorDistance=d;chosen=m;}
         }
-        if(chosen!=null){String name=chosen.get("name").getAsString();EitanNetwork.open(player,this,name.startsWith("driver display")?Integer.parseInt(name.substring(name.length()-1)):-1);return InteractionResult.CONSUME;}
+        if(chosen!=null){String name=chosen.get("name").getAsString();EitanNetwork.open(player,this,chosen.has("video_sector")?chosen.get("video_sector").getAsInt():name.startsWith("driver display")?Integer.parseInt(name.substring(name.length()-1)):-1);return InteractionResult.CONSUME;}
         for(var seat:EitanData.SEATS){if(EitanDynamics.seatHit(point.x-seat.x(),point.y-seat.y(),point.z-seat.z(),seat.inward())){if(p.isShiftKeyDown()&&seat.index()>=3){mechanism(p,EitanData.CHANNELS.indexOf(seat.id()),target[EitanData.CHANNELS.indexOf(seat.id())]<.5);return InteractionResult.CONSUME;}int channel=EitanData.CHANNELS.indexOf(seat.id());if(channel>=0&&(progress[channel]>.03||target[channel]>.03)){if(mechanism(p,channel,false)){boarding.put(p.getUUID(),new Boarding(seat.index(),level.getGameTime()+80));message(p,"interstice.eitan.seat_unfolding");}sync();return InteractionResult.CONSUME;}if(EitanSeatEntity.mount(this,seat.index(),p)){if(seat.index()==0&&fuelTicks>0)engine=true;sync();}return InteractionResult.CONSUME;}}
         if(point.z>3.1&&point.y>.8&&point.y<2.6&&Math.abs(point.x)<.85){int channel=p.isShiftKeyDown()?0:1;mechanism(p,channel,target[channel]<.5);return InteractionResult.CONSUME;}
         if(point.y>2.4){int nearest=-1;double distance=.85*.85;var gs=EitanData.metadata("groups");for(var v:gs){var g=v.getAsJsonObject();int channel=EitanData.CHANNELS.indexOf(g.get("id").getAsString());if(channel<2||channel>5)continue;var a=EitanData.vector(g.getAsJsonArray("pivot"));double d=point.distanceToSqr(new Vec3(a[0],a[2],a[1]));if(d<distance){distance=d;nearest=channel;}}if(nearest>=0){mechanism(p,nearest,target[nearest]<.5);return InteractionResult.CONSUME;}}
@@ -117,9 +117,9 @@ public final class EitanController extends BlockEntity {
         double desired=forward>0?(boost?EitanDynamics.BOOST:EitanDynamics.CRUISE)*forward:EitanDynamics.REVERSE*forward;
         float effort=brake?0:(float)(desired*suspensionStrength*(1.5/1.75));driveEffort=EitanDynamics.approach(driveEffort,effort,Math.max(.15f,suspensionStrength*.25f));
         if(powered()){fuelTicks--;if(fuelTicks==0)engine=false;}
-        var indices=collisionStates();boolean lit=powered()&&lights;
-        if(lightingDirty||lit!=lastLit||!java.util.Arrays.equals(indices,lastCollision))for(var cell:EitanData.CELLS){boolean changed=false;for(var g:cell.groups())if(indices[g.index()]!=lastCollision[g.index()]){changed=true;break;}boolean lightChange=cell.light()>0&&(lightingDirty||lit!=lastLit);if(!changed&&!lightChange)continue;VehicleMetrics.hit("eitan_state_read");var p=origin().offset(cell.pos());var state=level.getBlockState(p);if(changed&&state.hasProperty(EitanBlock.MOTION))state=state.cycle(EitanBlock.MOTION);if(cell.light()>0&&(lightingDirty||lit!=lastLit)&&state.hasProperty(EitanBlock.LIT))state=state.setValue(EitanBlock.LIT,lit);if(state!=level.getBlockState(p))level.setBlock(p,state,3);}
-        lastCollision=indices;lastLit=lit;lightingDirty=false;
+        var indices=collisionStates();boolean lit=powered()&&lights,rampLit=powered()&&progress[0]>.02f;
+        if(lightingDirty||lit!=lastLit||rampLit!=lastRampLit||!java.util.Arrays.equals(indices,lastCollision))for(var cell:EitanData.CELLS){boolean changed=false;for(var g:cell.groups())if(indices[g.index()]!=lastCollision[g.index()]){changed=true;break;}boolean enabled=cell.rampLight()?rampLit:lit;boolean lightChange=cell.light()>0&&(lightingDirty||enabled!=(cell.rampLight()?lastRampLit:lastLit));if(!changed&&!lightChange)continue;VehicleMetrics.hit("eitan_state_read");var p=origin().offset(cell.pos());var state=level.getBlockState(p);if(changed&&state.hasProperty(EitanBlock.MOTION))state=state.cycle(EitanBlock.MOTION);if(lightChange&&state.hasProperty(EitanBlock.LIT))state=state.setValue(EitanBlock.LIT,enabled);if(state!=level.getBlockState(p))level.setBlock(p,state,3);}
+        lastCollision=indices;lastLit=lit;lastRampLit=rampLit;lightingDirty=false;
         boolean moving=rideActive||Math.abs(driveEffort)>.01;for(int i=0;i<15&&!moving;i++)moving=Math.abs(progress[i]-target[i])>.001;
         if(ticks%20==0&&powered())setChanged();
         if(seatDirty||moving&&ticks%5==0||powered()&&ticks%20==0){sync();seatDirty=false;}

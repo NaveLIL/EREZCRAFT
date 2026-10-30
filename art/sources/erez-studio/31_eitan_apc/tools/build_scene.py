@@ -34,7 +34,7 @@ for name,color in palette.items():
             coords=mat.node_tree.nodes.new('ShaderNodeNewGeometry');mat.node_tree.links.new(coords.outputs['Position'],tex.inputs['Vector'])
         mat.node_tree.links.new(tex.outputs['Color'],bs.inputs['Base Color'])
     if name in ['glass','lens']:bs.inputs['Roughness'].default_value=.23;bs.inputs['Metallic'].default_value=.35
-    if name in ['screen','lamp','lens']:bs.inputs['Emission Color'].default_value=(*rgb,1);bs.inputs['Emission Strength'].default_value=.3 if name=='lamp' else .1
+    if name in ['screen','lamp','lens','ramp_lamp']:bs.inputs['Emission Color'].default_value=(*rgb,1);bs.inputs['Emission Strength'].default_value=.3 if name=='lamp' else .1
     materials[name]=mat
 def cube(s):
     x,y,z=[v/2 for v in s]
@@ -54,7 +54,7 @@ def append_mesh(v,f,vs,fs,transform=None):
     off=len(v);v.extend([tuple(transform@Vector(p)) for p in vs] if transform else vs);f.extend([tuple(off+i for i in face) for face in fs])
 def tyre(p):
     n=p['segments'];v=[];f=[];idx=[]
-    profile=[(-.18,.43),(-.20,.53),(-.17,.63),(-.12,.65),(.12,.65),(.17,.63),(.20,.53),(.18,.43)]
+    profile=[(-.18,.395),(-.20,.52),(-.17,.62),(-.12,.65),(.12,.65),(.17,.62),(.20,.52),(.18,.395)]
     for x,r in profile:
         for i in range(n):a=i*math.tau/n;v.append((x,r*math.sin(a),r*math.cos(a)))
     for j in range(len(profile)):
@@ -141,7 +141,7 @@ for act in data['actuators']:
     con=base.constraints.new('DAMPED_TRACK');con.target=end;con.track_axis='TRACK_Z'
     v,f=radial(.037,act['tube_length_m'],'Z',12);tube=make(act['id']+' tube',v,f,'olive_dark','ROOT');tube.parent=base;tube.location=(0,0,act['tube_length_m']/2);tube.rotation_euler=(0,0,0)
     v,f=radial(.022,1,'Z',12);v=[(x,y,z+.5) for x,y,z in v];rod=make(act['id']+' rod',v,f,'steel','ROOT');rod.parent=base;rod.location=(0,0,act['rod_start_m']);rod.rotation_euler=(0,0,0)
-    drv=rod.driver_add('scale',2).driver;var=drv.variables.new();var.name='distance';var.type='LOC_DIFF';var.targets[0].id=base;var.targets[1].id=end;drv.expression='max(0.01,distance-0.40)'
+    drv=rod.driver_add('scale',2).driver;var=drv.variables.new();var.name='distance';var.type='LOC_DIFF';var.targets[0].id=base;var.targets[1].id=end;drv.expression=f"max(0.01,distance-{act['rod_start_m']})"
 
 poses={1:'travel',41:'boarding',61:'travel',81:'door',101:'travel',121:'service',161:'travel'}
 def pose(name):

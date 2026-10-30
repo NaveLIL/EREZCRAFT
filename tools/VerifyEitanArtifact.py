@@ -2,11 +2,11 @@
 from pathlib import Path
 import argparse,hashlib,json,zipfile
 ROOT=Path(__file__).resolve().parents[1]
-p=argparse.ArgumentParser();p.add_argument('jar',type=Path);p.add_argument('--exterior-r9',action='store_true');p.add_argument('--baseline-jar',type=Path);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('jar',type=Path);p.add_argument('--exterior-r9',action='store_true');p.add_argument('--feedback-r10',action='store_true');p.add_argument('--baseline-jar',type=Path);a=p.parse_args()
 load=lambda p:json.loads(p.read_text(encoding='utf-8-sig'))
 digest=lambda b:hashlib.sha256(b).hexdigest()
-acceptance=load(ROOT/('docs/verification/EITAN_EXTERIOR_R9.json' if a.exterior_r9 else 'docs/verification/EITAN_DRIVE.json'));assert acceptance['passed']
-source_hashes=load(ROOT/'docs/verification/eitan-r9/eitan-workstation-create.json')['runtime_source_sha256'] if a.exterior_r9 else acceptance['runtime_source_sha256']
+acceptance=load(ROOT/('docs/verification/EITAN_FEEDBACK_R10.json' if a.feedback_r10 else 'docs/verification/EITAN_EXTERIOR_R9.json' if a.exterior_r9 else 'docs/verification/EITAN_DRIVE.json'));assert acceptance['passed']
+source_hashes=acceptance['runtime_source_sha256'] if a.feedback_r10 else load(ROOT/'docs/verification/eitan-r9/eitan-workstation-create.json')['runtime_source_sha256'] if a.exterior_r9 else acceptance['runtime_source_sha256']
 for name,expected in source_hashes.items():assert digest((ROOT/name).read_bytes())==expected,name
 classes={}
 with zipfile.ZipFile(a.jar) as archive:
@@ -31,5 +31,5 @@ with zipfile.ZipFile(a.jar) as archive:
   assert all('/Eitan' in n for n in changed),changed
   comparison=dict(baseline_sha256=digest(a.baseline_jar.read_bytes()),changed_classes=changed,non_eitan_classes_identical=True)
 report=dict(passed=True,jar=str(a.jar.resolve()),sha256=digest(a.jar.read_bytes()),main_classes=classes,baseline_comparison=comparison,resource_files_checked=len(resources),smoke_harness_bundled=False,compile_only_apis_bundled=False,installed=False,published=False)
-(ROOT/('docs/verification/EITAN_R9_ARTIFACT.json' if a.exterior_r9 else 'docs/verification/EITAN_ARTIFACT.json')).write_text(json.dumps(report,indent=2)+chr(10))
+(ROOT/('docs/verification/EITAN_R10_ARTIFACT.json' if a.feedback_r10 else 'docs/verification/EITAN_R9_ARTIFACT.json' if a.exterior_r9 else 'docs/verification/EITAN_ARTIFACT.json')).write_text(json.dumps(report,indent=2)+chr(10))
 print(json.dumps({k:v for k,v in report.items() if k!='main_classes'}))

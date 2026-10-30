@@ -18,5 +18,10 @@ public final class EitanDynamics {
     public static float clearanceTarget(float current,double gap){return (float)Math.max(0,Math.min(.60,current+gap));}
     public static float approach(float a,float target,float step){return a<target?Math.min(target,a+step):Math.max(target,a-step);}
     public static int pose(float a,float target,int steps){if(Math.abs(a-target)<.001)return Math.max(0,Math.min(steps,Math.round(a*steps)));int interval=(int)Math.floor(a*steps-(target<a?.00001:0));return steps+1+Math.max(0,Math.min(steps-1,interval));}
+    /** Extra world-vertical clearance for all four corners of upright feet. */
+    public static double dismountLift(double nx,double ny,double nz,double halfWidth){
+        if(!Double.isFinite(nx+ny+nz+halfWidth)||ny<=.5||halfWidth<0)throw new IllegalArgumentException("Unsafe cabin floor normal");
+        return halfWidth*(Math.abs(nx)+Math.abs(nz))/ny+.008;
+    }
     private EitanDynamics(){}
 }

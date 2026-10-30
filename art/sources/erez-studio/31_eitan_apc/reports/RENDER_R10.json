@@ -1,0 +1,16 @@
+{
+  "revision": "E01-R10",
+  "geometry_sha256": "f9b53355fdd8a7a335f075b0afd8f3ddecbff0cf94041be3dd3e480f50edbcda",
+  "assembly_sha256": "7cd3ebc45df2c1864ad329023fcca36869ac595a6b75ff0bc9e09fa53b6e5319",
+  "images_sha256": {
+    "r10-front.png": "6fd68bc2f9d0ce1dadb6f50bf72269d820c888931b53392a761ae226ee706021",
+    "r10-rear.png": "15693f31f7cd676d38e0f0e1f753671f00178017e828f35568625c9bea4d3c6d",
+    "r10-cutaway.png": "2dd291d547bbe90be95772a755f8735634848fa65d5ed783aec899f03c1d27f0"
+  },
+  "views": [
+    "r10-front.png",
+    "r10-rear.png",
+    "r10-cutaway.png"
+  ],
+  "scope": "Blender studio previews, not Minecraft screenshots. Rendering does not save or modify the verified scene."
+}

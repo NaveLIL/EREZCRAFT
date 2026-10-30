@@ -29,6 +29,11 @@ public class CheckEitanDynamics {
         require(Math.abs(EitanDynamics.circleSupport(0,0,-1,1,.68))<1e-9,"Flat terrain unchanged");
         require(Math.abs(EitanDynamics.circleSupport(0,.2,-1,1,.68)-.68*(Math.sqrt(1.04)-1))<1e-9,"Analytic tilted plane support");
         for(int i=0;i<=600;i++){float lift=i/1000f;require(EitanDynamics.clearanceTarget(lift,10)==.60f,"Ride-height hard upper stop");require(EitanDynamics.clearanceTarget(lift,-10)==0,"Ride-height lower stop");require(Math.abs(EitanDynamics.clearanceTarget(lift,0)-lift)<1e-6,"Ride height holds when clearance is satisfied");float next=EitanDynamics.approach(lift,.60f,.02f);require(next>=lift&&next-lift<=.020001,"Suspension lift rate bounded");}
+        for(int pitch=-45;pitch<=45;pitch+=3)for(int roll=-45;roll<=45;roll+=3){
+            double a=Math.toRadians(pitch),b=Math.toRadians(roll),nx=-Math.sin(b)*Math.cos(a),ny=Math.cos(a)*Math.cos(b),nz=Math.sin(a);
+            if(ny<=.5)continue;double lift=EitanDynamics.dismountLift(nx,ny,nz,.3);
+            for(double x:new double[]{-.3,.3})for(double z:new double[]{-.3,.3})require(nx*x+ny*lift+nz*z>.0001,"All foot corners above tilted floor");
+        }
         System.out.println("EITAN_NUMERICAL_CONTRACTS_PASSED "+checks);
     }
 }

@@ -1,14 +1,14 @@
 {
-  "revision": "E01-R9",
+  "revision": "E01-R10",
   "length_m": 8.35,
-  "width_m": 3.14,
+  "width_m": 3.34,
   "nominal_height_m": 3.12,
   "roof_z_m": 2.6,
   "floor_z_m": 0.88,
   "ceiling_z_m": 2.5,
   "wheel_radius_m": 0.72,
   "wheel_width_m": 0.42,
-  "wheel_x_m": 1.34,
+  "wheel_x_m": 1.44,
   "axles_y_m": [
     -2.8,
     -1.15,
@@ -58,6 +58,7 @@
     "inner_offset": 0.12,
     "flat_top": 0.875
   },
+  "feedback_revision": "Owner inspection 30 October: tyre beads, linked suspension, apertures, camera feeds, door rebate and ramp floodlight.",
   "paint_style": "Original sand/olive spotted exterior; solid cabin and dark wheelwell materials. Owner authorized replacement of the old tiled steel pattern on 2026-10-30.",
   "paint_uv": "Global uniform-scale box projection from closed vehicle coordinates; no per-panel or per-block repeat."
 }

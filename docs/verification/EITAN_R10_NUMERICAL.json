@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "checks": 8167,
+  "command": "javac -d .verification/eitan-r10/numerical EitanDynamics.java EitanCameraOptics.java tools/CheckEitanDynamics.java; java -cp .verification/eitan-r10/numerical CheckEitanDynamics",
+  "scope": "Pure pose bounds, wheel dynamics, optics and foot-corner clearance on a tilted plane. Not a native collision or server capacity acceptance."
+}

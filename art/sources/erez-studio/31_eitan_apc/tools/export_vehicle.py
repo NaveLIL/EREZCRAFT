@@ -38,7 +38,7 @@ def snap(v):
             max_snap=max(max_snap,abs(v[i]-round(v[i])));v[i]=round(v[i])
     return v
 from paint_uv import camo_uv
-TILED=set() # R9 plain colors need no repeating UV grid or animated tile splits.
+TILED={'ivory','floor','seat_pad','equipment','strap'} # R10 subtle authored finish, one metre per tile.
 def faces(poly,material,origin,uv_origin=None):
     global triangles
     out=[]
@@ -66,19 +66,19 @@ def render_group(ob):
     if ob.name in ['driver steering wheel','steering hub'] or ob.name.startswith('steering spoke '):return 'STEERING_WHEEL'
     if ob['component'] in axis_groups or ob['component'] in wheel_groups:return ob['component']
     if 'ACTUATOR' in ob.name:return ob.name
-    for wheel in wheel_groups:
-        if ob.name.startswith(wheel+' damper') or ob.name.startswith(wheel+' coil'):return wheel+'_spring'
+    for link in data.get('suspension_links',[]):
+        if ob.name==link['name'] or ob.name.startswith(link['name']+' '):return link['name']
     return None
 dg=bpy.context.evaluated_depsgraph_get()
 for ob in meshes:
     ev=ob.evaluated_get(dg);me=ev.to_mesh();me.calc_loop_triangles()
-    is_monitor=ob.name in ['driver display 0','driver display 1','driver display 2','commander display','operator display','driver instruments']
+    is_monitor=ob.name in ['driver display 0','driver display 1','driver display 2','commander display','operator display','driver instruments'] or ob.name.startswith('troop display ')
     verts=[snap(ev.matrix_world@v.co) for v in me.vertices]
     if is_monitor:
         lo=[min(v[i] for v in verts) for i in range(3)];hi=[max(v[i] for v in verts) for i in range(3)]
         part=next(p for p in data['parts'] if p['name']==ob.name);w,depth,h=part['size'];normal=ev.matrix_world.to_3x3()@Vector((0,1,0));normal.normalize()
         corners=[mc(ev.matrix_world@Vector((x,depth/2,z))+normal*.0015) for x,z in [(-w/2,-h/2),(w/2,-h/2),(w/2,h/2),(-w/2,h/2)]]
-        monitors.append(dict(name=ob.name,min=mc(lo),max=mc(hi),corners=corners,width_m=w,height_m=h,yaw_deg=-part.get('rotation',[0,0,0])[2]))
+        monitors.append(dict(name=ob.name,min=mc(lo),max=mc(hi),corners=corners,width_m=w,height_m=h,yaw_deg=-part.get('rotation',[0,0,0])[2],video_sector=int(ob.name[-1]) if ob.name.startswith('driver display ') else 0 if ob.name=='troop display -1' else 2 if ob.name=='troop display 1' else 1 if ob.name in ['commander display','operator display'] else -1))
         ev.to_mesh_clear();continue
     group=render_group(ob)
     if group:
@@ -196,7 +196,7 @@ id_path.write_text(json.dumps(stable_ids,indent=2)+'\n')
 assert len(ordered)<500
 result=dict(revision=data['revision'],runtime_revision='vehicle-v1',steps=N,geometry_sha256=sha(ROOT/'source/eitan_E01.json'),assembly_sha256=sha(ROOT/'assembly/eitan_E01.blend'),
             coordinate_map='Minecraft XYZ = Blender XZY; 1 metre = block',cells=ordered,bones=list(bones.values()),collision_groups=collision_groups,
-            steering_pivot=mc(next(p['center'] for p in data['parts'] if p['name']=='driver steering wheel')),groups=data['groups'],actuators=data['actuators'],seats=data['seats'],monitors=monitors,controls=[dict(name=p['name'].removeprefix('driver control '),center=mc(p['center']),size=mc(p['size']),action={'engine':0,'lights':1,'parking':4}[p['name'].removeprefix('driver control ')]) for p in data['parts'] if p['name'].startswith('driver control ')],mounts=mounts,controller=controller,
+            steering_pivot=mc(next(p['center'] for p in data['parts'] if p['name']=='driver steering wheel')),groups=data['groups'],actuators=data['actuators'],suspension_links=data.get('suspension_links',[]),seats=data['seats'],monitors=monitors,controls=[dict(name=p['name'].removeprefix('driver control '),center=mc(p['center']),size=mc(p['size']),action={'engine':0,'lights':1,'parking':4}[p['name'].removeprefix('driver control ')]) for p in data['parts'] if p['name'].startswith('driver control ')],mounts=mounts,controller=controller,
             max_integer_snap_error_m=max_snap,render_triangles_all_models=triangles,
             collision_method='Conservative 1/16 solids; swept samples include radius*half-angle bound; stock wheel contacts replace tyre solids.')
 out=OUT/'eitan_vehicle.json';out.write_text(json.dumps(result,separators=(',',':'))+'\n')

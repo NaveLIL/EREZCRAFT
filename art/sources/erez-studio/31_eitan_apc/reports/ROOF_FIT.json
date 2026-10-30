@@ -1,8 +1,8 @@
 {
-  "revision": "E01-R9",
+  "revision": "E01-R10",
   "blender": "5.2.2 LTS",
-  "geometry_sha256": "f3dbf647fb052269474e81de46266f3ad702574ed72a6c6b188def47ffc8899c",
-  "assembly_sha256": "524599cd87f255fd9cb628b879997d2bd33155940d489f00be2e02fc9e5be805",
+  "geometry_sha256": "f9b53355fdd8a7a335f075b0afd8f3ddecbff0cf94041be3dd3e480f50edbcda",
+  "assembly_sha256": "7cd3ebc45df2c1864ad329023fcca36869ac595a6b75ff0bc9e09fa53b6e5319",
   "script_sha256": "fc4fd2d8985edc8ad44dbb9e42d6548dd8ccaed362efa9531759630c7eb983b8",
   "checks": {
     "driver": {
@@ -36,7 +36,7 @@
       "lid_bottom_minus_roof_top_mm": 17.50016212463379
     },
     "fore_roof_side_overlap_mm": [
-      21.666646003723145,
+      21.666765213012695,
       21.666646003723145
     ],
     "bow_main_side_offset_mm": 0.11348724365234375,

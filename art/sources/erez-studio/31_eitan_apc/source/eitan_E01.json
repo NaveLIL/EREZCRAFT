@@ -1,18 +1,18 @@
 {
-  "revision": "E01-R9",
+  "revision": "E01-R10",
   "unit": "m",
   "geometry_authority": "source/eitan_E01.json",
   "parameters": {
-    "revision": "E01-R9",
+    "revision": "E01-R10",
     "length_m": 8.35,
-    "width_m": 3.14,
+    "width_m": 3.34,
     "nominal_height_m": 3.12,
     "roof_z_m": 2.6,
     "floor_z_m": 0.88,
     "ceiling_z_m": 2.5,
     "wheel_radius_m": 0.72,
     "wheel_width_m": 0.42,
-    "wheel_x_m": 1.34,
+    "wheel_x_m": 1.44,
     "axles_y_m": [
       -2.8,
       -1.15,
@@ -62,6 +62,7 @@
       "inner_offset": 0.12,
       "flat_top": 0.875
     },
+    "feedback_revision": "Owner inspection 30 October: tyre beads, linked suspension, apertures, camera feeds, door rebate and ramp floodlight.",
     "paint_style": "Original sand/olive spotted exterior; solid cabin and dark wheelwell materials. Owner authorized replacement of the old tiled steel pattern on 2026-10-30.",
     "paint_uv": "Global uniform-scale box projection from closed vehicle coordinates; no per-panel or per-block repeat."
   },
@@ -146,7 +147,7 @@
       "pivot": [
         -0.65,
         -1.5799999999999998,
-        2.49
+        2.494
       ],
       "role": "roof_escape_lid",
       "axis": "X",
@@ -192,7 +193,7 @@
       "id": "WHEEL_L1",
       "parent": "ROOT",
       "pivot": [
-        -1.34,
+        -1.44,
         -2.8,
         0.72
       ],
@@ -202,7 +203,7 @@
       "id": "WHEEL_L2",
       "parent": "ROOT",
       "pivot": [
-        -1.34,
+        -1.44,
         -1.15,
         0.72
       ],
@@ -212,7 +213,7 @@
       "id": "WHEEL_L3",
       "parent": "ROOT",
       "pivot": [
-        -1.34,
+        -1.44,
         1.62,
         0.72
       ],
@@ -222,7 +223,7 @@
       "id": "WHEEL_L4",
       "parent": "ROOT",
       "pivot": [
-        -1.34,
+        -1.44,
         3.27,
         0.72
       ],
@@ -232,7 +233,7 @@
       "id": "WHEEL_R1",
       "parent": "ROOT",
       "pivot": [
-        1.34,
+        1.44,
         -2.8,
         0.72
       ],
@@ -242,7 +243,7 @@
       "id": "WHEEL_R2",
       "parent": "ROOT",
       "pivot": [
-        1.34,
+        1.44,
         -1.15,
         0.72
       ],
@@ -252,7 +253,7 @@
       "id": "WHEEL_R3",
       "parent": "ROOT",
       "pivot": [
-        1.34,
+        1.44,
         1.62,
         0.72
       ],
@@ -262,7 +263,7 @@
       "id": "WHEEL_R4",
       "parent": "ROOT",
       "pivot": [
-        1.34,
+        1.44,
         3.27,
         0.72
       ],
@@ -405,7 +406,7 @@
       "id": "P0002",
       "name": "V belly -1",
       "group": "HULL",
-      "material": "olive_dark",
+      "material": "wheelwell",
       "shape": "mesh",
       "vertices": [
         [
@@ -493,7 +494,7 @@
       "id": "P0003",
       "name": "raised wheelwell -1",
       "group": "HULL",
-      "material": "olive_dark",
+      "material": "wheelwell",
       "shape": "box",
       "center": [
         -1.055,
@@ -2644,7 +2645,7 @@
       "id": "P0052",
       "name": "V belly 1",
       "group": "HULL",
-      "material": "olive_dark",
+      "material": "wheelwell",
       "shape": "mesh",
       "vertices": [
         [
@@ -2732,7 +2733,7 @@
       "id": "P0053",
       "name": "raised wheelwell 1",
       "group": "HULL",
-      "material": "olive_dark",
+      "material": "wheelwell",
       "shape": "box",
       "center": [
         1.055,
@@ -5144,7 +5145,7 @@
         [
           -1.24,
           -4.2,
-          1.65
+          1.638
         ],
         [
           -1.03,
@@ -5169,7 +5170,7 @@
         [
           -1.1973333333333331,
           -2.45,
-          2.478
+          2.466
         ]
       ],
       "faces": [
@@ -5561,7 +5562,7 @@
         [
           1.24,
           -4.2,
-          1.65
+          1.638
         ],
         [
           1.03,
@@ -5586,7 +5587,7 @@
         [
           1.1973333333333331,
           -2.45,
-          2.478
+          2.466
         ]
       ],
       "faces": [
@@ -6200,7 +6201,7 @@
       "center": [
         0,
         -1.975,
-        2.428
+        2.432
       ],
       "size": [
         2.47,
@@ -6602,7 +6603,7 @@
       "center": [
         -0.65,
         -1.99,
-        2.5300000000000002
+        2.5340000000000003
       ],
       "bevel": 0.004,
       "rotation": [
@@ -6796,7 +6797,7 @@
       "center": [
         -0.8964000000000001,
         -1.59,
-        2.49
+        2.494
       ],
       "radius": 0.035,
       "depth": 0.13,
@@ -6812,7 +6813,7 @@
       "center": [
         -0.4036,
         -1.59,
-        2.49
+        2.494
       ],
       "radius": 0.035,
       "depth": 0.13,
@@ -6846,7 +6847,7 @@
       "center": [
         -0.8500000000000001,
         -2.42,
-        2.5900000000000003
+        2.5420000000000003
       ],
       "size": [
         0.17,
@@ -6869,7 +6870,7 @@
       "center": [
         -0.8500000000000001,
         -2.479,
-        2.5900000000000003
+        2.5420000000000003
       ],
       "size": [
         0.13,
@@ -6892,7 +6893,7 @@
       "center": [
         -0.65,
         -2.42,
-        2.5900000000000003
+        2.5420000000000003
       ],
       "size": [
         0.17,
@@ -6915,7 +6916,7 @@
       "center": [
         -0.65,
         -2.479,
-        2.5900000000000003
+        2.5420000000000003
       ],
       "size": [
         0.13,
@@ -6938,7 +6939,7 @@
       "center": [
         -0.45,
         -2.42,
-        2.5900000000000003
+        2.5420000000000003
       ],
       "size": [
         0.17,
@@ -6961,7 +6962,7 @@
       "center": [
         -0.45,
         -2.479,
-        2.5900000000000003
+        2.5420000000000003
       ],
       "size": [
         0.13,
@@ -7265,7 +7266,7 @@
       "center": [
         -0.8400000000000001,
         -1.29,
-        2.73
+        2.682
       ],
       "size": [
         0.17,
@@ -7288,7 +7289,7 @@
       "center": [
         -0.8400000000000001,
         -1.349,
-        2.73
+        2.682
       ],
       "size": [
         0.13,
@@ -7311,7 +7312,7 @@
       "center": [
         -0.64,
         -1.29,
-        2.73
+        2.682
       ],
       "size": [
         0.17,
@@ -7334,7 +7335,7 @@
       "center": [
         -0.64,
         -1.349,
-        2.73
+        2.682
       ],
       "size": [
         0.13,
@@ -7357,7 +7358,7 @@
       "center": [
         -0.44,
         -1.29,
-        2.73
+        2.682
       ],
       "size": [
         0.17,
@@ -7380,7 +7381,7 @@
       "center": [
         -0.44,
         -1.349,
-        2.73
+        2.682
       ],
       "size": [
         0.13,
@@ -9635,13 +9636,14 @@
       "material": "rubber",
       "shape": "tire",
       "center": [
-        -1.34,
+        -1.44,
         -2.8,
         0.72
       ],
       "radius": 0.72,
       "width": 0.42,
-      "segments": 32
+      "segments": 32,
+      "profile_revision": "closed_bead_r10"
     },
     {
       "id": "P0228",
@@ -9650,14 +9652,14 @@
       "material": "dust",
       "shape": "cylinder",
       "center": [
-        -1.52,
+        -1.62,
         -2.8,
         0.7200000000000001
       ],
-      "radius": 0.415,
+      "radius": 0.435,
       "depth": 0.045,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0229",
@@ -9666,15 +9668,15 @@
       "material": "olive_dark",
       "shape": "ring",
       "center": [
-        -1.5490000000000002,
+        -1.6490000000000002,
         -2.8,
         0.7200000000000001
       ],
-      "radius": 0.397,
-      "thickness": 0.035,
+      "radius": 0.442,
+      "thickness": 0.025,
       "depth": 0.02,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0230",
@@ -9683,7 +9685,7 @@
       "material": "olive_light",
       "shape": "cylinder",
       "center": [
-        -1.54,
+        -1.6400000000000001,
         -2.8,
         0.7200000000000001
       ],
@@ -9699,14 +9701,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -2.5149999999999997,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0232",
@@ -9715,14 +9717,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -2.56943015660314,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0233",
@@ -9731,14 +9733,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -2.71193015660314,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0234",
@@ -9747,14 +9749,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -2.8880698433968597,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0235",
@@ -9763,14 +9765,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -3.0305698433968598,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0236",
@@ -9779,14 +9781,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -3.085,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0237",
@@ -9795,14 +9797,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -3.0305698433968598,
         0.5524812030966453
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0238",
@@ -9811,14 +9813,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -2.8880698433968597,
         0.4489488928558813
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0239",
@@ -9827,14 +9829,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -2.71193015660314,
         0.44894889285588124
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0240",
@@ -9843,169 +9845,13 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -2.56943015660314,
         0.5524812030966452
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
-    },
-    {
-      "id": "P0241",
-      "name": "WHEEL_L1 wishbone -0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        -0.6890000000000001,
-        -3.0,
-        0.5800000000000001
-      ],
-      "b": [
-        -1.1978,
-        -2.8,
-        0.5900000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0242",
-      "name": "WHEEL_L1 wishbone 0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        -0.6890000000000001,
-        -3.0,
-        0.9000000000000001
-      ],
-      "b": [
-        -1.1978,
-        -2.8,
-        0.9100000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0243",
-      "name": "WHEEL_L1 damper",
-      "group": "HULL",
-      "material": "olive_dark",
-      "shape": "beam",
-      "a": [
-        -0.901,
-        -2.6199999999999997,
-        1.25
-      ],
-      "b": [
-        -1.2296,
-        -2.67,
-        0.55
-      ],
-      "width": 0.075
-    },
-    {
-      "id": "P0244",
-      "name": "WHEEL_L1 coil 0",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        -2.645,
-        0.6200000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0245",
-      "name": "WHEEL_L1 coil 1",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        -2.645,
-        0.692
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0246",
-      "name": "WHEEL_L1 coil 2",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        -2.645,
-        0.764
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0247",
-      "name": "WHEEL_L1 coil 3",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        -2.645,
-        0.8360000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0248",
-      "name": "WHEEL_L1 coil 4",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        -2.645,
-        0.9080000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0249",
-      "name": "WHEEL_L1 coil 5",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        -2.645,
-        0.98
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
       "segments": 12
     },
     {
@@ -10015,13 +9861,14 @@
       "material": "rubber",
       "shape": "tire",
       "center": [
-        -1.34,
+        -1.44,
         -1.15,
         0.72
       ],
       "radius": 0.72,
       "width": 0.42,
-      "segments": 32
+      "segments": 32,
+      "profile_revision": "closed_bead_r10"
     },
     {
       "id": "P0251",
@@ -10030,14 +9877,14 @@
       "material": "dust",
       "shape": "cylinder",
       "center": [
-        -1.52,
+        -1.62,
         -1.15,
         0.7200000000000001
       ],
-      "radius": 0.415,
+      "radius": 0.435,
       "depth": 0.045,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0252",
@@ -10046,15 +9893,15 @@
       "material": "olive_dark",
       "shape": "ring",
       "center": [
-        -1.5490000000000002,
+        -1.6490000000000002,
         -1.15,
         0.7200000000000001
       ],
-      "radius": 0.397,
-      "thickness": 0.035,
+      "radius": 0.442,
+      "thickness": 0.025,
       "depth": 0.02,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0253",
@@ -10063,7 +9910,7 @@
       "material": "olive_light",
       "shape": "cylinder",
       "center": [
-        -1.54,
+        -1.6400000000000001,
         -1.15,
         0.7200000000000001
       ],
@@ -10079,14 +9926,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -0.865,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0255",
@@ -10095,14 +9942,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -0.9194301566031399,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0256",
@@ -10111,14 +9958,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -1.0619301566031398,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0257",
@@ -10127,14 +9974,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -1.23806984339686,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0258",
@@ -10143,14 +9990,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -1.3805698433968598,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0259",
@@ -10159,14 +10006,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -1.4349999999999998,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0260",
@@ -10175,14 +10022,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -1.3805698433968598,
         0.5524812030966453
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0261",
@@ -10191,14 +10038,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -1.23806984339686,
         0.4489488928558813
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0262",
@@ -10207,14 +10054,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -1.06193015660314,
         0.44894889285588124
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0263",
@@ -10223,169 +10070,13 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         -0.91943015660314,
         0.5524812030966452
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
-    },
-    {
-      "id": "P0264",
-      "name": "WHEEL_L2 wishbone -0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        -0.6890000000000001,
-        -1.3499999999999999,
-        0.5800000000000001
-      ],
-      "b": [
-        -1.1978,
-        -1.15,
-        0.5900000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0265",
-      "name": "WHEEL_L2 wishbone 0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        -0.6890000000000001,
-        -1.3499999999999999,
-        0.9000000000000001
-      ],
-      "b": [
-        -1.1978,
-        -1.15,
-        0.9100000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0266",
-      "name": "WHEEL_L2 damper",
-      "group": "HULL",
-      "material": "olive_dark",
-      "shape": "beam",
-      "a": [
-        -0.901,
-        -0.97,
-        1.25
-      ],
-      "b": [
-        -1.2296,
-        -1.02,
-        0.55
-      ],
-      "width": 0.075
-    },
-    {
-      "id": "P0267",
-      "name": "WHEEL_L2 coil 0",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        -0.9949999999999999,
-        0.6200000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0268",
-      "name": "WHEEL_L2 coil 1",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        -0.9949999999999999,
-        0.692
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0269",
-      "name": "WHEEL_L2 coil 2",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        -0.9949999999999999,
-        0.764
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0270",
-      "name": "WHEEL_L2 coil 3",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        -0.9949999999999999,
-        0.8360000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0271",
-      "name": "WHEEL_L2 coil 4",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        -0.9949999999999999,
-        0.9080000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0272",
-      "name": "WHEEL_L2 coil 5",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        -0.9949999999999999,
-        0.98
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
       "segments": 12
     },
     {
@@ -10395,13 +10086,14 @@
       "material": "rubber",
       "shape": "tire",
       "center": [
-        -1.34,
+        -1.44,
         1.62,
         0.72
       ],
       "radius": 0.72,
       "width": 0.42,
-      "segments": 32
+      "segments": 32,
+      "profile_revision": "closed_bead_r10"
     },
     {
       "id": "P0274",
@@ -10410,14 +10102,14 @@
       "material": "dust",
       "shape": "cylinder",
       "center": [
-        -1.52,
+        -1.62,
         1.62,
         0.7200000000000001
       ],
-      "radius": 0.415,
+      "radius": 0.435,
       "depth": 0.045,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0275",
@@ -10426,15 +10118,15 @@
       "material": "olive_dark",
       "shape": "ring",
       "center": [
-        -1.5490000000000002,
+        -1.6490000000000002,
         1.62,
         0.7200000000000001
       ],
-      "radius": 0.397,
-      "thickness": 0.035,
+      "radius": 0.442,
+      "thickness": 0.025,
       "depth": 0.02,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0276",
@@ -10443,7 +10135,7 @@
       "material": "olive_light",
       "shape": "cylinder",
       "center": [
-        -1.54,
+        -1.6400000000000001,
         1.62,
         0.7200000000000001
       ],
@@ -10459,14 +10151,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         1.905,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0278",
@@ -10475,14 +10167,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         1.85056984339686,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0279",
@@ -10491,14 +10183,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         1.7080698433968602,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0280",
@@ -10507,14 +10199,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         1.53193015660314,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0281",
@@ -10523,14 +10215,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         1.3894301566031402,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0282",
@@ -10539,14 +10231,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         1.3350000000000002,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0283",
@@ -10555,14 +10247,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         1.3894301566031402,
         0.5524812030966453
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0284",
@@ -10571,14 +10263,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         1.53193015660314,
         0.4489488928558813
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0285",
@@ -10587,14 +10279,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         1.70806984339686,
         0.44894889285588124
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0286",
@@ -10603,169 +10295,13 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         1.85056984339686,
         0.5524812030966452
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
-    },
-    {
-      "id": "P0287",
-      "name": "WHEEL_L3 wishbone -0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        -0.6890000000000001,
-        1.4200000000000002,
-        0.5800000000000001
-      ],
-      "b": [
-        -1.1978,
-        1.62,
-        0.5900000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0288",
-      "name": "WHEEL_L3 wishbone 0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        -0.6890000000000001,
-        1.4200000000000002,
-        0.9000000000000001
-      ],
-      "b": [
-        -1.1978,
-        1.62,
-        0.9100000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0289",
-      "name": "WHEEL_L3 damper",
-      "group": "HULL",
-      "material": "olive_dark",
-      "shape": "beam",
-      "a": [
-        -0.901,
-        1.8,
-        1.25
-      ],
-      "b": [
-        -1.2296,
-        1.75,
-        0.55
-      ],
-      "width": 0.075
-    },
-    {
-      "id": "P0290",
-      "name": "WHEEL_L3 coil 0",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        1.7750000000000001,
-        0.6200000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0291",
-      "name": "WHEEL_L3 coil 1",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        1.7750000000000001,
-        0.692
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0292",
-      "name": "WHEEL_L3 coil 2",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        1.7750000000000001,
-        0.764
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0293",
-      "name": "WHEEL_L3 coil 3",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        1.7750000000000001,
-        0.8360000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0294",
-      "name": "WHEEL_L3 coil 4",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        1.7750000000000001,
-        0.9080000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0295",
-      "name": "WHEEL_L3 coil 5",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        1.7750000000000001,
-        0.98
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
       "segments": 12
     },
     {
@@ -10775,13 +10311,14 @@
       "material": "rubber",
       "shape": "tire",
       "center": [
-        -1.34,
+        -1.44,
         3.27,
         0.72
       ],
       "radius": 0.72,
       "width": 0.42,
-      "segments": 32
+      "segments": 32,
+      "profile_revision": "closed_bead_r10"
     },
     {
       "id": "P0297",
@@ -10790,14 +10327,14 @@
       "material": "dust",
       "shape": "cylinder",
       "center": [
-        -1.52,
+        -1.62,
         3.27,
         0.7200000000000001
       ],
-      "radius": 0.415,
+      "radius": 0.435,
       "depth": 0.045,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0298",
@@ -10806,15 +10343,15 @@
       "material": "olive_dark",
       "shape": "ring",
       "center": [
-        -1.5490000000000002,
+        -1.6490000000000002,
         3.27,
         0.7200000000000001
       ],
-      "radius": 0.397,
-      "thickness": 0.035,
+      "radius": 0.442,
+      "thickness": 0.025,
       "depth": 0.02,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0299",
@@ -10823,7 +10360,7 @@
       "material": "olive_light",
       "shape": "cylinder",
       "center": [
-        -1.54,
+        -1.6400000000000001,
         3.27,
         0.7200000000000001
       ],
@@ -10839,14 +10376,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         3.555,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0301",
@@ -10855,14 +10392,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         3.50056984339686,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0302",
@@ -10871,14 +10408,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         3.35806984339686,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0303",
@@ -10887,14 +10424,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         3.18193015660314,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0304",
@@ -10903,14 +10440,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         3.03943015660314,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0305",
@@ -10919,14 +10456,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         2.985,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0306",
@@ -10935,14 +10472,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         3.03943015660314,
         0.5524812030966453
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0307",
@@ -10951,14 +10488,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         3.18193015660314,
         0.4489488928558813
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0308",
@@ -10967,14 +10504,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         3.35806984339686,
         0.44894889285588124
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0309",
@@ -10983,169 +10520,13 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        -1.558,
+        -1.6580000000000001,
         3.50056984339686,
         0.5524812030966452
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
-    },
-    {
-      "id": "P0310",
-      "name": "WHEEL_L4 wishbone -0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        -0.6890000000000001,
-        3.07,
-        0.5800000000000001
-      ],
-      "b": [
-        -1.1978,
-        3.27,
-        0.5900000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0311",
-      "name": "WHEEL_L4 wishbone 0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        -0.6890000000000001,
-        3.07,
-        0.9000000000000001
-      ],
-      "b": [
-        -1.1978,
-        3.27,
-        0.9100000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0312",
-      "name": "WHEEL_L4 damper",
-      "group": "HULL",
-      "material": "olive_dark",
-      "shape": "beam",
-      "a": [
-        -0.901,
-        3.45,
-        1.25
-      ],
-      "b": [
-        -1.2296,
-        3.4,
-        0.55
-      ],
-      "width": 0.075
-    },
-    {
-      "id": "P0313",
-      "name": "WHEEL_L4 coil 0",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        3.425,
-        0.6200000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0314",
-      "name": "WHEEL_L4 coil 1",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        3.425,
-        0.692
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0315",
-      "name": "WHEEL_L4 coil 2",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        3.425,
-        0.764
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0316",
-      "name": "WHEEL_L4 coil 3",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        3.425,
-        0.8360000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0317",
-      "name": "WHEEL_L4 coil 4",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        3.425,
-        0.9080000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0318",
-      "name": "WHEEL_L4 coil 5",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        -1.0918,
-        3.425,
-        0.98
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
       "segments": 12
     },
     {
@@ -11155,13 +10536,14 @@
       "material": "rubber",
       "shape": "tire",
       "center": [
-        1.34,
+        1.44,
         -2.8,
         0.72
       ],
       "radius": 0.72,
       "width": 0.42,
-      "segments": 32
+      "segments": 32,
+      "profile_revision": "closed_bead_r10"
     },
     {
       "id": "P0320",
@@ -11170,14 +10552,14 @@
       "material": "dust",
       "shape": "cylinder",
       "center": [
-        1.52,
+        1.62,
         -2.8,
         0.7200000000000001
       ],
-      "radius": 0.415,
+      "radius": 0.435,
       "depth": 0.045,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0321",
@@ -11186,15 +10568,15 @@
       "material": "olive_dark",
       "shape": "ring",
       "center": [
-        1.5490000000000002,
+        1.6490000000000002,
         -2.8,
         0.7200000000000001
       ],
-      "radius": 0.397,
-      "thickness": 0.035,
+      "radius": 0.442,
+      "thickness": 0.025,
       "depth": 0.02,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0322",
@@ -11203,7 +10585,7 @@
       "material": "olive_light",
       "shape": "cylinder",
       "center": [
-        1.54,
+        1.6400000000000001,
         -2.8,
         0.7200000000000001
       ],
@@ -11219,14 +10601,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -2.5149999999999997,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0324",
@@ -11235,14 +10617,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -2.56943015660314,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0325",
@@ -11251,14 +10633,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -2.71193015660314,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0326",
@@ -11267,14 +10649,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -2.8880698433968597,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0327",
@@ -11283,14 +10665,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -3.0305698433968598,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0328",
@@ -11299,14 +10681,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -3.085,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0329",
@@ -11315,14 +10697,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -3.0305698433968598,
         0.5524812030966453
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0330",
@@ -11331,14 +10713,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -2.8880698433968597,
         0.4489488928558813
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0331",
@@ -11347,14 +10729,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -2.71193015660314,
         0.44894889285588124
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0332",
@@ -11363,169 +10745,13 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -2.56943015660314,
         0.5524812030966452
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
-    },
-    {
-      "id": "P0333",
-      "name": "WHEEL_R1 wishbone -0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        0.6890000000000001,
-        -3.0,
-        0.5800000000000001
-      ],
-      "b": [
-        1.1978,
-        -2.8,
-        0.5900000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0334",
-      "name": "WHEEL_R1 wishbone 0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        0.6890000000000001,
-        -3.0,
-        0.9000000000000001
-      ],
-      "b": [
-        1.1978,
-        -2.8,
-        0.9100000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0335",
-      "name": "WHEEL_R1 damper",
-      "group": "HULL",
-      "material": "olive_dark",
-      "shape": "beam",
-      "a": [
-        0.901,
-        -2.6199999999999997,
-        1.25
-      ],
-      "b": [
-        1.2296,
-        -2.67,
-        0.55
-      ],
-      "width": 0.075
-    },
-    {
-      "id": "P0336",
-      "name": "WHEEL_R1 coil 0",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        -2.645,
-        0.6200000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0337",
-      "name": "WHEEL_R1 coil 1",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        -2.645,
-        0.692
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0338",
-      "name": "WHEEL_R1 coil 2",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        -2.645,
-        0.764
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0339",
-      "name": "WHEEL_R1 coil 3",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        -2.645,
-        0.8360000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0340",
-      "name": "WHEEL_R1 coil 4",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        -2.645,
-        0.9080000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0341",
-      "name": "WHEEL_R1 coil 5",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        -2.645,
-        0.98
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
       "segments": 12
     },
     {
@@ -11535,13 +10761,14 @@
       "material": "rubber",
       "shape": "tire",
       "center": [
-        1.34,
+        1.44,
         -1.15,
         0.72
       ],
       "radius": 0.72,
       "width": 0.42,
-      "segments": 32
+      "segments": 32,
+      "profile_revision": "closed_bead_r10"
     },
     {
       "id": "P0343",
@@ -11550,14 +10777,14 @@
       "material": "dust",
       "shape": "cylinder",
       "center": [
-        1.52,
+        1.62,
         -1.15,
         0.7200000000000001
       ],
-      "radius": 0.415,
+      "radius": 0.435,
       "depth": 0.045,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0344",
@@ -11566,15 +10793,15 @@
       "material": "olive_dark",
       "shape": "ring",
       "center": [
-        1.5490000000000002,
+        1.6490000000000002,
         -1.15,
         0.7200000000000001
       ],
-      "radius": 0.397,
-      "thickness": 0.035,
+      "radius": 0.442,
+      "thickness": 0.025,
       "depth": 0.02,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0345",
@@ -11583,7 +10810,7 @@
       "material": "olive_light",
       "shape": "cylinder",
       "center": [
-        1.54,
+        1.6400000000000001,
         -1.15,
         0.7200000000000001
       ],
@@ -11599,14 +10826,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -0.865,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0347",
@@ -11615,14 +10842,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -0.9194301566031399,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0348",
@@ -11631,14 +10858,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -1.0619301566031398,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0349",
@@ -11647,14 +10874,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -1.23806984339686,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0350",
@@ -11663,14 +10890,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -1.3805698433968598,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0351",
@@ -11679,14 +10906,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -1.4349999999999998,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0352",
@@ -11695,14 +10922,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -1.3805698433968598,
         0.5524812030966453
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0353",
@@ -11711,14 +10938,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -1.23806984339686,
         0.4489488928558813
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0354",
@@ -11727,14 +10954,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -1.06193015660314,
         0.44894889285588124
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0355",
@@ -11743,169 +10970,13 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         -0.91943015660314,
         0.5524812030966452
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
-    },
-    {
-      "id": "P0356",
-      "name": "WHEEL_R2 wishbone -0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        0.6890000000000001,
-        -1.3499999999999999,
-        0.5800000000000001
-      ],
-      "b": [
-        1.1978,
-        -1.15,
-        0.5900000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0357",
-      "name": "WHEEL_R2 wishbone 0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        0.6890000000000001,
-        -1.3499999999999999,
-        0.9000000000000001
-      ],
-      "b": [
-        1.1978,
-        -1.15,
-        0.9100000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0358",
-      "name": "WHEEL_R2 damper",
-      "group": "HULL",
-      "material": "olive_dark",
-      "shape": "beam",
-      "a": [
-        0.901,
-        -0.97,
-        1.25
-      ],
-      "b": [
-        1.2296,
-        -1.02,
-        0.55
-      ],
-      "width": 0.075
-    },
-    {
-      "id": "P0359",
-      "name": "WHEEL_R2 coil 0",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        -0.9949999999999999,
-        0.6200000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0360",
-      "name": "WHEEL_R2 coil 1",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        -0.9949999999999999,
-        0.692
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0361",
-      "name": "WHEEL_R2 coil 2",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        -0.9949999999999999,
-        0.764
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0362",
-      "name": "WHEEL_R2 coil 3",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        -0.9949999999999999,
-        0.8360000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0363",
-      "name": "WHEEL_R2 coil 4",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        -0.9949999999999999,
-        0.9080000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0364",
-      "name": "WHEEL_R2 coil 5",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        -0.9949999999999999,
-        0.98
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
       "segments": 12
     },
     {
@@ -11915,13 +10986,14 @@
       "material": "rubber",
       "shape": "tire",
       "center": [
-        1.34,
+        1.44,
         1.62,
         0.72
       ],
       "radius": 0.72,
       "width": 0.42,
-      "segments": 32
+      "segments": 32,
+      "profile_revision": "closed_bead_r10"
     },
     {
       "id": "P0366",
@@ -11930,14 +11002,14 @@
       "material": "dust",
       "shape": "cylinder",
       "center": [
-        1.52,
+        1.62,
         1.62,
         0.7200000000000001
       ],
-      "radius": 0.415,
+      "radius": 0.435,
       "depth": 0.045,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0367",
@@ -11946,15 +11018,15 @@
       "material": "olive_dark",
       "shape": "ring",
       "center": [
-        1.5490000000000002,
+        1.6490000000000002,
         1.62,
         0.7200000000000001
       ],
-      "radius": 0.397,
-      "thickness": 0.035,
+      "radius": 0.442,
+      "thickness": 0.025,
       "depth": 0.02,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0368",
@@ -11963,7 +11035,7 @@
       "material": "olive_light",
       "shape": "cylinder",
       "center": [
-        1.54,
+        1.6400000000000001,
         1.62,
         0.7200000000000001
       ],
@@ -11979,14 +11051,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         1.905,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0370",
@@ -11995,14 +11067,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         1.85056984339686,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0371",
@@ -12011,14 +11083,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         1.7080698433968602,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0372",
@@ -12027,14 +11099,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         1.53193015660314,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0373",
@@ -12043,14 +11115,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         1.3894301566031402,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0374",
@@ -12059,14 +11131,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         1.3350000000000002,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0375",
@@ -12075,14 +11147,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         1.3894301566031402,
         0.5524812030966453
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0376",
@@ -12091,14 +11163,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         1.53193015660314,
         0.4489488928558813
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0377",
@@ -12107,14 +11179,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         1.70806984339686,
         0.44894889285588124
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0378",
@@ -12123,169 +11195,13 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         1.85056984339686,
         0.5524812030966452
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
-    },
-    {
-      "id": "P0379",
-      "name": "WHEEL_R3 wishbone -0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        0.6890000000000001,
-        1.4200000000000002,
-        0.5800000000000001
-      ],
-      "b": [
-        1.1978,
-        1.62,
-        0.5900000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0380",
-      "name": "WHEEL_R3 wishbone 0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        0.6890000000000001,
-        1.4200000000000002,
-        0.9000000000000001
-      ],
-      "b": [
-        1.1978,
-        1.62,
-        0.9100000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0381",
-      "name": "WHEEL_R3 damper",
-      "group": "HULL",
-      "material": "olive_dark",
-      "shape": "beam",
-      "a": [
-        0.901,
-        1.8,
-        1.25
-      ],
-      "b": [
-        1.2296,
-        1.75,
-        0.55
-      ],
-      "width": 0.075
-    },
-    {
-      "id": "P0382",
-      "name": "WHEEL_R3 coil 0",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        1.7750000000000001,
-        0.6200000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0383",
-      "name": "WHEEL_R3 coil 1",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        1.7750000000000001,
-        0.692
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0384",
-      "name": "WHEEL_R3 coil 2",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        1.7750000000000001,
-        0.764
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0385",
-      "name": "WHEEL_R3 coil 3",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        1.7750000000000001,
-        0.8360000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0386",
-      "name": "WHEEL_R3 coil 4",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        1.7750000000000001,
-        0.9080000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0387",
-      "name": "WHEEL_R3 coil 5",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        1.7750000000000001,
-        0.98
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
       "segments": 12
     },
     {
@@ -12295,13 +11211,14 @@
       "material": "rubber",
       "shape": "tire",
       "center": [
-        1.34,
+        1.44,
         3.27,
         0.72
       ],
       "radius": 0.72,
       "width": 0.42,
-      "segments": 32
+      "segments": 32,
+      "profile_revision": "closed_bead_r10"
     },
     {
       "id": "P0389",
@@ -12310,14 +11227,14 @@
       "material": "dust",
       "shape": "cylinder",
       "center": [
-        1.52,
+        1.62,
         3.27,
         0.7200000000000001
       ],
-      "radius": 0.415,
+      "radius": 0.435,
       "depth": 0.045,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0390",
@@ -12326,15 +11243,15 @@
       "material": "olive_dark",
       "shape": "ring",
       "center": [
-        1.5490000000000002,
+        1.6490000000000002,
         3.27,
         0.7200000000000001
       ],
-      "radius": 0.397,
-      "thickness": 0.035,
+      "radius": 0.442,
+      "thickness": 0.025,
       "depth": 0.02,
       "axis": "X",
-      "segments": 16
+      "segments": 24
     },
     {
       "id": "P0391",
@@ -12343,7 +11260,7 @@
       "material": "olive_light",
       "shape": "cylinder",
       "center": [
-        1.54,
+        1.6400000000000001,
         3.27,
         0.7200000000000001
       ],
@@ -12359,14 +11276,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         3.555,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0393",
@@ -12375,14 +11292,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         3.50056984339686,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0394",
@@ -12391,14 +11308,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         3.35806984339686,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0395",
@@ -12407,14 +11324,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         3.18193015660314,
         0.9910511071441188
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0396",
@@ -12423,14 +11340,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         3.03943015660314,
         0.8875187969033549
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0397",
@@ -12439,14 +11356,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         2.985,
         0.7200000000000001
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0398",
@@ -12455,14 +11372,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         3.03943015660314,
         0.5524812030966453
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0399",
@@ -12471,14 +11388,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         3.18193015660314,
         0.4489488928558813
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0400",
@@ -12487,14 +11404,14 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         3.35806984339686,
         0.44894889285588124
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
+      "segments": 12
     },
     {
       "id": "P0401",
@@ -12503,169 +11420,13 @@
       "material": "steel",
       "shape": "cylinder",
       "center": [
-        1.558,
+        1.6580000000000001,
         3.50056984339686,
         0.5524812030966452
       ],
       "radius": 0.023,
       "depth": 0.022,
       "axis": "X",
-      "segments": 6
-    },
-    {
-      "id": "P0402",
-      "name": "WHEEL_R4 wishbone -0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        0.6890000000000001,
-        3.07,
-        0.5800000000000001
-      ],
-      "b": [
-        1.1978,
-        3.27,
-        0.5900000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0403",
-      "name": "WHEEL_R4 wishbone 0.16",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "beam",
-      "a": [
-        0.6890000000000001,
-        3.07,
-        0.9000000000000001
-      ],
-      "b": [
-        1.1978,
-        3.27,
-        0.9100000000000001
-      ],
-      "width": 0.065
-    },
-    {
-      "id": "P0404",
-      "name": "WHEEL_R4 damper",
-      "group": "HULL",
-      "material": "olive_dark",
-      "shape": "beam",
-      "a": [
-        0.901,
-        3.45,
-        1.25
-      ],
-      "b": [
-        1.2296,
-        3.4,
-        0.55
-      ],
-      "width": 0.075
-    },
-    {
-      "id": "P0405",
-      "name": "WHEEL_R4 coil 0",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        3.425,
-        0.6200000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0406",
-      "name": "WHEEL_R4 coil 1",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        3.425,
-        0.692
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0407",
-      "name": "WHEEL_R4 coil 2",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        3.425,
-        0.764
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0408",
-      "name": "WHEEL_R4 coil 3",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        3.425,
-        0.8360000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0409",
-      "name": "WHEEL_R4 coil 4",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        3.425,
-        0.9080000000000001
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
-      "segments": 12
-    },
-    {
-      "id": "P0410",
-      "name": "WHEEL_R4 coil 5",
-      "group": "HULL",
-      "material": "steel",
-      "shape": "ring",
-      "center": [
-        1.0918,
-        3.425,
-        0.98
-      ],
-      "radius": 0.085,
-      "thickness": 0.018,
-      "depth": 0.025,
-      "axis": "Z",
       "segments": 12
     },
     {
@@ -15212,9 +13973,9 @@
       "material": "lamp",
       "shape": "box",
       "center": [
-        -0.6,
+        0.1,
         -2.02,
-        2.415
+        2.353
       ],
       "size": [
         0.3,
@@ -15235,9 +13996,9 @@
       "material": "black",
       "shape": "box",
       "center": [
-        -0.6,
+        0.1,
         -2.02,
-        2.438
+        2.371
       ],
       "size": [
         0.34,
@@ -15950,121 +14711,6 @@
       ]
     },
     {
-      "id": "P0511",
-      "name": "radio unit (-1, 0)",
-      "group": "INTERIOR",
-      "material": "black",
-      "shape": "box",
-      "center": [
-        -0.95,
-        -0.44,
-        2.04
-      ],
-      "size": [
-        0.035,
-        0.085,
-        0.2
-      ],
-      "bevel": 0.004,
-      "rotation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "id": "P0512",
-      "name": "radio unit (-1, 1)",
-      "group": "INTERIOR",
-      "material": "black",
-      "shape": "box",
-      "center": [
-        -0.95,
-        -0.33,
-        2.04
-      ],
-      "size": [
-        0.035,
-        0.085,
-        0.2
-      ],
-      "bevel": 0.004,
-      "rotation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "id": "P0513",
-      "name": "radio unit (-1, 2)",
-      "group": "INTERIOR",
-      "material": "black",
-      "shape": "box",
-      "center": [
-        -0.95,
-        -0.22,
-        2.04
-      ],
-      "size": [
-        0.035,
-        0.085,
-        0.2
-      ],
-      "bevel": 0.004,
-      "rotation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "id": "P0514",
-      "name": "radio unit (-1, 3)",
-      "group": "INTERIOR",
-      "material": "black",
-      "shape": "box",
-      "center": [
-        -0.95,
-        -0.10999999999999999,
-        2.04
-      ],
-      "size": [
-        0.035,
-        0.085,
-        0.2
-      ],
-      "bevel": 0.004,
-      "rotation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "id": "P0515",
-      "name": "radio unit (-1, 4)",
-      "group": "INTERIOR",
-      "material": "black",
-      "shape": "box",
-      "center": [
-        -0.95,
-        0.0,
-        2.04
-      ],
-      "size": [
-        0.035,
-        0.085,
-        0.2
-      ],
-      "bevel": 0.004,
-      "rotation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
       "id": "P0516",
       "name": "overhead grab rail -1",
       "group": "INTERIOR",
@@ -16099,121 +14745,6 @@
         0.31
       ],
       "bevel": 0.012,
-      "rotation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "id": "P0518",
-      "name": "radio unit (1, 0)",
-      "group": "INTERIOR",
-      "material": "black",
-      "shape": "box",
-      "center": [
-        0.95,
-        -0.44,
-        2.04
-      ],
-      "size": [
-        0.035,
-        0.085,
-        0.2
-      ],
-      "bevel": 0.004,
-      "rotation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "id": "P0519",
-      "name": "radio unit (1, 1)",
-      "group": "INTERIOR",
-      "material": "black",
-      "shape": "box",
-      "center": [
-        0.95,
-        -0.33,
-        2.04
-      ],
-      "size": [
-        0.035,
-        0.085,
-        0.2
-      ],
-      "bevel": 0.004,
-      "rotation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "id": "P0520",
-      "name": "radio unit (1, 2)",
-      "group": "INTERIOR",
-      "material": "black",
-      "shape": "box",
-      "center": [
-        0.95,
-        -0.22,
-        2.04
-      ],
-      "size": [
-        0.035,
-        0.085,
-        0.2
-      ],
-      "bevel": 0.004,
-      "rotation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "id": "P0521",
-      "name": "radio unit (1, 3)",
-      "group": "INTERIOR",
-      "material": "black",
-      "shape": "box",
-      "center": [
-        0.95,
-        -0.10999999999999999,
-        2.04
-      ],
-      "size": [
-        0.035,
-        0.085,
-        0.2
-      ],
-      "bevel": 0.004,
-      "rotation": [
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "id": "P0522",
-      "name": "radio unit (1, 4)",
-      "group": "INTERIOR",
-      "material": "black",
-      "shape": "box",
-      "center": [
-        0.95,
-        0.0,
-        2.04
-      ],
-      "size": [
-        0.035,
-        0.085,
-        0.2
-      ],
-      "bevel": 0.004,
       "rotation": [
         0,
         0,
@@ -16554,7 +15085,7 @@
       "shape": "box",
       "center": [
         0,
-        1.1,
+        0.42,
         2.505
       ],
       "size": [
@@ -16835,12 +15366,12 @@
       "material": "olive_dark",
       "shape": "beam",
       "a": [
-        -0.92,
+        -1.18,
         -0.95,
         2.7
       ],
       "b": [
-        -0.92,
+        -1.18,
         -0.95,
         2.97
       ],
@@ -16853,12 +15384,12 @@
       "material": "olive_dark",
       "shape": "beam",
       "a": [
-        -0.92,
+        -1.18,
         0.36,
         2.7
       ],
       "b": [
-        -0.92,
+        -1.18,
         0.36,
         2.97
       ],
@@ -16871,12 +15402,12 @@
       "material": "olive_dark",
       "shape": "beam",
       "a": [
-        -0.92,
+        -1.18,
         -0.95,
         2.97
       ],
       "b": [
-        -0.92,
+        -1.18,
         0.36,
         2.97
       ],
@@ -16969,12 +15500,12 @@
       "material": "olive_dark",
       "shape": "beam",
       "a": [
-        0.92,
+        1.18,
         -0.95,
         2.7
       ],
       "b": [
-        0.92,
+        1.18,
         -0.95,
         2.97
       ],
@@ -16987,12 +15518,12 @@
       "material": "olive_dark",
       "shape": "beam",
       "a": [
-        0.92,
+        1.18,
         0.36,
         2.7
       ],
       "b": [
-        0.92,
+        1.18,
         0.36,
         2.97
       ],
@@ -17005,12 +15536,12 @@
       "material": "olive_dark",
       "shape": "beam",
       "a": [
-        0.92,
+        1.18,
         -0.95,
         2.97
       ],
       "b": [
-        0.92,
+        1.18,
         0.36,
         2.97
       ],
@@ -17613,7 +16144,20 @@
           29
         ]
       ],
-      "bevel": 0.002
+      "bevel": 0.002,
+      "material_rules": [
+        {
+          "material": "wheelwell",
+          "axes": [
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "min_dot": 0.55
+        }
+      ]
     },
     {
       "id": "P0563",
@@ -17935,7 +16479,20 @@
           29
         ]
       ],
-      "bevel": 0.002
+      "bevel": 0.002,
+      "material_rules": [
+        {
+          "material": "wheelwell",
+          "axes": [
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "min_dot": 0.55
+        }
+      ]
     },
     {
       "id": "P0564",
@@ -18242,7 +16799,7 @@
       "id": "P0588",
       "name": "inner side floor underlap -1",
       "group": "HULL",
-      "material": "olive_dark",
+      "material": "wheelwell",
       "shape": "box",
       "center": [
         -1.18,
@@ -18288,7 +16845,7 @@
       "id": "P0590",
       "name": "inner side floor underlap 1",
       "group": "HULL",
-      "material": "olive_dark",
+      "material": "wheelwell",
       "shape": "box",
       "center": [
         1.18,
@@ -19442,6 +17999,3303 @@
         0,
         0
       ]
+    },
+    {
+      "id": "P0630",
+      "name": "WHEEL_L1 link fore",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        -0.9,
+        -2.94,
+        0.95
+      ],
+      "b": [
+        -1.24,
+        -2.94,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0631",
+      "name": "WHEEL_L1 link aft",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        -0.9,
+        -2.6599999999999997,
+        0.95
+      ],
+      "b": [
+        -1.24,
+        -2.6599999999999997,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0632",
+      "name": "WHEEL_L1 coilover body",
+      "group": "HULL",
+      "material": "olive_dark",
+      "shape": "beam",
+      "a": [
+        -1.14,
+        -2.8,
+        1.42
+      ],
+      "b": [
+        -1.14,
+        -2.8,
+        1.02
+      ],
+      "width": 0.085
+    },
+    {
+      "id": "P0633",
+      "name": "WHEEL_L1 coilover rod",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "beam",
+      "a": [
+        -1.14,
+        -2.8,
+        1.07
+      ],
+      "b": [
+        -1.14,
+        -2.8,
+        0.72
+      ],
+      "width": 0.03
+    },
+    {
+      "id": "P0634",
+      "name": "WHEEL_L1 coilover spring 0",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -2.8,
+        0.79
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0635",
+      "name": "WHEEL_L1 coilover spring 1",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -2.8,
+        0.864
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0636",
+      "name": "WHEEL_L1 coilover spring 2",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -2.8,
+        0.9380000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0637",
+      "name": "WHEEL_L1 coilover spring 3",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -2.8,
+        1.012
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0638",
+      "name": "WHEEL_L1 coilover spring 4",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -2.8,
+        1.086
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0639",
+      "name": "WHEEL_L1 coilover spring 5",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -2.8,
+        1.1600000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0640",
+      "name": "WHEEL_L1 coilover spring 6",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -2.8,
+        1.234
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0641",
+      "name": "WHEEL_L1 coilover spring 7",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -2.8,
+        1.308
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0642",
+      "name": "WHEEL_L2 link fore",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        -0.9,
+        -1.29,
+        0.95
+      ],
+      "b": [
+        -1.24,
+        -1.29,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0643",
+      "name": "WHEEL_L2 link aft",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        -0.9,
+        -1.0099999999999998,
+        0.95
+      ],
+      "b": [
+        -1.24,
+        -1.0099999999999998,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0644",
+      "name": "WHEEL_L2 coilover body",
+      "group": "HULL",
+      "material": "olive_dark",
+      "shape": "beam",
+      "a": [
+        -1.14,
+        -1.15,
+        1.42
+      ],
+      "b": [
+        -1.14,
+        -1.15,
+        1.02
+      ],
+      "width": 0.085
+    },
+    {
+      "id": "P0645",
+      "name": "WHEEL_L2 coilover rod",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "beam",
+      "a": [
+        -1.14,
+        -1.15,
+        1.07
+      ],
+      "b": [
+        -1.14,
+        -1.15,
+        0.72
+      ],
+      "width": 0.03
+    },
+    {
+      "id": "P0646",
+      "name": "WHEEL_L2 coilover spring 0",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -1.15,
+        0.79
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0647",
+      "name": "WHEEL_L2 coilover spring 1",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -1.15,
+        0.864
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0648",
+      "name": "WHEEL_L2 coilover spring 2",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -1.15,
+        0.9380000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0649",
+      "name": "WHEEL_L2 coilover spring 3",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -1.15,
+        1.012
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0650",
+      "name": "WHEEL_L2 coilover spring 4",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -1.15,
+        1.086
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0651",
+      "name": "WHEEL_L2 coilover spring 5",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -1.15,
+        1.1600000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0652",
+      "name": "WHEEL_L2 coilover spring 6",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -1.15,
+        1.234
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0653",
+      "name": "WHEEL_L2 coilover spring 7",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        -1.15,
+        1.308
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0654",
+      "name": "WHEEL_L3 link fore",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        -0.9,
+        1.48,
+        0.95
+      ],
+      "b": [
+        -1.24,
+        1.48,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0655",
+      "name": "WHEEL_L3 link aft",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        -0.9,
+        1.7600000000000002,
+        0.95
+      ],
+      "b": [
+        -1.24,
+        1.7600000000000002,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0656",
+      "name": "WHEEL_L3 coilover body",
+      "group": "HULL",
+      "material": "olive_dark",
+      "shape": "beam",
+      "a": [
+        -1.14,
+        1.62,
+        1.42
+      ],
+      "b": [
+        -1.14,
+        1.62,
+        1.02
+      ],
+      "width": 0.085
+    },
+    {
+      "id": "P0657",
+      "name": "WHEEL_L3 coilover rod",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "beam",
+      "a": [
+        -1.14,
+        1.62,
+        1.07
+      ],
+      "b": [
+        -1.14,
+        1.62,
+        0.72
+      ],
+      "width": 0.03
+    },
+    {
+      "id": "P0658",
+      "name": "WHEEL_L3 coilover spring 0",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        1.62,
+        0.79
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0659",
+      "name": "WHEEL_L3 coilover spring 1",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        1.62,
+        0.864
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0660",
+      "name": "WHEEL_L3 coilover spring 2",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        1.62,
+        0.9380000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0661",
+      "name": "WHEEL_L3 coilover spring 3",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        1.62,
+        1.012
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0662",
+      "name": "WHEEL_L3 coilover spring 4",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        1.62,
+        1.086
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0663",
+      "name": "WHEEL_L3 coilover spring 5",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        1.62,
+        1.1600000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0664",
+      "name": "WHEEL_L3 coilover spring 6",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        1.62,
+        1.234
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0665",
+      "name": "WHEEL_L3 coilover spring 7",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        1.62,
+        1.308
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0666",
+      "name": "WHEEL_L4 link fore",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        -0.9,
+        3.13,
+        0.95
+      ],
+      "b": [
+        -1.24,
+        3.13,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0667",
+      "name": "WHEEL_L4 link aft",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        -0.9,
+        3.41,
+        0.95
+      ],
+      "b": [
+        -1.24,
+        3.41,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0668",
+      "name": "WHEEL_L4 coilover body",
+      "group": "HULL",
+      "material": "olive_dark",
+      "shape": "beam",
+      "a": [
+        -1.14,
+        3.27,
+        1.42
+      ],
+      "b": [
+        -1.14,
+        3.27,
+        1.02
+      ],
+      "width": 0.085
+    },
+    {
+      "id": "P0669",
+      "name": "WHEEL_L4 coilover rod",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "beam",
+      "a": [
+        -1.14,
+        3.27,
+        1.07
+      ],
+      "b": [
+        -1.14,
+        3.27,
+        0.72
+      ],
+      "width": 0.03
+    },
+    {
+      "id": "P0670",
+      "name": "WHEEL_L4 coilover spring 0",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        3.27,
+        0.79
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0671",
+      "name": "WHEEL_L4 coilover spring 1",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        3.27,
+        0.864
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0672",
+      "name": "WHEEL_L4 coilover spring 2",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        3.27,
+        0.9380000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0673",
+      "name": "WHEEL_L4 coilover spring 3",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        3.27,
+        1.012
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0674",
+      "name": "WHEEL_L4 coilover spring 4",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        3.27,
+        1.086
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0675",
+      "name": "WHEEL_L4 coilover spring 5",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        3.27,
+        1.1600000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0676",
+      "name": "WHEEL_L4 coilover spring 6",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        3.27,
+        1.234
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0677",
+      "name": "WHEEL_L4 coilover spring 7",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        -1.14,
+        3.27,
+        1.308
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0678",
+      "name": "WHEEL_R1 link fore",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        0.9,
+        -2.94,
+        0.95
+      ],
+      "b": [
+        1.24,
+        -2.94,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0679",
+      "name": "WHEEL_R1 link aft",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        0.9,
+        -2.6599999999999997,
+        0.95
+      ],
+      "b": [
+        1.24,
+        -2.6599999999999997,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0680",
+      "name": "WHEEL_R1 coilover body",
+      "group": "HULL",
+      "material": "olive_dark",
+      "shape": "beam",
+      "a": [
+        1.14,
+        -2.8,
+        1.42
+      ],
+      "b": [
+        1.14,
+        -2.8,
+        1.02
+      ],
+      "width": 0.085
+    },
+    {
+      "id": "P0681",
+      "name": "WHEEL_R1 coilover rod",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "beam",
+      "a": [
+        1.14,
+        -2.8,
+        1.07
+      ],
+      "b": [
+        1.14,
+        -2.8,
+        0.72
+      ],
+      "width": 0.03
+    },
+    {
+      "id": "P0682",
+      "name": "WHEEL_R1 coilover spring 0",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -2.8,
+        0.79
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0683",
+      "name": "WHEEL_R1 coilover spring 1",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -2.8,
+        0.864
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0684",
+      "name": "WHEEL_R1 coilover spring 2",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -2.8,
+        0.9380000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0685",
+      "name": "WHEEL_R1 coilover spring 3",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -2.8,
+        1.012
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0686",
+      "name": "WHEEL_R1 coilover spring 4",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -2.8,
+        1.086
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0687",
+      "name": "WHEEL_R1 coilover spring 5",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -2.8,
+        1.1600000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0688",
+      "name": "WHEEL_R1 coilover spring 6",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -2.8,
+        1.234
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0689",
+      "name": "WHEEL_R1 coilover spring 7",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -2.8,
+        1.308
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0690",
+      "name": "WHEEL_R2 link fore",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        0.9,
+        -1.29,
+        0.95
+      ],
+      "b": [
+        1.24,
+        -1.29,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0691",
+      "name": "WHEEL_R2 link aft",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        0.9,
+        -1.0099999999999998,
+        0.95
+      ],
+      "b": [
+        1.24,
+        -1.0099999999999998,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0692",
+      "name": "WHEEL_R2 coilover body",
+      "group": "HULL",
+      "material": "olive_dark",
+      "shape": "beam",
+      "a": [
+        1.14,
+        -1.15,
+        1.42
+      ],
+      "b": [
+        1.14,
+        -1.15,
+        1.02
+      ],
+      "width": 0.085
+    },
+    {
+      "id": "P0693",
+      "name": "WHEEL_R2 coilover rod",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "beam",
+      "a": [
+        1.14,
+        -1.15,
+        1.07
+      ],
+      "b": [
+        1.14,
+        -1.15,
+        0.72
+      ],
+      "width": 0.03
+    },
+    {
+      "id": "P0694",
+      "name": "WHEEL_R2 coilover spring 0",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -1.15,
+        0.79
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0695",
+      "name": "WHEEL_R2 coilover spring 1",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -1.15,
+        0.864
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0696",
+      "name": "WHEEL_R2 coilover spring 2",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -1.15,
+        0.9380000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0697",
+      "name": "WHEEL_R2 coilover spring 3",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -1.15,
+        1.012
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0698",
+      "name": "WHEEL_R2 coilover spring 4",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -1.15,
+        1.086
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0699",
+      "name": "WHEEL_R2 coilover spring 5",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -1.15,
+        1.1600000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0700",
+      "name": "WHEEL_R2 coilover spring 6",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -1.15,
+        1.234
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0701",
+      "name": "WHEEL_R2 coilover spring 7",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        -1.15,
+        1.308
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0702",
+      "name": "WHEEL_R3 link fore",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        0.9,
+        1.48,
+        0.95
+      ],
+      "b": [
+        1.24,
+        1.48,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0703",
+      "name": "WHEEL_R3 link aft",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        0.9,
+        1.7600000000000002,
+        0.95
+      ],
+      "b": [
+        1.24,
+        1.7600000000000002,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0704",
+      "name": "WHEEL_R3 coilover body",
+      "group": "HULL",
+      "material": "olive_dark",
+      "shape": "beam",
+      "a": [
+        1.14,
+        1.62,
+        1.42
+      ],
+      "b": [
+        1.14,
+        1.62,
+        1.02
+      ],
+      "width": 0.085
+    },
+    {
+      "id": "P0705",
+      "name": "WHEEL_R3 coilover rod",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "beam",
+      "a": [
+        1.14,
+        1.62,
+        1.07
+      ],
+      "b": [
+        1.14,
+        1.62,
+        0.72
+      ],
+      "width": 0.03
+    },
+    {
+      "id": "P0706",
+      "name": "WHEEL_R3 coilover spring 0",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        1.62,
+        0.79
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0707",
+      "name": "WHEEL_R3 coilover spring 1",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        1.62,
+        0.864
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0708",
+      "name": "WHEEL_R3 coilover spring 2",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        1.62,
+        0.9380000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0709",
+      "name": "WHEEL_R3 coilover spring 3",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        1.62,
+        1.012
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0710",
+      "name": "WHEEL_R3 coilover spring 4",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        1.62,
+        1.086
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0711",
+      "name": "WHEEL_R3 coilover spring 5",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        1.62,
+        1.1600000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0712",
+      "name": "WHEEL_R3 coilover spring 6",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        1.62,
+        1.234
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0713",
+      "name": "WHEEL_R3 coilover spring 7",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        1.62,
+        1.308
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0714",
+      "name": "WHEEL_R4 link fore",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        0.9,
+        3.13,
+        0.95
+      ],
+      "b": [
+        1.24,
+        3.13,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0715",
+      "name": "WHEEL_R4 link aft",
+      "group": "HULL",
+      "material": "wheelwell",
+      "shape": "beam",
+      "a": [
+        0.9,
+        3.41,
+        0.95
+      ],
+      "b": [
+        1.24,
+        3.41,
+        0.72
+      ],
+      "width": 0.055
+    },
+    {
+      "id": "P0716",
+      "name": "WHEEL_R4 coilover body",
+      "group": "HULL",
+      "material": "olive_dark",
+      "shape": "beam",
+      "a": [
+        1.14,
+        3.27,
+        1.42
+      ],
+      "b": [
+        1.14,
+        3.27,
+        1.02
+      ],
+      "width": 0.085
+    },
+    {
+      "id": "P0717",
+      "name": "WHEEL_R4 coilover rod",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "beam",
+      "a": [
+        1.14,
+        3.27,
+        1.07
+      ],
+      "b": [
+        1.14,
+        3.27,
+        0.72
+      ],
+      "width": 0.03
+    },
+    {
+      "id": "P0718",
+      "name": "WHEEL_R4 coilover spring 0",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        3.27,
+        0.79
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0719",
+      "name": "WHEEL_R4 coilover spring 1",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        3.27,
+        0.864
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0720",
+      "name": "WHEEL_R4 coilover spring 2",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        3.27,
+        0.9380000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0721",
+      "name": "WHEEL_R4 coilover spring 3",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        3.27,
+        1.012
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0722",
+      "name": "WHEEL_R4 coilover spring 4",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        3.27,
+        1.086
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0723",
+      "name": "WHEEL_R4 coilover spring 5",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        3.27,
+        1.1600000000000001
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0724",
+      "name": "WHEEL_R4 coilover spring 6",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        3.27,
+        1.234
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0725",
+      "name": "WHEEL_R4 coilover spring 7",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "ring",
+      "center": [
+        1.14,
+        3.27,
+        1.308
+      ],
+      "radius": 0.073,
+      "thickness": 0.012,
+      "depth": 0.022,
+      "axis": "Z",
+      "segments": 12
+    },
+    {
+      "id": "P0726",
+      "name": "radio ventilation -1 0",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        -0.965,
+        -0.4,
+        2.04
+      ],
+      "size": [
+        0.012,
+        0.065,
+        0.14
+      ],
+      "bevel": 0.002,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0727",
+      "name": "radio ventilation -1 1",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        -0.965,
+        -0.27,
+        2.04
+      ],
+      "size": [
+        0.012,
+        0.065,
+        0.14
+      ],
+      "bevel": 0.002,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0728",
+      "name": "radio ventilation -1 2",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        -0.965,
+        -0.14,
+        2.04
+      ],
+      "size": [
+        0.012,
+        0.065,
+        0.14
+      ],
+      "bevel": 0.002,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0729",
+      "name": "radio ventilation -1 3",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        -0.965,
+        -0.010000000000000009,
+        2.04
+      ],
+      "size": [
+        0.012,
+        0.065,
+        0.14
+      ],
+      "bevel": 0.002,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0730",
+      "name": "radio status -1",
+      "group": "INTERIOR",
+      "material": "control_amber",
+      "shape": "box",
+      "center": [
+        -0.958,
+        0.0,
+        2.08
+      ],
+      "size": [
+        0.008,
+        0.022,
+        0.025
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0731",
+      "name": "troop monitor -1",
+      "group": "INTERIOR",
+      "material": "black",
+      "shape": "mesh",
+      "center": [
+        -1.055,
+        0.3,
+        2.11
+      ],
+      "bevel": 0.003,
+      "rotation": [
+        0,
+        0,
+        -90
+      ],
+      "vertices": [
+        [
+          -0.235,
+          0.0275,
+          -0.135
+        ],
+        [
+          0.235,
+          0.0275,
+          -0.135
+        ],
+        [
+          0.235,
+          0.0275,
+          0.135
+        ],
+        [
+          -0.235,
+          0.0275,
+          0.135
+        ],
+        [
+          -0.235,
+          -0.0275,
+          -0.135
+        ],
+        [
+          0.235,
+          -0.0275,
+          -0.135
+        ],
+        [
+          0.235,
+          -0.0275,
+          0.135
+        ],
+        [
+          -0.235,
+          -0.0275,
+          0.135
+        ],
+        [
+          -0.2135,
+          0.0275,
+          -0.1135
+        ],
+        [
+          0.2135,
+          0.0275,
+          -0.1135
+        ],
+        [
+          0.2135,
+          0.0275,
+          0.1135
+        ],
+        [
+          -0.2135,
+          0.0275,
+          0.1135
+        ],
+        [
+          -0.2135,
+          0.0155,
+          -0.1135
+        ],
+        [
+          0.2135,
+          0.0155,
+          -0.1135
+        ],
+        [
+          0.2135,
+          0.0155,
+          0.1135
+        ],
+        [
+          -0.2135,
+          0.0155,
+          0.1135
+        ]
+      ],
+      "faces": [
+        [
+          7,
+          6,
+          5,
+          4
+        ],
+        [
+          12,
+          13,
+          14,
+          15
+        ],
+        [
+          0,
+          1,
+          5,
+          4
+        ],
+        [
+          0,
+          8,
+          9,
+          1
+        ],
+        [
+          8,
+          12,
+          13,
+          9
+        ],
+        [
+          1,
+          2,
+          6,
+          5
+        ],
+        [
+          1,
+          9,
+          10,
+          2
+        ],
+        [
+          9,
+          13,
+          14,
+          10
+        ],
+        [
+          2,
+          3,
+          7,
+          6
+        ],
+        [
+          2,
+          10,
+          11,
+          3
+        ],
+        [
+          10,
+          14,
+          15,
+          11
+        ],
+        [
+          3,
+          0,
+          4,
+          7
+        ],
+        [
+          3,
+          11,
+          8,
+          0
+        ],
+        [
+          11,
+          15,
+          12,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "P0732",
+      "name": "troop display -1",
+      "group": "INTERIOR",
+      "material": "screen",
+      "shape": "box",
+      "center": [
+        -1.0334999999999999,
+        0.3,
+        2.11
+      ],
+      "size": [
+        0.425,
+        0.002,
+        0.225
+      ],
+      "bevel": 0.0004,
+      "rotation": [
+        0,
+        0,
+        -90
+      ]
+    },
+    {
+      "id": "P0733",
+      "name": "radio ventilation 1 0",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        0.965,
+        -0.4,
+        2.04
+      ],
+      "size": [
+        0.012,
+        0.065,
+        0.14
+      ],
+      "bevel": 0.002,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0734",
+      "name": "radio ventilation 1 1",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        0.965,
+        -0.27,
+        2.04
+      ],
+      "size": [
+        0.012,
+        0.065,
+        0.14
+      ],
+      "bevel": 0.002,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0735",
+      "name": "radio ventilation 1 2",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        0.965,
+        -0.14,
+        2.04
+      ],
+      "size": [
+        0.012,
+        0.065,
+        0.14
+      ],
+      "bevel": 0.002,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0736",
+      "name": "radio ventilation 1 3",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        0.965,
+        -0.010000000000000009,
+        2.04
+      ],
+      "size": [
+        0.012,
+        0.065,
+        0.14
+      ],
+      "bevel": 0.002,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0737",
+      "name": "radio status 1",
+      "group": "INTERIOR",
+      "material": "control_amber",
+      "shape": "box",
+      "center": [
+        0.958,
+        0.0,
+        2.08
+      ],
+      "size": [
+        0.008,
+        0.022,
+        0.025
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0738",
+      "name": "troop monitor 1",
+      "group": "INTERIOR",
+      "material": "black",
+      "shape": "mesh",
+      "center": [
+        1.055,
+        0.3,
+        2.11
+      ],
+      "bevel": 0.003,
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "vertices": [
+        [
+          -0.235,
+          0.0275,
+          -0.135
+        ],
+        [
+          0.235,
+          0.0275,
+          -0.135
+        ],
+        [
+          0.235,
+          0.0275,
+          0.135
+        ],
+        [
+          -0.235,
+          0.0275,
+          0.135
+        ],
+        [
+          -0.235,
+          -0.0275,
+          -0.135
+        ],
+        [
+          0.235,
+          -0.0275,
+          -0.135
+        ],
+        [
+          0.235,
+          -0.0275,
+          0.135
+        ],
+        [
+          -0.235,
+          -0.0275,
+          0.135
+        ],
+        [
+          -0.2135,
+          0.0275,
+          -0.1135
+        ],
+        [
+          0.2135,
+          0.0275,
+          -0.1135
+        ],
+        [
+          0.2135,
+          0.0275,
+          0.1135
+        ],
+        [
+          -0.2135,
+          0.0275,
+          0.1135
+        ],
+        [
+          -0.2135,
+          0.0155,
+          -0.1135
+        ],
+        [
+          0.2135,
+          0.0155,
+          -0.1135
+        ],
+        [
+          0.2135,
+          0.0155,
+          0.1135
+        ],
+        [
+          -0.2135,
+          0.0155,
+          0.1135
+        ]
+      ],
+      "faces": [
+        [
+          7,
+          6,
+          5,
+          4
+        ],
+        [
+          12,
+          13,
+          14,
+          15
+        ],
+        [
+          0,
+          1,
+          5,
+          4
+        ],
+        [
+          0,
+          8,
+          9,
+          1
+        ],
+        [
+          8,
+          12,
+          13,
+          9
+        ],
+        [
+          1,
+          2,
+          6,
+          5
+        ],
+        [
+          1,
+          9,
+          10,
+          2
+        ],
+        [
+          9,
+          13,
+          14,
+          10
+        ],
+        [
+          2,
+          3,
+          7,
+          6
+        ],
+        [
+          2,
+          10,
+          11,
+          3
+        ],
+        [
+          10,
+          14,
+          15,
+          11
+        ],
+        [
+          3,
+          0,
+          4,
+          7
+        ],
+        [
+          3,
+          11,
+          8,
+          0
+        ],
+        [
+          11,
+          15,
+          12,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "P0739",
+      "name": "troop display 1",
+      "group": "INTERIOR",
+      "material": "screen",
+      "shape": "box",
+      "center": [
+        1.0334999999999999,
+        0.3,
+        2.11
+      ],
+      "size": [
+        0.425,
+        0.002,
+        0.225
+      ],
+      "bevel": 0.0004,
+      "rotation": [
+        0,
+        0,
+        90
+      ]
+    },
+    {
+      "id": "P0740",
+      "name": "cabin panel seam -1 0",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        -1.13,
+        -1.9,
+        1.88
+      ],
+      "size": [
+        0.008,
+        0.01,
+        1.02
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0741",
+      "name": "cabin panel fastener -1 0 1.43",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -1.12,
+        -1.865,
+        1.43
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0742",
+      "name": "cabin panel fastener -1 0 2.3",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -1.12,
+        -1.865,
+        2.3
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0743",
+      "name": "cabin panel seam -1 1",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        -1.13,
+        -1.15,
+        1.88
+      ],
+      "size": [
+        0.008,
+        0.01,
+        1.02
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0744",
+      "name": "cabin panel fastener -1 1 1.43",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -1.12,
+        -1.115,
+        1.43
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0745",
+      "name": "cabin panel fastener -1 1 2.3",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -1.12,
+        -1.115,
+        2.3
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0746",
+      "name": "cabin panel seam -1 2",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        -1.13,
+        -0.3999999999999999,
+        1.88
+      ],
+      "size": [
+        0.008,
+        0.01,
+        1.02
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0747",
+      "name": "cabin panel fastener -1 2 1.43",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -1.12,
+        -0.3649999999999999,
+        1.43
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0748",
+      "name": "cabin panel fastener -1 2 2.3",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -1.12,
+        -0.3649999999999999,
+        2.3
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0749",
+      "name": "cabin panel seam -1 3",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        -1.13,
+        0.3500000000000001,
+        1.88
+      ],
+      "size": [
+        0.008,
+        0.01,
+        1.02
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0750",
+      "name": "cabin panel fastener -1 3 1.43",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -1.12,
+        0.3850000000000001,
+        1.43
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0751",
+      "name": "cabin panel fastener -1 3 2.3",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -1.12,
+        0.3850000000000001,
+        2.3
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0752",
+      "name": "cabin panel seam -1 4",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        -1.13,
+        1.1,
+        1.88
+      ],
+      "size": [
+        0.008,
+        0.01,
+        1.02
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0753",
+      "name": "cabin panel fastener -1 4 1.43",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -1.12,
+        1.135,
+        1.43
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0754",
+      "name": "cabin panel fastener -1 4 2.3",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -1.12,
+        1.135,
+        2.3
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0755",
+      "name": "cabin panel seam -1 5",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        -1.13,
+        1.85,
+        1.88
+      ],
+      "size": [
+        0.008,
+        0.01,
+        1.02
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0756",
+      "name": "cabin panel fastener -1 5 1.43",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -1.12,
+        1.885,
+        1.43
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0757",
+      "name": "cabin panel fastener -1 5 2.3",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -1.12,
+        1.885,
+        2.3
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0758",
+      "name": "cabin panel seam -1 6",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        -1.13,
+        2.6,
+        1.88
+      ],
+      "size": [
+        0.008,
+        0.01,
+        1.02
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0759",
+      "name": "cabin panel fastener -1 6 1.43",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -1.12,
+        2.6350000000000002,
+        1.43
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0760",
+      "name": "cabin panel fastener -1 6 2.3",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -1.12,
+        2.6350000000000002,
+        2.3
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0761",
+      "name": "cabin panel seam 1 0",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        1.13,
+        -1.9,
+        1.88
+      ],
+      "size": [
+        0.008,
+        0.01,
+        1.02
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0762",
+      "name": "cabin panel fastener 1 0 1.43",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        1.12,
+        -1.865,
+        1.43
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0763",
+      "name": "cabin panel fastener 1 0 2.3",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        1.12,
+        -1.865,
+        2.3
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0764",
+      "name": "cabin panel seam 1 1",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        1.13,
+        -1.15,
+        1.88
+      ],
+      "size": [
+        0.008,
+        0.01,
+        1.02
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0765",
+      "name": "cabin panel fastener 1 1 1.43",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        1.12,
+        -1.115,
+        1.43
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0766",
+      "name": "cabin panel fastener 1 1 2.3",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        1.12,
+        -1.115,
+        2.3
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0767",
+      "name": "cabin panel seam 1 2",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        1.13,
+        -0.3999999999999999,
+        1.88
+      ],
+      "size": [
+        0.008,
+        0.01,
+        1.02
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0768",
+      "name": "cabin panel fastener 1 2 1.43",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        1.12,
+        -0.3649999999999999,
+        1.43
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0769",
+      "name": "cabin panel fastener 1 2 2.3",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        1.12,
+        -0.3649999999999999,
+        2.3
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0770",
+      "name": "cabin panel seam 1 3",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        1.13,
+        0.3500000000000001,
+        1.88
+      ],
+      "size": [
+        0.008,
+        0.01,
+        1.02
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0771",
+      "name": "cabin panel fastener 1 3 1.43",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        1.12,
+        0.3850000000000001,
+        1.43
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0772",
+      "name": "cabin panel fastener 1 3 2.3",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        1.12,
+        0.3850000000000001,
+        2.3
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0773",
+      "name": "cabin panel seam 1 4",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        1.13,
+        1.1,
+        1.88
+      ],
+      "size": [
+        0.008,
+        0.01,
+        1.02
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0774",
+      "name": "cabin panel fastener 1 4 1.43",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        1.12,
+        1.135,
+        1.43
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0775",
+      "name": "cabin panel fastener 1 4 2.3",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        1.12,
+        1.135,
+        2.3
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0776",
+      "name": "cabin panel seam 1 5",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        1.13,
+        1.85,
+        1.88
+      ],
+      "size": [
+        0.008,
+        0.01,
+        1.02
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0777",
+      "name": "cabin panel fastener 1 5 1.43",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        1.12,
+        1.885,
+        1.43
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0778",
+      "name": "cabin panel fastener 1 5 2.3",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        1.12,
+        1.885,
+        2.3
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0779",
+      "name": "cabin panel seam 1 6",
+      "group": "INTERIOR",
+      "material": "vent",
+      "shape": "box",
+      "center": [
+        1.13,
+        2.6,
+        1.88
+      ],
+      "size": [
+        0.008,
+        0.01,
+        1.02
+      ],
+      "bevel": 0.001,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0780",
+      "name": "cabin panel fastener 1 6 1.43",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        1.12,
+        2.6350000000000002,
+        1.43
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0781",
+      "name": "cabin panel fastener 1 6 2.3",
+      "group": "INTERIOR",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        1.12,
+        2.6350000000000002,
+        2.3
+      ],
+      "radius": 0.013,
+      "depth": 0.012,
+      "axis": "X",
+      "segments": 8
+    },
+    {
+      "id": "P0782",
+      "name": "ramp door rebate -1",
+      "group": "RAMP",
+      "material": "olive_dark",
+      "shape": "box",
+      "center": [
+        -0.348,
+        3.3,
+        1.7
+      ],
+      "size": [
+        0.075,
+        0.026,
+        1.27
+      ],
+      "bevel": 0.003,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0783",
+      "name": "ramp door rebate 1",
+      "group": "RAMP",
+      "material": "olive_dark",
+      "shape": "box",
+      "center": [
+        0.348,
+        3.3,
+        1.7
+      ],
+      "size": [
+        0.075,
+        0.026,
+        1.27
+      ],
+      "bevel": 0.003,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0784",
+      "name": "ramp door lower rebate",
+      "group": "RAMP",
+      "material": "olive_dark",
+      "shape": "box",
+      "center": [
+        0,
+        3.3,
+        1.08
+      ],
+      "size": [
+        0.77,
+        0.026,
+        0.065
+      ],
+      "bevel": 0.003,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0785",
+      "name": "actuator upper pin -1",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -0.75,
+        3.1,
+        1.75
+      ],
+      "radius": 0.035,
+      "depth": 0.12,
+      "axis": "X",
+      "segments": 12
+    },
+    {
+      "id": "P0786",
+      "name": "actuator lower pin -1",
+      "group": "RAMP",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        -0.65,
+        3.27,
+        1.13
+      ],
+      "radius": 0.03,
+      "depth": 0.06,
+      "axis": "X",
+      "segments": 12
+    },
+    {
+      "id": "P0787",
+      "name": "actuator upper pin 1",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        0.75,
+        3.1,
+        1.75
+      ],
+      "radius": 0.035,
+      "depth": 0.12,
+      "axis": "X",
+      "segments": 12
+    },
+    {
+      "id": "P0788",
+      "name": "actuator lower pin 1",
+      "group": "RAMP",
+      "material": "steel",
+      "shape": "cylinder",
+      "center": [
+        0.65,
+        3.27,
+        1.13
+      ],
+      "radius": 0.03,
+      "depth": 0.06,
+      "axis": "X",
+      "segments": 12
+    },
+    {
+      "id": "P0789",
+      "name": "ramp floodlight case",
+      "group": "HULL",
+      "material": "black",
+      "shape": "box",
+      "center": [
+        0,
+        3.35,
+        2.71
+      ],
+      "size": [
+        0.72,
+        0.17,
+        0.22
+      ],
+      "bevel": 0.012,
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0790",
+      "name": "ramp floodlight lens",
+      "group": "HULL",
+      "material": "ramp_lamp",
+      "shape": "box",
+      "center": [
+        0,
+        3.445,
+        2.69
+      ],
+      "size": [
+        0.62,
+        0.025,
+        0.15
+      ],
+      "bevel": 0.004,
+      "rotation": [
+        18,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "P0791",
+      "name": "ramp floodlight mount -1",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "beam",
+      "a": [
+        -0.26,
+        3.22,
+        2.57
+      ],
+      "b": [
+        -0.26,
+        3.35,
+        2.71
+      ],
+      "width": 0.035
+    },
+    {
+      "id": "P0792",
+      "name": "ramp floodlight mount 1",
+      "group": "HULL",
+      "material": "steel",
+      "shape": "beam",
+      "a": [
+        0.26,
+        3.22,
+        2.57
+      ],
+      "b": [
+        0.26,
+        3.35,
+        2.71
+      ],
+      "width": 0.035
     }
   ],
   "seats": [
@@ -19600,6 +21454,7 @@
     "vent": "#505850",
     "lens": "#DCE7D8",
     "lamp": "#E8E7CF",
+    "ramp_lamp": "#F0EAD4",
     "wheelwell": "#30372F",
     "exterior_camo": "#817E66"
   },
@@ -19610,34 +21465,38 @@
     {
       "id": "RAMP_ACTUATOR_-1",
       "fixed_m": [
-        -0.735,
-        2.75,
-        1.94
+        -0.75,
+        3.1,
+        1.75
       ],
       "moving_closed_m": [
-        -0.69,
+        -0.65,
         3.27,
-        1.33
+        1.13
       ],
-      "tube_length_m": 0.55,
-      "rod_start_m": 0.4,
-      "certainty": "Visual linkage adaptation; no force or real cylinder dimensions known."
+      "tube_length_m": 0.6,
+      "rod_start_m": 0.42,
+      "certainty": "Game linkage, not a real hydraulic specification; rest and swept clearances verified separately.",
+      "rod_length_m": 0.6,
+      "minimum_overlap_m": 0.08
     },
     {
       "id": "RAMP_ACTUATOR_1",
       "fixed_m": [
-        0.735,
-        2.75,
-        1.94
+        0.75,
+        3.1,
+        1.75
       ],
       "moving_closed_m": [
-        0.69,
+        0.65,
         3.27,
-        1.33
+        1.13
       ],
-      "tube_length_m": 0.55,
-      "rod_start_m": 0.4,
-      "certainty": "Visual linkage adaptation; no force or real cylinder dimensions known."
+      "tube_length_m": 0.6,
+      "rod_start_m": 0.42,
+      "certainty": "Game linkage, not a real hydraulic specification; rest and swept clearances verified separately.",
+      "rod_length_m": 0.6,
+      "minimum_overlap_m": 0.08
     }
   ],
   "certainty": "See source/sources.json and docs/ASSUMPTIONS.md. No manufacturing, armour or live weapon claim.",
@@ -19646,5 +21505,247 @@
     "wheel_radius_adapter_required": true,
     "wheel_hub_positions_fractional": true,
     "runtime_registered": false
-  }
+  },
+  "suspension_links": [
+    {
+      "name": "WHEEL_L1 link",
+      "wheel": "WHEEL_L1",
+      "fixed": [
+        -0.9,
+        -2.8,
+        0.95
+      ],
+      "moving": [
+        -1.24,
+        -2.8,
+        0.72
+      ],
+      "kind": "arm"
+    },
+    {
+      "name": "WHEEL_L1 coilover",
+      "wheel": "WHEEL_L1",
+      "fixed": [
+        -1.14,
+        -2.8,
+        1.42
+      ],
+      "moving": [
+        -1.14,
+        -2.8,
+        0.72
+      ],
+      "kind": "coilover"
+    },
+    {
+      "name": "WHEEL_L2 link",
+      "wheel": "WHEEL_L2",
+      "fixed": [
+        -0.9,
+        -1.15,
+        0.95
+      ],
+      "moving": [
+        -1.24,
+        -1.15,
+        0.72
+      ],
+      "kind": "arm"
+    },
+    {
+      "name": "WHEEL_L2 coilover",
+      "wheel": "WHEEL_L2",
+      "fixed": [
+        -1.14,
+        -1.15,
+        1.42
+      ],
+      "moving": [
+        -1.14,
+        -1.15,
+        0.72
+      ],
+      "kind": "coilover"
+    },
+    {
+      "name": "WHEEL_L3 link",
+      "wheel": "WHEEL_L3",
+      "fixed": [
+        -0.9,
+        1.62,
+        0.95
+      ],
+      "moving": [
+        -1.24,
+        1.62,
+        0.72
+      ],
+      "kind": "arm"
+    },
+    {
+      "name": "WHEEL_L3 coilover",
+      "wheel": "WHEEL_L3",
+      "fixed": [
+        -1.14,
+        1.62,
+        1.42
+      ],
+      "moving": [
+        -1.14,
+        1.62,
+        0.72
+      ],
+      "kind": "coilover"
+    },
+    {
+      "name": "WHEEL_L4 link",
+      "wheel": "WHEEL_L4",
+      "fixed": [
+        -0.9,
+        3.27,
+        0.95
+      ],
+      "moving": [
+        -1.24,
+        3.27,
+        0.72
+      ],
+      "kind": "arm"
+    },
+    {
+      "name": "WHEEL_L4 coilover",
+      "wheel": "WHEEL_L4",
+      "fixed": [
+        -1.14,
+        3.27,
+        1.42
+      ],
+      "moving": [
+        -1.14,
+        3.27,
+        0.72
+      ],
+      "kind": "coilover"
+    },
+    {
+      "name": "WHEEL_R1 link",
+      "wheel": "WHEEL_R1",
+      "fixed": [
+        0.9,
+        -2.8,
+        0.95
+      ],
+      "moving": [
+        1.24,
+        -2.8,
+        0.72
+      ],
+      "kind": "arm"
+    },
+    {
+      "name": "WHEEL_R1 coilover",
+      "wheel": "WHEEL_R1",
+      "fixed": [
+        1.14,
+        -2.8,
+        1.42
+      ],
+      "moving": [
+        1.14,
+        -2.8,
+        0.72
+      ],
+      "kind": "coilover"
+    },
+    {
+      "name": "WHEEL_R2 link",
+      "wheel": "WHEEL_R2",
+      "fixed": [
+        0.9,
+        -1.15,
+        0.95
+      ],
+      "moving": [
+        1.24,
+        -1.15,
+        0.72
+      ],
+      "kind": "arm"
+    },
+    {
+      "name": "WHEEL_R2 coilover",
+      "wheel": "WHEEL_R2",
+      "fixed": [
+        1.14,
+        -1.15,
+        1.42
+      ],
+      "moving": [
+        1.14,
+        -1.15,
+        0.72
+      ],
+      "kind": "coilover"
+    },
+    {
+      "name": "WHEEL_R3 link",
+      "wheel": "WHEEL_R3",
+      "fixed": [
+        0.9,
+        1.62,
+        0.95
+      ],
+      "moving": [
+        1.24,
+        1.62,
+        0.72
+      ],
+      "kind": "arm"
+    },
+    {
+      "name": "WHEEL_R3 coilover",
+      "wheel": "WHEEL_R3",
+      "fixed": [
+        1.14,
+        1.62,
+        1.42
+      ],
+      "moving": [
+        1.14,
+        1.62,
+        0.72
+      ],
+      "kind": "coilover"
+    },
+    {
+      "name": "WHEEL_R4 link",
+      "wheel": "WHEEL_R4",
+      "fixed": [
+        0.9,
+        3.27,
+        0.95
+      ],
+      "moving": [
+        1.24,
+        3.27,
+        0.72
+      ],
+      "kind": "arm"
+    },
+    {
+      "name": "WHEEL_R4 coilover",
+      "wheel": "WHEEL_R4",
+      "fixed": [
+        1.14,
+        3.27,
+        1.42
+      ],
+      "moving": [
+        1.14,
+        3.27,
+        0.72
+      ],
+      "kind": "coilover"
+    }
+  ]
 }

@@ -31,7 +31,7 @@ public final class EitanModels {
             for(var p:f.getAsJsonArray("vertices")){var a=p.getAsJsonArray();points.add(new Vector3f(a.get(0).getAsFloat(),a.get(1).getAsFloat(),a.get(2).getAsFloat()));}
             var n=new Vector3f(points.get(1)).sub(points.get(0)).cross(new Vector3f(points.get(2)).sub(points.get(0))).normalize();
             if(!n.isFinite())throw new JsonParseException("Degenerate E01 quad");
-            String material=f.get("material").getAsString();var sprite=sprites.apply(context.getMaterial(material));boolean emits=material.equals("lamp")||material.equals("lens")||material.equals("screen");
+            String material=f.get("material").getAsString();var sprite=sprites.apply(context.getMaterial(material));boolean emits=material.equals("ramp_lamp")||material.equals("lamp")||material.equals("lens")||material.equals("screen");
             var q=new QuadBakingVertexConsumer();q.setSprite(sprite);q.setTintIndex(-1);q.setShade(!emits);q.setHasAmbientOcclusion(false);q.setDirection(Direction.getNearest(n.x,n.y,n.z));
             var uv=f.getAsJsonArray("uv");
             for(int i=0;i<points.size();i++){

@@ -20,5 +20,10 @@ public abstract class EitanCameraViewMixin {
         double height=net.minecraft.util.Mth.lerp(partial,eye.interstice$getOldEye(),eye.interstice$getEye());
         var point=body.renderPose(partial).transformPosition(new Vector3d(o.getX()+s.x(),o.getY()+s.y()-.62+height,o.getZ()+s.z()+(seat.seatIndex()==0?.16:0)));
         setPosition(point.x,point.y,point.z);
+        var chassis=new Quaternionf(body.renderPose(partial).orientation());
+        var forward=new Vector3f(0,0,-1).rotate(chassis);
+        float yaw=(float)java.lang.Math.atan2(-forward.x,-forward.z);
+        rotation.premul(new Quaternionf().set(chassis).rotateY(-yaw));
+        forwards.set(0,0,-1).rotate(rotation);up.set(0,1,0).rotate(rotation);left.set(-1,0,0).rotate(rotation);
     }
 }

@@ -363,6 +363,8 @@ model={'revision':P['revision'],'unit':'m','geometry_authority':'source/eitan_E0
 # R9 keeps the working workstation while rebuilding the exterior shell.
 from exterior_r9 import apply
 apply(P,parts,groups,box,beam,cyl,ring,solid,panel)
+from feedback_r10 import apply as apply_feedback
+apply_feedback(model,box,beam,cyl,ring,solid)
 from paint_r9 import apply as apply_paint
 apply_paint(P,parts,palette)
 # Stable historical IDs survive additions to the workstation.

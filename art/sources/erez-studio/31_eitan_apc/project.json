@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "31_eitan_apc",
   "title": "Eitan APC E01 — Minecraft dimensional and articulated model",
-  "revision": "E01-R9",
+  "revision": "E01-R10",
   "purpose": "1:1 nominal Eitan game model, documented estimates, interior and prescribed opening kinematics. No real manufacturing or operational vehicle certification.",
   "units": {
     "length": "mm",
@@ -36,7 +36,7 @@
     },
     {
       "id": "DIM-W",
-      "text": "R9 game envelope 3160mm; no smaller than verified R8, not an OEM dimension",
+      "text": "R10 3338mm wheel envelope after widening hubs; hull itself preserved, not an OEM dimension",
       "method": "inspection",
       "required_for": [
         "concept"
@@ -45,8 +45,8 @@
         "metric": "width_mm",
         "unit": "mm",
         "operator": "between",
-        "lower": 3120,
-        "upper": 3200
+        "lower": 3310,
+        "upper": 3380
       }
     },
     {
@@ -250,7 +250,7 @@
     },
     {
       "id": "GAME-NATIVE",
-      "text": "R9 native hull, mechanisms, actual ramp boarding, stepped course, cameras/buttons and cold Complementary with DH. Historical R7 dedicated evidence is separate.",
+      "text": "R10 actual slope exit/walk, multiple cabin seat exits, rolled camera, mechanisms, light, video and cold shader validation; historical R7/R8/R9 evidence does not satisfy this revision.",
       "method": "inspection",
       "required_for": [
         "concept"
@@ -278,7 +278,7 @@
     },
     {
       "id": "PAINT-SEPARATION",
-      "text": "Original spotted exterior, solid cabin materials, atlas-compatible dimensions and world UV continuity",
+      "text": "Accepted R9 exterior unchanged, original low-contrast monochrome cabin materials and shared UV; current R10 resources verified.",
       "method": "inspection",
       "required_for": [
         "concept"
@@ -307,7 +307,7 @@
       "id": "GAME-ADAPTER",
       "description": "Runtime validation is separate from the geometric concept gate.",
       "state": "accepted",
-      "rationale": "R9 acceptance is separate from historical R7/R8 evidence. See the current R9 report; production and multiplayer migration remain outside this local candidate.",
+      "rationale": "R10 native checks are in progress; historical evidence is retained and must not be presented as current acceptance. Production alpha.26/E01-R7 unchanged.",
       "required_for": [
         "concept"
       ]
@@ -475,9 +475,8 @@
       "id": "GAME-RECORDER",
       "path": "tools/record_exterior_r9.py",
       "role": "source",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "RUNTIME-EXPORTER",
@@ -491,9 +490,8 @@
       "id": "RUNTIME-BUILDER",
       "path": "tools/build_runtime_r9.py",
       "role": "source",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "HATCH-VERIFY",
@@ -595,17 +593,15 @@
       "id": "R9-RENDER",
       "path": "tools/render_exterior_r9.py",
       "role": "source",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "R9-RENDER-CHECK",
       "path": "reports/RENDER_R9.json",
       "role": "report",
-      "required_for": [
-        "concept"
-      ]
+      "required_for": [],
+      "historical": true
     },
     {
       "id": "R9-PAINT",
@@ -650,6 +646,61 @@
     {
       "id": "R9-PAINT-CHECK",
       "path": "reports/PAINT_R9_CHECK.json",
+      "role": "report",
+      "required_for": [],
+      "historical": true
+    },
+    {
+      "id": "R10-OVERLAY",
+      "path": "tools/feedback_r10.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R10-BUILD",
+      "path": "tools/build_runtime_r10.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R10-VERIFY",
+      "path": "tools/verify_feedback_r10.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R10-CHECK",
+      "path": "reports/FEEDBACK_R10.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R10-MATERIALS",
+      "path": "materials/interior_r10.json",
+      "role": "report",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R10-RENDER",
+      "path": "tools/render_exterior_r10.py",
+      "role": "source",
+      "required_for": [
+        "concept"
+      ]
+    },
+    {
+      "id": "R10-RENDER-CHECK",
+      "path": "reports/RENDER_R10.json",
       "role": "report",
       "required_for": [
         "concept"

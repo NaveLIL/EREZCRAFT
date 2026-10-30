@@ -1,7 +1,7 @@
 id,name,group,material,shape
 P0001,central floor,HULL,floor,box
-P0002,V belly -1,HULL,olive_dark,mesh
-P0003,raised wheelwell -1,HULL,olive_dark,box
+P0002,V belly -1,HULL,wheelwell,mesh
+P0003,raised wheelwell -1,HULL,wheelwell,box
 P0004,sloped modular side -1 0,HULL,wheelwell,mesh
 P0005,armor fastener -1 0 -2.41 1.66,HULL,steel,cylinder
 P0006,armor fastener -1 0 -2.41 2.4,HULL,steel,cylinder
@@ -47,8 +47,8 @@ P0048,vent outlet -1 7,INTERIOR,vent,cylinder
 P0049,channel plate -1 7,INTERIOR,red_label,box
 P0050,vent outlet -1 8,INTERIOR,vent,cylinder
 P0051,channel plate -1 8,INTERIOR,red_label,box
-P0052,V belly 1,HULL,olive_dark,mesh
-P0053,raised wheelwell 1,HULL,olive_dark,box
+P0052,V belly 1,HULL,wheelwell,mesh
+P0053,raised wheelwell 1,HULL,wheelwell,box
 P0054,sloped modular side 1 0,HULL,wheelwell,mesh
 P0055,armor fastener 1 0 -2.41 1.66,HULL,steel,cylinder
 P0056,armor fastener 1 0 -2.41 2.4,HULL,steel,cylinder
@@ -211,15 +211,6 @@ P0237,WHEEL_L1 lug 6,WHEEL_L1,steel,cylinder
 P0238,WHEEL_L1 lug 7,WHEEL_L1,steel,cylinder
 P0239,WHEEL_L1 lug 8,WHEEL_L1,steel,cylinder
 P0240,WHEEL_L1 lug 9,WHEEL_L1,steel,cylinder
-P0241,WHEEL_L1 wishbone -0.16,HULL,steel,beam
-P0242,WHEEL_L1 wishbone 0.16,HULL,steel,beam
-P0243,WHEEL_L1 damper,HULL,olive_dark,beam
-P0244,WHEEL_L1 coil 0,HULL,steel,ring
-P0245,WHEEL_L1 coil 1,HULL,steel,ring
-P0246,WHEEL_L1 coil 2,HULL,steel,ring
-P0247,WHEEL_L1 coil 3,HULL,steel,ring
-P0248,WHEEL_L1 coil 4,HULL,steel,ring
-P0249,WHEEL_L1 coil 5,HULL,steel,ring
 P0250,WHEEL_L2 tyre,WHEEL_L2,rubber,tire
 P0251,WHEEL_L2 rim,WHEEL_L2,dust,cylinder
 P0252,WHEEL_L2 rim lip,WHEEL_L2,olive_dark,ring
@@ -234,15 +225,6 @@ P0260,WHEEL_L2 lug 6,WHEEL_L2,steel,cylinder
 P0261,WHEEL_L2 lug 7,WHEEL_L2,steel,cylinder
 P0262,WHEEL_L2 lug 8,WHEEL_L2,steel,cylinder
 P0263,WHEEL_L2 lug 9,WHEEL_L2,steel,cylinder
-P0264,WHEEL_L2 wishbone -0.16,HULL,steel,beam
-P0265,WHEEL_L2 wishbone 0.16,HULL,steel,beam
-P0266,WHEEL_L2 damper,HULL,olive_dark,beam
-P0267,WHEEL_L2 coil 0,HULL,steel,ring
-P0268,WHEEL_L2 coil 1,HULL,steel,ring
-P0269,WHEEL_L2 coil 2,HULL,steel,ring
-P0270,WHEEL_L2 coil 3,HULL,steel,ring
-P0271,WHEEL_L2 coil 4,HULL,steel,ring
-P0272,WHEEL_L2 coil 5,HULL,steel,ring
 P0273,WHEEL_L3 tyre,WHEEL_L3,rubber,tire
 P0274,WHEEL_L3 rim,WHEEL_L3,dust,cylinder
 P0275,WHEEL_L3 rim lip,WHEEL_L3,olive_dark,ring
@@ -257,15 +239,6 @@ P0283,WHEEL_L3 lug 6,WHEEL_L3,steel,cylinder
 P0284,WHEEL_L3 lug 7,WHEEL_L3,steel,cylinder
 P0285,WHEEL_L3 lug 8,WHEEL_L3,steel,cylinder
 P0286,WHEEL_L3 lug 9,WHEEL_L3,steel,cylinder
-P0287,WHEEL_L3 wishbone -0.16,HULL,steel,beam
-P0288,WHEEL_L3 wishbone 0.16,HULL,steel,beam
-P0289,WHEEL_L3 damper,HULL,olive_dark,beam
-P0290,WHEEL_L3 coil 0,HULL,steel,ring
-P0291,WHEEL_L3 coil 1,HULL,steel,ring
-P0292,WHEEL_L3 coil 2,HULL,steel,ring
-P0293,WHEEL_L3 coil 3,HULL,steel,ring
-P0294,WHEEL_L3 coil 4,HULL,steel,ring
-P0295,WHEEL_L3 coil 5,HULL,steel,ring
 P0296,WHEEL_L4 tyre,WHEEL_L4,rubber,tire
 P0297,WHEEL_L4 rim,WHEEL_L4,dust,cylinder
 P0298,WHEEL_L4 rim lip,WHEEL_L4,olive_dark,ring
@@ -280,15 +253,6 @@ P0306,WHEEL_L4 lug 6,WHEEL_L4,steel,cylinder
 P0307,WHEEL_L4 lug 7,WHEEL_L4,steel,cylinder
 P0308,WHEEL_L4 lug 8,WHEEL_L4,steel,cylinder
 P0309,WHEEL_L4 lug 9,WHEEL_L4,steel,cylinder
-P0310,WHEEL_L4 wishbone -0.16,HULL,steel,beam
-P0311,WHEEL_L4 wishbone 0.16,HULL,steel,beam
-P0312,WHEEL_L4 damper,HULL,olive_dark,beam
-P0313,WHEEL_L4 coil 0,HULL,steel,ring
-P0314,WHEEL_L4 coil 1,HULL,steel,ring
-P0315,WHEEL_L4 coil 2,HULL,steel,ring
-P0316,WHEEL_L4 coil 3,HULL,steel,ring
-P0317,WHEEL_L4 coil 4,HULL,steel,ring
-P0318,WHEEL_L4 coil 5,HULL,steel,ring
 P0319,WHEEL_R1 tyre,WHEEL_R1,rubber,tire
 P0320,WHEEL_R1 rim,WHEEL_R1,dust,cylinder
 P0321,WHEEL_R1 rim lip,WHEEL_R1,olive_dark,ring
@@ -303,15 +267,6 @@ P0329,WHEEL_R1 lug 6,WHEEL_R1,steel,cylinder
 P0330,WHEEL_R1 lug 7,WHEEL_R1,steel,cylinder
 P0331,WHEEL_R1 lug 8,WHEEL_R1,steel,cylinder
 P0332,WHEEL_R1 lug 9,WHEEL_R1,steel,cylinder
-P0333,WHEEL_R1 wishbone -0.16,HULL,steel,beam
-P0334,WHEEL_R1 wishbone 0.16,HULL,steel,beam
-P0335,WHEEL_R1 damper,HULL,olive_dark,beam
-P0336,WHEEL_R1 coil 0,HULL,steel,ring
-P0337,WHEEL_R1 coil 1,HULL,steel,ring
-P0338,WHEEL_R1 coil 2,HULL,steel,ring
-P0339,WHEEL_R1 coil 3,HULL,steel,ring
-P0340,WHEEL_R1 coil 4,HULL,steel,ring
-P0341,WHEEL_R1 coil 5,HULL,steel,ring
 P0342,WHEEL_R2 tyre,WHEEL_R2,rubber,tire
 P0343,WHEEL_R2 rim,WHEEL_R2,dust,cylinder
 P0344,WHEEL_R2 rim lip,WHEEL_R2,olive_dark,ring
@@ -326,15 +281,6 @@ P0352,WHEEL_R2 lug 6,WHEEL_R2,steel,cylinder
 P0353,WHEEL_R2 lug 7,WHEEL_R2,steel,cylinder
 P0354,WHEEL_R2 lug 8,WHEEL_R2,steel,cylinder
 P0355,WHEEL_R2 lug 9,WHEEL_R2,steel,cylinder
-P0356,WHEEL_R2 wishbone -0.16,HULL,steel,beam
-P0357,WHEEL_R2 wishbone 0.16,HULL,steel,beam
-P0358,WHEEL_R2 damper,HULL,olive_dark,beam
-P0359,WHEEL_R2 coil 0,HULL,steel,ring
-P0360,WHEEL_R2 coil 1,HULL,steel,ring
-P0361,WHEEL_R2 coil 2,HULL,steel,ring
-P0362,WHEEL_R2 coil 3,HULL,steel,ring
-P0363,WHEEL_R2 coil 4,HULL,steel,ring
-P0364,WHEEL_R2 coil 5,HULL,steel,ring
 P0365,WHEEL_R3 tyre,WHEEL_R3,rubber,tire
 P0366,WHEEL_R3 rim,WHEEL_R3,dust,cylinder
 P0367,WHEEL_R3 rim lip,WHEEL_R3,olive_dark,ring
@@ -349,15 +295,6 @@ P0375,WHEEL_R3 lug 6,WHEEL_R3,steel,cylinder
 P0376,WHEEL_R3 lug 7,WHEEL_R3,steel,cylinder
 P0377,WHEEL_R3 lug 8,WHEEL_R3,steel,cylinder
 P0378,WHEEL_R3 lug 9,WHEEL_R3,steel,cylinder
-P0379,WHEEL_R3 wishbone -0.16,HULL,steel,beam
-P0380,WHEEL_R3 wishbone 0.16,HULL,steel,beam
-P0381,WHEEL_R3 damper,HULL,olive_dark,beam
-P0382,WHEEL_R3 coil 0,HULL,steel,ring
-P0383,WHEEL_R3 coil 1,HULL,steel,ring
-P0384,WHEEL_R3 coil 2,HULL,steel,ring
-P0385,WHEEL_R3 coil 3,HULL,steel,ring
-P0386,WHEEL_R3 coil 4,HULL,steel,ring
-P0387,WHEEL_R3 coil 5,HULL,steel,ring
 P0388,WHEEL_R4 tyre,WHEEL_R4,rubber,tire
 P0389,WHEEL_R4 rim,WHEEL_R4,dust,cylinder
 P0390,WHEEL_R4 rim lip,WHEEL_R4,olive_dark,ring
@@ -372,15 +309,6 @@ P0398,WHEEL_R4 lug 6,WHEEL_R4,steel,cylinder
 P0399,WHEEL_R4 lug 7,WHEEL_R4,steel,cylinder
 P0400,WHEEL_R4 lug 8,WHEEL_R4,steel,cylinder
 P0401,WHEEL_R4 lug 9,WHEEL_R4,steel,cylinder
-P0402,WHEEL_R4 wishbone -0.16,HULL,steel,beam
-P0403,WHEEL_R4 wishbone 0.16,HULL,steel,beam
-P0404,WHEEL_R4 damper,HULL,olive_dark,beam
-P0405,WHEEL_R4 coil 0,HULL,steel,ring
-P0406,WHEEL_R4 coil 1,HULL,steel,ring
-P0407,WHEEL_R4 coil 2,HULL,steel,ring
-P0408,WHEEL_R4 coil 3,HULL,steel,ring
-P0409,WHEEL_R4 coil 4,HULL,steel,ring
-P0410,WHEEL_R4 coil 5,HULL,steel,ring
 P0411,TROOP_SEAT_L1 perforated back,INTERIOR,ivory,seat_back
 P0412,TROOP_SEAT_L1 seat pan,TROOP_SEAT_L1,ivory,box
 P0413,TROOP_SEAT_L1 olive pad,TROOP_SEAT_L1,seat_pad,box
@@ -499,18 +427,8 @@ P0507,operator display,INTERIOR,screen,box
 P0508,operator control shelf,INTERIOR,ivory,box
 P0509,operator controller,INTERIOR,black,cylinder
 P0510,electronics rack -1,INTERIOR,equipment,box
-P0511,"radio unit (-1, 0)",INTERIOR,black,box
-P0512,"radio unit (-1, 1)",INTERIOR,black,box
-P0513,"radio unit (-1, 2)",INTERIOR,black,box
-P0514,"radio unit (-1, 3)",INTERIOR,black,box
-P0515,"radio unit (-1, 4)",INTERIOR,black,box
 P0516,overhead grab rail -1,INTERIOR,steel,beam
 P0517,electronics rack 1,INTERIOR,equipment,box
-P0518,"radio unit (1, 0)",INTERIOR,black,box
-P0519,"radio unit (1, 1)",INTERIOR,black,box
-P0520,"radio unit (1, 2)",INTERIOR,black,box
-P0521,"radio unit (1, 3)",INTERIOR,black,box
-P0522,"radio unit (1, 4)",INTERIOR,black,box
 P0523,overhead grab rail 1,INTERIOR,steel,beam
 P0524,extinguisher -1,INTERIOR,red,cylinder
 P0525,extinguisher top -1,INTERIOR,ivory,box
@@ -558,9 +476,9 @@ P0566,driver instruments,INTERIOR,screen,box
 P0567,steering column,INTERIOR,steel,cylinder
 P0568,steering hub,INTERIOR,steel,cylinder
 P0569,troop hatch gasket,ROOF,black,box
-P0588,inner side floor underlap -1,HULL,olive_dark,box
+P0588,inner side floor underlap -1,HULL,wheelwell,box
 P0589,roof side underlap -1,HULL,olive_dark,box
-P0590,inner side floor underlap 1,HULL,olive_dark,box
+P0590,inner side floor underlap 1,HULL,wheelwell,box
 P0591,roof side underlap 1,HULL,olive_dark,box
 P0592,bow underside shield,HULL,olive_dark,mesh
 P0593,headlight armored brow -1,HULL,olive_light,beam
@@ -600,3 +518,166 @@ P0616,engine grille edge -2.36,HULL,olive,box
 P0617,engine grille edge -1.4,HULL,olive,box
 P0628,wheel arch inner wall -1,HULL,wheelwell,box
 P0629,wheel arch inner wall 1,HULL,wheelwell,box
+P0630,WHEEL_L1 link fore,HULL,wheelwell,beam
+P0631,WHEEL_L1 link aft,HULL,wheelwell,beam
+P0632,WHEEL_L1 coilover body,HULL,olive_dark,beam
+P0633,WHEEL_L1 coilover rod,HULL,steel,beam
+P0634,WHEEL_L1 coilover spring 0,HULL,steel,ring
+P0635,WHEEL_L1 coilover spring 1,HULL,steel,ring
+P0636,WHEEL_L1 coilover spring 2,HULL,steel,ring
+P0637,WHEEL_L1 coilover spring 3,HULL,steel,ring
+P0638,WHEEL_L1 coilover spring 4,HULL,steel,ring
+P0639,WHEEL_L1 coilover spring 5,HULL,steel,ring
+P0640,WHEEL_L1 coilover spring 6,HULL,steel,ring
+P0641,WHEEL_L1 coilover spring 7,HULL,steel,ring
+P0642,WHEEL_L2 link fore,HULL,wheelwell,beam
+P0643,WHEEL_L2 link aft,HULL,wheelwell,beam
+P0644,WHEEL_L2 coilover body,HULL,olive_dark,beam
+P0645,WHEEL_L2 coilover rod,HULL,steel,beam
+P0646,WHEEL_L2 coilover spring 0,HULL,steel,ring
+P0647,WHEEL_L2 coilover spring 1,HULL,steel,ring
+P0648,WHEEL_L2 coilover spring 2,HULL,steel,ring
+P0649,WHEEL_L2 coilover spring 3,HULL,steel,ring
+P0650,WHEEL_L2 coilover spring 4,HULL,steel,ring
+P0651,WHEEL_L2 coilover spring 5,HULL,steel,ring
+P0652,WHEEL_L2 coilover spring 6,HULL,steel,ring
+P0653,WHEEL_L2 coilover spring 7,HULL,steel,ring
+P0654,WHEEL_L3 link fore,HULL,wheelwell,beam
+P0655,WHEEL_L3 link aft,HULL,wheelwell,beam
+P0656,WHEEL_L3 coilover body,HULL,olive_dark,beam
+P0657,WHEEL_L3 coilover rod,HULL,steel,beam
+P0658,WHEEL_L3 coilover spring 0,HULL,steel,ring
+P0659,WHEEL_L3 coilover spring 1,HULL,steel,ring
+P0660,WHEEL_L3 coilover spring 2,HULL,steel,ring
+P0661,WHEEL_L3 coilover spring 3,HULL,steel,ring
+P0662,WHEEL_L3 coilover spring 4,HULL,steel,ring
+P0663,WHEEL_L3 coilover spring 5,HULL,steel,ring
+P0664,WHEEL_L3 coilover spring 6,HULL,steel,ring
+P0665,WHEEL_L3 coilover spring 7,HULL,steel,ring
+P0666,WHEEL_L4 link fore,HULL,wheelwell,beam
+P0667,WHEEL_L4 link aft,HULL,wheelwell,beam
+P0668,WHEEL_L4 coilover body,HULL,olive_dark,beam
+P0669,WHEEL_L4 coilover rod,HULL,steel,beam
+P0670,WHEEL_L4 coilover spring 0,HULL,steel,ring
+P0671,WHEEL_L4 coilover spring 1,HULL,steel,ring
+P0672,WHEEL_L4 coilover spring 2,HULL,steel,ring
+P0673,WHEEL_L4 coilover spring 3,HULL,steel,ring
+P0674,WHEEL_L4 coilover spring 4,HULL,steel,ring
+P0675,WHEEL_L4 coilover spring 5,HULL,steel,ring
+P0676,WHEEL_L4 coilover spring 6,HULL,steel,ring
+P0677,WHEEL_L4 coilover spring 7,HULL,steel,ring
+P0678,WHEEL_R1 link fore,HULL,wheelwell,beam
+P0679,WHEEL_R1 link aft,HULL,wheelwell,beam
+P0680,WHEEL_R1 coilover body,HULL,olive_dark,beam
+P0681,WHEEL_R1 coilover rod,HULL,steel,beam
+P0682,WHEEL_R1 coilover spring 0,HULL,steel,ring
+P0683,WHEEL_R1 coilover spring 1,HULL,steel,ring
+P0684,WHEEL_R1 coilover spring 2,HULL,steel,ring
+P0685,WHEEL_R1 coilover spring 3,HULL,steel,ring
+P0686,WHEEL_R1 coilover spring 4,HULL,steel,ring
+P0687,WHEEL_R1 coilover spring 5,HULL,steel,ring
+P0688,WHEEL_R1 coilover spring 6,HULL,steel,ring
+P0689,WHEEL_R1 coilover spring 7,HULL,steel,ring
+P0690,WHEEL_R2 link fore,HULL,wheelwell,beam
+P0691,WHEEL_R2 link aft,HULL,wheelwell,beam
+P0692,WHEEL_R2 coilover body,HULL,olive_dark,beam
+P0693,WHEEL_R2 coilover rod,HULL,steel,beam
+P0694,WHEEL_R2 coilover spring 0,HULL,steel,ring
+P0695,WHEEL_R2 coilover spring 1,HULL,steel,ring
+P0696,WHEEL_R2 coilover spring 2,HULL,steel,ring
+P0697,WHEEL_R2 coilover spring 3,HULL,steel,ring
+P0698,WHEEL_R2 coilover spring 4,HULL,steel,ring
+P0699,WHEEL_R2 coilover spring 5,HULL,steel,ring
+P0700,WHEEL_R2 coilover spring 6,HULL,steel,ring
+P0701,WHEEL_R2 coilover spring 7,HULL,steel,ring
+P0702,WHEEL_R3 link fore,HULL,wheelwell,beam
+P0703,WHEEL_R3 link aft,HULL,wheelwell,beam
+P0704,WHEEL_R3 coilover body,HULL,olive_dark,beam
+P0705,WHEEL_R3 coilover rod,HULL,steel,beam
+P0706,WHEEL_R3 coilover spring 0,HULL,steel,ring
+P0707,WHEEL_R3 coilover spring 1,HULL,steel,ring
+P0708,WHEEL_R3 coilover spring 2,HULL,steel,ring
+P0709,WHEEL_R3 coilover spring 3,HULL,steel,ring
+P0710,WHEEL_R3 coilover spring 4,HULL,steel,ring
+P0711,WHEEL_R3 coilover spring 5,HULL,steel,ring
+P0712,WHEEL_R3 coilover spring 6,HULL,steel,ring
+P0713,WHEEL_R3 coilover spring 7,HULL,steel,ring
+P0714,WHEEL_R4 link fore,HULL,wheelwell,beam
+P0715,WHEEL_R4 link aft,HULL,wheelwell,beam
+P0716,WHEEL_R4 coilover body,HULL,olive_dark,beam
+P0717,WHEEL_R4 coilover rod,HULL,steel,beam
+P0718,WHEEL_R4 coilover spring 0,HULL,steel,ring
+P0719,WHEEL_R4 coilover spring 1,HULL,steel,ring
+P0720,WHEEL_R4 coilover spring 2,HULL,steel,ring
+P0721,WHEEL_R4 coilover spring 3,HULL,steel,ring
+P0722,WHEEL_R4 coilover spring 4,HULL,steel,ring
+P0723,WHEEL_R4 coilover spring 5,HULL,steel,ring
+P0724,WHEEL_R4 coilover spring 6,HULL,steel,ring
+P0725,WHEEL_R4 coilover spring 7,HULL,steel,ring
+P0726,radio ventilation -1 0,INTERIOR,vent,box
+P0727,radio ventilation -1 1,INTERIOR,vent,box
+P0728,radio ventilation -1 2,INTERIOR,vent,box
+P0729,radio ventilation -1 3,INTERIOR,vent,box
+P0730,radio status -1,INTERIOR,control_amber,box
+P0731,troop monitor -1,INTERIOR,black,mesh
+P0732,troop display -1,INTERIOR,screen,box
+P0733,radio ventilation 1 0,INTERIOR,vent,box
+P0734,radio ventilation 1 1,INTERIOR,vent,box
+P0735,radio ventilation 1 2,INTERIOR,vent,box
+P0736,radio ventilation 1 3,INTERIOR,vent,box
+P0737,radio status 1,INTERIOR,control_amber,box
+P0738,troop monitor 1,INTERIOR,black,mesh
+P0739,troop display 1,INTERIOR,screen,box
+P0740,cabin panel seam -1 0,INTERIOR,vent,box
+P0741,cabin panel fastener -1 0 1.43,INTERIOR,steel,cylinder
+P0742,cabin panel fastener -1 0 2.3,INTERIOR,steel,cylinder
+P0743,cabin panel seam -1 1,INTERIOR,vent,box
+P0744,cabin panel fastener -1 1 1.43,INTERIOR,steel,cylinder
+P0745,cabin panel fastener -1 1 2.3,INTERIOR,steel,cylinder
+P0746,cabin panel seam -1 2,INTERIOR,vent,box
+P0747,cabin panel fastener -1 2 1.43,INTERIOR,steel,cylinder
+P0748,cabin panel fastener -1 2 2.3,INTERIOR,steel,cylinder
+P0749,cabin panel seam -1 3,INTERIOR,vent,box
+P0750,cabin panel fastener -1 3 1.43,INTERIOR,steel,cylinder
+P0751,cabin panel fastener -1 3 2.3,INTERIOR,steel,cylinder
+P0752,cabin panel seam -1 4,INTERIOR,vent,box
+P0753,cabin panel fastener -1 4 1.43,INTERIOR,steel,cylinder
+P0754,cabin panel fastener -1 4 2.3,INTERIOR,steel,cylinder
+P0755,cabin panel seam -1 5,INTERIOR,vent,box
+P0756,cabin panel fastener -1 5 1.43,INTERIOR,steel,cylinder
+P0757,cabin panel fastener -1 5 2.3,INTERIOR,steel,cylinder
+P0758,cabin panel seam -1 6,INTERIOR,vent,box
+P0759,cabin panel fastener -1 6 1.43,INTERIOR,steel,cylinder
+P0760,cabin panel fastener -1 6 2.3,INTERIOR,steel,cylinder
+P0761,cabin panel seam 1 0,INTERIOR,vent,box
+P0762,cabin panel fastener 1 0 1.43,INTERIOR,steel,cylinder
+P0763,cabin panel fastener 1 0 2.3,INTERIOR,steel,cylinder
+P0764,cabin panel seam 1 1,INTERIOR,vent,box
+P0765,cabin panel fastener 1 1 1.43,INTERIOR,steel,cylinder
+P0766,cabin panel fastener 1 1 2.3,INTERIOR,steel,cylinder
+P0767,cabin panel seam 1 2,INTERIOR,vent,box
+P0768,cabin panel fastener 1 2 1.43,INTERIOR,steel,cylinder
+P0769,cabin panel fastener 1 2 2.3,INTERIOR,steel,cylinder
+P0770,cabin panel seam 1 3,INTERIOR,vent,box
+P0771,cabin panel fastener 1 3 1.43,INTERIOR,steel,cylinder
+P0772,cabin panel fastener 1 3 2.3,INTERIOR,steel,cylinder
+P0773,cabin panel seam 1 4,INTERIOR,vent,box
+P0774,cabin panel fastener 1 4 1.43,INTERIOR,steel,cylinder
+P0775,cabin panel fastener 1 4 2.3,INTERIOR,steel,cylinder
+P0776,cabin panel seam 1 5,INTERIOR,vent,box
+P0777,cabin panel fastener 1 5 1.43,INTERIOR,steel,cylinder
+P0778,cabin panel fastener 1 5 2.3,INTERIOR,steel,cylinder
+P0779,cabin panel seam 1 6,INTERIOR,vent,box
+P0780,cabin panel fastener 1 6 1.43,INTERIOR,steel,cylinder
+P0781,cabin panel fastener 1 6 2.3,INTERIOR,steel,cylinder
+P0782,ramp door rebate -1,RAMP,olive_dark,box
+P0783,ramp door rebate 1,RAMP,olive_dark,box
+P0784,ramp door lower rebate,RAMP,olive_dark,box
+P0785,actuator upper pin -1,HULL,steel,cylinder
+P0786,actuator lower pin -1,RAMP,steel,cylinder
+P0787,actuator upper pin 1,HULL,steel,cylinder
+P0788,actuator lower pin 1,RAMP,steel,cylinder
+P0789,ramp floodlight case,HULL,black,box
+P0790,ramp floodlight lens,HULL,ramp_lamp,box
+P0791,ramp floodlight mount -1,HULL,steel,beam
+P0792,ramp floodlight mount 1,HULL,steel,beam
