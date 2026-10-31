@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "mod_version": "0.7.0-preview.135-vehicle-render",
+  "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\vehicle-render-final\\interstice-0.7.0-preview.135-vehicle-render.jar",
+  "jar_sha256": "2d5ea5554bcfb89e4a7442233614b46aac9d74e0c2fd3e5d9c1e6629798cf729",
+  "base_jar_sha256": "a155305e779aa1344a4efbdb6c37b3e0579a95d35d99dd79d538b34c2088f877",
+  "changed_entries": [
+    "META-INF/neoforge.mods.toml",
+    "pro/erez/interstice/client/EitanCameras.class",
+    "pro/erez/interstice/client/EitanClient.class",
+    "pro/erez/interstice/client/EitanRenderer.class",
+    "pro/erez/interstice/client/SkatClient$Bridge.class",
+    "pro/erez/interstice/client/EitanCameras$Monitor.class",
+    "pro/erez/interstice/client/EitanCameras$Control.class",
+    "pro/erez/interstice/client/VehicleRenderVisibility.class"
+  ],
+  "geometry_and_resources_unchanged": true,
+  "server_classes_unchanged": true,
+  "native": {
+    "off": {
+      "path": ".verification\\eitan-drive-network-render-off-r4\\result.json",
+      "sha256": "ef82e79d4420c063386bea50387c3404fb8301b402c6856cb04ab295584351a8",
+      "driver_distance_m": 26.563460254444347,
+      "peak_m_s": 7.05445671081543,
+      "dh_loaded": true,
+      "sable_udp": true,
+      "complementary": false,
+      "render_probe": {
+        "visible_main_draws": 139,
+        "offscreen_monitor_checks": 0,
+        "offscreen_capture_grace_frames": 14,
+        "hidden_monitor_captures": 0,
+        "enlarged_panel_captures": 60,
+        "resumed_driver_captures": 62
+      },
+      "driver_image": {
+        "passed": true,
+        "path": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\eitan-drive-network-render-off-r4\\studioEitanNetwork\\screenshots\\eitan-network-driver.png",
+        "sha256": "3d029853ed066e59f869d5d549b567c66c0d71725a507a5f8074d804506a7f0f",
+        "dashboard_green_fraction": 0.0,
+        "roi_pixels": [
+          576,
+          464,
+          1152,
+          637
+        ],
+        "scope": "Fixed driver pose over the owned grass-pad scene; does not certify arbitrary scenes."
+      }
+    },
+    "on": {
+      "path": ".verification\\eitan-drive-network-render-on-r2\\result.json",
+      "sha256": "6f4cfda1bd9ca9ce839a93aee9ac8847fb3de08e02d0f2c2c233b900e464adbc",
+      "driver_distance_m": 26.171895613425384,
+      "peak_m_s": 6.984416484832764,
+      "dh_loaded": true,
+      "sable_udp": true,
+      "complementary": true,
+      "render_probe": {
+        "visible_main_draws": 61,
+        "offscreen_monitor_checks": 0,
+        "offscreen_capture_grace_frames": 15,
+        "hidden_monitor_captures": 0,
+        "enlarged_panel_captures": 72,
+        "resumed_driver_captures": 67
+      },
+      "driver_image": {
+        "passed": true,
+        "path": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\eitan-drive-network-render-on-r2\\studioEitanNetwork\\screenshots\\eitan-network-driver.png",
+        "sha256": "f0e737e5e0b5ed8291043ded526fbe452b75a4cc55d27f587b8f059336221e23",
+        "dashboard_green_fraction": 0.0,
+        "roi_pixels": [
+          576,
+          464,
+          1152,
+          637
+        ],
+        "scope": "Fixed driver pose over the owned grass-pad scene; does not certify arbitrary scenes."
+      }
+    }
+  },
+  "visual_gate_passed": true,
+  "changed_class_sha256": {
+    "pro/erez/interstice/client/EitanCameras.class": "f33e637f69e799f08ccfdb13cec10a23e4e35323c2bdea26c9eeecfb0eb75594",
+    "pro/erez/interstice/client/EitanClient.class": "92880d1ce7cf3b20b9cb43e6e0728374ef6f314d8dc9d70e5fede605c8537664",
+    "pro/erez/interstice/client/EitanRenderer.class": "407fc8358ef9685433938ff6d6b36ed2b7111e401bad629de0cc0e1c041d3268",
+    "pro/erez/interstice/client/SkatClient$Bridge.class": "f3e3feeb66d1a60825502cce11bfa33d2d98695589b5cd3a570b51f8401012da",
+    "pro/erez/interstice/client/EitanCameras$Monitor.class": "a7f515a75c4ad4ad806eccb4cec9b35954c433f3db8eb081c05d18d752e9bb30",
+    "pro/erez/interstice/client/EitanCameras$Control.class": "dc1e55f4aa4bc2568f30a1dda44da6f88e14d5c1e53f3350c780a950b32472dc",
+    "pro/erez/interstice/client/VehicleRenderVisibility.class": "4516124d8d6c1071558e1a3ca1c2c28b6d5a3d253f0439c3e3f034b8f7f5f845"
+  },
+  "visible_camera_resolution": [
+    1920,
+    480
+  ],
+  "maximum_visible_capture_fps": 30,
+  "textures_and_graphics_options_changed": false,
+  "physics_and_gameplay_changed": false,
+  "scope": "One real driver over TCP/UDP per run; controlled monitor visibility, not ten-player capacity.",
+  "legacy_counter_note": "visible_main_draws in these stored native reports counts successful monitor frustum checks, not mesh draw calls."
+}

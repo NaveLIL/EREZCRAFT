@@ -912,6 +912,7 @@ neoForge.runs {
             if (kind == 'Eitan') { systemProperty 'interstice.eitanPreview','true'; jvmArgument '-XX:ActiveProcessorCount=4' }
             if (kind == 'EitanWorkstation') { systemProperty 'interstice.eitanWorkstationPhase',project.providers.gradleProperty('eitanWorkstationPhase').getOrElse('create'); systemProperty 'interstice.eitanExteriorR9',project.providers.gradleProperty('eitanExteriorR9').getOrElse('false'); jvmArgument '-XX:ActiveProcessorCount=4' }
             if (kind == 'EitanDrive') { systemProperty 'interstice.eitanOwnerHandoff',project.providers.gradleProperty('eitanOwnerHandoff').getOrElse('false'); systemProperty 'interstice.eitanPhase',project.providers.gradleProperty('eitanPhase').getOrElse('chassis'); jvmArgument '-XX:ActiveProcessorCount=4' }
+            if (kind == 'EitanNetwork') { systemProperty 'interstice.vehicleShaders',project.providers.gradleProperty('vehicleShaders').getOrElse('false'); systemProperty 'interstice.vehicleBaseline',project.providers.gradleProperty('vehicleBaseline').getOrElse('false') }
             if (kind == 'MarineAe2') systemProperty 'interstice.marinePhase', project.providers.gradleProperty('marinePhase').getOrElse('create')
             if (kind == 'MarineAe2' && (project.providers.gradleProperty('marinePhase').getOrElse('create') == 'vessel' || project.providers.gradleProperty('marinePhase').getOrElse('create').startsWith('wholeme-'))) systemProperty 'interstice.ne01Preview', 'true'
             if (kind == 'MarineAe2' && project.providers.gradleProperty('marinePhase').getOrElse('create').startsWith('wholeme-')) systemProperty 'interstice.ne01MePreview', 'true'
@@ -1352,6 +1353,7 @@ tasks.named('runProgressionReload') {
             if(runName=='studioEitanWorkstation') { new File(target,'options.txt').text=new File(target,'options.txt').text.replace('renderDistance:3','renderDistance:8')+'graphicsMode:2\nfov:0.0\nviewBobbing:false\n'; new File(target,'config/iris.properties').text='enableShaders=false\nshaderPack=ComplementaryReimagined_r5.9.3.zip\n' }
             if(runName=='studioShowcase') { new File(target,'options.txt').text += 'renderDistance:10\nsimulationDistance:6\ngamma:1.0\ngraphicsMode:2\nfov:0.0\n'; new File(target,'config/iris.properties').text='enableShaders=false\nshaderPack=ComplementaryReimagined_r5.9.3.zip\n' }
             new File(target,'config/fml.toml').text='earlyWindowControl = false\n'
+            if(runName=='studioEitanNetwork') new File(target,'config/iris.properties').text='enableShaders='+providers.gradleProperty('vehicleShaders').getOrElse('false')+'\nshaderPack=ComplementaryReimagined_r5.9.3.zip\n'
         }
     }
 } }

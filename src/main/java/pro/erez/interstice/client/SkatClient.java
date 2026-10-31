@@ -61,7 +61,7 @@ public final class SkatClient {
     private static final class Bridge implements BlockEntityRenderer<SkatHelmEntity>{
         Bridge(BlockEntityRendererProvider.Context context){}
         @Override public void render(SkatHelmEntity entity,float dt,PoseStack stack,MultiBufferSource buffers,int light,int overlay){
-            var frustum=Minecraft.getInstance().levelRenderer.getFrustum();var local=getRenderBoundingBox(entity);var body=dev.ryanhcode.sable.Sable.HELPER.getContaining(entity);net.minecraft.world.phys.AABB bounds=null;for(double x:new double[]{local.minX,local.maxX})for(double y:new double[]{local.minY,local.maxY})for(double z:new double[]{local.minZ,local.maxZ}){var p=new org.joml.Vector3d(x,y,z);if(body instanceof dev.ryanhcode.sable.sublevel.ClientSubLevel client)client.renderPose(dt).transformPosition(p);var point=new net.minecraft.world.phys.AABB(p.x,p.y,p.z,p.x,p.y,p.z);bounds=bounds==null?point:bounds.minmax(point);}if(frustum!=null&&!frustum.isVisible(bounds))return;
+            if(!VehicleRenderVisibility.visible(entity,dt,getRenderBoundingBox(entity)))return;
             stack.pushPose();stack.translate(0,-4,6);
             for(int side:new int[]{-1,1}){stack.pushPose();double hinge=.5+side*.94;stack.translate(hinge,4.01,-2.32);stack.mulPose(com.mojang.math.Axis.YP.rotationDegrees(side*90*entity.door(dt)));stack.translate(-hinge,-4.01,2.32);draw(side<0?"door_port":"door_starboard",stack,buffers,light,overlay);stack.popPose();}
             stack.translate(.5,4.1,9.3);

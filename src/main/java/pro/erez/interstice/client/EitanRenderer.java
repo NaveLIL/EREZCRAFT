@@ -35,7 +35,7 @@ public final class EitanRenderer implements BlockEntityRenderer<EitanController>
             else{int channel=EitanData.CHANNELS.indexOf(name);if(name.equals("RAMP_DOOR"))hinge(stack,"RAMP",fraction(c,0,partial));if(channel>=0)hinge(stack,name,fraction(c,channel,partial));}
             var baked=EitanVehicleModels.bone(name);Minecraft.getInstance().getBlockRenderer().getModelRenderer().renderModel(stack.last(),buffers.getBuffer(RenderType.solid()),null,baked,1,1,1,light,overlay);stack.popPose();
         }
-        EitanCameras.displays(c,stack,buffers);stack.popPose();
+        EitanCameras.displays(c,partial,stack,buffers);stack.popPose();
     }
     @Override public boolean shouldRenderOffScreen(EitanController c){return true;}
     @Override public net.minecraft.world.phys.AABB getRenderBoundingBox(EitanController c){return new net.minecraft.world.phys.AABB(c.origin()).inflate(7);}
