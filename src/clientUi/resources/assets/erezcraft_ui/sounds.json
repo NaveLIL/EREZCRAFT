@@ -1,0 +1,92 @@
+{
+  "vehicle.engine_idle": {
+    "subtitle": "subtitles.erezcraft_ui.vehicle_engine",
+    "sounds": [
+      {
+        "name": "erezcraft_ui:vehicle/engine_idle",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "vehicle.engine_load": {
+    "subtitle": "subtitles.erezcraft_ui.vehicle_engine",
+    "sounds": [
+      {
+        "name": "erezcraft_ui:vehicle/engine_load",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "vehicle.engine_start": {
+    "subtitle": "subtitles.erezcraft_ui.vehicle_engine",
+    "sounds": [
+      {
+        "name": "erezcraft_ui:vehicle/engine_start",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "vehicle.engine_stop": {
+    "subtitle": "subtitles.erezcraft_ui.vehicle_engine",
+    "sounds": [
+      {
+        "name": "erezcraft_ui:vehicle/engine_stop",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "vehicle.tyres": {
+    "subtitle": "subtitles.erezcraft_ui.vehicle_tyres",
+    "sounds": [
+      {
+        "name": "erezcraft_ui:vehicle/tyres",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "vehicle.hydraulic": {
+    "subtitle": "subtitles.erezcraft_ui.vehicle_hydraulic",
+    "sounds": [
+      {
+        "name": "erezcraft_ui:vehicle/hydraulic",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "vehicle.hinge": {
+    "subtitle": "subtitles.erezcraft_ui.vehicle_hinge",
+    "sounds": [
+      {
+        "name": "erezcraft_ui:vehicle/hinge",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "vehicle.latch": {
+    "subtitle": "subtitles.erezcraft_ui.vehicle_latch",
+    "sounds": [
+      {
+        "name": "erezcraft_ui:vehicle/latch",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "vehicle.radio": {
+    "subtitle": "subtitles.erezcraft_ui.vehicle_radio",
+    "sounds": [
+      {
+        "name": "erezcraft_ui:vehicle/radio_carrier",
+        "stream": true,
+        "attenuation_distance": 24
+      }
+    ]
+  }
+}

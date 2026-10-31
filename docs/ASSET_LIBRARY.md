@@ -319,3 +319,8 @@ M15 добавляет ещё три палитры готовых изобра�
 ## Эйтан E01-R10 — отделка салона
 
 По прямым замечаниям владельца добавлены авторские одноцветные по палитре матовые/тканевые поверхности с мелким контрастом, 64×64, и отдельный непрозрачный материал прожектора16×16. Генератор `tools/GenerateEitanInterior.java` воспроизводит их без сторонних пикселей. Камуфляж R9 побайтно сохранён. Текущие изменённые материалы и SHA256: `assets/interstice/provenance/eitan-materials-r10.json`; R9 описывает предыдущие однотонные PNG. Проверка `tools/VerifyEitanInterior.py` проверяет импорт и неизменность наружной окраски.
+
+
+## Звуки Eitan и радио — alpha.38
+
+Двигатель pgi/IDLE_ENGINE_001.ogg, CC0, официальный HQ preview; исходник в art/audio/eitan-v1. Авторские процедурные эффекты EREZ Dev: tools/vehicle-audio/BuildSounds.py. Девять mono OGG/130274байта, происхождение/изменения/SHA256: src/clientUi/resources/assets/erezcraft_ui/provenance/vehicle_audio.json. JLayer1.0.1 оригинальный nested JAR; LGPL2.1, notice и исходники в META-INF/licenses. Музыка не включается в артефакты и не сохраняется. [Проверки и источники](VEHICLE_AUDIO.md).

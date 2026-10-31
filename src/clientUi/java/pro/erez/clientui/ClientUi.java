@@ -19,6 +19,8 @@ public final class ClientUi {
     public static final ModConfigSpec.BooleanValue VEHICLE_UI;
     public static final ModConfigSpec.BooleanValue DISCORD_PRESENCE;
     public static final ModConfigSpec.BooleanValue DISCORD_DETAILS;
+    public static final ModConfigSpec.BooleanValue VEHICLE_SOUNDS,VEHICLE_RADIO;
+    public static final ModConfigSpec.DoubleValue VEHICLE_SOUND_VOLUME,RADIO_VOLUME;
     static {
         var builder = new ModConfigSpec.Builder();
         COMPACT_TAB = builder.comment("Use the compact EREZCRAFT player list. Disable to restore vanilla Tab.",
@@ -30,6 +32,10 @@ public final class ClientUi {
         VEHICLE_UI=builder.comment("Use the approved vehicle panels and compact HUD.").translation("config.erezcraft_ui.vehicleUi").define("vehicleUi",true);
         DISCORD_PRESENCE=builder.comment("Show EREZCRAFT in the running Discord desktop client's activity.").translation("config.erezcraft_ui.discordPresence").define("discordPresence",true);
         DISCORD_DETAILS=builder.comment("Include current activity, dimension and official-server online count. No coordinates, player names or private server addresses are shared.").translation("config.erezcraft_ui.discordDetails").define("discordDetails",true);
+        VEHICLE_SOUNDS=builder.comment("Spatial engine, tyre and mechanism sounds.").translation("config.erezcraft_ui.vehicleSounds").define("vehicleSounds",true);
+        VEHICLE_SOUND_VOLUME=builder.translation("config.erezcraft_ui.vehicleSoundVolume").defineInRange("vehicleSoundVolume",.65,0.,1.);
+        VEHICLE_RADIO=builder.comment("Allow vehicle radio. The shared Voice Chat relay is used when supported by the server; direct reception is the compatibility fallback. Off by default on each vehicle.").translation("config.erezcraft_ui.vehicleRadio").define("vehicleRadio",true);
+        RADIO_VOLUME=builder.translation("config.erezcraft_ui.radioVolume").defineInRange("radioVolume",.45,0.,1.);
         SPEC = builder.build();
     }
     public ClientUi(ModContainer container) {

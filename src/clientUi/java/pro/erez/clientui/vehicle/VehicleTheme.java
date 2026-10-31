@@ -13,7 +13,7 @@ import pro.erez.interstice.client.*;
 public final class VehicleTheme {
     public static String tr(String key,Object... args){return I18n.get("vehicle.erezcraft_ui."+key,args);}
     public static boolean managed(Screen s){
-        return ClientUi.vehicleEnabled()&&(s instanceof EitanScreen||s instanceof SkatLightingScreen||s instanceof SkatCargoPanelScreen||s instanceof VehicleAccessScreen);
+        return ClientUi.vehicleEnabled()&&(s instanceof EitanScreen||s instanceof pro.erez.clientui.audio.RadioScreen||s instanceof SkatLightingScreen||s instanceof SkatCargoPanelScreen||s instanceof VehicleAccessScreen);
     }
     public static void panel(GuiGraphics g,VehicleLayout.Rect r){panel(g,r,BrandAssets.PANEL);}
     public static void panel(GuiGraphics g,VehicleLayout.Rect r,int fill){g.fill(r.x(),r.y(),r.right(),r.bottom(),fill);g.renderOutline(r.x(),r.y(),r.width(),r.height(),BrandAssets.EDGE);}

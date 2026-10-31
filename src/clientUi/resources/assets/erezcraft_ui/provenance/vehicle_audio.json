@@ -1,0 +1,75 @@
+{
+  "engine_source": {
+    "author": "pgi",
+    "title": "IDLE_ENGINE_001.ogg",
+    "page": "https://freesound.org/people/pgi/sounds/216563/",
+    "license": "CC0-1.0",
+    "source_sha256": "6a10cde6d896b79a59a9f41a768ac33dd407b26544605c293a625b64c07a3ecc",
+    "adaptations": [
+      "mono",
+      "seam smoothing",
+      "EQ",
+      "normalization",
+      "Vorbis encoding",
+      "start/stop layers"
+    ]
+  },
+  "other_effects": "Original deterministic DSP by EREZ Dev, tools/vehicle-audio/BuildSounds.py",
+  "radio": "Live streams are never packaged, recorded or redistributed.",
+  "files": {
+    "engine_idle": {
+      "seconds": 1.9275510204081632,
+      "channels": 1,
+      "sha256": "68f37f96aa3068ae2e2e9803f145e6c42f5e3888a07d26abe2457486718b8966",
+      "bytes": 21360
+    },
+    "engine_load": {
+      "seconds": 1.8975510204081634,
+      "channels": 1,
+      "sha256": "3becb8b68e6ed0b013075cbe0fbc9983fd710374ef5fa3a7a505470c983fd637",
+      "bytes": 20236
+    },
+    "engine_start": {
+      "seconds": 1.1499773242630384,
+      "channels": 1,
+      "sha256": "b9bc240156e2b1ef05138829d97007aa998c1dff827ee33f590a5bea765d339b",
+      "bytes": 13880
+    },
+    "engine_stop": {
+      "seconds": 0.85,
+      "channels": 1,
+      "sha256": "97cecd50d0c48ffa425d543089c14def93e569c616573e9e1fad604791eb8fcc",
+      "bytes": 10576
+    },
+    "tyres": {
+      "seconds": 1.97,
+      "channels": 1,
+      "sha256": "07a8a2445e3d4784ee51e8d50691af275c5d6f7bc1cf0654519eee06e4630731",
+      "bytes": 20517
+    },
+    "hydraulic": {
+      "seconds": 1.97,
+      "channels": 1,
+      "sha256": "80be1c2efbff05c3f3b750606f9032d686a7e9668ef09ef102108e0f9c333d3e",
+      "bytes": 22866
+    },
+    "hinge": {
+      "seconds": 0.8,
+      "channels": 1,
+      "sha256": "a2f74e3ccc770ebd3730327c9413c45b20d02b6a1bdf0e3e2f43320122adfbc3",
+      "bytes": 11645
+    },
+    "latch": {
+      "seconds": 0.25,
+      "channels": 1,
+      "sha256": "545c67fe16d7ed4d9473e2fcce10e80cfba51d5296868bf6912b0c7c24917f40",
+      "bytes": 5235
+    },
+    "radio_carrier": {
+      "seconds": 0.1,
+      "channels": 1,
+      "sha256": "a7790d9fb347db637152b4a243e6099a9a8ec388e9f85362514b4183d0eefcf7",
+      "bytes": 3959
+    }
+  }
+}

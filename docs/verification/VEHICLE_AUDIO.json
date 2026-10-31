@@ -1,0 +1,287 @@
+{
+  "native": {
+    "dh_loaded": true,
+    "core_version": "0.7.0-preview.140-vehicle-radio",
+    "phase": 20,
+    "screenshots": [
+      "svc-radio-playing.png",
+      "svc-radio-after-reload.png"
+    ],
+    "engine_and_hydraulics_preserved": true,
+    "shared_static_cabin_audio": true,
+    "direct_client_stream_not_started": true,
+    "first_preset_nonzero_pcm": 51506,
+    "personal_volume_scales_only_radio": true,
+    "no_listeners_stops_decoder_and_encoder": true,
+    "unmute_reconnects": true,
+    "outside_locational_audio_without_duplicate_cabin": true,
+    "strict_24m_range_and_fetch_shutdown": true,
+    "range_return_and_remount_resume": true,
+    "both_shared_presets": true,
+    "second_preset_nonzero_pcm": 210654,
+    "resource_reload_recovers_engine_and_keeps_radio": true,
+    "station_off_releases_sources": true,
+    "engine_shutdown_releases_loops": true,
+    "maximum_station_decoders": 1,
+    "received_nonzero_pcm": 3147821,
+    "radio_openal_events": 3454,
+    "not_survival_or_ten_player_capacity": true,
+    "passed": true,
+    "error": "",
+    "shutdown_settle": {
+      "purpose": "svc-service-shutdown",
+      "server_tick": 1242,
+      "elapsed_actual_server_ticks": 301,
+      "stable_actual_server_ticks": 0,
+      "holders_checked": 1226,
+      "generation_ref_count": 0,
+      "save_futures_pending": 0,
+      "holders_not_ready_for_saving": 1,
+      "pending_generation_tasks": 0,
+      "save_futures_failed": 0,
+      "timed_out": true,
+      "non_quiet_examples": [
+        {
+          "dimension": "minecraft:overworld",
+          "chunk": "[1280064, 1280064]",
+          "generation_refs": 0,
+          "save_done": true
+        }
+      ]
+    },
+    "candidate_sha256": "8f8a958060c4112ee2342e68dcde89c0c94313c6b450d08accefbdedfc879452",
+    "source_sequence": 37,
+    "full_pack_jars": 81,
+    "owner_profile_used": false,
+    "controls_byte_identical_to_comparative_test": true,
+    "control_scope": "vehicle-native-audio-r4",
+    "comparison_scope": "vehicle-native-audio-r9",
+    "native_scope": "vehicle-native-svc-r2",
+    "game_server_changed": false
+  },
+  "settings": {
+    "passed": true,
+    "audio_survived_native_client": true,
+    "owner_source_sha256_unchanged": true,
+    "owner_options_sha256": "e631d3a2c9d084c7ceffd7247c16888f45f72826b24da0cebf38001d682487a7",
+    "sound_keys": 11,
+    "owner_options_written": false
+  },
+  "cold_save": {
+    "passed": true,
+    "sha256": "4f1c7d44fd083d24149ba0bdf8a4dd856b28ff3df88ef87c7c1a3718aae26dbf",
+    "dh_loaded": true,
+    "cold_station": 2,
+    "body_owner_fuel_anchor_preserved": true,
+    "probe_stopped": true,
+    "production_changed": false
+  },
+  "category_codec": {
+    "passed": true,
+    "actual_svc_codec_roundtrip": true,
+    "overlong_name_disconnect_reproduced": true
+  },
+  "decoder": {
+    "passed": true,
+    "assertions": 8174,
+    "layout_cases": 48,
+    "fixed_pcm_ring_bytes": 264600,
+    "live_stations": [
+      {
+        "decoded_samples": 145152,
+        "nonzero_samples": 13086,
+        "max_audio_read_ms": 0.4146,
+        "station": 1,
+        "closed": true
+      },
+      {
+        "decoded_samples": 145152,
+        "nonzero_samples": 12809,
+        "max_audio_read_ms": 0.2066,
+        "station": 2,
+        "closed": true
+      }
+    ],
+    "network_on_audio_thread": false,
+    "music_saved_to_disk": false
+  },
+  "voice_filter": {
+    "passed": true,
+    "cases": 20,
+    "ordinary_static_and_locational_voice_untouched": true,
+    "only_radio_family_pcm_scaled": true,
+    "actual_svc_event_interfaces": true,
+    "microphone_not_opened": true
+  },
+  "comparison": {
+    "nested_mp3_library_loaded": true,
+    "dh_loaded": true,
+    "phase": 25,
+    "owner_profile_used": false,
+    "screenshots": [
+      "eitan-radio-playing.png"
+    ],
+    "engine_openal_loops": 2,
+    "real_dashboard_clicks": true,
+    "hydraulic_openal_loop": true,
+    "inline_server_feedback": "Сначала закройте дверь и поднимите аппарель",
+    "centered_interior_engine": true,
+    "mixed_roof_group_closes": true,
+    "mechanical_one_shots": 7,
+    "centered_interior_radio": true,
+    "live_radio_samples": 825984,
+    "radio_openal_active": true,
+    "direct_frame_times": {
+      "frames": 628,
+      "p50_ms": 23.1243,
+      "p95_ms": 40.2453,
+      "average_ms": 23.875888057324843
+    },
+    "second_station_openal_active": true,
+    "moving_speed_mps": 3.9179006,
+    "idle_audio_rpm": 720.2061,
+    "moving_audio_rpm": 1967.5146,
+    "cockpit_jade_suppressed": true,
+    "duplicate_hud_and_aim_hint_suppressed": true,
+    "narrow_gui_width": 342,
+    "loops_stop_on_shutdown": true,
+    "maximum_audio_vehicles": 1,
+    "passed": true,
+    "error": "",
+    "shutdown_settle": {
+      "purpose": "vehicle-audio-shutdown",
+      "server_tick": 1399,
+      "elapsed_actual_server_ticks": 301,
+      "stable_actual_server_ticks": 0,
+      "holders_checked": 1226,
+      "generation_ref_count": 0,
+      "save_futures_pending": 0,
+      "holders_not_ready_for_saving": 1,
+      "pending_generation_tasks": 0,
+      "save_futures_failed": 0,
+      "timed_out": true,
+      "non_quiet_examples": [
+        {
+          "dimension": "minecraft:overworld",
+          "chunk": "[1280064, 1280064]",
+          "generation_refs": 0,
+          "save_done": true
+        }
+      ]
+    },
+    "radio_only": true,
+    "physical_input_disabled_in_owned_test_only": true,
+    "svc_diagnostics": {
+      "encoded_frames": 199,
+      "encoded_bytes": 22550,
+      "player_running": true,
+      "stream_status": "playing",
+      "mp3_samples": 283392,
+      "pcm_buffer": 264600,
+      "received_packets": 199,
+      "received_nonzero_samples": 164873,
+      "openal_sources": 204,
+      "source_position": "-0.004179076395851342,101.60738258605257,0.01544692437744044",
+      "player_position": "(-0.606433078634883, 100.77669451133437, -1.8957380047454944)",
+      "players_in_range": 1,
+      "voice_connection_present": true,
+      "channel_closed": false
+    },
+    "svc_frame_times": {
+      "frames": 843,
+      "p50_ms": 16.2285,
+      "p95_ms": 27.9503,
+      "average_ms": 17.799724792408067
+    },
+    "svc_received_pcm_samples": 810917,
+    "svc_openal_sources": 877,
+    "svc_opus_kbit_per_sec": 49.906422018348614,
+    "svc_encode_ms_per_second": 7.736983944954128,
+    "svc_first_packet_latency_ms": 17.0598,
+    "svc_outside_range_packets_stop": true,
+    "svc_emitter_moves_and_resumes": true,
+    "resource_reload_audio_recovered": true,
+    "not_survival_or_server_capacity": true,
+    "candidate_sha256": "be83854ec2092460975e5009d6c87927ca5e7b93335125f1340d40b55cdf6a86",
+    "source_sequence": 37,
+    "full_pack_jars": 81,
+    "scopes": {
+      "controls_and_cockpit": "vehicle-native-audio-r4",
+      "paired_radio_and_resource_reload": "vehicle-native-audio-r9"
+    },
+    "individual_scope_notes": "Controls passed before an isolated prototype category validation failure. Corrected protocol and radio comparison passed in a separate fresh process with the identical production JAR.",
+    "game_server_changed": false
+  },
+  "publication": {
+    "sourceSequence": 37,
+    "sequence": 38,
+    "releaseId": "techmagic-0-1-0-alpha-38-vehicle-audio",
+    "oldCatalogSha256": "0331beea953bbbbc3d3fa8e48d292c45424ce7abb26342ba846d94eba429ad06",
+    "newCatalogSha256": "7f8dd56e38b30486f9500cb148c2ad55ce192a558f126df2bba6c06fe9c93909",
+    "files": 91,
+    "clientJars": 81,
+    "unchangedBaseFiles": 88,
+    "removed": [
+      "mods/erezcraft-client-ui-0.3.0.jar",
+      "mods/interstice-0.7.0-preview.137-skat-usability.jar"
+    ],
+    "changed": [
+      {
+        "path": "config/erezcraft-pack.json",
+        "size": 189,
+        "sha256": "1d942a785a605f668b986d2aef269704d39369e5159c1dd189c713535549129b",
+        "url": "https://files.erezcraft.com/blobs/1d942a785a605f668b986d2aef269704d39369e5159c1dd189c713535549129b",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/erezcraft-client-ui-0.4.0.jar",
+        "size": 22160504,
+        "sha256": "8f8a958060c4112ee2342e68dcde89c0c94313c6b450d08accefbdedfc879452",
+        "url": "https://files.erezcraft.com/blobs/8f8a958060c4112ee2342e68dcde89c0c94313c6b450d08accefbdedfc879452",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/interstice-0.7.0-preview.140-vehicle-radio.jar",
+        "size": 28497529,
+        "sha256": "4f1c7d44fd083d24149ba0bdf8a4dd856b28ff3df88ef87c7c1a3718aae26dbf",
+        "url": "https://files.erezcraft.com/blobs/4f1c7d44fd083d24149ba0bdf8a4dd856b28ff3df88ef87c7c1a3718aae26dbf",
+        "policy": "managed"
+      }
+    ],
+    "stage": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\vehicle-audio-release",
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "uploaded_files": 5,
+    "uploaded_bytes": 50691676,
+    "game_server_restarted": false,
+    "world_regenerated": false,
+    "player_worlds_replaced": false
+  },
+  "production": {
+    "passed": true,
+    "healthy": true,
+    "version": "0.7.0-preview.140-vehicle-radio",
+    "sha256": "4f1c7d44fd083d24149ba0bdf8a4dd856b28ff3df88ef87c7c1a3718aae26dbf",
+    "server_jars": 69,
+    "other_jars_unchanged": 68,
+    "settings_and_security_preserved": true,
+    "dh_loaded": true,
+    "players": "There are 1 of a max of 10 players online: mrTNT",
+    "tps": "Overworld: 20.000 TPS (12.109 ms/tick)\ninterstice:islands_v3: 20.000 TPS (0.150 ms/tick)\ninterstice:islands_v6: 20.000 TPS (0.063 ms/tick)\ninterstice:chaotic_lab: 20.000 TPS (0.052 ms/tick)\ninterstice:islands_tall: 20.000 TPS (0.045 ms/tick)\ninterstice:islands_v2: 20.000 TPS (0.047 ms/tick)\ninterstice:relief_lab: 20.000 TPS (0.050 ms/tick)\nThe Nether: 20.000 TPS (0.047 ms/tick)\ninterstice:islands: 20.000 TPS (0.042 ms/tick)\ninterstice:islands_v5: 20.000 TPS (0.043 ms/tick)\nThe End: 20.000 TPS (0.045 ms/tick)\ninterstice:islands_v4: 20.000 TPS (0.042 ms/tick)\ninterstice:fluid_lab: 20.000 TPS (0.042 ms/tick)\nSpatial Storage: 20.000 TPS (0.044 ms/tick)\nOverall: 20.000 TPS (13.366 ms/tick)",
+    "worlds_replaced": false
+  },
+  "delivery": {
+    "checked": 91,
+    "old_sequence": 37,
+    "old_ui_and_core_quarantined": 2,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "real_https_ui_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_ui": 1,
+    "repaired_on_update": 3,
+    "repeat_repaired": 0,
+    "sequence": 38
+  }
+}

@@ -17,11 +17,11 @@ public final class VehicleLayout {
         if(wide){
             int x=right.x()+6,y=top+6,bw=(rightWidth-15)/2;
             for(int i=0;i<6;i++)controls.add(new Rect(x+(i%2)*(bw+3),y+(i/2)*42,bw,39));
-            controls.add(new Rect(x,y+138,rightWidth-12,22));controls.add(new Rect(x,y+166,rightWidth-12,22));
+            controls.add(new Rect(x,y+132,rightWidth-12,22));controls.add(new Rect(x,y+160,rightWidth-12,22));controls.add(new Rect(x,y+188,rightWidth-12,22));
             metricsY=bottom-47;
         }else{
             int bw=(leftWidth-12-6)/3,y=bottom-65;
-            for(int i=0;i<8;i++)controls.add(new Rect(m+6+(i%3)*(bw+3),y+(i/3)*21,bw,18));
+            for(int i=0;i<9;i++)controls.add(new Rect(m+6+(i%3)*(bw+3),y+(i/3)*21,bw,18));
             metricsY=y-34;
         }
         Rect metrics=new Rect(m+6,metricsY,leftWidth-12,28),status=new Rect(m+6,metricsY-17,leftWidth-12,14);

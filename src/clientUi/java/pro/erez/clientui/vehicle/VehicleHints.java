@@ -16,7 +16,7 @@ public final class VehicleHints {
     public static String current(){return text;}
     public static void reset(){sampled=-1;text=null;}
     public static void render(GuiGraphics g){
-        var mc=Minecraft.getInstance();if(mc.level==null||mc.player==null||mc.screen!=null||mc.options.hideGui)return;
+        var mc=Minecraft.getInstance();if(mc.level==null||mc.player==null||mc.screen!=null||mc.options.hideGui||CockpitView.pilot())return;
         long tick=mc.level.getGameTime();if(sampled!=tick){sampled=tick;text=resolve();}
         if(text==null)return;
         String key=mc.options.keyUse.getKey().getName().equals("key.mouse.right")?VehicleTheme.tr("right_click"):mc.options.keyUse.getTranslatedKeyMessage().getString();

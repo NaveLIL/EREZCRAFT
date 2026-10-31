@@ -1,0 +1,18 @@
+JLayer 1.0.1 (JavaZoom / JLayer contributors)
+Copyright (c) JavaZoom and the authors identified in the accompanying sources.
+https://www.javazoom.net/javalayer/javalayer.html
+
+The unmodified library is included at META-INF/jarjar/jlayer-1.0.1.jar.
+The source archive is included alongside this notice as jlayer-1.0.1-sources.zip.
+Source: https://repo.maven.apache.org/maven2/javazoom/jlayer/1.0.1/jlayer-1.0.1-sources.jar
+Binary SHA-256: 850508c837454a1b06017c32a36876fae516de1e89a829f725fee1e6dcc52000
+Source SHA-256: ecde410fc8940ab5d8d5a1d5c585870a3a194f4001701e66a27b8dd8cb7b75ce
+
+JLayer source headers permit GNU Library General Public License version 2
+or later. This distribution uses GNU Lesser General Public License 2.1,
+provided in LGPL-2.1.txt. JLayer remains a separate, replaceable nested JAR;
+EREZCRAFT does not modify or shade its classes. No warranty is provided.
+
+Vehicle sounds: the pgi diesel source is CC0; source and adaptation hashes
+are in assets/erezcraft_ui/provenance/vehicle_audio.json. Other mechanical
+effects are original EREZ Dev work. Live radio is not recorded or bundled.

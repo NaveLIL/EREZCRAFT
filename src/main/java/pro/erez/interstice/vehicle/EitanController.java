@@ -25,7 +25,7 @@ public final class EitanController extends BlockEntity {
     public volatile int suspensionStrength=1;
     public volatile float clearanceLift;private float clearanceTarget;
     public volatile double suspensionAnchor=1.1;
-    public int fuelTicks,occupiedMask,blockedMask;
+    public int fuelTicks,occupiedMask,blockedMask,radioStation;public boolean radioHosted;
     private record Boarding(int seat,long expires){}
     private final Map<UUID,Boarding> boarding=new HashMap<>();
     private final EitanWheelEntity[] wheels=new EitanWheelEntity[8];
@@ -67,11 +67,14 @@ public final class EitanController extends BlockEntity {
         target[channel]=open?1:0;collisionCache=null;setChanged();sync();return true;
     }
     public void action(ServerPlayer p,int action,int index){if(!nearby(p)||action!=3&&!VehicleAccess.require(p,this))return;boolean crew=p.getVehicle() instanceof EitanSeatEntity s&&s.matches(this)&&s.seatIndex()<3;
-        if(action==0){if(!crew)return;engine=!engine;if(fuelTicks<=0)message(p,"interstice.eitan.no_fuel");}
-        else if(action==1){if(!crew)return;lights=!lights;}
+        if((action==0||action==1||action==4||action==7)&&!crew){message(p,"interstice.eitan.front_seat_required");return;}
+        if(action==0){engine=!engine;if(fuelTicks<=0)message(p,"interstice.eitan.no_fuel");}
+        else if(action==1){lights=!lights;}
         else if(action==2){if(index>=0&&index<15)mechanism(p,index,target[index]<.5);return;}
+        else if(action==5){if(index>=0&&index<32&&(index&15)<15)mechanism(p,index&15,(index&16)!=0);return;}
         else if(action==3){if(p.getVehicle() instanceof EitanSeatEntity s&&s.matches(this))p.stopRiding();return;}
         else if(action==4){if(!crew)return;parking=!parking;forward=0;lastInput=level.getGameTime();}
+        else if(action==7){if(index<0||index>2)return;radioStation=index;}
         else return;setChanged();sync();
     }
     public InteractionResult interact(Player p,Vec3 point){if(!(p instanceof ServerPlayer player)||!nearby(p)||!VehicleAccess.require(p,this))return InteractionResult.FAIL;
@@ -123,11 +126,12 @@ public final class EitanController extends BlockEntity {
         boolean moving=rideActive||Math.abs(driveEffort)>.01;for(int i=0;i<15&&!moving;i++)moving=Math.abs(progress[i]-target[i])>.001;
         if(ticks%20==0&&powered())setChanged();
         if(seatDirty||moving&&ticks%5==0||powered()&&ticks%20==0){sync();seatDirty=false;}
+        if(net.neoforged.fml.ModList.get().isLoaded("voicechat"))VehicleRadio.observe(this);
         VehicleMetrics.end("eitan_controller",perf);
     }
     public void sync(){VehicleMetrics.hit("eitan_sync");if(level!=null&&!level.isClientSide)level.sendBlockUpdated(worldPosition,getBlockState(),getBlockState(),3);}
-    @Override protected void saveAdditional(CompoundTag tag,HolderLookup.Provider provider){super.saveAdditional(tag,provider);tag.put("VehicleAccess",security.save());tag.putInt("EitanSchema",1);tag.putInt("Fuel",fuelTicks);tag.putBoolean("Engine",engine);tag.putBoolean("Lights",lights);tag.putFloat("Steer",steer);tag.putFloat("Speed",speed);tag.putFloat("Drive",driveEffort);tag.putBoolean("Brake",brake);tag.putBoolean("Parking",parking);tag.putInt("Occupants",occupiedMask);tag.putInt("Blocked",blockedMask);tag.putInt("Spring",suspensionStrength);tag.putDouble("Anchor",suspensionAnchor);tag.putFloat("ClearanceLift",clearanceLift);for(int i=0;i<15;i++){tag.putFloat("Motion"+i,progress[i]);tag.putFloat("Target"+i,target[i]);}}
-    @Override protected void loadAdditional(CompoundTag tag,HolderLookup.Provider provider){super.loadAdditional(tag,provider);security.load(tag.getCompound("VehicleAccess"));collisionCache=null;fuelTicks=Math.max(0,Math.min(240000,tag.getInt("Fuel")));engine=tag.getBoolean("Engine");lights=!tag.contains("Lights")||tag.getBoolean("Lights");steer=tag.getFloat("Steer");speed=tag.getFloat("Speed");driveEffort=tag.getFloat("Drive");brake=tag.getBoolean("Brake");parking=!tag.contains("Parking")||tag.getBoolean("Parking");occupiedMask=tag.getInt("Occupants");blockedMask=tag.getInt("Blocked");suspensionStrength=Math.max(1,Math.min(180,tag.getInt("Spring")));suspensionAnchor=tag.contains("Anchor")?tag.getDouble("Anchor"):1.1;for(int i=0;i<15;i++){progress[i]=previous[i]=net.minecraft.util.Mth.clamp(tag.getFloat("Motion"+i),0,1);target[i]=net.minecraft.util.Mth.clamp(tag.getFloat("Target"+i),0,1);}clearanceTarget=clearanceLift=net.minecraft.util.Mth.clamp(tag.getFloat("ClearanceLift"),0,.60f);lastInput=-1000;lightingDirty=true;}
-    @Override public CompoundTag getUpdateTag(HolderLookup.Provider provider){var tag=saveWithoutMetadata(provider);tag.put("VehicleAccess",security.publicTag(level==null?0:level.getGameTime()));return tag;}
+    @Override protected void saveAdditional(CompoundTag tag,HolderLookup.Provider provider){super.saveAdditional(tag,provider);tag.put("VehicleAccess",security.save());tag.putInt("EitanSchema",1);tag.putInt("RadioStation",radioStation);tag.putInt("Fuel",fuelTicks);tag.putBoolean("Engine",engine);tag.putBoolean("Lights",lights);tag.putFloat("Steer",steer);tag.putFloat("Speed",speed);tag.putFloat("Drive",driveEffort);tag.putBoolean("Brake",brake);tag.putBoolean("Parking",parking);tag.putInt("Occupants",occupiedMask);tag.putInt("Blocked",blockedMask);tag.putInt("Spring",suspensionStrength);tag.putDouble("Anchor",suspensionAnchor);tag.putFloat("ClearanceLift",clearanceLift);for(int i=0;i<15;i++){tag.putFloat("Motion"+i,progress[i]);tag.putFloat("Target"+i,target[i]);}}
+    @Override protected void loadAdditional(CompoundTag tag,HolderLookup.Provider provider){super.loadAdditional(tag,provider);security.load(tag.getCompound("VehicleAccess"));radioStation=Math.clamp(tag.getInt("RadioStation"),0,2);radioHosted=tag.getBoolean("RadioHosted");collisionCache=null;fuelTicks=Math.max(0,Math.min(240000,tag.getInt("Fuel")));engine=tag.getBoolean("Engine");lights=!tag.contains("Lights")||tag.getBoolean("Lights");steer=tag.getFloat("Steer");speed=tag.getFloat("Speed");driveEffort=tag.getFloat("Drive");brake=tag.getBoolean("Brake");parking=!tag.contains("Parking")||tag.getBoolean("Parking");occupiedMask=tag.getInt("Occupants");blockedMask=tag.getInt("Blocked");suspensionStrength=Math.max(1,Math.min(180,tag.getInt("Spring")));suspensionAnchor=tag.contains("Anchor")?tag.getDouble("Anchor"):1.1;for(int i=0;i<15;i++){progress[i]=previous[i]=net.minecraft.util.Mth.clamp(tag.getFloat("Motion"+i),0,1);target[i]=net.minecraft.util.Mth.clamp(tag.getFloat("Target"+i),0,1);}clearanceTarget=clearanceLift=net.minecraft.util.Mth.clamp(tag.getFloat("ClearanceLift"),0,.60f);lastInput=-1000;lightingDirty=true;}
+    @Override public CompoundTag getUpdateTag(HolderLookup.Provider provider){var tag=saveWithoutMetadata(provider);tag.putBoolean("RadioHosted",radioHosted);tag.put("VehicleAccess",security.publicTag(level==null?0:level.getGameTime()));return tag;}
     @Override public ClientboundBlockEntityDataPacket getUpdatePacket(){return ClientboundBlockEntityDataPacket.create(this);}
 }

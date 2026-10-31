@@ -40,8 +40,9 @@ sourceSets.avatarProbe.compileClasspath += sourceSets.main.compileClasspath + so
 tasks.register('clientUiJar', Jar) {
     dependsOn tasks.named('clientUiClasses')
     archiveBaseName = 'erezcraft-client-ui'
-    archiveVersion = '0.3.0'
+    archiveVersion = '0.4.0'
     from sourceSets.clientUi.output
+    from(configurations.vehicleMp3) { into 'META-INF/jarjar' }
 }
 tasks.register('avatarSupportJar',Jar){
     dependsOn tasks.named('avatarSupportClasses')
@@ -64,6 +65,7 @@ if(providers.gradleProperty('avatarTrial').getOrElse('false')=='true'){
 }
 tasks.named('assemble') { dependsOn tasks.named('clientUiJar') }
 configurations {
+    vehicleMp3
     distantHorizonsArtifact
     lootrArtifact
     smartBrainArtifact
@@ -76,6 +78,7 @@ configurations {
     infectionRuntimeOnly.extendsFrom runtimeOnly
 }
 repositories {
+    mavenCentral { content { includeGroup 'javazoom' } }
     exclusiveContent {
         forRepository { maven { name = "AzureDoom"; url = "https://maven.azuredoom.com/mods" } }
         filter { includeGroup "com.azure.azurecortex" }
@@ -84,6 +87,13 @@ repositories {
         forRepository { maven { name = 'Modrinth'; url = 'https://api.modrinth.com/maven' } }
         filter { includeGroup 'maven.modrinth' }
     }
+}
+dependencies {
+    compileOnly files('.verification/vehicle-ui-release/client/mods/voicechat-neoforge-1.21.1-2.6.22.jar')
+    clientUiCompileOnly files('.verification/vehicle-ui-release/client/mods/voicechat-neoforge-1.21.1-2.6.22.jar')
+    implementation 'javazoom:jlayer:1.0.1'
+    clientUiImplementation 'javazoom:jlayer:1.0.1'
+    vehicleMp3 'javazoom:jlayer:1.0.1'
 }
 def sporeArtifact = file(providers.gradleProperty('sporeJar').getOrElse('research/spore/spore_1.21.1_2.2.0j_neo-original.jar'))
 // Original pinned pack APIs are compile-only; no third-party bytecode is redistributed.

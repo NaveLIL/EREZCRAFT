@@ -13,7 +13,7 @@ public final class VehicleHud {
     private static String speed="—",fuel="",status="";
     public static void reset(){sampled=-1;source=null;speed="—";fuel=status="";}
     public static void eitan(GuiGraphics g,EitanController c){
-        if(c==null)return;var mc=Minecraft.getInstance();if(mc.player==null||mc.level==null||mc.screen!=null||mc.options.hideGui)return;
+        if(c==null)return;var mc=Minecraft.getInstance();if(mc.player==null||mc.level==null||mc.screen!=null||mc.options.hideGui||CockpitView.eitan())return;
         long tick=mc.level.getGameTime();if(source!=c||sampled!=tick&&tick%4==0){source=c;sampled=tick;speed=VehicleTheme.speed(c.speed);fuel=VehicleTheme.tr("fuel")+" "+VehicleTelemetry.duration(c.fuelTicks);status=net.minecraft.network.chat.Component.translatable("interstice.eitan."+c.brakeStatus()).getString();}
         draw(g,VehicleTheme.tr("eitan_name"),speed,fuel,status,!c.brakeStatus().equals("ready"));
     }
