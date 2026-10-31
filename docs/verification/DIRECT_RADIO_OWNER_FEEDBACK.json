@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-31",
+  "timezone": "Asia/Yekaterinburg",
+  "release": "alpha.41",
+  "ui_version": "0.5.0",
+  "radio_service_revision": 2,
+  "owner_radio_listening_accepted": true,
+  "owner_feedback": "Радио кстати работает бомбезно))",
+  "voice_chat": {
+    "server_healthy": true,
+    "udp_port": 24454,
+    "owner_successfully_authenticated_and_connected": true,
+    "voice_errors_in_current_server_log": 0,
+    "ordinary_voice_isolation_cases": 20,
+    "ordinary_static_and_locational_voice_untouched": true,
+    "microphone_opened_by_test": false,
+    "connection_ping_requested": true,
+    "asynchronous_ping_result_not_collected_over_rcon": true,
+    "two_player_speech_listening_test": "not performed in this session"
+  },
+  "minecraft_restarted": false,
+  "settings_written": false
+}
