@@ -31,8 +31,10 @@ public final class SkatPropulsion {
      * cancel steering and trim/centre-of-mass shifts cannot reverse its sign. */
     public static double rudderImpulse(double inertia,double dt,double turn,double yawRate,double speed){
         if(!Double.isFinite(inertia)||!Double.isFinite(dt)||!Double.isFinite(turn)||!Double.isFinite(yawRate)||!Double.isFinite(speed)||inertia<=0||dt<=0||Math.abs(turn)<.01)return 0;
-        double authority=Math.clamp(speed/2,0,1),target=-turn*(.18-.08*Math.clamp(speed/FORWARD_LIMIT_MPS,0,1));
-        return inertia*.5*Math.clamp(dt*2,0,.15)*Math.clamp(target-yawRate,-.25,.25)*authority;
+        double authority=Math.clamp(speed/2,0,1),target=-turn*(.22-.08*Math.clamp(speed/FORWARD_LIMIT_MPS,0,1));
+        // Cruising hull drag overwhelmed the former 2/s response. Keep the
+        // bounded angular impulse, but close the yaw-rate error promptly.
+        return inertia*.5*Math.clamp(dt*8,0,.15)*Math.clamp(target-yawRate,-.25,.25)*authority;
     }
     private SkatPropulsion(){}
 }

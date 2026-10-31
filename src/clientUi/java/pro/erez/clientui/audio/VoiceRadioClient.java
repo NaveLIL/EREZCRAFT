@@ -18,7 +18,7 @@ public final class VoiceRadioClient implements VoicechatPlugin {
     public static float effectiveGain(){return gain;}
     public static void tick(){var mc=Minecraft.getInstance();if(mc.level==null){receivedSamples=lastPacket=0;return;}var current=mc.getConnection();if(connection!=current){connection=current;known=false;sent=null;nextPreference=0;lastPacket=0;}
         gain=ClientUi.VEHICLE_RADIO.get()?(float)(ClientUi.RADIO_VOLUME.get()*mc.options.getSoundSourceVolume(SoundSource.MASTER)*mc.options.getSoundSourceVolume(SoundSource.RECORDS)):0;
-        var own=pro.erez.interstice.client.EitanClient.vehicle();known|=lastPacket>0||own!=null&&own.radioHosted;boolean listen=gain>0&&(api==null||!api.isDisabled());long now=System.nanoTime();
+        var own=pro.erez.interstice.client.EitanClient.vehicle();known|=lastPacket>0||own!=null&&own.radioHosted;var ship=pro.erez.clientui.vehicle.VehicleTelemetry.skat();if(ship!=null&&mc.level.getBlockEntity(ship.helm()) instanceof pro.erez.interstice.ship.SkatHelmEntity h)known|=h.radioHosted;boolean listen=gain>0&&(api==null||!api.isDisabled());long now=System.nanoTime();
         if(current!=null&&known&&(sent==null||sent!=listen)&&now>=nextPreference){net.neoforged.neoforge.network.PacketDistributor.sendToServer(new pro.erez.interstice.vehicle.VehicleRadioNetwork.Listen(listen));sent=listen;nextPreference=now+2_000_000_000L;}
     }
     public static String status(){if(!ClientUi.VEHICLE_RADIO.get()||gain<=0)return "disabled";var connection=api;if(connection==null||connection.isDisconnected())return "voice_disconnected";if(connection.isDisabled())return "voice_disabled";return System.nanoTime()-lastPacket<3_000_000_000L?"playing":"connecting";}

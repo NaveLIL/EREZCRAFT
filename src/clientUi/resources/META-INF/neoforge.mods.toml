@@ -4,7 +4,7 @@ license="Apache-2.0"
 
 [[mods]]
 modId="erezcraft_ui"
-version="0.4.0"
+version="0.4.1"
 displayName="EREZCRAFT: Client UI"
 displayTest="IGNORE_ALL_VERSION"
 description='''EREZCRAFT title, loading screen, official server entry and compact player list. Client only.'''
@@ -29,6 +29,6 @@ config="erezcraft-ui.mixins.json"
 [[dependencies.erezcraft_ui]]
 modId="interstice"
 type="optional"
-versionRange="[0.7.0-preview.140-vehicle-radio,)"
+versionRange="[0.7.0-preview.143-fleet-radio,)"
 ordering="AFTER"
 side="CLIENT"

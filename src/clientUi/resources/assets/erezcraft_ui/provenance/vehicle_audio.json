@@ -15,7 +15,7 @@
     ]
   },
   "other_effects": "Original deterministic DSP by EREZ Dev, tools/vehicle-audio/BuildSounds.py",
-  "radio": "Live streams are never packaged, recorded or redistributed.",
+  "radio": "Live streams are relayed to nearby listeners; they are never packaged in releases or recorded to disk.",
   "files": {
     "engine_idle": {
       "seconds": 1.9275510204081632,

@@ -18,7 +18,7 @@ import pro.erez.interstice.vehicle.VehicleNetwork;
 public final class SkatDashboard {
     public final Map<Integer,Button> switches=new LinkedHashMap<>();
     private final List<Button> widgets=new ArrayList<>();
-    private final Screen screen;
+    private final Screen screen;private final Button radioButton;
     private final BlockPos helm;
     private final IntSupplier mask;
     private final VehicleLayout.Rect frame,view,metrics,controls;
@@ -36,12 +36,15 @@ public final class SkatDashboard {
             int c=channel;var r=wide?new VehicleLayout.Rect(controls.x()+6,controls.y()+23+36*i++,controls.width()-12,30):new VehicleLayout.Rect(controls.x()+i++*(controls.width()/3),controls.y(),controls.width()/3-3,30);
             var b=new VehicleTheme.StateButton(r,Component.empty(),button->PacketDistributor.sendToServer(new SkatNetwork.Lighting(helm,c,(mask.getAsInt()&c)==0)));switches.put(c,b);widgets.add(b);add.accept(b);
         }
-        var access=wide?new VehicleLayout.Rect(controls.x()+6,controls.y()+145,controls.width()-12,22):new VehicleLayout.Rect(controls.x(),controls.y()+37,controls.width(),20);
+        var radio=wide?new VehicleLayout.Rect(controls.x()+6,controls.y()+135,controls.width()-12,22):new VehicleLayout.Rect(controls.x(),controls.y()+37,controls.width()/2-2,20);
+        radioButton=addButton(radio,VehicleTheme.tr("radio"),b->{var mc=Minecraft.getInstance();if(mc.level!=null&&mc.level.getBlockEntity(helm) instanceof pro.erez.interstice.ship.SkatHelmEntity h)mc.setScreen(new pro.erez.clientui.audio.RadioScreen(screen,h));},add);
+        var access=wide?new VehicleLayout.Rect(controls.x()+6,controls.y()+164,controls.width()-12,22):new VehicleLayout.Rect(controls.x()+controls.width()/2+2,controls.y()+37,controls.width()/2-2,20);
         addButton(access,VehicleTheme.tr("access"),b->PacketDistributor.sendToServer(new VehicleNetwork.Request(helm,0,"")),add);
         addButton(new VehicleLayout.Rect(screen.width-28,6,20,17),"×",b->screen.onClose(),add);sample();
     }
-    private void addButton(VehicleLayout.Rect r,String label,Button.OnPress press,Consumer<Button> add){var b=new VehicleTheme.StateButton(r,Component.literal(label),press);widgets.add(b);add.accept(b);}
+    private Button addButton(VehicleLayout.Rect r,String label,Button.OnPress press,Consumer<Button> add){var b=new VehicleTheme.StateButton(r,Component.literal(label),press);widgets.add(b);add.accept(b);return b;}
     private void sample(){
+        var connection=Minecraft.getInstance().getConnection();radioButton.active=connection!=null&&connection.hasChannel(pro.erez.interstice.vehicle.VehicleRadioNetwork.SkatStation.TYPE);
         int now=mask.getAsInt();if(now!=lastMask){lastMask=now;switches.forEach((channel,b)->{boolean on=(now&channel)!=0;((VehicleTheme.StateButton)b).selected=on;b.setMessage(Component.literal(Component.translatable("screen.interstice.skat_light_"+channel).getString()+"\n"+VehicleTheme.tr(on?"on":"off")));});}
         var mc=Minecraft.getInstance();long tick=mc.level==null?0:mc.level.getGameTime();if(sampled==tick||tick%4!=0&&sampled>=0)return;sampled=tick;
         left=VehicleTelemetry.shipFuel(helm,true);right=VehicleTelemetry.shipFuel(helm,false);
@@ -54,7 +57,7 @@ public final class SkatDashboard {
         String status=left<0||right<0?VehicleTheme.tr("telemetry_wait"):left==0||right==0?VehicleTheme.tr("ship_no_fuel"):VehicleTheme.tr("ship_fueled");
         VehicleTheme.text(g,status,metrics.x()+3,metrics.y()-14,metrics.width()-6,left==0||right==0?0xffe2a48e:BrandAssets.ACCENT);
         VehicleTheme.metrics(g,metrics,new String[]{VehicleTheme.tr("speed"),VehicleTheme.tr("port_engine"),VehicleTheme.tr("starboard_engine")},values);
-        if(wide){VehicleTheme.text(g,VehicleTheme.tr("lighting"),controls.x()+6,controls.y()+8,controls.width()-12,BrandAssets.ACCENT);var lines=Minecraft.getInstance().font.split(Component.literal(VehicleTheme.tr("bunker_hint")),controls.width()-14);int yy=controls.y()+180;for(var line:lines){if(yy+9>controls.bottom()-8)break;g.drawString(Minecraft.getInstance().font,line,controls.x()+7,yy,BrandAssets.MUTED,false);yy+=10;}}
+        if(wide){VehicleTheme.text(g,VehicleTheme.tr("lighting"),controls.x()+6,controls.y()+8,controls.width()-12,BrandAssets.ACCENT);var lines=Minecraft.getInstance().font.split(Component.literal(VehicleTheme.tr("bunker_hint")),controls.width()-14);int yy=controls.y()+198;for(var line:lines){if(yy+9>controls.bottom()-8)break;g.drawString(Minecraft.getInstance().font,line,controls.x()+7,yy,BrandAssets.MUTED,false);yy+=10;}}
         VehicleTheme.text(g,VehicleTheme.tr("ship_close_hint"),10,screen.height-12,screen.width-20,BrandAssets.MUTED);
         for(var b:widgets)b.render(g,x,y,partial);
     }

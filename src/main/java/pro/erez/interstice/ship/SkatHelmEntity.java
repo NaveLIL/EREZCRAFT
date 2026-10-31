@@ -13,6 +13,9 @@ import net.neoforged.neoforge.network.PacketDistributor;
 public final class SkatHelmEntity extends BlockEntity {
     public final pro.erez.interstice.vehicle.VehicleSecurity security=new pro.erez.interstice.vehicle.VehicleSecurity();private boolean accessRegistered,stopped;private int layoutVersion;
     private UUID pilot;private long inputAt;private float forward,turn;
+    public int radioStation;public boolean radioHosted;
+    public boolean radioPowered(){if(level==null)return false;for(int x:new int[]{-3,3})if(level.getBlockEntity(origin().offset(x,6,9)) instanceof SkatEngineEntity e&&e.fuelTicks()>0)return true;return false;}
+    public boolean setRadioStation(ServerPlayer p,int station){if(station<0||station>2||p.level()!=level||!(p.getVehicle() instanceof SkatSeatEntity seat)||!seat.controls(this)||!pro.erez.interstice.vehicle.VehicleAccess.require(p,this))return false;radioStation=station;setChanged();level.sendBlockUpdated(worldPosition,getBlockState(),getBlockState(),3);return true;}
     private final SkatSpeedometer speedometer=new SkatSpeedometer();
     public float speedMetersPerSecond(){return speedometer.value();}
     private float door,doorPrev,hatch,hatchPrev;
@@ -36,9 +39,9 @@ public final class SkatHelmEntity extends BlockEntity {
         w.sendBlockUpdated(worldPosition,getBlockState(),getBlockState(),3);
         for(var crew:w.players())if(lightingReach(crew))PacketDistributor.sendToPlayer(crew,new SkatNetwork.LightingPanel(worldPosition,lighting,false));return true;
     }
-    @Override protected void saveAdditional(net.minecraft.nbt.CompoundTag tag,HolderLookup.Provider lookup){super.saveAdditional(tag,lookup);tag.put("VehicleAccess",security.save());tag.putInt("Lighting",lighting);tag.putInt("LayoutVersion",layoutVersion);}
-    @Override protected void loadAdditional(net.minecraft.nbt.CompoundTag tag,HolderLookup.Provider lookup){super.loadAdditional(tag,lookup);security.load(tag.getCompound("VehicleAccess"));layoutVersion=tag.getInt("LayoutVersion");lighting=tag.contains("Lighting")?tag.getInt("Lighting")&7:SkatLighting.ALL;}
-    @Override public net.minecraft.nbt.CompoundTag getUpdateTag(HolderLookup.Provider lookup){var tag=saveCustomOnly(lookup);tag.put("VehicleAccess",security.publicTag(level==null?0:level.getGameTime()));return tag;}
+    @Override protected void saveAdditional(net.minecraft.nbt.CompoundTag tag,HolderLookup.Provider lookup){super.saveAdditional(tag,lookup);tag.put("VehicleAccess",security.save());tag.putInt("RadioStation",radioStation);tag.putInt("Lighting",lighting);tag.putInt("LayoutVersion",layoutVersion);}
+    @Override protected void loadAdditional(net.minecraft.nbt.CompoundTag tag,HolderLookup.Provider lookup){super.loadAdditional(tag,lookup);security.load(tag.getCompound("VehicleAccess"));radioStation=Math.clamp(tag.getInt("RadioStation"),0,2);radioHosted=tag.getBoolean("RadioHosted");layoutVersion=tag.getInt("LayoutVersion");lighting=tag.contains("Lighting")?tag.getInt("Lighting")&7:SkatLighting.ALL;}
+    @Override public net.minecraft.nbt.CompoundTag getUpdateTag(HolderLookup.Provider lookup){var tag=saveCustomOnly(lookup);tag.putBoolean("RadioHosted",radioHosted);tag.put("VehicleAccess",security.publicTag(level==null?0:level.getGameTime()));return tag;}
     @Override public net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket getUpdatePacket(){return net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket.create(this);}
     public float door(float dt){return net.minecraft.util.Mth.lerp(dt,doorPrev,door);}
     public float hatch(float dt){return net.minecraft.util.Mth.lerp(dt,hatchPrev,hatch);}
@@ -61,7 +64,7 @@ public final class SkatHelmEntity extends BlockEntity {
     private void upgradeDeckCargo(){if(layoutVersion<5&&SkatRefit.apply(this)){layoutVersion=5;setChanged();}}
     private void refuel(SkatEngineEntity engine){var cell=SkatData.CARGO.getFirst();if(level.getBlockEntity(origin().offset(cell.anchor())) instanceof SkatCargoEntity bunker)bunker.feed(engine);}
     public void process(){
-        if(!(level instanceof ServerLevel w))return;if(!accessRegistered&&dev.ryanhcode.sable.Sable.HELPER.getContaining(this)!=null){pro.erez.interstice.vehicle.VehicleAccess.register(this);accessRegistered=true;upgradeDeckCargo();}
+        if(!(level instanceof ServerLevel w))return;if(net.neoforged.fml.ModList.get().isLoaded("voicechat"))pro.erez.interstice.vehicle.VehicleRadio.observe(this);if(!accessRegistered&&dev.ryanhcode.sable.Sable.HELPER.getContaining(this)!=null){pro.erez.interstice.vehicle.VehicleAccess.register(this);accessRegistered=true;upgradeDeckCargo();}
         if(accessRegistered&&layoutVersion<5&&level.getGameTime()%20==0)upgradeDeckCargo();
         if(pilot==null&&stopped)return;long perf=pro.erez.interstice.vehicle.VehicleMetrics.begin();
         var p=pilot==null?null:w.getServer().getPlayerList().getPlayer(pilot);

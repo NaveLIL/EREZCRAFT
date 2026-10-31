@@ -1,0 +1,456 @@
+{
+  "native": {
+    "dh_loaded": true,
+    "core_version": "0.7.0-preview.143-fleet-radio",
+    "phase": 22,
+    "screenshots": [
+      "svc-radio-playing.png",
+      "svc-radio-after-reload.png",
+      "skat-radio-bridge-narrow.png"
+    ],
+    "engine_and_hydraulics_preserved": true,
+    "shared_static_cabin_audio": true,
+    "direct_client_stream_not_started": true,
+    "first_preset_nonzero_pcm": 54412,
+    "personal_volume_scales_only_radio": true,
+    "no_listeners_stops_decoder_and_encoder": true,
+    "unmute_reconnects": true,
+    "outside_locational_audio_without_duplicate_cabin": true,
+    "strict_24m_range_and_fetch_shutdown": true,
+    "range_return_and_remount_resume": true,
+    "both_shared_presets": true,
+    "second_preset_nonzero_pcm": 204228,
+    "resource_reload_recovers_engine_and_keeps_radio": true,
+    "station_off_releases_sources": true,
+    "engine_shutdown_releases_loops": true,
+    "maximum_station_decoders": 1,
+    "received_nonzero_pcm": 2792159,
+    "radio_openal_events": 3104,
+    "not_survival_or_ten_player_capacity": true,
+    "skat_narrow_gui_width": 342,
+    "passed": true,
+    "error": "",
+    "shutdown_settle": {
+      "purpose": "svc-service-shutdown",
+      "server_tick": 1244,
+      "elapsed_actual_server_ticks": 301,
+      "stable_actual_server_ticks": 0,
+      "holders_checked": 1226,
+      "generation_ref_count": 0,
+      "save_futures_pending": 0,
+      "holders_not_ready_for_saving": 1,
+      "pending_generation_tasks": 0,
+      "save_futures_failed": 0,
+      "timed_out": true,
+      "non_quiet_examples": [
+        {
+          "dimension": "minecraft:overworld",
+          "chunk": "[1280064, 1280064]",
+          "generation_refs": 0,
+          "save_done": true
+        }
+      ]
+    },
+    "candidate_sha256": "b0da8a75a9fe6cc3c91a16473d35bc61c8e0de83caca0b775bfaaec53a2027ce",
+    "source_sequence": 38,
+    "full_pack_jars": 81,
+    "owner_profile_used": false,
+    "controls_byte_identical_to_comparative_test": true,
+    "skat": {
+      "dh_loaded": true,
+      "core_version": "0.7.0-preview.143-fleet-radio",
+      "phase": 7,
+      "skat_bridge_radio_button": true,
+      "skat_shared_preset1_nonzero": 49648,
+      "skat_shared_preset2_nonzero": 203202,
+      "skat_mute_releases_source": true,
+      "skat_unmute_resumes": true,
+      "skat_narrow_gui_width": 534,
+      "continuous_forward_right_yaw_degrees": -71.98672494236567,
+      "continuous_forward_left_yaw_degrees": 68.26484365276777,
+      "forward_never_released_between_cruise_and_both_turns": true,
+      "actual_v6_toxin_native_propulsion": true,
+      "owner_profile_used": false,
+      "skat_radio_during_continuous_drive": true,
+      "radio_nonzero_samples": 2912241,
+      "passed": true,
+      "error": "",
+      "peak_mps": 13.902284330348516,
+      "maximum_tilt_degrees": 7.506907583077426,
+      "shutdown_settle": {
+        "purpose": "skat-continuous-shutdown",
+        "server_tick": 2580,
+        "elapsed_actual_server_ticks": 301,
+        "stable_actual_server_ticks": 0,
+        "holders_checked": 2071,
+        "generation_ref_count": 0,
+        "save_futures_pending": 0,
+        "holders_not_ready_for_saving": 5,
+        "pending_generation_tasks": 0,
+        "save_futures_failed": 0,
+        "timed_out": true,
+        "non_quiet_examples": [
+          {
+            "dimension": "interstice:islands_v6",
+            "chunk": "[1280064, 1280064]",
+            "generation_refs": 0,
+            "save_done": true
+          },
+          {
+            "dimension": "interstice:islands_v6",
+            "chunk": "[1280065, 1280065]",
+            "generation_refs": 0,
+            "save_done": true
+          },
+          {
+            "dimension": "interstice:islands_v6",
+            "chunk": "[1280064, 1280063]",
+            "generation_refs": 0,
+            "save_done": true
+          },
+          {
+            "dimension": "interstice:islands_v6",
+            "chunk": "[1280065, 1280064]",
+            "generation_refs": 0,
+            "save_done": true
+          },
+          {
+            "dimension": "interstice:islands_v6",
+            "chunk": "[1280064, 1280065]",
+            "generation_refs": 0,
+            "save_done": true
+          }
+        ]
+      }
+    },
+    "baseline_140_continuous_turn": {
+      "dh_loaded": true,
+      "core_version": "0.7.0-preview.140-vehicle-radio",
+      "phase": 7,
+      "continuous_forward_right_yaw_degrees": -34.0838027174674,
+      "continuous_forward_left_yaw_degrees": 36.447469991631614,
+      "forward_never_released_between_cruise_and_both_turns": true,
+      "actual_v6_toxin_native_propulsion": true,
+      "owner_profile_used": false,
+      "passed": true,
+      "error": "",
+      "peak_mps": 13.96614805039775,
+      "maximum_tilt_degrees": 10.188914076850036
+    },
+    "weak_turn_141": {
+      "dh_loaded": true,
+      "core_version": "0.7.0-preview.141-fleet-radio",
+      "phase": 7,
+      "skat_bridge_radio_button": true,
+      "skat_shared_preset1_nonzero": 48646,
+      "skat_shared_preset2_nonzero": 201823,
+      "skat_mute_releases_source": true,
+      "skat_unmute_resumes": true,
+      "continuous_forward_right_yaw_degrees": -13.596282654412049,
+      "continuous_forward_left_yaw_degrees": 21.600046443770964,
+      "forward_never_released_between_cruise_and_both_turns": true,
+      "actual_v6_toxin_native_propulsion": true,
+      "owner_profile_used": false,
+      "skat_radio_during_continuous_drive": true,
+      "radio_nonzero_samples": 2884421,
+      "passed": true,
+      "error": "",
+      "peak_mps": 13.858889912045413,
+      "maximum_tilt_degrees": 7.6199817834429515
+    },
+    "scope": "Full integrated native clients and dedicated cold persistence; not ten-player capacity or reproduction of every reported network-only refusal.",
+    "skat_ui_provenance_only_rebound": true
+  },
+  "settings": {
+    "passed": true,
+    "audio_survived_native_client": true,
+    "owner_source_sha256_unchanged": true,
+    "sound_keys": 11,
+    "owner_options_written": false
+  },
+  "cold_save": {
+    "passed": true,
+    "sha256": "78c809c6e87d642799ef4accaa2887395b57ab6694d07fd1fad8085fccc5f799",
+    "dh_loaded": true,
+    "skat_and_eitan_station_cold": 2,
+    "identity_owner_fuel_anchor_preserved": true,
+    "no_listeners_no_streams": true,
+    "probe_stopped": true,
+    "production_changed": false
+  },
+  "core": {
+    "passed": true,
+    "version": "0.7.0-preview.143-fleet-radio",
+    "sha256": "78c809c6e87d642799ef4accaa2887395b57ab6694d07fd1fad8085fccc5f799",
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\fleet-radio-release\\interstice-0.7.0-preview.143-fleet-radio.jar",
+    "base_sha256": "4f1c7d44fd083d24149ba0bdf8a4dd856b28ff3df88ef87c7c1a3718aae26dbf",
+    "changed_entries": [
+      "META-INF/neoforge.mods.toml",
+      "pro/erez/interstice/ship/SkatHelmEntity.class",
+      "pro/erez/interstice/ship/SkatPropulsion.class",
+      "pro/erez/interstice/vehicle/VehicleRadio$Emitter.class",
+      "pro/erez/interstice/vehicle/VehicleRadio$Station$1.class",
+      "pro/erez/interstice/vehicle/VehicleRadio$Station$2.class",
+      "pro/erez/interstice/vehicle/VehicleRadio$Station.class",
+      "pro/erez/interstice/vehicle/VehicleRadio.class",
+      "pro/erez/interstice/vehicle/VehicleRadioNetwork.class",
+      "pro/erez/interstice/vehicle/VehicleRadioNetwork$SkatStation.class",
+      "pro/erez/interstice/vehicle/VehicleRadioSource.class"
+    ],
+    "preserved_entries": 4432,
+    "worldgen_geometry_physics_and_other_classes_unchanged": true
+  },
+  "previous_audio_report": "VEHICLE_AUDIO.json",
+  "voice_filter": {
+    "passed": true,
+    "cases": 20,
+    "ordinary_static_and_locational_voice_untouched": true,
+    "only_radio_family_pcm_scaled": true,
+    "actual_svc_event_interfaces": true,
+    "microphone_not_opened": true
+  },
+  "decoder": {
+    "passed": true,
+    "assertions": 8174,
+    "layout_cases": 48,
+    "fixed_pcm_ring_bytes": 264600,
+    "live_stations": [
+      {
+        "decoded_samples": 145152,
+        "nonzero_samples": 13086,
+        "max_audio_read_ms": 0.4146,
+        "station": 1,
+        "closed": true
+      },
+      {
+        "decoded_samples": 145152,
+        "nonzero_samples": 12809,
+        "max_audio_read_ms": 0.2066,
+        "station": 2,
+        "closed": true
+      }
+    ],
+    "network_on_audio_thread": false,
+    "music_saved_to_disk": false
+  },
+  "publication": {
+    "sourceSequence": 38,
+    "sequence": 39,
+    "releaseId": "techmagic-0-1-0-alpha-39-fleet-radio",
+    "oldCatalogSha256": "7f8dd56e38b30486f9500cb148c2ad55ce192a558f126df2bba6c06fe9c93909",
+    "newCatalogSha256": "4883ab89be8aae3ca5b4ea0736ae15c5d5e2f49a32c9c5956d05cab13777a9d9",
+    "files": 91,
+    "clientJars": 81,
+    "unchangedBaseFiles": 88,
+    "removed": [
+      "mods/erezcraft-client-ui-0.4.0.jar",
+      "mods/interstice-0.7.0-preview.140-vehicle-radio.jar"
+    ],
+    "changed": [
+      {
+        "path": "config/erezcraft-pack.json",
+        "size": 189,
+        "sha256": "4ca6b712060dd3323f57bf6c6ef5d6c3a745b847b2ba74ebcd3c58de5724a132",
+        "url": "https://files.erezcraft.com/blobs/4ca6b712060dd3323f57bf6c6ef5d6c3a745b847b2ba74ebcd3c58de5724a132",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/erezcraft-client-ui-0.4.1.jar",
+        "size": 22162690,
+        "sha256": "b0da8a75a9fe6cc3c91a16473d35bc61c8e0de83caca0b775bfaaec53a2027ce",
+        "url": "https://files.erezcraft.com/blobs/b0da8a75a9fe6cc3c91a16473d35bc61c8e0de83caca0b775bfaaec53a2027ce",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/interstice-0.7.0-preview.143-fleet-radio.jar",
+        "size": 28502725,
+        "sha256": "78c809c6e87d642799ef4accaa2887395b57ab6694d07fd1fad8085fccc5f799",
+        "url": "https://files.erezcraft.com/blobs/78c809c6e87d642799ef4accaa2887395b57ab6694d07fd1fad8085fccc5f799",
+        "policy": "managed"
+      }
+    ],
+    "stage": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\fleet-radio-release",
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "uploaded_files": 5,
+    "uploaded_bytes": 50699090,
+    "game_server_restarted": false,
+    "world_regenerated": false,
+    "player_worlds_replaced": false
+  },
+  "production": {
+    "passed": true,
+    "healthy": true,
+    "version": "0.7.0-preview.143-fleet-radio",
+    "sha256": "78c809c6e87d642799ef4accaa2887395b57ab6694d07fd1fad8085fccc5f799",
+    "server_jars": 69,
+    "other_jars_unchanged": 68,
+    "settings_and_security_preserved": true,
+    "dh_loaded": true,
+    "players": "There are 0 of a max of 10 players online:",
+    "tps": "Overworld: 20.000 TPS (0.447 ms/tick)\ninterstice:islands_v6: 20.000 TPS (0.115 ms/tick)\nThe End: 20.000 TPS (0.077 ms/tick)\ninterstice:islands: 20.000 TPS (0.065 ms/tick)\ninterstice:islands_tall: 20.000 TPS (0.058 ms/tick)\ninterstice:islands_v5: 20.000 TPS (0.052 ms/tick)\ninterstice:chaotic_lab: 20.000 TPS (0.053 ms/tick)\ninterstice:islands_v4: 20.000 TPS (0.053 ms/tick)\nThe Nether: 20.000 TPS (0.047 ms/tick)\ninterstice:islands_v2: 20.000 TPS (0.046 ms/tick)\ninterstice:relief_lab: 20.000 TPS (0.049 ms/tick)\ninterstice:fluid_lab: 20.000 TPS (0.055 ms/tick)\ninterstice:islands_v3: 20.000 TPS (0.050 ms/tick)\nSpatial Storage: 20.000 TPS (0.060 ms/tick)\nOverall: 20.000 TPS (1.280 ms/tick)",
+    "worlds_replaced": false
+  },
+  "delivery": {
+    "checked": 91,
+    "old_sequence": 38,
+    "old_ui_and_core_quarantined": 2,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "real_https_ui_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_ui": 1,
+    "repaired_on_update": 3,
+    "repeat_repaired": 0,
+    "sequence": 39
+  },
+  "gallery": {
+    "https_verified": true,
+    "url": "https://files.erezcraft.com/verification/fleet-radio-alpha39/index.html",
+    "files": {
+      "eitan-radio.png": "47346abc52de693943e7201b6cf1ddd666d9e03573060fc3749c476c2fed6d22",
+      "index.html": "596a9e09deb15c4530507a27b7183b8dd686592e29b6b8c06c6f0905fb5b0606",
+      "skat-bridge.png": "06dfb626f948bc7170640362ceacb6111ea094c487ca28deb18c067d74ac4be2",
+      "skat-radio.png": "47e77eac8674670bc64daf4d89f3d3b4cb2a85a7b9091bb5cc9b215bfb621873"
+    }
+  },
+  "server_host_upstreams": {
+    "passed": true,
+    "server_host_https_upstreams": [
+      {
+        "station": "glglz_mp3",
+        "status": 200,
+        "content_type": "audio/mpeg",
+        "bytes_checked": 2048,
+        "recorded": false
+      },
+      {
+        "station": "glz_mp3",
+        "status": 200,
+        "content_type": "audio/mpeg",
+        "bytes_checked": 2048,
+        "recorded": false
+      }
+    ]
+  },
+  "steering_excerpt": [
+    {
+      "tick": 1690,
+      "phase": 4,
+      "speed_mps": 12.00156230816893,
+      "forward": 1.0,
+      "turn": 0.0,
+      "rudder": 0.0,
+      "yaw_rate": 0.08774426991807671,
+      "rpm_-3": 96.0,
+      "wet_-3": true,
+      "rpm_3": 96.0,
+      "wet_3": true
+    },
+    {
+      "tick": 1700,
+      "phase": 4,
+      "speed_mps": 11.993479459414951,
+      "forward": 1.0,
+      "turn": 0.0,
+      "rudder": 0.0,
+      "yaw_rate": 0.02934906370673564,
+      "rpm_-3": 96.0,
+      "wet_-3": true,
+      "rpm_3": 96.0,
+      "wet_3": true
+    },
+    {
+      "tick": 1710,
+      "phase": 4,
+      "speed_mps": 12.388575734473415,
+      "forward": 1.0,
+      "turn": 0.0,
+      "rudder": 0.0,
+      "yaw_rate": -0.03563758335204821,
+      "rpm_-3": 96.0,
+      "wet_-3": true,
+      "rpm_3": 96.0,
+      "wet_3": true
+    },
+    {
+      "tick": 1930,
+      "phase": 5,
+      "speed_mps": 12.344343055010222,
+      "forward": 1.0,
+      "turn": 1.0,
+      "rudder": 1.0,
+      "yaw_rate": -0.07215874498844733,
+      "rpm_-3": 98.05755,
+      "wet_-3": true,
+      "rpm_3": 93.94245,
+      "wet_3": true
+    },
+    {
+      "tick": 1940,
+      "phase": 5,
+      "speed_mps": 12.280913192927216,
+      "forward": 1.0,
+      "turn": 1.0,
+      "rudder": 1.0,
+      "yaw_rate": -0.09666378331710347,
+      "rpm_-3": 98.13263,
+      "wet_-3": true,
+      "rpm_3": 93.86737,
+      "wet_3": true
+    },
+    {
+      "tick": 1950,
+      "phase": 5,
+      "speed_mps": 12.516750405803728,
+      "forward": 1.0,
+      "turn": 1.0,
+      "rudder": 1.0,
+      "yaw_rate": -0.16159483378664774,
+      "rpm_-3": 98.12562,
+      "wet_-3": true,
+      "rpm_3": 93.87438,
+      "wet_3": true
+    },
+    {
+      "tick": 2170,
+      "phase": 6,
+      "speed_mps": 11.703002819653207,
+      "forward": 1.0,
+      "turn": -1.0,
+      "rudder": -1.0,
+      "yaw_rate": 0.07235129279336804,
+      "rpm_-3": 93.77909,
+      "wet_-3": true,
+      "rpm_3": 98.22091,
+      "wet_3": true
+    },
+    {
+      "tick": 2180,
+      "phase": 6,
+      "speed_mps": 11.371988717249751,
+      "forward": 1.0,
+      "turn": -1.0,
+      "rudder": -1.0,
+      "yaw_rate": 0.04554186205746024,
+      "rpm_-3": 93.702324,
+      "wet_-3": true,
+      "rpm_3": 98.297676,
+      "wet_3": true
+    },
+    {
+      "tick": 2190,
+      "phase": 6,
+      "speed_mps": 11.262450882620206,
+      "forward": 1.0,
+      "turn": -1.0,
+      "rudder": -1.0,
+      "yaw_rate": 0.031082011760408815,
+      "rpm_-3": 93.64851,
+      "wet_-3": true,
+      "rpm_3": 98.35149,
+      "wet_3": true
+    }
+  ]
+}
