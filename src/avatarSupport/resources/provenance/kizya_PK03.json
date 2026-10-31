@@ -1,0 +1,22 @@
+{
+  "revision": "PK03",
+  "parts": 139,
+  "geometry_unchanged": false,
+  "geometry_change": "Small strand depth offsets to separate coplanar overlapping hair faces; all bones and dimensions preserved",
+  "animations_unchanged": true,
+  "atlas_size": [
+    128,
+    128
+  ],
+  "skin_size": [
+    64,
+    64
+  ],
+  "skin_type": "slim",
+  "sampled_faces_opaque": true,
+  "atlas_edge_extrusion_texels": 1,
+  "original_PK02_files_preserved": true,
+  "artwork_sha256": "494514adc8f03e812385c34ec06afa66880db5b5a6d26676dca038fa08b76e14",
+  "vanilla_sha256": "659896ce1124445a6aa865d0d223d4244f5e39aefa42db6cc2ba060acffc701d",
+  "vanilla_independent_pixel_art": true
+}

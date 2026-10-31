@@ -7,6 +7,10 @@ group = project.maven_group
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 java.withSourcesJar()
 sourceSets {
+    avatarSupport {
+        compileClasspath += sourceSets.main.compileClasspath + files('D:/repos/Blender/catalog/custom_player_models/CustomPlayerModels-1.21-0.6.27a.jar')
+    }
+    avatarProbe {}
     clientUi {
         // A separate, optional client artifact: never bundled into the realm/server mod.
         compileClasspath += sourceSets.main.compileClasspath
@@ -32,11 +36,31 @@ sourceSets {
         runtimeClasspath = sourceSets.infection.runtimeClasspath.filter { it.name != 'uCdwusMi-9w34y8ai.jar' }
     }
 }
+sourceSets.avatarProbe.compileClasspath += sourceSets.main.compileClasspath + sourceSets.smoke.output
 tasks.register('clientUiJar', Jar) {
     dependsOn tasks.named('clientUiClasses')
     archiveBaseName = 'erezcraft-client-ui'
     archiveVersion = '0.1.0'
     from sourceSets.clientUi.output
+}
+tasks.register('avatarSupportJar',Jar){
+    dependsOn tasks.named('avatarSupportClasses')
+    archiveBaseName='erez-avatars';archiveVersion='0.3.0'
+    from sourceSets.avatarSupport.output
+}
+tasks.register('avatarProbeJar',Jar){
+    dependsOn tasks.named('avatarProbeClasses'),tasks.named('smokeClasses')
+    archiveBaseName='erez-avatar-probe';archiveVersion='0.1.0'
+    from sourceSets.avatarProbe.output
+    from(sourceSets.smoke.output){include 'pro/erez/interstice/test/AvatarNetworkProbe*.class'}
+}
+dependencies { smokeCompileOnly files('D:/repos/Blender/catalog/custom_player_models/CustomPlayerModels-1.21-0.6.27a.jar'); smokeCompileOnly sourceSets.avatarSupport.output }
+if(providers.gradleProperty('avatarTrial').getOrElse('false')=='true'){
+    dependencies { runtimeOnly files('D:/repos/Blender/catalog/custom_player_models/CustomPlayerModels-1.21-0.6.27a.jar',tasks.named('avatarSupportJar').flatMap{it.archiveFile}) }
+} else {
+    // Older isolated pack baselines may not contain CPM. Do not register
+    // avatar-only client harnesses on those unrelated verification runs.
+    sourceSets.smoke.java.exclude('pro/erez/interstice/client/KizyaPortraitNative.java','pro/erez/interstice/client/AvatarNetworkNative.java')
 }
 tasks.named('assemble') { dependsOn tasks.named('clientUiJar') }
 configurations {
@@ -900,7 +924,7 @@ neoForge {
 }
 // Explicit studio checks keep the normal progression/persistence harness independent.
 neoForge.runs {
-    ['Tools', 'Worktools', 'Engineer', 'TideIndicator', 'EngineerSystems', 'Spiders', 'SpiderBehaviour', 'LowerOcean', 'LowerOceanDh', 'ToxinWaves', 'Skat', 'MarineAe2', 'Lozhnokoren', 'Eitan', 'EitanDrive', 'EitanNetwork', 'EitanWorkstation', 'Showcase'].each { kind ->
+    ['Tools', 'Worktools', 'Engineer', 'TideIndicator', 'EngineerSystems', 'Spiders', 'SpiderBehaviour', 'LowerOcean', 'LowerOceanDh', 'ToxinWaves', 'Skat', 'MarineAe2', 'Lozhnokoren', 'Eitan', 'EitanDrive', 'EitanNetwork', 'EitanWorkstation', 'Showcase', 'Kizya', 'AvatarNetwork'].each { kind ->
         register('studio' + kind) {
             client()
             jvmArgument '-Xms2G'
@@ -908,6 +932,8 @@ neoForge.runs {
             gameDirectory = file('.verification/studio-' + kind.toLowerCase())
             if (kind == 'MarineAe2') { jvmArgument '-Xmx6G'; jvmArgument '-XX:ActiveProcessorCount=4'; jvmArgument '-XX:CICompilerCount=2' }
             systemProperty 'interstice.studioSmoke', kind.toLowerCase()
+            if (kind == 'AvatarNetwork') { systemProperty 'interstice.vehicleShaders',project.providers.gradleProperty('vehicleShaders').getOrElse('false'); jvmArgument '-XX:ActiveProcessorCount=4' }
+            if (kind == 'Kizya') { jvmArgument '-XX:ActiveProcessorCount=4' }
             if (kind == 'Showcase') { jvmArgument '-XX:ActiveProcessorCount=6' }
             if (kind == 'Eitan') { systemProperty 'interstice.eitanPreview','true'; jvmArgument '-XX:ActiveProcessorCount=4' }
             if (kind == 'EitanWorkstation') { systemProperty 'interstice.eitanWorkstationPhase',project.providers.gradleProperty('eitanWorkstationPhase').getOrElse('create'); systemProperty 'interstice.eitanExteriorR9',project.providers.gradleProperty('eitanExteriorR9').getOrElse('false'); jvmArgument '-XX:ActiveProcessorCount=4' }
@@ -1278,7 +1304,7 @@ tasks.named('runProgressionReload') {
     }
 }
 
-['progressionCreate', 'progressionReload', 'studioTools', 'studioWorktools', 'studioEngineer', 'studioTideIndicator', 'studioEngineerSystems', 'studioSpiders', 'studioSpiderBehaviour', 'studioLowerOcean', 'studioLowerOceanDh', 'studioToxinWaves', 'studioSkat', 'studioMarineAe2', 'studioLozhnokoren', 'studioEitan', 'studioEitanDrive', 'studioEitanNetwork', 'studioEitanWorkstation', 'studioShowcase'].each { runName -> tasks.named('prepare' + runName.capitalize() + 'Run') {
+['progressionCreate', 'progressionReload', 'studioTools', 'studioWorktools', 'studioEngineer', 'studioTideIndicator', 'studioEngineerSystems', 'studioSpiders', 'studioSpiderBehaviour', 'studioLowerOcean', 'studioLowerOceanDh', 'studioToxinWaves', 'studioSkat', 'studioMarineAe2', 'studioLozhnokoren', 'studioEitan', 'studioEitanDrive', 'studioEitanNetwork', 'studioEitanWorkstation', 'studioShowcase', 'studioKizya', 'studioAvatarNetwork'].each { runName -> tasks.named('prepare' + runName.capitalize() + 'Run') {
     outputs.upToDateWhen { false }
     doLast {
         if (!providers.gradleProperty('intersticeRunRoot').isPresent()) throw new GradleException('New isolated verification root required')
@@ -1353,7 +1379,7 @@ tasks.named('runProgressionReload') {
             if(runName=='studioEitanWorkstation') { new File(target,'options.txt').text=new File(target,'options.txt').text.replace('renderDistance:3','renderDistance:8')+'graphicsMode:2\nfov:0.0\nviewBobbing:false\n'; new File(target,'config/iris.properties').text='enableShaders=false\nshaderPack=ComplementaryReimagined_r5.9.3.zip\n' }
             if(runName=='studioShowcase') { new File(target,'options.txt').text += 'renderDistance:10\nsimulationDistance:6\ngamma:1.0\ngraphicsMode:2\nfov:0.0\n'; new File(target,'config/iris.properties').text='enableShaders=false\nshaderPack=ComplementaryReimagined_r5.9.3.zip\n' }
             new File(target,'config/fml.toml').text='earlyWindowControl = false\n'
-            if(runName=='studioEitanNetwork') new File(target,'config/iris.properties').text='enableShaders='+providers.gradleProperty('vehicleShaders').getOrElse('false')+'\nshaderPack=ComplementaryReimagined_r5.9.3.zip\n'
+            if(runName in ['studioEitanNetwork','studioAvatarNetwork']) new File(target,'config/iris.properties').text='enableShaders='+providers.gradleProperty('vehicleShaders').getOrElse('false')+'\nshaderPack=ComplementaryReimagined_r5.9.3.zip\n'
         }
     }
 } }

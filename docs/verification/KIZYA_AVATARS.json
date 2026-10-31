@@ -1,0 +1,416 @@
+{
+  "passed": true,
+  "revision": "PK03",
+  "sequence": 35,
+  "client_jars": 81,
+  "client_files": 91,
+  "server_jars": 69,
+  "native": {
+    "passed": true,
+    "visual_gate_passed": true,
+    "revision": "PK03",
+    "added_jars": {
+      "CustomPlayerModels-1.21-0.6.27a.jar": "b5d3a473998648eefdf646e10a48af95dac57add0df681ca4407e83c716d6c84",
+      "erez-avatars-0.3.0.jar": "541ea4f7dd436f5afc7c2036e81dd03dbae430aa09c370d663dcc1b55ebe70f7"
+    },
+    "model_sha256": "7f27f6bbc5731a81dc7dda8545b55f7c3c822101beb0a736854e861cabd7f912",
+    "skin_sha256": "659896ce1124445a6aa865d0d223d4244f5e39aefa42db6cc2ba060acffc701d",
+    "model_packet_bytes": 22512,
+    "parts": 139,
+    "portrait": {
+      "painted_64_skin_loaded": true,
+      "local_skin_fixture_not_account_login": true,
+      "cpm_config_parallel_probe_calls": 8000,
+      "model_elements": 139,
+      "cpm_packet_bytes": 22512,
+      "self_contained_model": true,
+      "skin_fixture": "Server assigns self-contained CPM packet to three owned players; unmodified client receives through CPM tracking protocol",
+      "server_to_client_sync_checked": true,
+      "mod_count": 108,
+      "cpm_loaded": true,
+      "distant_horizons_loaded": true,
+      "crouching_checked": true,
+      "walking_checked": true,
+      "realm_armor_clearance_checked": true,
+      "kotomyaf_vanilla_checked": true,
+      "per_slot_clearance_checked": true,
+      "elytra_backpacks_checked": true,
+      "swimming_checked": true,
+      "resource_reload_checked": true,
+      "first_person_capture": true,
+      "unarmed_hand_checked": true,
+      "passed": true,
+      "reason": "",
+      "phase": 16,
+      "pid": 27460,
+      "prepared_fixture_not_survival": true,
+      "owner_profile_used": false,
+      "screenshots": [
+        "kizya-vanilla-64-front.png",
+        "kizya-vanilla-64-back.png",
+        "kizya-bare-front.png",
+        "kizya-bare-back.png",
+        "kizya-bare-quarter.png",
+        "kizya-bare-crouch.png",
+        "kizya-bare-walking.png",
+        "kizya-realm-armor-front.png",
+        "kizya-realm-armor-back.png",
+        "kizya-cat-iron-netherite.png",
+        "kizya-mixed-slots.png",
+        "kizya-elytra-backpacks.png",
+        "kizya-elytra-flight.png",
+        "kizya-swimming.png",
+        "kizya-after-reload.png",
+        "kizya-first-person-unarmed.png"
+      ],
+      "settled": {
+        "purpose": "armor_player_gallery_shutdown",
+        "server_tick": 1005,
+        "elapsed_actual_server_ticks": 19,
+        "stable_actual_server_ticks": 20,
+        "holders_checked": 1440,
+        "generation_ref_count": 0,
+        "save_futures_pending": 0,
+        "holders_not_ready_for_saving": 0,
+        "pending_generation_tasks": 0,
+        "sable_virtual_storage_holders": 0,
+        "save_futures_failed": 0,
+        "timed_out": false,
+        "non_quiet_examples": []
+      },
+      "process_exit_code": 0
+    },
+    "tcp": [
+      {
+        "root": "kizya-avatar-network-r3",
+        "client": {
+          "automatic_model_received_tcp": true,
+          "model_payload_bytes": 22512,
+          "slim": false,
+          "armor_rendered": true,
+          "resource_reload_passed": true,
+          "shaders": false,
+          "passed": true,
+          "error": "",
+          "dh_loaded": true,
+          "owner_profile_used": false,
+          "real_kizya_login": false,
+          "process_exit_code": 0
+        },
+        "server": {
+          "automatic_uuid_assignment": true,
+          "assigned_uuid": "f644c73e-3c3f-4bbd-83e5-074e8c552b31",
+          "real_kizya_login": false,
+          "owner_profile_used": false,
+          "dh_loaded": true,
+          "dedicated": true,
+          "assignment_changed_on_boot": true,
+          "actual_tcp_observer": true,
+          "observer_finished": true,
+          "passed": true,
+          "error": ""
+        }
+      },
+      {
+        "root": "kizya-avatar-network-r4",
+        "client": {
+          "automatic_model_received_tcp": true,
+          "model_payload_bytes": 22512,
+          "slim": false,
+          "armor_rendered": true,
+          "resource_reload_passed": true,
+          "shaders": true,
+          "passed": true,
+          "error": "",
+          "dh_loaded": true,
+          "owner_profile_used": false,
+          "real_kizya_login": false,
+          "process_exit_code": 0
+        },
+        "server": {
+          "automatic_uuid_assignment": true,
+          "assigned_uuid": "f644c73e-3c3f-4bbd-83e5-074e8c552b31",
+          "real_kizya_login": false,
+          "owner_profile_used": false,
+          "dh_loaded": true,
+          "dedicated": true,
+          "assignment_changed_on_boot": false,
+          "actual_tcp_observer": true,
+          "observer_finished": true,
+          "passed": true,
+          "error": ""
+        }
+      }
+    ],
+    "cold_assignment_persistence": true,
+    "photos": [
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-after-reload.png",
+        "sha256": "c98fa7f3ced042261afd082550baeb2d4e5f4f8ed4b236838344d58b3eb1215e",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-bare-back.png",
+        "sha256": "a582004e01eb01cfd8742e6fd5a395c0628f2b78cf7bc4d1b62e509c36c482c1",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-bare-crouch.png",
+        "sha256": "97e874b11f5b3aa7023841d315dc98a28c546820d1a1fdfe0fc3371a490daac8",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-bare-front.png",
+        "sha256": "8bbb1886d9d844340adbf744cc5e18afcd2d211e99469c31e846cf578ea67456",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-bare-quarter.png",
+        "sha256": "c602bf9a9f9ae81ec7e25c378fe0491b3145f3e217b34e37d1ab8cb294a90d2f",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-bare-walking.png",
+        "sha256": "af3bd66abeb40dc34dee57e28ecc8ca758fe3ccd8685b272ca4e1c23fa606ddf",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-cat-iron-netherite.png",
+        "sha256": "1891f690e4edc57c03fb3381c7cbbb20201a7d8684f84a7108a9ab6371e6a12b",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-elytra-backpacks.png",
+        "sha256": "8ef24a25060dd157378402de4a354222a6170d6d506c96f6c56b757a77cc7c3d",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-elytra-flight.png",
+        "sha256": "5aa21d218f1e8bbbb06c166e01a8726860e075cef5afac8628147151d9b7f63c",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-first-person-unarmed.png",
+        "sha256": "53e6a4696d0a5a05ebec019afa1ba9617177d9ec2164829d6614b791f4db38fb",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-mixed-slots.png",
+        "sha256": "834d8870dbc46c04e39188e6e1dce5a90e3357824d74b5082da15df74f238f20",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-realm-armor-back.png",
+        "sha256": "4382dad94e0822c912d18df570b711a87fbaabb563fe481c10bed55bcd96a691",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-realm-armor-front.png",
+        "sha256": "2d52f96ac9b471c054e8466c16453e299e75b4aef8f9687f53f0067b5b3d0454",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-swimming.png",
+        "sha256": "2648c392ed9513b80b9b630d94b5e16a4939b3625b1ac9afde9c0abc2fff124b",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-vanilla-64-back.png",
+        "sha256": "f8c3478c2ff635676e0dcd4d0c0525044e702277c0735924984a3e59fdf828de",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-pk03-portrait-r3/studioKizya/screenshots/kizya-vanilla-64-front.png",
+        "sha256": "b1c092015eabc892a8b0aaa70587f92fe7fc9db534ec5a73baded3b26a1690cb",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-avatar-network-r3/studioAvatarNetwork/screenshots/avatar-tcp-armor.png",
+        "sha256": "61fab42b48438571eaf342d40ef4ef17867b388492511d9fb131d73e1ce036a4",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-avatar-network-r3/studioAvatarNetwork/screenshots/avatar-tcp-back.png",
+        "sha256": "317bd85a330521bb6f4383d84b819388ac673adf1ebaeab00e602bc4f4aea887",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-avatar-network-r3/studioAvatarNetwork/screenshots/avatar-tcp-crouch.png",
+        "sha256": "706641fabea89b399ccf6efab4024744c361d67494389f5f32726b17613e825f",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-avatar-network-r3/studioAvatarNetwork/screenshots/avatar-tcp-elytra.png",
+        "sha256": "54595c0060bd4598396ee32161ec680a6cc389964a6eb29c4c0f97a81d7c0dce",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-avatar-network-r3/studioAvatarNetwork/screenshots/avatar-tcp-front.png",
+        "sha256": "b6822be458f794440af800b988c2b26f8c1270505ba51f719ba114f55a94c4ed",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-avatar-network-r3/studioAvatarNetwork/screenshots/avatar-tcp-resource-reload.png",
+        "sha256": "7d5de5391b14c041f86ece186007b84002ae4084f2e5c36c5c05c5e9f655f2f2",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-avatar-network-r3/studioAvatarNetwork/screenshots/avatar-tcp-walk.png",
+        "sha256": "72e4aa2f992b9c3488dba37107d8133624f95500738b2f7cd9610b5e888b997d",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-avatar-network-r4/studioAvatarNetwork/screenshots/avatar-tcp-armor.png",
+        "sha256": "0dc66f67197b75ca1e4d6d1840a59c29b4c431208e62547f0cf107023efade60",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-avatar-network-r4/studioAvatarNetwork/screenshots/avatar-tcp-back.png",
+        "sha256": "24ef96ab1dfd885f28159153d024910e84a6877d3154618e5d403adc46c901c7",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-avatar-network-r4/studioAvatarNetwork/screenshots/avatar-tcp-crouch.png",
+        "sha256": "780f89885d19ac3ec9bfe5037ecfbc46b7e870ec2e83facfe82641663a8ed7a1",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-avatar-network-r4/studioAvatarNetwork/screenshots/avatar-tcp-elytra.png",
+        "sha256": "4a7ba7261499143f5d3bfd32362a0d923bbb0b7698d598a4750cc18109f1b5a8",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-avatar-network-r4/studioAvatarNetwork/screenshots/avatar-tcp-front.png",
+        "sha256": "9508351979839191052438b256ea9de3474decf6ecd38dba23dc49ffd9462583",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-avatar-network-r4/studioAvatarNetwork/screenshots/avatar-tcp-resource-reload.png",
+        "sha256": "dc9c7d3a73ff8315d00c2a4288fce0db7fc371e051159725cfca7df9e01ee028",
+        "native_capture": true
+      },
+      {
+        "file": ".verification/kizya-avatar-network-r4/studioAvatarNetwork/screenshots/avatar-tcp-walk.png",
+        "sha256": "155baa31718a72cd6da7cde403ad35a7c06fcac6dc2d50171ae1c8aea55aaf17",
+        "native_capture": true
+      }
+    ],
+    "scope": "Prepared native fixtures and real TCP observer of a canonical-UUID test actor. No real login as kizya, natural Survival or 10-player performance claim.",
+    "owner_profile_used": false,
+    "backups_created": false
+  },
+  "skin_assignment": {
+    "assigned": true,
+    "revision": "PK03",
+    "utc": "2026-10-31T05:45:05.304877+00:00",
+    "name": "kizya",
+    "uuid": "f644c73e-3c3f-4bbd-83e5-074e8c552b31",
+    "variant": "slim",
+    "signed_public_profile": true,
+    "signature_cryptographically_verified": true,
+    "texture_url": "https://auth.erezcraft.com/textures/texture/skin/659896ce1124445a6aa865d0d223d4244f5e39aefa42db6cc2ba060acffc701d",
+    "source_sha256": "659896ce1124445a6aa865d0d223d4244f5e39aefa42db6cc2ba060acffc701d",
+    "delivered_sha256": "659896ce1124445a6aa865d0d223d4244f5e39aefa42db6cc2ba060acffc701d",
+    "other_profiles_unchanged": true,
+    "other_profiles_checked": 9,
+    "cape_preserved": true,
+    "api_used": true,
+    "database_modified_directly": false,
+    "backups_created": false,
+    "server_restarted": false
+  },
+  "server": {
+    "passed": true,
+    "healthy": true,
+    "dh_loaded": true,
+    "server_jars": 69,
+    "added_jars": {
+      "CustomPlayerModels-1.21-0.6.27a.jar": "b5d3a473998648eefdf646e10a48af95dac57add0df681ca4407e83c716d6c84",
+      "erez-avatars-0.3.0.jar": "541ea4f7dd436f5afc7c2036e81dd03dbae430aa09c370d663dcc1b55ebe70f7"
+    },
+    "existing_jars_unchanged": 67,
+    "settings_preserved": true,
+    "personal_assignment_persisted": true,
+    "model_sha256": "7f27f6bbc5731a81dc7dda8545b55f7c3c822101beb0a736854e861cabd7f912",
+    "worlds_replaced": false,
+    "backups_created": false,
+    "players": "There are 0 of a max of 10 players online: \n\u001b[0m",
+    "tps": "Overworld: 20.000 TPS (0.601 ms/tick)\n\u001b[0minterstice:islands_v3: 20.000 TPS (0.151 ms/tick)\n\u001b[0mThe End: 20.000 TPS (0.134 ms/tick)\n\u001b[0minterstice:islands_v5: 20.000 TPS (0.125 ms/tick)\n\u001b[0minterstice:relief_lab: 20.000 TPS (0.131 ms/tick)\n\u001b[0mThe Nether: 20.000 TPS (0.119 ms/tick)\n\u001b[0minterstice:islands_tall: 20.000 TPS (0.123 ms/tick)\n\u001b[0minterstice:islands_v4: 20.000 TPS (0.126 ms/tick)\n\u001b[0minterstice:chaotic_lab: 20.000 TPS (0.116 ms/tick)\n\u001b[0minterstice:islands_v6: 20.000 TPS (0.140 ms/tick)\n\u001b[0minterstice:fluid_lab: 20.000 TPS (0.117 ms/tick)\n\u001b[0minterstice:islands: 20.000 TPS (0.120 ms/tick)\n\u001b[0minterstice:islands_v2: 20.000 TPS (0.111 ms/tick)\n\u001b[0mSpatial Storage: 20.000 TPS (0.116 ms/tick)\n\u001b[0mOverall: 20.000 TPS (2.354 ms/tick)\n\u001b[0m"
+  },
+  "publication": {
+    "sourceSequence": 34,
+    "sequence": 35,
+    "releaseId": "techmagic-0-1-0-alpha-35-avatars",
+    "oldCatalogSha256": "a166b8860c5f1c21a450875aad89571b59f3355e54995e0027e0c2a851d80a2d",
+    "newCatalogSha256": "e557d144dfa2f7b56342332e72dbb32f88b704ba98b27e015edd214de09e37db",
+    "files": 91,
+    "clientJars": 81,
+    "unchangedBaseFiles": 88,
+    "removed": [],
+    "changed": [
+      {
+        "path": "config/erezcraft-pack.json",
+        "size": 189,
+        "sha256": "19fd6a8e9a9ac4df01f9229f671e629f43ef09112a09befaa449fe4e5a0bce3f",
+        "url": "https://files.erezcraft.com/blobs/19fd6a8e9a9ac4df01f9229f671e629f43ef09112a09befaa449fe4e5a0bce3f",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/CustomPlayerModels-1.21-0.6.27a.jar",
+        "size": 2793136,
+        "sha256": "b5d3a473998648eefdf646e10a48af95dac57add0df681ca4407e83c716d6c84",
+        "url": "https://cdn.modrinth.com/data/h1E7sQNL/versions/YXfPij2E/CustomPlayerModels-1.21-0.6.27a.jar",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/erez-avatars-0.3.0.jar",
+        "size": 28160,
+        "sha256": "541ea4f7dd436f5afc7c2036e81dd03dbae430aa09c370d663dcc1b55ebe70f7",
+        "url": "https://files.erezcraft.com/blobs/541ea4f7dd436f5afc7c2036e81dd03dbae430aa09c370d663dcc1b55ebe70f7",
+        "policy": "managed"
+      }
+    ],
+    "stage": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\avatar-pk03-release",
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "uploaded_files": 4,
+    "uploaded_bytes": 61787,
+    "game_server_restarted": true,
+    "world_regenerated": false,
+    "player_worlds_replaced": false
+  },
+  "delivery": {
+    "checked": 91,
+    "old_sequence": 34,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_files_preserved": true,
+    "real_https_original_cpm_and_own_helper_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_helper": 1,
+    "repaired_on_update": 3,
+    "repeat_repaired": 0,
+    "sequence": 35
+  },
+  "gallery": {
+    "passed": true,
+    "url": "https://files.erezcraft.com/verification/kizya-pk03-alpha35/index.html",
+    "files": {
+      "after-2d-back.png": "f8c3478c2ff635676e0dcd4d0c0525044e702277c0735924984a3e59fdf828de",
+      "after-2d.png": "b1c092015eabc892a8b0aaa70587f92fe7fc9db534ec5a73baded3b26a1690cb",
+      "after-3d-back.png": "a582004e01eb01cfd8742e6fd5a395c0628f2b78cf7bc4d1b62e509c36c482c1",
+      "after-3d-front.png": "8bbb1886d9d844340adbf744cc5e18afcd2d211e99469c31e846cf578ea67456",
+      "after-3d.png": "c602bf9a9f9ae81ec7e25c378fe0491b3145f3e217b34e37d1ab8cb294a90d2f",
+      "armor.png": "2d52f96ac9b471c054e8466c16453e299e75b4aef8f9687f53f0067b5b3d0454",
+      "before-2d.png": "5286393f89fa532b553a64a4d754ecc752f0bb2fc9f187f61f047e53aa151dc5",
+      "equipment.png": "8ef24a25060dd157378402de4a354222a6170d6d506c96f6c56b757a77cc7c3d",
+      "index.html": "5a38d739d0f3430dcb25421fb1415b04be9de4cafa39272e6d2959446d5994e4",
+      "Kizya_Pink_PK03.cpmmodel": "ea2a9a0d8d2a38b1bbde2a38a6425609f9f6da44f7cef988d88c12dd7033b693",
+      "Kizya_Pink_PK03.cpmproject": "a1546cd8827d01d9efc1acfd40609a5bc029fbbf6a69de224a84ea070a6d9e78",
+      "Kizya_Pink_PK03_slim_64x64.png": "659896ce1124445a6aa865d0d223d4244f5e39aefa42db6cc2ba060acffc701d",
+      "shader-back.png": "24ef96ab1dfd885f28159153d024910e84a6877d3154618e5d403adc46c901c7",
+      "shader.png": "9508351979839191052438b256ea9de3474decf6ecd38dba23dc49ffd9462583"
+    },
+    "unmodified_native_screenshots": true
+  }
+}

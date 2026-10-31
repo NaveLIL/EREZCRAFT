@@ -1,0 +1,21 @@
+{
+  "revision": "PK03",
+  "minecraft": "1.21.1",
+  "loader": "NeoForge 21.1.252",
+  "upstream": {
+    "project": "h1E7sQNL",
+    "version": "YXfPij2E",
+    "name": "Customizable Player Models",
+    "license": "MIT",
+    "source": "https://github.com/tom5454/CustomPlayerModels",
+    "url": "https://cdn.modrinth.com/data/h1E7sQNL/versions/YXfPij2E/CustomPlayerModels-1.21-0.6.27a.jar",
+    "sha256": "b5d3a473998648eefdf646e10a48af95dac57add0df681ca4407e83c716d6c84"
+  },
+  "helper": {
+    "version": "0.3.0",
+    "sha256": "541ea4f7dd436f5afc7c2036e81dd03dbae430aa09c370d663dcc1b55ebe70f7"
+  },
+  "model_sha256": "7f27f6bbc5731a81dc7dda8545b55f7c3c822101beb0a736854e861cabd7f912",
+  "skin_sha256": "659896ce1124445a6aa865d0d223d4244f5e39aefa42db6cc2ba060acffc701d",
+  "packet_bytes": 22512
+}

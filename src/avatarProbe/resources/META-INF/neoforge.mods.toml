@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Apache-2.0"
+[[mods]]
+modId="erez_avatar_probe"
+version="0.1.0"
+displayName="Disposable avatar verification"
+description="Only for an isolated owned verification container. Never production."
+[[dependencies.erez_avatar_probe]]
+modId="erez_cpm_guard"
+type="required"
+versionRange="[0.3.0]"
+ordering="AFTER"
+side="BOTH"
