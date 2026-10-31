@@ -58,10 +58,11 @@ public final class SkatHelmEntity extends BlockEntity {
         forward=f;turn=t;inputAt=level.getGameTime();
     }
     public float rudder(){return pilot!=null&&level!=null&&level.getGameTime()-inputAt<=12&&Math.abs(forward)>.5?turn*Math.signum(forward):0;}
-    private void upgradeDeckCargo(){if(layoutVersion>=4||level.isClientSide)return;for(var cargo:SkatData.CARGO){if(!cargo.deck())continue;var p=origin().offset(cargo.anchor());var state=level.getBlockState(p);if(state.getBlock()==SkatShips.PART.get()&&state.hasProperty(SkatData.CELL)&&level.getBlockEntity(p)==null){var c=SkatData.cell(state.getValue(SkatData.CELL));if(c.role().equals("cargo"))level.setBlock(p,SkatShips.state(c),3);}}layoutVersion=4;setChanged();}
+    private void upgradeDeckCargo(){if(layoutVersion<5&&SkatRefit.apply(this)){layoutVersion=5;setChanged();}}
     private void refuel(SkatEngineEntity engine){var cell=SkatData.CARGO.getFirst();if(level.getBlockEntity(origin().offset(cell.anchor())) instanceof SkatCargoEntity bunker)bunker.feed(engine);}
     public void process(){
         if(!(level instanceof ServerLevel w))return;if(!accessRegistered&&dev.ryanhcode.sable.Sable.HELPER.getContaining(this)!=null){pro.erez.interstice.vehicle.VehicleAccess.register(this);accessRegistered=true;upgradeDeckCargo();}
+        if(accessRegistered&&layoutVersion<5&&level.getGameTime()%20==0)upgradeDeckCargo();
         if(pilot==null&&stopped)return;long perf=pro.erez.interstice.vehicle.VehicleMetrics.begin();
         var p=pilot==null?null:w.getServer().getPlayerList().getPlayer(pilot);
         boolean seated=p!=null&&p.level()==w&&p.getVehicle() instanceof SkatSeatEntity seat&&seat.controls(this);

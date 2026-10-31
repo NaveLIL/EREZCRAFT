@@ -10,11 +10,13 @@ import net.minecraft.world.phys.shapes.*;
 
 /** Derived from the immutable authored SK03. Geometry is parsed once, never per frame/tick. */
 public final class SkatData {
-    public static final String REVISION="SK04";
+    public static final String REVISION="SK05";
     public record Cell(int id,BlockPos pos,String role,int cargo,List<double[]> boxes,List<double[]> closed,String opening,boolean lamp,int lightMask) {}
     public record Light(String name,double[] a,double[] b,int channel) {}
     public record Cargo(int index,BlockPos anchor,double x,double y,double z,double halfX,double halfY,double halfZ,boolean deck){}
     public static final List<Cell> CELLS=read();
+    private static final Map<String,List<Cell>> OPENINGS=CELLS.stream().filter(c->!c.opening().isEmpty()).collect(java.util.stream.Collectors.groupingBy(Cell::opening));
+    public static List<Cell> opening(String type){return OPENINGS.getOrDefault(type,List.of());}
     public static final List<Cargo> CARGO=readCargo();
     public static final List<Light> LIGHTS=readLights();
     public static final IntegerProperty CELL=IntegerProperty.create("cell",0,CELLS.size()-1);

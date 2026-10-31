@@ -14,11 +14,12 @@ public final class SkatClient {
     private static SkatNetwork.Status state;private static long seen;
     private static float groundSpeed=Float.NaN;private static long speedSeen;
     public static float displayedSpeed(){var w=Minecraft.getInstance().level;return w!=null&&state!=null&&state.active()&&w.getGameTime()-speedSeen<=40?groundSpeed:Float.NaN;}
+    public static void cargoPanel(SkatNetwork.CargoPanel p){Minecraft.getInstance().setScreen(new SkatCargoPanelScreen(p.origin(),p.accessId()));}
     public static void lightingPanel(SkatNetwork.LightingPanel p){var mc=Minecraft.getInstance();if(p.open())mc.setScreen(new SkatLightingScreen(p.helm(),p.lighting()));else if(mc.screen instanceof SkatLightingScreen s&&s.helm.equals(p.helm()))s.update(p.lighting());}
     public static void status(SkatNetwork.Status packet){if(state==null||!packet.active()||!packet.helm().equals(state.helm()))groundSpeed=Float.NaN;state=packet;var w=Minecraft.getInstance().level;seen=w==null?0:w.getGameTime();}
     public static void speed(SkatNetwork.Speed packet){var w=Minecraft.getInstance().level;if(w==null||state==null||!state.active()||!state.helm().equals(packet.helm())||!Float.isFinite(packet.metersPerSecond())||packet.metersPerSecond()<0||packet.metersPerSecond()>64)return;groundSpeed=packet.metersPerSecond();speedSeen=w.getGameTime();}
     public static void register(IEventBus bus){
-        bus.addListener((RegisterMenuScreensEvent event)->event.register(SkatShips.CARGO_MENU.get(),SkatCargoScreen::new));
+        bus.addListener((RegisterMenuScreensEvent event)->{event.register(SkatShips.CARGO_MENU.get(),SkatCargoScreen::new);event.register(SkatShips.WORKBENCH_MENU.get(),SkatWorkshopScreens.Crafting::new);event.register(SkatShips.GRINDSTONE_MENU.get(),SkatWorkshopScreens.Grind::new);event.register(SkatShips.STONECUTTER_MENU.get(),SkatWorkshopScreens.Stone::new);});
         bus.addListener(SkatModels::geometry);bus.addListener(SkatModels::additional);
         bus.addListener((EntityRenderersEvent.RegisterRenderers e)->{
             e.registerEntityRenderer(SkatShips.SEAT_ACTOR.get(),net.minecraft.client.renderer.entity.NoopRenderer::new);
@@ -26,6 +27,7 @@ public final class SkatClient {
             e.registerBlockEntityRenderer(SkatShips.HELM_ENTITY.get(),Bridge::new);
         });
         NeoForge.EVENT_BUS.addListener(SkatClient::tick);NeoForge.EVENT_BUS.addListener(SkatClient::hud);
+        NeoForge.EVENT_BUS.addListener(SkatInteractionHints::render);
         if(net.neoforged.fml.ModList.get().isLoaded("lambdynlights")||net.neoforged.fml.ModList.get().isLoaded("lambdynlights_runtime"))NeoForge.EVENT_BUS.addListener(SkatLightsClient::tick);
         NeoForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingOut e)->{state=null;groundSpeed=Float.NaN;});
         if(System.getProperty("interstice.studioSmoke","").equals("skat"))try{Class.forName("pro.erez.interstice.client.SkatNative").getMethod("register").invoke(null);}catch(ReflectiveOperationException e){throw new IllegalStateException("Skat dev harness absent",e);}
@@ -67,9 +69,10 @@ public final class SkatClient {
             stack.translate(.5,4.1,9.3);
             stack.mulPose(com.mojang.math.Axis.XP.rotationDegrees(100*entity.hatch(dt)));
             stack.translate(-.5,-4.1,-9.3);draw("hatch",stack,buffers,light,overlay);stack.popPose();
+            SkatInteractionHints.labels(entity,dt,stack,buffers,light);
         }
         @Override public boolean shouldRenderOffScreen(SkatHelmEntity entity){return true;}
-        @Override public net.minecraft.world.phys.AABB getRenderBoundingBox(SkatHelmEntity entity){var o=entity.origin();return new net.minecraft.world.phys.AABB(o.getX()-6,o.getY()+3,o.getZ()-7,o.getX()+6,o.getY()+10,o.getZ()+14);}
+        @Override public net.minecraft.world.phys.AABB getRenderBoundingBox(SkatHelmEntity entity){var o=entity.origin();return new net.minecraft.world.phys.AABB(o.getX()-6,o.getY()+1.3,o.getZ()-7,o.getX()+6,o.getY()+10,o.getZ()+14);}
     }
     private SkatClient(){}
 }

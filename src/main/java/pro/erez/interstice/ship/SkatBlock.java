@@ -17,6 +17,7 @@ public class SkatBlock extends Block {
     @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState> b){b.add(SkatData.CELL);}
     @Override protected VoxelShape getShape(BlockState state,BlockGetter w,BlockPos pos,CollisionContext context){return SkatData.shape(state.getValue(SkatData.CELL));}
     @Override protected InteractionResult useWithoutItem(BlockState s,Level w,BlockPos p,Player player,BlockHitResult hit){
+        var target=SkatInteractions.target(w,s,p,hit);if(target!=null)return SkatInteractions.use(w,player,target);
         if(player.isShiftKeyDown())return InteractionResult.PASS;
         var localCell=SkatData.cell(s.getValue(SkatData.CELL));var localOrigin=p.subtract(localCell.pos());var localHit=hit.getLocation().subtract(localOrigin.getX(),localOrigin.getY(),localOrigin.getZ());
         var drawer=SkatData.cargoAt(localHit.x,localHit.y,localHit.z);
@@ -31,6 +32,7 @@ public class SkatBlock extends Block {
         return drawer!=null||w.getBlockEntity(p) instanceof SkatHelmEntity||SkatLighting.panelHit(localHit.x,localHit.y,localHit.z)?InteractionResult.sidedSuccess(w.isClientSide):InteractionResult.PASS;
     }
     @Override protected ItemInteractionResult useItemOn(net.minecraft.world.item.ItemStack stack,BlockState s,Level w,BlockPos p,Player player,InteractionHand hand,BlockHitResult hit){
+        var target=SkatInteractions.target(w,s,p,hit);if(target!=null){SkatInteractions.use(w,player,target);return ItemInteractionResult.sidedSuccess(w.isClientSide);}
         var c=SkatData.cell(s.getValue(SkatData.CELL));var origin=p.subtract(c.pos());var point=hit.getLocation().subtract(origin.getX(),origin.getY(),origin.getZ());if(SkatData.cargoAt(point.x,point.y,point.z)!=null)return ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
         if(c.pos().getY()>=4&&c.pos().getZ()>=8)for(int x:new int[]{-3,3})if(Math.abs(c.pos().getX()-x)<=2&&w.getBlockEntity(origin.offset(x,6,9)) instanceof SkatEngineEntity engine&&engine.addFuel(stack,player.isCreative(),player.isShiftKeyDown()?stack.getCount():1))return ItemInteractionResult.sidedSuccess(w.isClientSide);
         return ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;

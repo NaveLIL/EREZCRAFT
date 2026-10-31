@@ -1285,7 +1285,7 @@ tasks.named('runProgressionReload') {
         def target = neoForge.runs.getByName(runName).gameDirectory.get().asFile
         if (!target.toPath().toRealPath().toString().replace('\\','/').contains('/.verification/')) throw new GradleException('Owned verification profile required')
         def lozhnokorenReview = (runName == 'studioToxinWaves' && providers.gradleProperty('toxinWavesReview').getOrElse('false') == 'true') || (runName == 'studioLozhnokoren' && providers.gradleProperty('lozhnokorenReview').getOrElse('false') == 'true') || (runName == 'studioLowerOceanDh' && providers.gradleProperty('oceanDhReview').getOrElse('false') == 'true')
-        def skatResume = runName == 'studioSkat' && !(providers.gradleProperty('skatPhase').getOrElse('create') in ['create','thrust-create'])
+        def skatResume = runName == 'studioSkat' && !(providers.gradleProperty('skatPhase').getOrElse('create') in ['create','thrust-create','usability'])
         if (skatResume && ((new File(target,'skat-owner-profile').exists() && providers.gradleProperty('skatPhase').getOrElse('create') != 'review') || !new File(target,'skat-create.json').isFile())) throw new GradleException('Only a verified automated Skat world may be resumed')
         def eitanReview=runName=='studioEitanDrive' && providers.gradleProperty('eitanPhase').getOrElse('chassis')=='review'
         def workstationReload=runName=='studioEitanWorkstation' && providers.gradleProperty('eitanWorkstationPhase').getOrElse('create')=='shader'

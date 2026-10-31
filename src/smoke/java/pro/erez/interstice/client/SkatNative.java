@@ -36,7 +36,7 @@ public final class SkatNative {
     private static final boolean ACTIVE=System.getProperty("interstice.studioSmoke","").equals("skat");
     private static final String MODE=System.getProperty("interstice.skatPhase","create");
     private static final boolean FLEET=Boolean.getBoolean("interstice.skatFleet");
-    private static final boolean NEW=MODE.equals("create")||MODE.equals("thrust-create");
+    private static final boolean NEW=MODE.equals("create")||MODE.equals("thrust-create")||MODE.equals("usability");
     private static final boolean THRUST=MODE.startsWith("thrust");
     private static final JsonObject REPORT=new JsonObject();
     private static JsonObject prior;private static boolean survivalExpected,reviewReady;
@@ -137,10 +137,13 @@ public final class SkatNative {
                 });Files.writeString(marker,"Owner review; automation disabled.");}mc.mouseHandler.grabMouse();
             }return;
         }
-        if(!started||mc.getOverlay()!=null||SmokeWorldPrompts.advance(mc)||mc.player==null||mc.level==null||mc.getSingleplayerServer()==null||mc.screen!=null&&!(phase==7&&SkatSystemsNative.menuExpected()))return;
+        if(!started||mc.getOverlay()!=null||SmokeWorldPrompts.advance(mc)||mc.player==null||mc.level==null||mc.getSingleplayerServer()==null||mc.screen!=null&&phase!=18&&!(phase==7&&SkatSystemsNative.menuExpected()))return;
         require(System.nanoTime()<deadline,"Skat deadline at phase "+phase);mc.mouseHandler.releaseMouse();KeyMapping.releaseAll();
         if(phase>=3)require(maxTilt<.35,"Hull became unstable during the full maneuver: "+maxTilt);
         if(work!=null&&!work.isDone())return;if(work!=null)work.join();
+        if(MODE.startsWith("usability")&&phase==2&&!restorePending&&world.getGameTime()-since>200){submit(()->SkatUsabilityNative.begin(world,ship,origin,MODE.equals("usability-reload")));phase=18;return;}
+        if(phase==18){REPORT.add("usability",SkatUsabilityNative.report());report();if(SkatUsabilityNative.tick()){submit(()->{inventoryCheck();structureCheck();try{WaveShipFixture.pause(world);WaveShipFixture.flush(world);}catch(Exception e){throw new IllegalStateException(e);}});phase=19;}return;}
+        if(phase==19){REPORT.add("usability",SkatUsabilityNative.report());finish(true,"");return;}
         if(MODE.equals("glass")&&phase==2){submit(()->SkatGlassNative.begin(world,ship,origin));phase=10;return;}
         if(phase==10){if(SkatGlassNative.tick())finish(true,"");return;}
         if(phase==7){if(++ticks%40==0){REPORT.add("systems",SkatSystemsNative.report());report();}if(SkatSystemsNative.tick()){submit(()->{inventoryCheck();structureCheck();SkatSystemsNative.survivalSave();REPORT.addProperty("lighting_saved_mask",helm().lighting());REPORT.add("systems",SkatSystemsNative.report());try{WaveShipFixture.pause(world);WaveShipFixture.flush(world);}catch(Exception e){throw new IllegalStateException(e);}settling=new NativeChunkSettler.Session("Skat systems final native quiet",1200,true);});phase=6;}return;}

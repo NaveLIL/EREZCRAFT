@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "sequence": 34,
+  "pack": "0.1.0-alpha.34",
+  "mod_version": "0.7.0-preview.137-skat-usability",
+  "jar_sha256": "a9bd3f6b11eb0fbed7803d963d1754551775e24a9d543b5e258d438e4dba7771",
+  "server": {
+    "passed": true,
+    "mod_version": "0.7.0-preview.137-skat-usability",
+    "jar_sha256": "a9bd3f6b11eb0fbed7803d963d1754551775e24a9d543b5e258d438e4dba7771",
+    "dh_loaded": true,
+    "healthy": true,
+    "other_jars_unchanged": 66,
+    "settings_preserved": true,
+    "worlds_replaced": false,
+    "players": "There are 0 of a max of 10 players online: \n\u001b[0m",
+    "tps": "Overworld: 20.000 TPS (0.599 ms/tick)\n\u001b[0minterstice:islands_v6: 20.000 TPS (0.143 ms/tick)\n\u001b[0minterstice:islands_v2: 20.000 TPS (0.089 ms/tick)\n\u001b[0mThe Nether: 20.000 TPS (0.080 ms/tick)\n\u001b[0minterstice:relief_lab: 20.000 TPS (0.111 ms/tick)\n\u001b[0minterstice:fluid_lab: 20.000 TPS (0.081 ms/tick)\n\u001b[0mThe End: 20.000 TPS (0.116 ms/tick)\n\u001b[0minterstice:islands: 20.000 TPS (0.084 ms/tick)\n\u001b[0minterstice:islands_tall: 20.000 TPS (0.080 ms/tick)\n\u001b[0minterstice:islands_v3: 20.000 TPS (0.102 ms/tick)\n\u001b[0minterstice:islands_v4: 20.000 TPS (0.080 ms/tick)\n\u001b[0minterstice:chaotic_lab: 20.000 TPS (0.115 ms/tick)\n\u001b[0minterstice:islands_v5: 20.000 TPS (0.083 ms/tick)\n\u001b[0mSpatial Storage: 20.000 TPS (0.081 ms/tick)\n\u001b[0mOverall: 20.000 TPS (1.920 ms/tick)\n\u001b[0m"
+  },
+  "delivery": {
+    "sourceSequence": 33,
+    "sequence": 34,
+    "releaseId": "techmagic-0-1-0-alpha-34-skat-usability",
+    "oldCatalogSha256": "d43a5b6b9ef9794e1aefbf8e4216263440f735bc8e6682a8e5f0621b4569d9b2",
+    "newCatalogSha256": "a166b8860c5f1c21a450875aad89571b59f3355e54995e0027e0c2a851d80a2d",
+    "files": 89,
+    "clientJars": 79,
+    "unchangedBaseFiles": 87,
+    "removed": [
+      "mods/interstice-0.7.0-preview.135-vehicle-render.jar"
+    ],
+    "changed": [
+      {
+        "path": "config/erezcraft-pack.json",
+        "size": 189,
+        "sha256": "6b6acc04b35ed7a3dbe711d2504f6a8247d9273272c4a23a07bbbc39eace8932",
+        "url": "https://files.erezcraft.com/blobs/6b6acc04b35ed7a3dbe711d2504f6a8247d9273272c4a23a07bbbc39eace8932",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/interstice-0.7.0-preview.137-skat-usability.jar",
+        "size": 28202439,
+        "sha256": "a9bd3f6b11eb0fbed7803d963d1754551775e24a9d543b5e258d438e4dba7771",
+        "url": "https://files.erezcraft.com/blobs/a9bd3f6b11eb0fbed7803d963d1754551775e24a9d543b5e258d438e4dba7771",
+        "policy": "managed"
+      }
+    ],
+    "stage": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\skat-usability-release",
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "uploaded_files": 4,
+    "uploaded_bytes": 28235450,
+    "game_server_restarted": true,
+    "world_regenerated": false,
+    "player_worlds_replaced": false
+  },
+  "gallery": {
+    "passed": true,
+    "url": "https://files.erezcraft.com/verification/skat-sk05-alpha34/index.html",
+    "files": 8,
+    "unmodified_native_captures": true
+  },
+  "user_profiles_modified": false,
+  "backups_created": false
+}

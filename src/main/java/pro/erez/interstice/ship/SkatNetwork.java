@@ -8,6 +8,16 @@ import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 import pro.erez.interstice.Interstice;
 public final class SkatNetwork {
+    public record CargoPanel(BlockPos origin,String accessId) implements CustomPacketPayload {
+        public static final Type<CargoPanel> TYPE=new Type<>(ResourceLocation.fromNamespaceAndPath(Interstice.ID,"skat_cargo_panel"));
+        public static final StreamCodec<RegistryFriendlyByteBuf,CargoPanel> STREAM=StreamCodec.of((b,p)->{b.writeBlockPos(p.origin);b.writeUtf(p.accessId,32);},b->new CargoPanel(b.readBlockPos(),b.readUtf(32)));
+        public Type<CargoPanel> type(){return TYPE;}
+    }
+    public record CargoSelect(BlockPos origin,String accessId,int button) implements CustomPacketPayload {
+        public static final Type<CargoSelect> TYPE=new Type<>(ResourceLocation.fromNamespaceAndPath(Interstice.ID,"skat_cargo_select"));
+        public static final StreamCodec<RegistryFriendlyByteBuf,CargoSelect> STREAM=StreamCodec.of((b,p)->{b.writeBlockPos(p.origin);b.writeUtf(p.accessId,32);b.writeByte(p.button);},b->new CargoSelect(b.readBlockPos(),b.readUtf(32),b.readUnsignedByte()));
+        public Type<CargoSelect> type(){return TYPE;}
+    }
     /** Optional independent channel: existing skat-v1 controls remain wire compatible. */
     public record Speed(BlockPos helm,float metersPerSecond) implements CustomPacketPayload {
         public static final Type<Speed> TYPE=new Type<>(ResourceLocation.fromNamespaceAndPath(Interstice.ID,"skat_speed"));
@@ -44,6 +54,9 @@ public final class SkatNetwork {
         }))
         .playToClient(Status.TYPE,Status.STREAM,(packet,context)->context.enqueueWork(()->pro.erez.interstice.client.SkatClient.status(packet)));
         event.registrar("skat-speed-v1").optional().playToClient(Speed.TYPE,Speed.STREAM,(packet,context)->context.enqueueWork(()->pro.erez.interstice.client.SkatClient.speed(packet)));
+        event.registrar("skat-deck-v1")
+            .playToClient(CargoPanel.TYPE,CargoPanel.STREAM,(packet,context)->context.enqueueWork(()->pro.erez.interstice.client.SkatClient.cargoPanel(packet)))
+            .playToServer(CargoSelect.TYPE,CargoSelect.STREAM,(packet,context)->context.enqueueWork(()->{if(context.player() instanceof ServerPlayer p)SkatInteractions.select(p,packet.origin(),packet.accessId(),packet.button());}));
     }
     private SkatNetwork(){}
 }
