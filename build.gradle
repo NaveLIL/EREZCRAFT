@@ -13,7 +13,7 @@ sourceSets {
     avatarProbe {}
     clientUi {
         // A separate, optional client artifact: never bundled into the realm/server mod.
-        compileClasspath += sourceSets.main.compileClasspath
+        compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output.classesDirs
     }
     smoke {
         compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
@@ -40,7 +40,7 @@ sourceSets.avatarProbe.compileClasspath += sourceSets.main.compileClasspath + so
 tasks.register('clientUiJar', Jar) {
     dependsOn tasks.named('clientUiClasses')
     archiveBaseName = 'erezcraft-client-ui'
-    archiveVersion = '0.2.0'
+    archiveVersion = '0.3.0'
     from sourceSets.clientUi.output
 }
 tasks.register('avatarSupportJar',Jar){

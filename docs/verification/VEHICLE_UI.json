@@ -1,0 +1,236 @@
+{
+  "date": "2026-10-31",
+  "status": "PUBLISHED_AND_VERIFIED",
+  "source_sequence": 36,
+  "sequence": 37,
+  "release_id": "techmagic-0-1-0-alpha-37-vehicle-ui",
+  "ui_version": "0.3.0",
+  "ui_sha256": "138eaf4e36c8215b19c62e33d10efb573a2f0ac991b0c0414b99ed511dbcfd63",
+  "client_files": 91,
+  "client_jars": 81,
+  "unchanged_base_files": 89,
+  "server": {
+    "running": true,
+    "healthy": true,
+    "started_at": "2026-10-31T05:45:23.326079055Z",
+    "server_jars": 69,
+    "interstice_sha256": "a9bd3f6b11eb0fbed7803d963d1754551775e24a9d543b5e258d438e4dba7771",
+    "game_server_restarted_for_ui": false
+  },
+  "approved_proposal": "https://files.erezcraft.com/verification/vehicle-ui-proposal-r2/index.html",
+  "native": {
+    "dh_loaded": true,
+    "started_utc": "2026-10-31T09:01:58.894112700Z",
+    "client_ui_version": "0.3.0",
+    "phase": 19,
+    "owner_profile_used": false,
+    "screenshots": [
+      "eitan-dashboard.png",
+      "eitan-powered-dashboard.png",
+      "vehicle-access.png",
+      "eitan-narrow.png",
+      "eitan-hud.png",
+      "eitan-core-fallback.png",
+      "skat-dashboard.png",
+      "skat-narrow.png",
+      "skat-hud.png",
+      "skat-cargo-selector.png",
+      "skat-fuel-inventory.png"
+    ],
+    "eitan_original_network_actions": true,
+    "original_rear_interlock_preserved": true,
+    "existing_live_camera_captures": 196,
+    "narrow_gui_width": 342,
+    "held_driving_keys_preserved": true,
+    "acknowledged_driver_activity": {
+      "name": "EREZCRAFT",
+      "type": 0,
+      "details": "Управляет «Эйтаном»",
+      "state": "Верхний мир",
+      "timestamps": {
+        "start": 1793437261
+      },
+      "assets": {
+        "large_image": "https://files.erezcraft.com/branding/erezcraft-emblem-v1.png",
+        "large_text": "EREZCRAFT · EREZ Dev"
+      },
+      "buttons": [
+        {
+          "label": "Играть в EREZCRAFT",
+          "url": "https://launcher.erezcraft.com/"
+        }
+      ]
+    },
+    "native_discord_driver_ack": true,
+    "real_crew_presence": true,
+    "real_skat_presence": true,
+    "skat_original_network_action": true,
+    "real_cargo_inventory_90_slots": true,
+    "native_presence_disabled": true,
+    "native_basic_presence_reconnect": true,
+    "real_eitan_and_skat_sable_bodies": true,
+    "not_survival_or_capacity_test": true,
+    "passed": true,
+    "error": "",
+    "shutdown_settle": {
+      "purpose": "vehicle-ui-shutdown",
+      "server_tick": 1229,
+      "elapsed_actual_server_ticks": 301,
+      "stable_actual_server_ticks": 0,
+      "holders_checked": 1231,
+      "generation_ref_count": 0,
+      "save_futures_pending": 0,
+      "holders_not_ready_for_saving": 6,
+      "pending_generation_tasks": 0,
+      "save_futures_failed": 0,
+      "timed_out": true,
+      "non_quiet_examples": [
+        {
+          "dimension": "minecraft:overworld",
+          "chunk": "[1280064, 1280191]",
+          "generation_refs": 0,
+          "save_done": true
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "chunk": "[1280064, 1280064]",
+          "generation_refs": 0,
+          "save_done": true
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "chunk": "[1280064, 1280192]",
+          "generation_refs": 0,
+          "save_done": true
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "chunk": "[1280065, 1280193]",
+          "generation_refs": 0,
+          "save_done": true
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "chunk": "[1280065, 1280192]",
+          "generation_refs": 0,
+          "save_done": true
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "chunk": "[1280064, 1280193]",
+          "generation_refs": 0,
+          "save_done": true
+        }
+      ]
+    }
+  },
+  "component": {
+    "passed": true,
+    "assertions": 5146,
+    "windows_desktop_discord_acknowledged": true,
+    "cleared_after_check": true,
+    "protocol_fragmentation_and_utf8": true,
+    "bounded_frames": true,
+    "rate_floor_seconds": 15,
+    "reconnect_latest_snapshot": true,
+    "layout_cases": 48,
+    "user_or_auth_data_saved": false
+  },
+  "integrity": {
+    "passed": true,
+    "baseline_shared_classes_and_brand_resources_unchanged": 20,
+    "candidate_sha256": "138eaf4e36c8215b19c62e33d10efb573a2f0ac991b0c0414b99ed511dbcfd63",
+    "interstice_classes_or_data_bundled": false
+  },
+  "delivery": {
+    "checked": 91,
+    "old_sequence": 36,
+    "old_ui_quarantined": 1,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "real_https_ui_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_ui": 1,
+    "repaired_on_update": 2,
+    "repeat_repaired": 0,
+    "sequence": 37
+  },
+  "test_preferences": {
+    "passed": true,
+    "owner_options_sha256": "e631d3a2c9d084c7ceffd7247c16888f45f72826b24da0cebf38001d682487a7",
+    "seeded_options_sha256": "d7329686e18f47c9f4fb626a11e9417e80b8bb7e5573d034451ab5ceeae64ef6",
+    "sound_keys_inherited": 11,
+    "overridden_keys": [
+      "enableVsync",
+      "fullscreen",
+      "guiScale",
+      "maxFps",
+      "renderDistance",
+      "simulationDistance",
+      "tutorialStep"
+    ],
+    "all_other_option_lines_inherited": true,
+    "owner_options_written": false,
+    "worlds_or_credentials_copied": false,
+    "audio_survived_native_client": true,
+    "owner_source_sha256_unchanged": true,
+    "native_profile": "vehicle-native-r5",
+    "no_new_launcher_backups": true
+  },
+  "settings_helper_check": {
+    "passed": true,
+    "command": "python tools/vehicle-ui-smoke/SettingsCheck.py",
+    "source_unchanged": true,
+    "audio_controls_unknown_options_preserved": true,
+    "existing_profile_and_audio_override_rejected": true
+  },
+  "publication": {
+    "sourceSequence": 36,
+    "sequence": 37,
+    "releaseId": "techmagic-0-1-0-alpha-37-vehicle-ui",
+    "oldCatalogSha256": "5b1d07c25bd26a64014f821fa333bc040b00e108616385169fc70c6e74c167c3",
+    "newCatalogSha256": "0331beea953bbbbc3d3fa8e48d292c45424ce7abb26342ba846d94eba429ad06",
+    "files": 91,
+    "clientJars": 81,
+    "unchangedBaseFiles": 89,
+    "removed": [
+      "mods/erezcraft-client-ui-0.2.0.jar"
+    ],
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "uploaded_files": 4,
+    "uploaded_bytes": 21761507,
+    "game_server_restarted": false,
+    "world_regenerated": false,
+    "player_worlds_replaced": false
+  },
+  "gallery": {
+    "https_verified": true,
+    "url": "https://files.erezcraft.com/verification/vehicle-ui-alpha37/index.html",
+    "files": {
+      "eitan-hud.png": "9058f4228f27536a6ae7fed24e0eb0d61cf5ddd5c4909ff814c92e21f3a4d38f",
+      "eitan-narrow.png": "ebe07acee16313d8879703a9267fe6fa0c161d3df9fe95a8c3a212c32fbcbc3e",
+      "eitan-powered-dashboard.png": "3d03c7ec2ebfcf60b80230cee810bd5d9c286a4d12b3d9190c9f7738dfbe5dd3",
+      "index.html": "d103189ea7547342e7bcaff2077335acec1a0f894b1d28735fee435a8f19b098",
+      "skat-cargo-selector.png": "91a896176086b0601d3220bb1534aea5e69339bd38ecb631dee047edab41680e",
+      "skat-dashboard.png": "527602a5d31b25943cfea4b3a24eaf12493894e91ed0749da0037096522109ba",
+      "skat-fuel-inventory.png": "13ed289ebd8036c60e9d6a2fba350337da7565c0669c61193fd71b880c84a18b",
+      "skat-narrow.png": "865f6c5a9d7c081740d42c16bbb25802d38df9f85f53aa08dda40a22157fa2d3",
+      "vehicle-access.png": "33775915b1c7eb963ccddaa8d47d4d554d4932e5b3cdfe35194f6a3ee2e61a57"
+    }
+  },
+  "temporary_upload_cleanup": {
+    "only_old_published_hash_identical_files": true,
+    "files": 184,
+    "bytes": 74528836,
+    "public_releases_removed": 0
+  },
+  "limits": [
+    "Windows desktop Discord IPC was exercised; Mac/Linux paths were not tested natively.",
+    "SET_ACTIVITY acknowledged the logo URL and play button; visibility to another Discord account was not visually tested.",
+    "Official-server online count is read only on an official connection; native UI scene used offline integrated server.",
+    "This is a UI acceptance scene, not Survival, FPS comparison, capacity or cold vehicle persistence acceptance.",
+    "Bounded shutdown wait found six Sable storage holders not marked save-ready; generation refs, pending saves, failed saves and pending generation were zero. Normal client exit completed. No cold-persistence claim."
+  ]
+}

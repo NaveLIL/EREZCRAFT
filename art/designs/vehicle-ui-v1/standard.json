@@ -1,0 +1,28 @@
+{
+  "status": "OWNER_APPROVED_IMPLEMENTATION",
+  "approved_on": "2026-10-31",
+  "approved_proposal": "https://files.erezcraft.com/verification/vehicle-ui-proposal-r2/index.html",
+  "parent_standard": "art/designs/ui-v1/standard.json",
+  "scope": ["Eitan dashboard", "Skat bridge panel", "transport HUD", "interaction hint", "vehicle access", "Skat cargo", "Discord activity"],
+  "brand": "EREZCRAFT / EREZ Dev",
+  "layout": {
+    "units": "existing Minecraft logical GUI pixels",
+    "border": 1,
+    "minimum_dashboard": [320, 240],
+    "wide_dashboard_from": [520, 290],
+    "hud": "bottom right, above the vanilla hotbar and vitals",
+    "typography": "existing Minecraft font and user GUI scale"
+  },
+  "rules": [
+    "Display synchronized real states, speed, finite fuel time and brake reason.",
+    "Keep original screens, controller packets, server authorization, interlocks and camera lifecycle.",
+    "Re-use the existing panoramic camera pass; no extra FBO or world render for the dashboard.",
+    "Use ordinary keyboard-focusable native widgets; selected and warning states use the approved palette.",
+    "Cache telemetry formatting at five updates per second; resolve the aimed interaction once per game tick.",
+    "Discord updates use one daemon and local IPC, with a 15-second update floor and reconnect backoff.",
+    "Discord may show activity, dimension, official-server player count, session time and the public play link.",
+    "Never expose coordinates, save names, private server addresses, other player names or join secrets.",
+    "Allow per-client vehicle UI fallback, detailed/basic presence and complete presence disabling."
+  ],
+  "deferred": ["Engineer and armor screen migration", "new vehicle gameplay", "new ship cameras", "Discord join invites"]
+}

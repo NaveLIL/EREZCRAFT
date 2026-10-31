@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicle-ui-and-discord-v1",
+  "packVersion": "0.1.0-alpha.37",
+  "sequence": 37,
+  "sourceSequence": 36,
+  "clientFiles": 91,
+  "clientJars": 81,
+  "unchangedBaseFiles": 89,
+  "releaseManifest": "https://files.erezcraft.com/releases/archipelago/techmagic-0-1-0-alpha-37-vehicle-ui/manifest.json",
+  "ui": {
+    "version": "0.3.0",
+    "path": "mods/erezcraft-client-ui-0.3.0.jar",
+    "sha256": "138eaf4e36c8215b19c62e33d10efb573a2f0ac991b0c0414b99ed511dbcfd63",
+    "newRuntimeDependencies": 0
+  },
+  "preservedCore": {
+    "version": "0.7.0-preview.137-skat-usability",
+    "sha256": "a9bd3f6b11eb0fbed7803d963d1754551775e24a9d543b5e258d438e4dba7771",
+    "gameServerRestarted": false
+  },
+  "discord": {
+    "applicationId": "1510954514772131940",
+    "logo": "https://files.erezcraft.com/branding/erezcraft-emblem-v1.png",
+    "logoSha256": "940adeeb393ca9cd32e869149d8dd3289c7c9a0ac56de8fc16c8470646892139",
+    "transport": "local desktop IPC",
+    "minimumUpdateSeconds": 15,
+    "oauthOrUserTokenRequired": false
+  },
+  "acceptance": "docs/verification/VEHICLE_UI.json"
+}

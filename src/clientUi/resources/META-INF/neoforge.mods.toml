@@ -4,7 +4,7 @@ license="Apache-2.0"
 
 [[mods]]
 modId="erezcraft_ui"
-version="0.2.0"
+version="0.3.0"
 displayName="EREZCRAFT: Client UI"
 displayTest="IGNORE_ALL_VERSION"
 description='''EREZCRAFT title, loading screen, official server entry and compact player list. Client only.'''

@@ -2,6 +2,6 @@
   "required": true,
   "package": "pro.erez.clientui.mixin",
   "compatibilityLevel": "JAVA_21",
-  "client": ["PlayerTabOverlayMixin", "LoadingOverlayMixin", "NeoForgeLoadingOverlayMixin"],
+  "client": ["PlayerTabOverlayMixin", "LoadingOverlayMixin", "NeoForgeLoadingOverlayMixin", "SkatTelemetryMixin", "EitanDashboardMixin", "SkatDashboardMixin", "VehicleButtonMixin", "EitanHudMixin", "SkatHudMixin", "SkatHintsMixin", "VehicleAccessThemeMixin", "SkatCargoThemeMixin", "SkatInventoryThemeMixin"],
   "injectors": {"defaultRequire": 1}
 }
