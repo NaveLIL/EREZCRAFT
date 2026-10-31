@@ -5,3 +5,6 @@ distribution/localization/industry-ru/pack/** -text whitespace=blank-at-eol,blan
 
 # Preserve the original generated SVG layout, including path spacing.
 art/designs/marine-expedition/NE01-layout.svg -text -whitespace
+
+# Keep the bundled upstream font license byte-for-byte, including its whitespace.
+src/clientUi/resources/assets/erezcraft_ui/brand/Tiny5-OFL.txt -text -whitespace

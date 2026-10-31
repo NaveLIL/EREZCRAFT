@@ -1,0 +1,17 @@
+{
+  "packVersion": "0.1.0-alpha.36",
+  "sequence": 36,
+  "clientUiVersion": "0.2.0",
+  "clientUiSha256": "3aaf47d4ef0c1aee5dde8090541d3e7dd95aa7e9c2fed920e0b401847d8010cd",
+  "clientJars": 81,
+  "managedFiles": 91,
+  "unchangedBaseFiles": 89,
+  "retiredUi": "mods/erezcraft-client-ui-0.1.0.jar",
+  "serverJars": 69,
+  "serverRestarted": false,
+  "intersticeVersion": "0.7.0-preview.137-skat-usability",
+  "intersticeSha256": "a9bd3f6b11eb0fbed7803d963d1754551775e24a9d543b5e258d438e4dba7771",
+  "nativePassed": true,
+  "httpsInstallerPassed": true,
+  "report": "docs/verification/MENU_BRANDING.json"
+}

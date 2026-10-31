@@ -1,0 +1,17 @@
+{
+  "approvedByOwner": true,
+  "approvedDate": "2026-10-31",
+  "scope": "Minecraft title screen and resource-loading overlays",
+  "developerCredit": "EREZ Dev",
+  "developerSubtitle": null,
+  "paletteSource": "art/designs/ui-v1/standard.json",
+  "logoSource": "art/branding/v1",
+  "menuPhoto": "docs/verification/showcase-group/group-photo.png",
+  "loadingPhoto": "docs/verification/showcase-group/friends-close.png",
+  "photoChanges": "none; original real game captures",
+  "loadingProgress": "actual ReloadInstance progress and lifecycle",
+  "layout": "Four main actions, two rows on narrow GUI, full-width secondary row when narrow",
+  "primaryAction": "Official server, respecting Minecraft multiplayer restrictions",
+  "version": "Installed config/erezcraft-pack.json packVersion",
+  "fallback": "brandedMenu / brandedLoading client options, or erezcraft.ui.vanilla JVM property"
+}

@@ -40,7 +40,7 @@ sourceSets.avatarProbe.compileClasspath += sourceSets.main.compileClasspath + so
 tasks.register('clientUiJar', Jar) {
     dependsOn tasks.named('clientUiClasses')
     archiveBaseName = 'erezcraft-client-ui'
-    archiveVersion = '0.1.0'
+    archiveVersion = '0.2.0'
     from sourceSets.clientUi.output
 }
 tasks.register('avatarSupportJar',Jar){

@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "date": "2026-10-31",
+  "release": {
+    "sourceSequence": 35,
+    "sequence": 36,
+    "releaseId": "techmagic-0-1-0-alpha-36-branding",
+    "oldCatalogSha256": "e557d144dfa2f7b56342332e72dbb32f88b704ba98b27e015edd214de09e37db",
+    "newCatalogSha256": "5b1d07c25bd26a64014f821fa333bc040b00e108616385169fc70c6e74c167c3",
+    "files": 91,
+    "clientJars": 81,
+    "unchangedBaseFiles": 89,
+    "removed": [
+      "mods/erezcraft-client-ui-0.1.0.jar"
+    ],
+    "changed": [
+      {
+        "path": "config/erezcraft-pack.json",
+        "size": 189,
+        "sha256": "a3531101b75643e2da19558f1701e18c1ebce29b382454d7167835fed6935d53",
+        "url": "https://files.erezcraft.com/blobs/a3531101b75643e2da19558f1701e18c1ebce29b382454d7167835fed6935d53",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/erezcraft-client-ui-0.2.0.jar",
+        "size": 21662720,
+        "sha256": "3aaf47d4ef0c1aee5dde8090541d3e7dd95aa7e9c2fed920e0b401847d8010cd",
+        "url": "https://files.erezcraft.com/blobs/3aaf47d4ef0c1aee5dde8090541d3e7dd95aa7e9c2fed920e0b401847d8010cd",
+        "policy": "managed"
+      }
+    ],
+    "stage": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\menu-branding-release",
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "uploaded_files": 4,
+    "uploaded_bytes": 21696347,
+    "game_server_restarted": false,
+    "world_regenerated": false,
+    "player_worlds_replaced": false
+  },
+  "native": {
+    "distant_horizons_loaded": true,
+    "mods": 109,
+    "client_ui_version": "0.2.0",
+    "pid": 28416,
+    "owner_profile_used": false,
+    "official_server_visible": true,
+    "server_list_preservation_and_idempotence": true,
+    "corrupt_server_lists_preserved": true,
+    "offline_multiplayer_guard": true,
+    "keyboard_focus_traversal": true,
+    "singleplayer_initial_screen": "CreateWorldScreen",
+    "narrow_gui_width": 342,
+    "narrow_framebuffer_width": 1024,
+    "real_resource_reload": true,
+    "reload_error_delivered_once": true,
+    "loading_vanilla_fallback": true,
+    "displayed_build": "0.1.0-alpha.36",
+    "passed": true,
+    "cold_branded_frames": 3237,
+    "cold_loading_captured": true,
+    "no_world_opened": true,
+    "screen_navigation": true,
+    "small_layout_bounds": true,
+    "screenshots": [
+      "cold-loading.png",
+      "menu.png",
+      "options.png",
+      "mods.png",
+      "menu-small.png",
+      "vanilla-menu.png",
+      "resource-reload.png",
+      "menu-final.png"
+    ]
+  },
+  "artifact": {
+    "passed": true,
+    "client_ui_sha256": "3aaf47d4ef0c1aee5dde8090541d3e7dd95aa7e9c2fed920e0b401847d8010cd",
+    "unchanged_tab_classes": [
+      "pro/erez/clientui/ErezcraftTab.class",
+      "pro/erez/clientui/mixin/PlayerTabOverlayMixin.class"
+    ],
+    "original_branding_and_game_photos_unchanged": true,
+    "font_license_included": true,
+    "ui_mixins": [
+      "PlayerTabOverlayMixin",
+      "LoadingOverlayMixin",
+      "NeoForgeLoadingOverlayMixin"
+    ]
+  },
+  "delivery": {
+    "checked": 91,
+    "old_sequence": 35,
+    "old_ui_quarantined": 1,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "real_https_ui_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_ui": 1,
+    "repaired_on_update": 2,
+    "repeat_repaired": 0,
+    "sequence": 36
+  },
+  "server": {
+    "running": true,
+    "healthy": true,
+    "started_at": "2026-10-31T05:45:23.326079055Z",
+    "server_jars": 69,
+    "interstice_sha256": "a9bd3f6b11eb0fbed7803d963d1754551775e24a9d543b5e258d438e4dba7771",
+    "game_server_restarted_for_ui": false
+  },
+  "gallery": {
+    "https_verified": true,
+    "url": "https://files.erezcraft.com/verification/menu-branding-alpha36/index.html",
+    "files": {
+      "cold-loading.png": "78d05be0036e5fc71000750d542f2fb43da45ef36e399898ab8b65bc861fb050",
+      "index.html": "197dc88a93492b5127890b11940fdf370d00b0b6c3a792f68ecf1677ef998cd2",
+      "menu-final.png": "28db4234a81d721e60fd20b2e651ee8899b0a0bdd0b83f5471a21ecfb4e138ac",
+      "menu-small.png": "180c9c915cd3ab009205a37795f52f7ecbea0c5549fb7ad76f53aca5a41acd28",
+      "resource-reload.png": "2d5af735a0eac119e5e7c6ebd1b2e4cd4ceebb70a175b7b32c6f975b9030aa2c"
+    }
+  }
+}

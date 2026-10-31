@@ -4,10 +4,10 @@ license="Apache-2.0"
 
 [[mods]]
 modId="erezcraft_ui"
-version="0.1.0"
+version="0.2.0"
 displayName="EREZCRAFT: Client UI"
 displayTest="IGNORE_ALL_VERSION"
-description='''Compact EREZCRAFT player list. Client display only; uses Minecraft's existing verified skin pipeline.'''
+description='''EREZCRAFT title, loading screen, official server entry and compact player list. Client only.'''
 
 [[dependencies.erezcraft_ui]]
 modId="neoforge"

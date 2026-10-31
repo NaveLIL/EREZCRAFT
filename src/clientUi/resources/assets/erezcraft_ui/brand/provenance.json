@@ -1,0 +1,34 @@
+{
+  "emblem.png": {
+    "source": "art\\branding\\v1\\erezcraft-emblem.png",
+    "sha256": "940adeeb393ca9cd32e869149d8dd3289c7c9a0ac56de8fc16c8470646892139",
+    "unmodified": true
+  },
+  "logo.png": {
+    "source": "art\\branding\\v1\\erezcraft-logo.png",
+    "sha256": "f25c61ed3eef657fd417fa0aa7dd394cbf46d548b049c540877e763d4f80f9f0",
+    "unmodified": true
+  },
+  "group.png": {
+    "source": "docs\\verification\\showcase-group\\group-photo.png",
+    "sha256": "aef28ae1d83ac1a4bfcceb80ca8dad3f63b25ada91474796b0b7a35403092dd0",
+    "unmodified": true
+  },
+  "friends.png": {
+    "source": "docs\\verification\\showcase-group\\friends-close.png",
+    "sha256": "7facfa5d71c04fd5c519eed8705aca8e3bab5d0985c5068a96688ffbaef85a78",
+    "unmodified": true
+  },
+  "Tiny5-Regular.ttf": {
+    "source": "D:/repos/erezcraft/assets/fonts/tiny5/Tiny5-Regular.ttf",
+    "sha256": "cb8168f80cfee2f47f6db59f2a7afbde31cdcdcdcf262e7a993e4d468a5bf4b0",
+    "unmodified": true,
+    "license": "SIL Open Font License 1.1"
+  },
+  "Tiny5-OFL.txt": {
+    "source": "D:/repos/erezcraft/assets/fonts/tiny5/OFL.txt",
+    "sha256": "6fe7d64407c69d187748206265977654747d3e2fe9e38e45a62cd03ec4770df6",
+    "unmodified": true,
+    "license": "SIL Open Font License 1.1"
+  }
+}
