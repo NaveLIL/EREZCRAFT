@@ -37,7 +37,11 @@ public final class VehicleRadio implements VoicechatPlugin {
     }
     private static UUID channelId(){return new UUID(CHANNEL_FAMILY,UUID.randomUUID().getLeastSignificantBits());}
     public static void listening(UUID player,boolean enabled){if(PREFERENCES.size()<256||PREFERENCES.containsKey(player))PREFERENCES.put(player,enabled);}
-    private static void commands(net.neoforged.neoforge.event.RegisterCommandsEvent event){event.getDispatcher().register(net.minecraft.commands.Commands.literal("erezradio").requires(s->s.hasPermission(4)).executes(c->{c.getSource().sendSuccess(()->net.minecraft.network.chat.Component.literal("{\"stations\":"+activeStations+",\"emitters\":"+activeEmitters+",\"encodedFrames\":"+encodedFrames+",\"encodedBytes\":"+encodedBytes+"}"),false);return 1;}));}
+    private static void commands(net.neoforged.neoforge.event.RegisterCommandsEvent event){event.getDispatcher().register(net.minecraft.commands.Commands.literal("erezradio").requires(s->s.hasPermission(4)).executes(c->{c.getSource().sendSuccess(()->net.minecraft.network.chat.Component.literal(diagnostics()),false);return 1;}));}
+    private static String diagnostics(){
+        var o=new com.google.gson.JsonObject();o.addProperty("stations",activeStations);o.addProperty("emitters",activeEmitters);o.addProperty("encodedFrames",encodedFrames);o.addProperty("encodedBytes",encodedBytes);
+        var streams=new com.google.gson.JsonArray();for(var entry:STATIONS.entrySet()){var b=entry.getValue().buffer;var s=new com.google.gson.JsonObject();s.addProperty("station",entry.getKey());s.addProperty("status",b.status());s.addProperty("buffer_ms",b.bufferedBytes()*1000L/(RadioBuffer.RATE*2));s.addProperty("connections",b.connections());s.addProperty("underflows",b.underflows());s.addProperty("preroll_frames",b.prerollFrames());s.addProperty("decoded_samples",b.decodedSamples());s.addProperty("last_failure",b.lastFailure());streams.add(s);}o.add("streams",streams);return o.toString();
+    }
     private static void stopped(ServerStoppingEvent e){for(var s:STATIONS.values())s.close();STATIONS.clear();EMITTERS.clear();SEEN.clear();PREFERENCES.clear();chosen=Map.of();activeStations=activeEmitters=0;api=null;tick=0;}
     private static void tick(ServerTickEvent.Post event){var service=api;if(service==null)return;
         SEEN.entrySet().removeIf(e->e.getKey().isRemoved()||e.getKey().getLevel()==null||e.getKey().getLevel().getGameTime()-e.getValue()>40);

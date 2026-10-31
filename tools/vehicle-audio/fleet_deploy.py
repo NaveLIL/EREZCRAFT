@@ -1,20 +1,28 @@
 """Promote only the accepted narrow core, with no players and no world replacement."""
 from pathlib import Path
 import argparse,subprocess,json
-root=Path(__file__).resolve().parents[2];stage=root/'.verification/fleet-radio-release';info=json.loads((stage/'core.json').read_text('utf8'))
+root=Path(__file__).resolve().parents[2]
+p=argparse.ArgumentParser();p.add_argument('phase',choices=['install','accept']);p.add_argument('--owner-immediate-deploy',action='store_true',help='Owner explicitly requested immediate deployment.');p.add_argument('--continuity',action='store_true');a=p.parse_args()
+stage=root/('.verification/radio-continuity-release' if a.continuity else '.verification/fleet-radio-release');info=json.loads((stage/'core.json').read_text('utf8'))
 common=r"""from pathlib import Path
 import subprocess,json,hashlib,os,shutil,re
 root=Path('/opt/minecraft/erezcraft');stage=root/'staging/fleet-radio-20261031';mods=root/'data/mods';name='erezcraft-minecraft-1'
 sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
 r=lambda a:re.sub(r'\x1b\[[0-9;]*m','',subprocess.check_output(a,text=True)).strip()
 """
+if a.continuity:common=common.replace('staging/fleet-radio-20261031','staging/radio-continuity-20261031')
 def run(code,label):
  q=subprocess.run(['ssh','-o','BatchMode=yes','-o','ConnectTimeout=8','minecraft','python3','-'],input=common+'info='+repr(info)+'\n'+code,text=True,capture_output=True,encoding='utf8',timeout=60)
  assert q.returncode==0,q.stderr
  d=json.loads(q.stdout);(stage/label).write_text(json.dumps(d,indent=2)+'\n','utf8');print(json.dumps(d))
 def install():
- native=json.loads((stage/'native.json').read_text('utf8'));cold=json.loads((stage/'dedicated-cold.json').read_text('utf8'))
- assert native['passed'] and native['shared_static_cabin_audio'] and native['resource_reload_recovers_engine_and_keeps_radio'] and cold['passed'] and cold['sha256']==info['sha256']
+ cold=json.loads((stage/'dedicated-cold.json').read_text('utf8'))
+ if a.continuity:
+  acceptance=json.loads((stage/'acceptance.json').read_text('utf8'));assert acceptance['passed'] and acceptance['core']['sha256']==info['sha256'] and acceptance['ui_and_svc_channels_encoder_and_packets_byte_identical']
+  publication=json.loads((stage/'published.json').read_text('utf8'));assert publication['public_https_verified'] and publication['sequence']==40
+ else:
+  native=json.loads((stage/'native.json').read_text('utf8'));assert native['passed'] and native['shared_static_cabin_audio'] and native['resource_reload_recovers_engine_and_keeps_radio']
+ assert cold['passed'] and cold['sha256']==info['sha256']
  subprocess.run(['scp','-q','-o','BatchMode=yes',info['jar'],'minecraft:/tmp/erez-fleet-radio-promote-143.jar'],check=True,timeout=60)
  run("""players=r(['docker','exec',name,'rcon-cli','list'])
 assert 'There are 0 ' in players or OWNER_IMMEDIATE_DEPLOY,'Players still online'
@@ -43,4 +51,4 @@ for n,h in before['preserve'].items():
 assert (root/'data/erezcraft/level.dat').is_file()
 print(json.dumps(dict(passed=True,healthy=True,version=info['version'],sha256=info['sha256'],server_jars=69,other_jars_unchanged=68,settings_and_security_preserved=True,dh_loaded=True,players=r(['docker','exec',name,'rcon-cli','list']),tps=r(['docker','exec',name,'rcon-cli','neoforge tps']),worlds_replaced=False)))
 """,'server-deployed.json')
-p=argparse.ArgumentParser();p.add_argument('phase',choices=['install','accept']);p.add_argument('--owner-immediate-deploy',action='store_true',help='Use only with a current explicit request to update the main server immediately; saves and restarts normally.');a=p.parse_args();globals()[a.phase]()
+globals()[a.phase]()

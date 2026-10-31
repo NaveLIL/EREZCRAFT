@@ -1,7 +1,9 @@
 """Cold persistence of both radio controller types on the stopped owned probe."""
 from pathlib import Path
 import subprocess,json,argparse
-root=Path(__file__).resolve().parents[2];stage=root/'.verification/fleet-radio-release';info=json.loads((stage/'core.json').read_text('utf8'))
+root=Path(__file__).resolve().parents[2]
+p=argparse.ArgumentParser();p.add_argument('phase',choices=['prepare','create','write','accept']);p.add_argument('--skip-restart',action='store_true');p.add_argument('--continuity',action='store_true');a=p.parse_args()
+stage=root/('.verification/radio-continuity-release' if a.continuity else '.verification/fleet-radio-release');info=json.loads((stage/'core.json').read_text('utf8'))
 common=r'''from pathlib import Path
 import subprocess,json,hashlib,re,shutil
 data=Path('/opt/minecraft/erezcraft/staging/vehicle-motion-probe-20261031/probe/data');mods=data/'mods';name='erezcraft-vehicle-motion-check-20261031'
@@ -45,4 +47,4 @@ for kind,v in old.items():
 stats=json.loads(cmd('erezradio'));assert stats['stations']==0 and stats['emitters']==0
 r(['docker','stop','-t','40',name]);print(json.dumps(dict(passed=True,sha256=info['sha256'],dh_loaded=True,skat_and_eitan_station_cold=2,identity_owner_fuel_anchor_preserved=True,no_listeners_no_streams=True,probe_stopped=True,production_changed=False)))
 ''','dedicated-cold.json')
-p=argparse.ArgumentParser();p.add_argument('phase',choices=['prepare','create','write','accept']);p.add_argument('--skip-restart',action='store_true');a=p.parse_args();globals()[a.phase]()
+globals()[a.phase]()

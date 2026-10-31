@@ -1,11 +1,12 @@
 """Promote the approved client menu branding after native and compatibility acceptance. Existing releases remain immutable."""
 from pathlib import Path
-import base64,hashlib,json,os,subprocess,time,urllib.request,uuid
+import argparse,base64,hashlib,json,os,subprocess,time,urllib.request,uuid
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
 
 root=Path('D:/repos/erezcraft')
 public=root/'.local/files-release/public'
-stage=Path('D:/repos/Minecraft/EREZCRAFT/.verification/fleet-radio-release')
+p=argparse.ArgumentParser();p.add_argument('--continuity',action='store_true');a=p.parse_args()
+stage=Path('D:/repos/Minecraft/EREZCRAFT/.verification')/('radio-continuity-release' if a.continuity else 'fleet-radio-release')
 proof=json.loads((stage/'publication.json').read_text(encoding='utf8'))
 key=Ed25519PublicKey.from_public_bytes(base64.b64decode(json.loads((root/'config/launcher.downloads.json').read_text(encoding='utf8'))['publicKey']))
 def digest(b):return hashlib.sha256(b).hexdigest()
@@ -14,18 +15,22 @@ def decode(raw):
 def get(url):return urllib.request.urlopen(url,timeout=30).read()
 old=get('https://files.erezcraft.com/catalog.json');assert decode(old)['sequence']==proof['sourceSequence'] and digest(old)==proof['oldCatalogSha256']
 catalog=(public/'catalog.json').read_bytes();assert digest(catalog)==proof['newCatalogSha256'] and decode(catalog)['sequence']==proof['sequence']
-assert proof['sourceSequence']==38 and proof['sequence']==39
+assert (proof['sourceSequence'],proof['sequence'])==((39,40) if a.continuity else (38,39))
 relative='releases/archipelago/'+proof['releaseId']+'/manifest.json'
 manifest=(public/relative).read_bytes();m=decode(manifest);assert m['sequence']==proof['sequence'] and len(m['files'])==91
 server=next(s for s in decode(catalog)['servers'] if s['id']=='archipelago');assert server['manifestSha256']==digest(manifest)
-native=json.loads((stage/'native.json').read_text(encoding='utf8'))
-assert native['passed'] and native['shared_static_cabin_audio'] and native['resource_reload_recovers_engine_and_keeps_radio']
+if a.continuity:
+    acceptance=json.loads((stage/'acceptance.json').read_text(encoding='utf8'))
+    assert acceptance['passed'] and acceptance['cold']['passed'] and acceptance['ui_and_svc_channels_encoder_and_packets_byte_identical']
+else:
+    native=json.loads((stage/'native.json').read_text(encoding='utf8'))
+    assert native['passed'] and native['shared_static_cabin_audio'] and native['resource_reload_recovers_engine_and_keeps_radio']
 
 files={relative:manifest,'catalog.json':catalog}
 for row in proof['changed']:
     if not row['url'].startswith('https://files.erezcraft.com/blobs/'):continue
     blob=(public/'blobs'/row['sha256']).read_bytes();assert digest(blob)==row['sha256'];files['blobs/'+row['sha256']]=blob
-assert len(files)==5 and sum(map(len,files.values()))<64*1024**2
+assert len(files)==(4 if a.continuity else 5) and sum(map(len,files.values()))<64*1024**2
 transport=['-i','C:/Users/Dimon/.ssh/erez_vps_193_148_59_26_ed25519','-o','IdentitiesOnly=yes','-o','UserKnownHostsFile=C:/Users/Dimon/.ssh/known_hosts_erez_vps','-o','HostKeyAlias=193.148.59.26','-o','StrictHostKeyChecking=yes','-o','BatchMode=yes','-o','ConnectTimeout=8']
 host='root@193.148.59.26';incoming='/var/www/erezcraft/incoming/fleet-radio-'+str(uuid.uuid4())
 def ssh(code):
@@ -71,13 +76,13 @@ for row in rows.values():
  p=incoming/row['incoming']
  if p.exists():p.unlink()
 incoming.rmdir()
-print('Three verified first-party blobs and immutable manifest promoted; signed catalog switched last')
+print('Verified first-party blobs and immutable manifest promoted; signed catalog switched last')
 '''
 code=code.replace('INCOMING',repr(incoming)).replace('OLDHASH',repr(digest(old))).replace('ROWS',repr(hashes))
 ssh(code)
 assert get('https://files.erezcraft.com/catalog.json')==catalog
 assert get('https://files.erezcraft.com/'+relative)==manifest
 for row in proof['changed']:assert digest(get(row['url']))==row['sha256']
-receipt={**proof,'public_https_verified':True,'signatures_verified':True,'uploaded_files':5,'uploaded_bytes':sum(map(len,files.values())),'game_server_restarted':False,'world_regenerated':False,'player_worlds_replaced':False}
+receipt={**proof,'public_https_verified':True,'signatures_verified':True,'uploaded_files':len(files),'uploaded_bytes':sum(map(len,files.values())),'game_server_restarted':False,'world_regenerated':False,'player_worlds_replaced':False}
 (stage/'published.json').write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf-8')
-print('PUBLIC_FLEET_RADIO_SEQUENCE39_VERIFIED')
+print('PUBLIC_RADIO_SEQUENCE'+str(proof['sequence'])+'_VERIFIED')
