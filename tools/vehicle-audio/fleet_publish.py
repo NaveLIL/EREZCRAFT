@@ -5,8 +5,8 @@ from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
 
 root=Path('D:/repos/erezcraft')
 public=root/'.local/files-release/public'
-p=argparse.ArgumentParser();p.add_argument('--continuity',action='store_true');a=p.parse_args()
-stage=Path('D:/repos/Minecraft/EREZCRAFT/.verification')/('radio-continuity-release' if a.continuity else 'fleet-radio-release')
+p=argparse.ArgumentParser();p.add_argument('--continuity',action='store_true');p.add_argument('--direct',action='store_true');a=p.parse_args();assert not (a.direct and a.continuity)
+stage=Path('D:/repos/Minecraft/EREZCRAFT/.verification')/('direct-radio-release' if a.direct else 'radio-continuity-release' if a.continuity else 'fleet-radio-release')
 proof=json.loads((stage/'publication.json').read_text(encoding='utf8'))
 key=Ed25519PublicKey.from_public_bytes(base64.b64decode(json.loads((root/'config/launcher.downloads.json').read_text(encoding='utf8'))['publicKey']))
 def digest(b):return hashlib.sha256(b).hexdigest()
@@ -15,11 +15,14 @@ def decode(raw):
 def get(url):return urllib.request.urlopen(url,timeout=30).read()
 old=get('https://files.erezcraft.com/catalog.json');assert decode(old)['sequence']==proof['sourceSequence'] and digest(old)==proof['oldCatalogSha256']
 catalog=(public/'catalog.json').read_bytes();assert digest(catalog)==proof['newCatalogSha256'] and decode(catalog)['sequence']==proof['sequence']
-assert (proof['sourceSequence'],proof['sequence'])==((39,40) if a.continuity else (38,39))
+assert (proof['sourceSequence'],proof['sequence'])==((40,41) if a.direct else (39,40) if a.continuity else (38,39))
 relative='releases/archipelago/'+proof['releaseId']+'/manifest.json'
 manifest=(public/relative).read_bytes();m=decode(manifest);assert m['sequence']==proof['sequence'] and len(m['files'])==91
 server=next(s for s in decode(catalog)['servers'] if s['id']=='archipelago');assert server['manifestSha256']==digest(manifest)
-if a.continuity:
+if a.direct:
+    acceptance=json.loads((stage/'acceptance.json').read_text(encoding='utf8'))
+    assert acceptance['passed'] and acceptance['native']['passed'] and acceptance['skat']['passed'] and acceptance['core_unchanged']
+elif a.continuity:
     acceptance=json.loads((stage/'acceptance.json').read_text(encoding='utf8'))
     assert acceptance['passed'] and acceptance['cold']['passed'] and acceptance['ui_and_svc_channels_encoder_and_packets_byte_identical']
 else:
@@ -30,7 +33,7 @@ files={relative:manifest,'catalog.json':catalog}
 for row in proof['changed']:
     if not row['url'].startswith('https://files.erezcraft.com/blobs/'):continue
     blob=(public/'blobs'/row['sha256']).read_bytes();assert digest(blob)==row['sha256'];files['blobs/'+row['sha256']]=blob
-assert len(files)==(4 if a.continuity else 5) and sum(map(len,files.values()))<64*1024**2
+assert len(files)==(4 if a.continuity or a.direct else 5) and sum(map(len,files.values()))<64*1024**2
 transport=['-i','C:/Users/Dimon/.ssh/erez_vps_193_148_59_26_ed25519','-o','IdentitiesOnly=yes','-o','UserKnownHostsFile=C:/Users/Dimon/.ssh/known_hosts_erez_vps','-o','HostKeyAlias=193.148.59.26','-o','StrictHostKeyChecking=yes','-o','BatchMode=yes','-o','ConnectTimeout=8']
 host='root@193.148.59.26';incoming='/var/www/erezcraft/incoming/fleet-radio-'+str(uuid.uuid4())
 def ssh(code):

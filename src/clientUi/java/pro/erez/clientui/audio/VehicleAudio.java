@@ -16,7 +16,7 @@ public final class VehicleAudio {
     private static final Map<EitanController,State> ACTIVE=new IdentityHashMap<>();
     private static RadioSound radio;private static net.minecraft.client.multiplayer.ClientLevel level;
     public static long loopsStarted,oneShots;public static int maxActive;
-    public static void observe(EitanController c){var mc=Minecraft.getInstance();if(c.getLevel()!=null&&c.getLevel()==mc.level){if(SEEN.size()<64||SEEN.containsKey(c))SEEN.put(c,mc.level.getGameTime());}}
+    public static void observe(EitanController c){var mc=Minecraft.getInstance();if(c.getLevel()!=null&&c.getLevel()==mc.level){DirectRadio.observe(c);if(SEEN.size()<64||SEEN.containsKey(c))SEEN.put(c,mc.level.getGameTime());}}
     public static boolean hosted(EitanController c){return c.radioHosted&&net.neoforged.fml.ModList.get().isLoaded("voicechat");}
     public static String radioStatus(){var c=pro.erez.interstice.client.EitanClient.vehicle();return c!=null&&hosted(c)?VoiceRadioClient.status():radio==null?"off":radio.stream.status();}
     public static long radioSamples(){return radio==null?0:radio.stream.decodedSamples();}
@@ -41,7 +41,7 @@ public final class VehicleAudio {
         if(radio!=null&&(radio.controller!=choice||choice==null||radio.station!=choice.radioStation||radio.seated!=inside(choice))){radio.end();mc.getSoundManager().stop(radio);radio=null;}
         if(radio==null&&choice!=null){radio=new RadioSound(choice);mc.getSoundManager().play(radio);}
     }
-    public static void reset(){for(var s:ACTIVE.values())s.end();ACTIVE.clear();SEEN.clear();if(radio!=null){radio.end();Minecraft.getInstance().getSoundManager().stop(radio);radio=null;}}
+    public static void reset(){DirectRadio.reset();for(var s:ACTIVE.values())s.end();ACTIVE.clear();SEEN.clear();if(radio!=null){radio.end();Minecraft.getInstance().getSoundManager().stop(radio);radio=null;}}
     private static ResourceLocation id(String name){return ResourceLocation.fromNamespaceAndPath(ClientUi.ID,"vehicle."+name);}
     private static boolean inside(EitanController c){var p=Minecraft.getInstance().player;return p!=null&&p.getVehicle() instanceof EitanSeatEntity seat&&seat.matches(c);}
     private static void shot(EitanController c,String name,Vec3 at,float volume,float pitch){Minecraft.getInstance().getSoundManager().play(new OneShot(c,name,at,volume,pitch));oneShots++;}

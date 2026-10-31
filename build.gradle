@@ -40,7 +40,7 @@ sourceSets.avatarProbe.compileClasspath += sourceSets.main.compileClasspath + so
 tasks.register('clientUiJar', Jar) {
     dependsOn tasks.named('clientUiClasses')
     archiveBaseName = 'erezcraft-client-ui'
-    archiveVersion = '0.4.1'
+    archiveVersion = '0.5.0'
     from sourceSets.clientUi.output
     from(configurations.vehicleMp3) { into 'META-INF/jarjar' }
 }

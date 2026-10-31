@@ -18,7 +18,8 @@
     "SkatInventoryThemeMixin",
     "CockpitJadeMixin",
     "VehicleFeedbackMixin",
-    "VehicleAudioObserverMixin"
+    "VehicleAudioObserverMixin",
+    "SkatRadioObserverMixin"
   ],
   "injectors": {
     "defaultRequire": 1

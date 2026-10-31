@@ -24,7 +24,7 @@ public final class RadioScreen extends Screen {
         addRenderableWidget(Button.builder(Component.translatable("gui.done"),b->onClose()).bounds(x+12,y+182,w-24,22).build());}
     @Override public void render(GuiGraphics g,int mx,int my,float dt){g.fill(0,0,width,height,0xf210151a);int w=Math.min(360,width-24),x=(width-w)/2,y=Math.max(12,(height-214)/2);VehicleTheme.panel(g,new VehicleLayout.Rect(x,y,w,214));VehicleTheme.text(g,title.getString(),x+12,y+12,w-24,BrandAssets.ACCENT);
         for(int i=0;i<3;i++){presets[i].active=front.getAsBoolean();((VehicleTheme.StateButton)presets[i]).selected=station.getAsInt()==i;}
-        String status=!ClientUi.VEHICLE_RADIO.get()?"disabled":station.getAsInt()==0?"off":!powered.getAsBoolean()?"engine_off":hosted.getAsBoolean()?VoiceRadioClient.status():VehicleAudio.radioStatus();if(hosted.getAsBoolean()&&status.equals("playing"))status="shared_playing";
+        String status=!ClientUi.VEHICLE_RADIO.get()?"disabled":station.getAsInt()==0?"off":!powered.getAsBoolean()?"engine_off":hosted.getAsBoolean()?VoiceRadioClient.status():VehicleAudio.radioStatus();if(hosted.getAsBoolean()&&status.equals("playing"))status=DirectRadio.enabled()?"direct_playing":"shared_playing";
         VehicleTheme.text(g,Component.translatable("vehicle.erezcraft_ui.radio_"+status).getString(),x+12,y+166,w-24,BrandAssets.MUTED);for(var widget:renderables)widget.render(g,mx,my,dt);}
     @Override public boolean isPauseScreen(){return false;}
     @Override public void onClose(){ClientUi.SPEC.save();minecraft.setScreen(parent);}
