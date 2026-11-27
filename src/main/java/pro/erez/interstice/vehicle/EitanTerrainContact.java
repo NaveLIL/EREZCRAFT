@@ -15,6 +15,7 @@ public final class EitanTerrainContact {
     private static final class Scratch {final Vector3d point=new Vector3d(),normal=new Vector3d();final double[] q=new double[4],p=new double[4];}
     private static final ThreadLocal<Scratch> SCRATCH=ThreadLocal.withInitial(Scratch::new);
     public static Vec3 support(EitanWheelEntity wheel,Vec3 raw,Vector3dc rolling,Pose3dc pose,BlockHitResult hit,Vec3 anchor){
+        var road=RoadContact.support(wheel.getLevel(),raw,rolling,pose,hit,anchor,EitanDynamics.RADIUS);if(road!=null)return road;
         if(hit.getDirection()!=Direction.UP||Sable.HELPER.getContaining(wheel.getLevel(),hit.getLocation())!=null)return raw;
         var state=wheel.getLevel().getBlockState(hit.getBlockPos());var boxes=wheel.terrainBoxes(state.getCollisionShape(wheel.getLevel(),hit.getBlockPos()));
         var s=SCRATCH.get();s.normal.set(0,1,0);pose.transformNormalInverse(s.normal);if(s.normal.y<.7)return raw;

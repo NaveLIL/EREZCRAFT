@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "project": "WorldEdit",
+  "project_id": "1u6JkXh5",
+  "version_id": "WTAFvuRx",
+  "version": "7.3.8",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.252",
+  "side": "server",
+  "filename": "worldedit-mod-7.3.8.jar",
+  "download_url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/WTAFvuRx/worldedit-mod-7.3.8.jar",
+  "bytes": 6222854,
+  "sha256": "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca",
+  "sha512": "e039492df0b486e7ce76d0eaf8cb11eadad2e78220600b8498ab8eef4642a29e310a6bcb4378257553b3639c6d0bc1ebf0f73df3a7a677c6af6baf86716b0bc7",
+  "license": "GPL-3.0-only",
+  "server_companion": {
+    "mod_id": "erez_worldedit_compat",
+    "filename": "erez-worldedit-compat-0.2.0.jar",
+    "gradle_task": "worldeditCompatJar",
+    "bytes": 31003,
+    "sha256": "c2c1de93bc240c08b8a8e91367700967760b17dfa2d74afde63ee83a1e7c0da1",
+    "license": "Apache-2.0"
+  }
+}

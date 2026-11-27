@@ -5,7 +5,7 @@ license="Apache-2.0"
 modId="erez_cpm_guard"
 version="0.3.0"
 displayName="EREZ Avatars"
-description="Personal avatar assignment through CPM and parallel configuration compatibility."
+description="Player-selectable avatars through CPM and parallel configuration compatibility."
 [[dependencies.erez_cpm_guard]]
 modId="neoforge"
 type="required"

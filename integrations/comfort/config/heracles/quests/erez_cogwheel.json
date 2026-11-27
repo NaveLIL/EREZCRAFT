@@ -1,0 +1,40 @@
+{
+  "display": {
+    "title": "{\"text\": \"Соберите шестерню\"}",
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:cogwheel"
+      }
+    },
+    "description": [
+      "Изготовьте небольшую шестерню Create. Для выполнения достаточно держать её в инвентаре; предмет останется у вас.",
+      "Шестерни соединяют механизмы и меняют направление вращения. Следите за нагрузкой системы."
+    ],
+    "groups": {
+      "Производство": {
+        "position": [
+          -58,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "repeatable": false,
+    "unlockNotification": false
+  },
+  "dependencies": [
+    "erez_create_start"
+  ],
+  "tasks": {
+    "obtain": {
+      "type": "heracles:item",
+      "item": "create:cogwheel",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

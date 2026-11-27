@@ -1,0 +1,27 @@
+{
+  "minecraft": "1.21.1",
+  "loader": "neoforge",
+  "mods": [
+    {
+      "project": "embrace",
+      "version_id": "pT8FADX2",
+      "filename": "embrace-0.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/XXujyq2X/versions/pT8FADX2/embrace-0.1.0.jar",
+      "sha256": "90f28dc3a1dcfc71d69914260576895ebf4427176ec43b16757eb8b15e41c4cf"
+    },
+    {
+      "project": "patpat",
+      "version_id": "VKC3j9lS",
+      "filename": "PatPat-1.3.1-1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/dw7LChq9/versions/VKC3j9lS/PatPat-1.3.1%2B1.21.1%2Bneoforge.jar",
+      "sha256": "f4589ff2b58c08821851d49019ef5ebb7e55c40439727ccca37a70615f0add80"
+    },
+    {
+      "project": "player-animation-library",
+      "version_id": "yjxtkvnD",
+      "filename": "PlayerAnimationLibNeoforge-1.1.6-mc.1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/yjxtkvnD/PlayerAnimationLibNeoforge-1.1.6%2Bmc.1.21.1.jar",
+      "sha256": "e41ee06000fc95444a482018ec24b3f1e79eb111ca6b8ca119e61ceabf9136c5"
+    }
+  ]
+}

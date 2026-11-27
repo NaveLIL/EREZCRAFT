@@ -1,0 +1,60 @@
+{
+  "date": "2026-10-31",
+  "revision": "RD01-A04",
+  "stage": "Authored Blender model and discrete offline inspection only",
+  "model_project": "D:\\repos\\Blender\\creations\\33_road_builder",
+  "authoritative_geometry": [
+    "tools/build_model.py",
+    "source/parameters.json"
+  ],
+  "blender": "5.2.2 LTS",
+  "wheels": 6,
+  "triangles": 35732,
+  "bounds_m": {
+    "min": [
+      -2.740000009536743,
+      -4.4800004959106445,
+      -0.007500029169023037
+    ],
+    "max": [
+      2.6064999103546143,
+      5.309999942779541,
+      4.420000076293945
+    ],
+    "size": [
+      5.346499919891357,
+      9.790000438690186,
+      4.427500105462968
+    ]
+  },
+  "side_shell_sample_rays": 12800,
+  "side_shell_misses": 0,
+  "crane_cabin_sampled_contacts": [],
+  "telescope_overlap_min_m": 1.200000286102295,
+  "glass_blender": "BLENDED",
+  "glass_glb": "BLEND",
+  "original_materials": true,
+  "native_game_tested": false,
+  "block_building_implemented": false,
+  "server_or_release_changed": false,
+  "files": {
+    "source/parameters.json": "fffee068ad530b77154b35b087d2549a16a6a655af1852c4fd7eee969936dcbb",
+    "tools/build_model.py": "9c94d324449b3da18e0795f21d4fb1fda48514ed9a42240e5c52164b24cfadfc",
+    "assembly/EREZ_RD01.blend": "9a6308a309bc715e59c6fcb7154008d9ad07abca1de0247ed638fb64ca761f33",
+    "exports/EREZ_RD01.glb": "43dd113dd3e7a6d99f0b73809fd9f6561a3c3e3d6f7236da985082f737e0c404",
+    "exports/EREZ_RD01_A04_model.zip": "51cbd7dd502607e81df9e06ef34ccdcb9f43de3e085aa0fb4a548ede52d4edd9",
+    "reports/MODEL_CHECK.json": "870c9da195398a64d706409f4eb462a9221c082caba575822399485dea9a30a5",
+    "reports/GEOMETRY_INSPECTION.json": "8e574ccaabcf9868a82a24c8c25618dce3f20070d1d54cce77fd733c3fcad550",
+    "preview/RD01_hero.png": "8e3a62a7eee2290f61dd5dae57a654b64313bd1e17c3e0aed60753ff8a908ae1",
+    "preview/RD01_bridge.png": "bc9be7674e0c77fa82949a7997bded5273cc6ab66efc6c5458c27e6a7289055b",
+    "preview/RD01_entry.png": "f0dd0a1cd61c7db5fb12407feade6eaa56eea71fe1fe4b5841f3e85dbc39d90a",
+    "preview/RD01_mechanisms.gif": "aa33e9f4d46851db533596f867363f6e96713276f348b9c92410395f2683ef30"
+  },
+  "passed": true,
+  "limitations": [
+    "Passed is for model scope only",
+    "No continuous swept-volume, hydraulic closure or load test",
+    "Water/toxin bridge is a scenario rendering; foundation limits unresolved",
+    "No game control, resource transactions, AE2 integration, protection or cold reload tested"
+  ]
+}

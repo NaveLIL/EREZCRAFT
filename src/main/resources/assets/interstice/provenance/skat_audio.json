@@ -1,0 +1,42 @@
+{
+  "origin": "Original deterministic synthesis of propellers, hull wash, engine startup, bow wave, latch, and meowing electric horn.",
+  "generator": "tools/vehicle-audio/BuildSkatSounds.py",
+  "files": {
+    "engine": {
+      "seconds": 5.0,
+      "channels": 1,
+      "sha256": "b5cc62b68acde7b77633a9c463325fb603e8f454832f3d547e9c1ac883bda9a0",
+      "bytes": 31930
+    },
+    "wash": {
+      "seconds": 5.0,
+      "channels": 1,
+      "sha256": "78865195579452ba5c65cdf0dff5836b4e9a0f210a0290f2b32905def32e0348",
+      "bytes": 42020
+    },
+    "start": {
+      "seconds": 1.08,
+      "channels": 1,
+      "sha256": "34b0b4abf01a79a2f28c29dbc8877f1bc1ec011d70d681cf4640958e3565d08f",
+      "bytes": 9581
+    },
+    "wave": {
+      "seconds": 0.85,
+      "channels": 1,
+      "sha256": "8b0b89768d7338d589a87462e9fb0ce2725004a81b9b61f4044b7bb833526559",
+      "bytes": 10942
+    },
+    "latch": {
+      "seconds": 0.37,
+      "channels": 1,
+      "sha256": "04370dbb25372a3347bb221bf4d91aa3c3a7f3fc649f0045cf8c5a142537c011",
+      "bytes": 6929
+    },
+    "horn": {
+      "seconds": 0.98,
+      "channels": 1,
+      "sha256": "9f1562fd13920a153a48a97ce2cea4f3df5fdf667a7b908e3e22a831d434a7d0",
+      "bytes": 10753
+    }
+  }
+}

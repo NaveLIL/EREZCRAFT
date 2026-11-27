@@ -1,0 +1,111 @@
+{
+  "release": "erez-freight-0.1.0",
+  "date": "2026-11-22",
+  "artifact_sha256": "9055b60fa1c8d6f1653643854ae30592cee590d61bb333dca38bd4b387e10e7a",
+  "test_fixture": {
+    "warm": {
+      "train": "1dbdc599-4e9a-4fee-a475-600cb9035292",
+      "skat": "0ebc70c9-dfa6-4e88-badf-bf1852c5a524",
+      "shipment": "36a34fed-1a71-483d-82cc-aac5b75a4a28",
+      "checkpoint": 113,
+      "stage": "LIFT",
+      "source_debited": true,
+      "coordinates": "(24.299999577661676, 40.75744843503128, 13.549997450145773)",
+      "passed": true,
+      "ticks": 486
+    },
+    "cold": {
+      "shipment": "36a34fed-1a71-483d-82cc-aac5b75a4a28",
+      "restart_progress": 143,
+      "native_me_extracted_named_copper": 37,
+      "native_me_inserted_named_coal": 29,
+      "native_train_both_directions": true,
+      "ship_received_named_coal": 29,
+      "passed": true,
+      "ticks": 1225
+    }
+  },
+  "native_alpha55": {
+    "dedicated_tcp": true,
+    "shipping_client_has_no_freight_jar": true,
+    "ship_vanilla_gui_coal": 29,
+    "native_ae_terminal_opened": true,
+    "native_hold_take": true,
+    "passed": true,
+    "distant_horizons_loaded": true,
+    "shaders_enabled": false
+  },
+  "production": {
+    "healthy": true,
+    "ship_station": {
+      "dimension": "interstice:islands_v6",
+      "relay": [
+        0,
+        35,
+        0
+      ],
+      "berth": [
+        24,
+        38,
+        14
+      ],
+      "dock_control": [
+        39,
+        37,
+        15
+      ],
+      "factory_terminal": [
+        8,
+        146,
+        18
+      ],
+      "factory_control": [
+        11,
+        146,
+        19
+      ],
+      "saved": true,
+      "commands": {
+        "built": "Freight structures placed\n",
+        "alignment": "Freight stations aligned\n",
+        "route": "Магистраль НС-01 зарегистрирована.\n",
+        "restore": "Freight relay restored\n",
+        "wagon_prepared": "Freight wagon prepared\n",
+        "train": "Freight train bound e15401d6-e8aa-4824-a5ca-3791dae17b28\n",
+        "boat": "Freight Skat assembly queued\n",
+        "ready": "НС-01 · Маршрут свободен · МЕ в сети · Скат у причала · вагон готов\n",
+        "relay": "НС-01 на связи. Причал открыт. В журнале маяка — обрывок сигнала с верхнего моря.\n"
+      },
+      "freight_forceloads_removed": 10,
+      "bridge_running": true
+    },
+    "sha256": "9055b60fa1c8d6f1653643854ae30592cee590d61bb333dca38bd4b387e10e7a",
+    "complete_server_jars": 95,
+    "kept_server_jars": 94,
+    "bridge_running": true,
+    "deployment": {
+      "healthy": true,
+      "graceful_stop": true,
+      "server_settings_preserved": true,
+      "sha256": "9055b60fa1c8d6f1653643854ae30592cee590d61bb333dca38bd4b387e10e7a",
+      "server_jars": 95,
+      "kept_server_jars": 94,
+      "bridge_running": true
+    },
+    "status_endpoints": {
+      "lan": {
+        "valid": true,
+        "version": "1.21.1"
+      },
+      "public_game": {
+        "valid": true,
+        "version": "1.21.1"
+      }
+    }
+  },
+  "screenshots": [
+    ".verification/freight-client-r1/screenshots/freight-pier.png",
+    ".verification/freight-client-r1/screenshots/freight-skat-hold.png",
+    ".verification/freight-client-r1/screenshots/freight-factory-terminal.png"
+  ]
+}

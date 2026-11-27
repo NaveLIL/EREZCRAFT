@@ -1,0 +1,14 @@
+from pathlib import Path
+import argparse,hashlib,json,re,subprocess,zipfile
+ROOT=Path(__file__).resolve().parents[2];HERE=Path(__file__).parent;STAGE=ROOT/'.verification/renderbench-r1';STAGE.mkdir(exist_ok=True)
+p=argparse.ArgumentParser();p.add_argument('name');p.add_argument('--optimized',action='store_true');p.add_argument('--fleet',action='store_true');p.add_argument('--mesh',action='store_true');p.add_argument('--shader-profile',action='store_true');p.add_argument('--shader-batch',action='store_true');p.add_argument('--final',action='store_true');a=p.parse_args();assert a.name.startswith('renderbench-native-');assert not a.fleet or a.optimized;assert not a.mesh or a.optimized;assert not(a.fleet and a.shader_profile);assert not a.shader_batch or a.optimized
+source=ROOT/'.verification/industrial-bootstrap-r1';candidate=json.loads(((STAGE/'final-candidate.json') if a.final else (STAGE/'shader-candidate.json') if a.shader_batch else (STAGE/'mesh-candidate.json') if a.mesh else (STAGE/'optimized-candidate.json') if a.optimized else (source/'candidate.json')).read_text());(STAGE/'candidate.json').write_text(json.dumps(candidate))
+cp=Path(candidate['jar']).as_posix()+';'+re.search(r'-cp "([^"]+)"',(ROOT/'.verification/rd01-native-r2/javac.args').read_text()).group(1)
+classes=STAGE/'test-classes'/a.name;classes.mkdir(parents=True,exist_ok=True);args=STAGE/'javac.args';sources=[HERE/('RenderShaderCheck.java' if a.shader_profile else 'RenderFleetCheck.java' if a.fleet else 'RenderBenchCheck.java')]+([HERE/'VertexBatchCheck.java'] if a.optimized else [])+([HERE/'ShaderVertexCheck.java'] if a.shader_batch else [])+([HERE/'ColdFleetState.java'] if a.fleet else []);args.write_text('-proc:none\n-encoding UTF-8\n-cp "'+cp+'"\n-d "'+classes.as_posix()+'"\n'+'\n'.join('"'+p.as_posix()+'"' for p in sources)+'\n')
+subprocess.run([str(ROOT/'.verification/toolchain/jdk-21.0.12.1+1/bin/javac.exe'),'@'+str(args)],check=True)
+with zipfile.ZipFile(STAGE/'erez-renderbench-check.jar','w') as z:
+ for f in classes.rglob('*.class'):z.write(f,f.relative_to(classes).as_posix())
+ z.writestr('META-INF/neoforge.mods.toml','modLoader="javafml"\nloaderVersion="[4,)"\nlicense="Apache-2.0"\n[[mods]]\nmodId="erez_render_bench"\nversion="1"\ndisplayName="Owned vehicle render benchmark"\n')
+t=(ROOT/'tools/industrial/PrepareNative.py').read_text().replace('industrial-bootstrap-r1','renderbench-r1').replace('industrial-native-','renderbench-native-').replace('erez-industrial-check','erez-renderbench-check').replace('industrial-validation.json','renderbench-validation.json').replace('IndustryProbe','RenderProbe').replace('name="industrial-native-check"','name="renderbench-native-check"').replace("'maxFps':60","'maxFps':260")
+(HERE/'PrepareNative.py').write_text(t)
+subprocess.run(['C:/Users/Dimon/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe',str(HERE/'PrepareNative.py'),a.name],check=True)

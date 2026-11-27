@@ -1,0 +1,1751 @@
+{
+  "passedInstalledGeometry": true,
+  "goalComplete": true,
+  "publicOpeningPerformed": false,
+  "installed": {
+    "spawn_foliage": {
+      "status": "placed",
+      "stage": "spawn_foliage",
+      "planSha256": "45390d3acb794ed4a3cf14f152356502c9d030e6f2bd50cecb7bd3e156b4d78e",
+      "cells": 1424,
+      "chunks": 15,
+      "templates": 23,
+      "signs": 0,
+      "blockEntities": 0,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "marketClosed": true,
+      "pathRepairs": [
+        0,
+        []
+      ],
+      "nativeNtm": {},
+      "createLine": {},
+      "factory": {},
+      "rocketGallery": {},
+      "mekanismBench": {},
+      "health": "healthy"
+    },
+    "spawn_leaf_cleanup": {
+      "status": "placed",
+      "stage": "spawn_leaf_cleanup",
+      "planSha256": "689036724f3e1ae0a3962fdb4eb03060c74048d18c3a2ca1df9755051db17f3f",
+      "cells": 35,
+      "chunks": 5,
+      "templates": 5,
+      "signs": 0,
+      "blockEntities": 0,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "marketClosed": true,
+      "pathRepairs": [
+        0,
+        []
+      ],
+      "nativeNtm": {},
+      "createLine": {},
+      "factory": {},
+      "rocketGallery": {},
+      "mekanismBench": {},
+      "minePavilion": {},
+      "health": "healthy"
+    },
+    "workshops_perimeter": {
+      "status": "placed",
+      "stage": "workshops_perimeter",
+      "planSha256": "3f1ca00f2a635675fc610c92f11578b35c3447300747279047b7dd81735697de",
+      "cells": 255,
+      "chunks": 10,
+      "templates": 16,
+      "signs": 0,
+      "blockEntities": 0,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "marketClosed": true,
+      "pathRepairs": [
+        0,
+        []
+      ],
+      "nativeNtm": {},
+      "createLine": {},
+      "factory": {},
+      "rocketGallery": {},
+      "mekanismBench": {},
+      "health": "healthy"
+    },
+    "spawn_north_approach": {
+      "status": "placed",
+      "stage": "spawn_north_approach",
+      "planSha256": "ad9c6ca9d721b9ca2c16e8af6a51490fe5df1daae80343c0db80e298f91ed30d",
+      "cells": 1886,
+      "chunks": 12,
+      "templates": 23,
+      "signs": 3,
+      "blockEntities": 3,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "marketClosed": true,
+      "pathRepairs": [
+        0,
+        []
+      ],
+      "nativeNtm": {},
+      "createLine": {},
+      "factory": {},
+      "rocketGallery": {},
+      "mekanismBench": {},
+      "minePavilion": {},
+      "health": "healthy"
+    },
+    "spawn_south_approach": {
+      "status": "placed",
+      "stage": "spawn_south_approach",
+      "planSha256": "f1f96d1693bdfb40b75979190edb239ad46888e1b7ec27a2e5bd4d2152b6df9b",
+      "cells": 1594,
+      "chunks": 15,
+      "templates": 31,
+      "signs": 3,
+      "blockEntities": 3,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "marketClosed": true,
+      "pathRepairs": [
+        0,
+        []
+      ],
+      "nativeNtm": {},
+      "createLine": {},
+      "factory": {},
+      "rocketGallery": {},
+      "mekanismBench": {},
+      "minePavilion": {},
+      "health": "healthy"
+    },
+    "mine_pavilion": {
+      "status": "placed",
+      "stage": "mine_pavilion",
+      "planSha256": "8008d16a593f4997dffe2408dfd2159278b671f57f38f85f1ae094d2e763ac98",
+      "cells": 7712,
+      "chunks": 11,
+      "templates": 33,
+      "signs": 5,
+      "blockEntities": 5,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "marketClosed": true,
+      "pathRepairs": [
+        0,
+        []
+      ],
+      "nativeNtm": {},
+      "createLine": {},
+      "factory": {},
+      "rocketGallery": {},
+      "mekanismBench": {},
+      "minePavilion": {
+        "entrance": [
+          622,
+          75,
+          -5
+        ],
+        "lobbyFloorY": 74,
+        "starterFloorY": 53,
+        "clearPathPoints": 83,
+        "sealedStarterMaskCells": 1536,
+        "scheduledMineEnabled": false
+      },
+      "health": "healthy"
+    },
+    "mine_horizons": {
+      "status": "placed",
+      "stage": "mine_horizons",
+      "planSha256": "4eb231987d63e1ca37ca6834ce8a42b9b3571fad3d1d90e423bcd67bf13c8c43",
+      "cells": 10520,
+      "chunks": 5,
+      "templates": 29,
+      "signs": 8,
+      "blockEntities": 8,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "marketClosed": true,
+      "pathRepairs": [
+        0,
+        []
+      ],
+      "nativeNtm": {},
+      "createLine": {},
+      "factory": {},
+      "rocketGallery": {},
+      "mekanismBench": {},
+      "minePavilion": {
+        "horizons": [
+          "deep",
+          "industrial",
+          "starter"
+        ],
+        "sealedEntryCellsByHorizon": {
+          "starter": 9,
+          "industrial": 9,
+          "deep": 9
+        },
+        "escapeShaft": [
+          593,
+          -12
+        ],
+        "escapeSurface": [
+          593,
+          75,
+          -10
+        ],
+        "scheduledMineEnabled": false
+      },
+      "health": "healthy"
+    },
+    "mine_finish": {
+      "status": "placed",
+      "stage": "mine_finish",
+      "planSha256": "ba576c4c7e3b1491418f5a21495f54b13a657e9b8b97a454947ebd5ad0e973d1",
+      "cells": 147,
+      "chunks": 5,
+      "templates": 5,
+      "signs": 0,
+      "blockEntities": 0,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "marketClosed": true,
+      "pathRepairs": [
+        0,
+        []
+      ],
+      "nativeNtm": {},
+      "createLine": {},
+      "factory": {},
+      "rocketGallery": {},
+      "mekanismBench": {},
+      "minePavilion": {},
+      "health": "healthy"
+    }
+  },
+  "followup": {
+    "foliage": {
+      "stage": "spawn_foliage",
+      "targetsByArea": {
+        "east square and street": {},
+        "harbor and market routes": {},
+        "northern halls": {},
+        "northern walks": {},
+        "exhibition courts": {},
+        "railing clearances": {}
+      },
+      "blocks": 0,
+      "branchTargets": [],
+      "areasScanned": {
+        "east square and street": 4665,
+        "harbor and market routes": 5770,
+        "northern halls": 18932,
+        "northern walks": 4101,
+        "exhibition courts": 7190,
+        "railing clearances": 0
+      },
+      "passed": true
+    },
+    "railings": {
+      "passed": true,
+      "newBlocks": 255,
+      "requiredSideConnections": 300,
+      "keptLights": 42,
+      "clearRouteAndArrivalCells": 418,
+      "publicSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "planSha256": "3f1ca00f2a635675fc610c92f11578b35c3447300747279047b7dd81735697de"
+    },
+    "north": {
+      "passed": true,
+      "touchedCells": 1886,
+      "pathPoints": 175,
+      "clearThreeWideLaneCells": 513,
+      "anchoredPiers": 53,
+      "naturalAbutments": 1,
+      "verifiedSigns": 3,
+      "litFixtures": 93,
+      "fenceSideConnections": 515,
+      "originalDeckCellsPreserved": 108,
+      "landfall": [
+        551,
+        66,
+        -199
+      ],
+      "workshopJoin": [
+        532,
+        72,
+        -76
+      ],
+      "publicSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "planSha256": "ad9c6ca9d721b9ca2c16e8af6a51490fe5df1daae80343c0db80e298f91ed30d"
+    },
+    "south": {
+      "passed": true,
+      "touchedCells": 1594,
+      "pathPoints": 138,
+      "clearThreeWideLaneCells": 406,
+      "anchoredPiers": 43,
+      "naturalAbutments": 0,
+      "verifiedSigns": 3,
+      "litFixtures": 76,
+      "fenceSideConnections": 429,
+      "originalDeckCellsPreserved": 108,
+      "landfall": [
+        520,
+        63,
+        89
+      ],
+      "workshopJoin": [
+        512,
+        72,
+        -38
+      ],
+      "publicSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "planSha256": "f1f96d1693bdfb40b75979190edb239ad46888e1b7ec27a2e5bd4d2152b6df9b"
+    },
+    "originalRoadAndRing": {
+      "passed": true,
+      "routes": {
+        "Eastern gate to the plaza and west overlook": 171,
+        "Plaza to Lightman arrivals": 59,
+        "Plaza to the Skat gangway": 162,
+        "Overlook off the promenade": 11
+      },
+      "eastApproachClearCells": 655,
+      "forestTrailFloorY": 70,
+      "verifiedSigns": 10,
+      "verifiedLitFixtures": 64,
+      "eastSeamColumns": [
+        11,
+        10
+      ],
+      "westChannelWaterAtY62": 29,
+      "protectedWorldSpawn": [
+        -208,
+        69,
+        464
+      ]
+    },
+    "mineDedicated": {
+      "pavilion": {
+        "warm": {
+          "cold": false,
+          "matchedBlockStates": 7712,
+          "waxedGlowingSigns": 5,
+          "routePlayerBoxes": 83,
+          "minimumBlockLight": 9,
+          "minimumUndergroundBlockLight": 11,
+          "closedStarterGateCells": 9,
+          "testedOriginalStates": 3079,
+          "passed": true,
+          "planSha256": "8008d16a593f4997dffe2408dfd2159278b671f57f38f85f1ae094d2e763ac98",
+          "originalOreStatesSubstitutedByStone": 62,
+          "bind": "127.0.0.1",
+          "pinnedMods": {
+            "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+            "create-aeronautics-bundled-1.21.1-1.3.2.jar": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e",
+            "interstice-0.7.0-preview.159-skat-docking-r10.jar": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+            "sable-neoforge-1.21.1-2.0.6.jar": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+            "azurecortex-neoforge-1.21.1-0.1.7.jar": "fee651757aeb4aee52941d1b0d0d4d4c6aadf73418cd5ebf64a78f910442332b",
+            "SmartBrainLib-neoforge-1.21.1-1.16.11.jar": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b"
+          },
+          "gracefulStop": true,
+          "exitCode": 0
+        },
+        "cold": {
+          "cold": true,
+          "matchedBlockStates": 7712,
+          "waxedGlowingSigns": 5,
+          "routePlayerBoxes": 83,
+          "minimumBlockLight": 9,
+          "minimumUndergroundBlockLight": 11,
+          "closedStarterGateCells": 9,
+          "testedOriginalStates": 3079,
+          "passed": true,
+          "planSha256": "8008d16a593f4997dffe2408dfd2159278b671f57f38f85f1ae094d2e763ac98",
+          "originalOreStatesSubstitutedByStone": 62,
+          "bind": "127.0.0.1",
+          "pinnedMods": {
+            "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+            "create-aeronautics-bundled-1.21.1-1.3.2.jar": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e",
+            "interstice-0.7.0-preview.159-skat-docking-r10.jar": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+            "sable-neoforge-1.21.1-2.0.6.jar": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+            "azurecortex-neoforge-1.21.1-0.1.7.jar": "fee651757aeb4aee52941d1b0d0d4d4c6aadf73418cd5ebf64a78f910442332b",
+            "SmartBrainLib-neoforge-1.21.1-1.16.11.jar": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b"
+          },
+          "gracefulStop": true,
+          "exitCode": 0
+        }
+      },
+      "horizons": {
+        "warm": {
+          "cold": false,
+          "matchedBlockStates": 18139,
+          "waxedGlowingSigns": 13,
+          "routePlayerBoxes": 112,
+          "minimumBlockLight": 9,
+          "minimumUndergroundBlockLight": 11,
+          "closedStarterGateCells": 27,
+          "testedOriginalStates": 12956,
+          "continuousIndependentLadderShafts": 2,
+          "internalOnlyDoorButtonSightlines": 3,
+          "independentEvacuationDoorsReleasedAndRelatched": 3,
+          "passed": true,
+          "planSha256": "4eb231987d63e1ca37ca6834ce8a42b9b3571fad3d1d90e423bcd67bf13c8c43",
+          "pavilionPlanSha256": "8008d16a593f4997dffe2408dfd2159278b671f57f38f85f1ae094d2e763ac98",
+          "originalOreStatesSubstitutedByStone": 382,
+          "bind": "127.0.0.1",
+          "pinnedMods": {
+            "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+            "create-aeronautics-bundled-1.21.1-1.3.2.jar": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e",
+            "interstice-0.7.0-preview.159-skat-docking-r10.jar": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+            "sable-neoforge-1.21.1-2.0.6.jar": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+            "azurecortex-neoforge-1.21.1-0.1.7.jar": "fee651757aeb4aee52941d1b0d0d4d4c6aadf73418cd5ebf64a78f910442332b",
+            "SmartBrainLib-neoforge-1.21.1-1.16.11.jar": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b"
+          },
+          "gracefulStop": true,
+          "exitCode": 0
+        },
+        "cold": {
+          "cold": true,
+          "matchedBlockStates": 18139,
+          "waxedGlowingSigns": 13,
+          "routePlayerBoxes": 112,
+          "minimumBlockLight": 9,
+          "minimumUndergroundBlockLight": 11,
+          "closedStarterGateCells": 27,
+          "testedOriginalStates": 12956,
+          "continuousIndependentLadderShafts": 2,
+          "internalOnlyDoorButtonSightlines": 3,
+          "independentEvacuationDoorsReleasedAndRelatched": 3,
+          "passed": true,
+          "planSha256": "4eb231987d63e1ca37ca6834ce8a42b9b3571fad3d1d90e423bcd67bf13c8c43",
+          "pavilionPlanSha256": "8008d16a593f4997dffe2408dfd2159278b671f57f38f85f1ae094d2e763ac98",
+          "originalOreStatesSubstitutedByStone": 382,
+          "bind": "127.0.0.1",
+          "pinnedMods": {
+            "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+            "create-aeronautics-bundled-1.21.1-1.3.2.jar": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e",
+            "interstice-0.7.0-preview.159-skat-docking-r10.jar": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+            "sable-neoforge-1.21.1-2.0.6.jar": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+            "azurecortex-neoforge-1.21.1-0.1.7.jar": "fee651757aeb4aee52941d1b0d0d4d4c6aadf73418cd5ebf64a78f910442332b",
+            "SmartBrainLib-neoforge-1.21.1-1.16.11.jar": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b"
+          },
+          "gracefulStop": true,
+          "exitCode": 0
+        }
+      }
+    },
+    "detachedLeaves": {
+      "stage": "spawn_leaf_cleanup",
+      "targetsByArea": {
+        "detached northern canopy": {}
+      },
+      "blocks": 0,
+      "branchTargets": [],
+      "areasScanned": {
+        "detached northern canopy": 105600
+      },
+      "passed": true
+    },
+    "mineSigns": {
+      "passed": true,
+      "updatedSigns": [
+        [
+          [
+            619,
+            76,
+            -2
+          ],
+          [
+            "ГОРИЗОНТ 01",
+            "Прямо вниз",
+            "Добыча закрыта",
+            "Смотровая"
+          ]
+        ],
+        [
+          [
+            619,
+            76,
+            -8
+          ],
+          [
+            "УРОВНИ 02 И 03",
+            "Лестница справа",
+            "Промышленный",
+            "Глубокий"
+          ]
+        ]
+      ],
+      "waxAndGlowPreserved": true,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "health": "healthy"
+    },
+    "mineSafetyClearance": {
+      "stage": "mine_finish",
+      "planSha256": "ba576c4c7e3b1491418f5a21495f54b13a657e9b8b97a454947ebd5ad0e973d1",
+      "cells": 147,
+      "parts": 5,
+      "replacedGuardrailBlocks": 113,
+      "verifiedPlayerClearances": 112,
+      "existingSignsPreserved": 13,
+      "retainedOriginalLamps": 30,
+      "upperShaftEdgeGuardCells": 2
+    },
+    "perimeterNovember27": {
+      "repair": {
+        "path": ".verification/spawn-design/production-workshops_perimeter-repair.json",
+        "sha256": "0772e90341ec0a5269d83ed150880ed3a19f1c9036f2b039355991835fa0d579",
+        "data": {
+          "passed": true,
+          "restoredCells": 15,
+          "protectedChunks": [
+            [
+              37,
+              -8
+            ],
+            [
+              38,
+              -8
+            ]
+          ],
+          "unchangedTemporaryTickets": true,
+          "worldSpawn": [
+            -208,
+            69,
+            464
+          ],
+          "repairs": [
+            [
+              [
+                616,
+                79,
+                -118
+              ],
+              "minecraft:air",
+              "interstice:reinforced_fence[east=true,north=false,south=true,west=false,waterlogged=false]"
+            ],
+            [
+              [
+                617,
+                79,
+                -118
+              ],
+              "minecraft:air",
+              "interstice:reinforced_fence[east=true,north=false,south=true,west=true,waterlogged=false]"
+            ],
+            [
+              [
+                605,
+                79,
+                -117
+              ],
+              "minecraft:air",
+              "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+            ],
+            [
+              [
+                606,
+                79,
+                -117
+              ],
+              "minecraft:air",
+              "interstice:reinforced_fence[east=true,north=true,south=false,west=true,waterlogged=false]"
+            ],
+            [
+              [
+                607,
+                79,
+                -117
+              ],
+              "minecraft:air",
+              "interstice:reinforced_fence[east=true,north=true,south=false,west=true,waterlogged=false]"
+            ],
+            [
+              [
+                608,
+                79,
+                -117
+              ],
+              "minecraft:air",
+              "interstice:reinforced_fence[east=true,north=true,south=false,west=true,waterlogged=false]"
+            ],
+            [
+              [
+                609,
+                79,
+                -117
+              ],
+              "minecraft:air",
+              "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+            ],
+            [
+              [
+                610,
+                79,
+                -117
+              ],
+              "minecraft:air",
+              "interstice:reinforced_fence[east=true,north=true,south=false,west=true,waterlogged=false]"
+            ],
+            [
+              [
+                611,
+                79,
+                -117
+              ],
+              "minecraft:air",
+              "interstice:reinforced_fence[east=true,north=true,south=false,west=true,waterlogged=false]"
+            ],
+            [
+              [
+                612,
+                79,
+                -117
+              ],
+              "minecraft:air",
+              "interstice:reinforced_fence[east=false,north=true,south=false,west=true,waterlogged=false]"
+            ],
+            [
+              [
+                616,
+                79,
+                -117
+              ],
+              "minecraft:air",
+              "interstice:reinforced_fence[east=true,north=true,south=false,west=false,waterlogged=false]"
+            ],
+            [
+              [
+                617,
+                79,
+                -117
+              ],
+              "minecraft:air",
+              "minecraft:waxed_copper_bulb[lit=true,powered=false]"
+            ],
+            [
+              [
+                605,
+                80,
+                -117
+              ],
+              "minecraft:air",
+              "minecraft:polished_deepslate_wall"
+            ],
+            [
+              [
+                609,
+                80,
+                -117
+              ],
+              "minecraft:air",
+              "minecraft:polished_deepslate_wall"
+            ],
+            [
+              [
+                617,
+                80,
+                -117
+              ],
+              "minecraft:air",
+              "minecraft:polished_deepslate_wall"
+            ]
+          ]
+        }
+      },
+      "independentSavedReadback": {
+        "path": ".verification/spawn-design/production-workshops_perimeter-verified.json",
+        "sha256": "a25bb7ac603a8833cb2eadbb207c6aba6204a33fda0e83be326fe8b772f53296",
+        "data": {
+          "passed": true,
+          "newBlocks": 255,
+          "requiredSideConnections": 389,
+          "missingJoins": [],
+          "stateDifferences": [],
+          "keptLights": 42,
+          "clearRouteAndArrivalCells": 418,
+          "publicSpawn": [
+            -208,
+            69,
+            464
+          ],
+          "planSha256": "3f1ca00f2a635675fc610c92f11578b35c3447300747279047b7dd81735697de"
+        }
+      }
+    },
+    "mineStairClearanceNovember27": {
+      "productionProof": "production-mine-stair-headroom.json",
+      "productionProofSha256": "f4731a7f42bcb1f417c7ac1fd90d7f4e356392aca84b4661522c642fab2bbca8",
+      "clearanceCells": 54,
+      "relocatedLights": 4,
+      "preservedNaturalRoofCells": 27,
+      "remainingGravelRemoved": 2,
+      "gravelReadback": "production-mine-stair-gravel-readback.json",
+      "gravelReadbackSha256": "226fc3e98335a9db2eed3315fcb5764a7336f4f0975aabc66f28aa3e842db140",
+      "nativeDescentVerified": true,
+      "minimumSavedBlockLightOnDescent": 10
+    }
+  },
+  "market": {
+    "previewTestProof": "SPAWN_MARKET_PREVIEW.json",
+    "productionCommissioned": true,
+    "candidateStaged": true,
+    "productionActiveJar": "446ae2628fa28df8e68fb4a5582809510871b5c88fa108f4af2532ab407f6691",
+    "previewRuntimeStaged": true,
+    "publicTradingVerified": false,
+    "privatePreviewMerchantsInstalled": 10,
+    "privateNativeLightmanShelvesInstalled": 2,
+    "privateNativeLightmanShelfProof": "production-market-lightman-shelves-readonly.json",
+    "isolatedShelfWarmColdFixture": "market-preview-lightman-blueprint-vyg0vynv",
+    "isolatedPurchaseWarmColdFixture": "market-preview-lightman-purchase-ec6psf9_",
+    "shelfPurchaseAndColdReadbackVerified": true,
+    "nativeProductionPurchasePerformed": false,
+    "fundedBuybackTypes": 0,
+    "buybackTypes": 36,
+    "protectedVendorClick": {
+      "isolatedOrdinaryTraderInteractionVerified": true,
+      "isolatedWarmColdFixture": "market-preview-affordable-catalog-hpxsf0ph",
+      "integratedProof": "market-preview-affordable-catalog-hpxsf0ph/linux-integrated-proof.json",
+      "warmChecks": 88,
+      "coldChecks": 59,
+      "marketCandidateSha256": "446ae2628fa28df8e68fb4a5582809510871b5c88fa108f4af2532ab407f6691",
+      "scopedAccessSha256": "74070522cd601b26386ad10fdf712f877635edafb91fb14bccea4bdded81bfaa",
+      "originalOpacPolicyPreserved": true,
+      "closedPreviewClickDenied": true,
+      "fundedAndDepletedBuybackVerified": true,
+      "realGraphicalClientVerified": true,
+      "candidateDeployedToProduction": true,
+      "realGraphicalClientProof": "spawn-journey-0vq3gpno/journey-proof.json"
+    },
+    "economyProof": "SPAWN_MARKET_ASSORTMENT_ECONOMY.json"
+  },
+  "nativeCapture": {
+    "sourceTestWorld": "workshops-run-ljkyt0r2",
+    "liveServerCapture": false,
+    "productionPlans": {
+      "workshops_rocket_gallery": "d8c92e1ccfbd780f1738a024954088de0f17439c57604223ca629da21a2596b2",
+      "spawn_foliage": "45390d3acb794ed4a3cf14f152356502c9d030e6f2bd50cecb7bd3e156b4d78e",
+      "workshops_perimeter": "3f1ca00f2a635675fc610c92f11578b35c3447300747279047b7dd81735697de"
+    },
+    "frames": {
+      "spawn-finish-workshop-entrance.png": "9cd165c7bca4caacd6a6c1a7de9689c48c3fe1f8fb7144cc8f74df1160c0ad99",
+      "spawn-finish-rocket-overview.png": "3e480bb86e4ac4970792457c67af6dc7b88bea4215132bd18942f77fda353798",
+      "spawn-finish-rocket-terraces.png": "2149797a4312b6562e704487352c82b8b7802606ceced945306b1da960e38e82",
+      "spawn-finish-soyuz-walkway.png": "a0e5fd7ed66e15d009231912179b3b215b2923f3568dfcb065ad153c35ad92df"
+    }
+  },
+  "mineRuntime": {
+    "candidateSha256": "5768f6366f5e0211e1f1f335edfed028b997b01b4ea3335420000f7995acccef",
+    "productionInstalled": true,
+    "productionEnabledHorizons": 0,
+    "starterDedicated": {
+      "warm": {
+        "sha256": "508416cd984f0d280b9fbc21bc2c4fa71a40d9213016a92a13214bfab2401a15",
+        "result": {
+          "ordinarySurvivalPlayer": true,
+          "insideBlockedRefillTicks": 24,
+          "checkedPartialChangedCells": 30,
+          "partialWaitWithGateClosedTicks": 24,
+          "refillSession": 1795694452,
+          "bailoutNativeButton": true,
+          "externalSentinelInventoryPreserved": true,
+          "passed": true,
+          "journal": {
+            "pending": 1795694452,
+            "completed": -9223372036854775808,
+            "enabled": 1,
+            "faulted": 0
+          },
+          "planSha256": "4eb231987d63e1ca37ca6834ce8a42b9b3571fad3d1d90e423bcd67bf13c8c43",
+          "pavilionPlanSha256": "8008d16a593f4997dffe2408dfd2159278b671f57f38f85f1ae094d2e763ac98",
+          "originalOreStatesSubstitutedByStone": 382,
+          "bind": "127.0.0.1",
+          "pinnedMods": {
+            "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+            "create-aeronautics-bundled-1.21.1-1.3.2.jar": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e",
+            "interstice-0.7.0-preview.159-skat-docking-r10.jar": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+            "sable-neoforge-1.21.1-2.0.6.jar": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+            "azurecortex-neoforge-1.21.1-0.1.7.jar": "fee651757aeb4aee52941d1b0d0d4d4c6aadf73418cd5ebf64a78f910442332b",
+            "SmartBrainLib-neoforge-1.21.1-1.16.11.jar": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b",
+            "Modern-Industrialization-2.5.10.jar": "94e391b5a4432ec6e391a44e162e32a0475b8c0c3f101944a93297c6dfc068ca",
+            "guideme-21.1.19.jar": "2ce254edb931c3c3cf81d69abaf8f4ce5b871bf85e64984f366bf044173bd66a"
+          },
+          "runtimeSha256": "f91665ca8f2e06516127f3604cfb4df479dda86f9f46871f0980bcce9dc4c5c0",
+          "scheduledClockTestOffset": "-00:00:52",
+          "clockWindowEndsUnix": 1795695352,
+          "productionServerTouched": false,
+          "jvmHeapMiB": 3900,
+          "gracefulStop": true,
+          "exitCode": 0
+        }
+      },
+      "resume": {
+        "sha256": "9d84c78a7a3a8409c329382395c67428fb523e014cfb946007ca75d6ad915f1d",
+        "result": {
+          "authenticBlockCounts": {
+            "create:zinc_ore": 32,
+            "minecraft:andesite": 130,
+            "minecraft:coal_ore": 68,
+            "minecraft:copper_ore": 57,
+            "minecraft:iron_ore": 54,
+            "minecraft:stone": 1098,
+            "minecraft:tuff": 72,
+            "modern_industrialization:tin_ore": 25
+          },
+          "untouchedAuthoredCells": 16594,
+          "externalSentinelInventoryPreserved": true,
+          "refillSession": 1795694452,
+          "normalHarvestedBlock": "minecraft:stone",
+          "ordinaryPlayerCollected": "minecraft:cobblestone",
+          "ordinaryPlayerCollectedCount": 1,
+          "harvestedCell": [
+            588,
+            54,
+            -5
+          ],
+          "exactDepositCells": 1536,
+          "gateCellsOpen": 9,
+          "ordinaryPlayerDeniedArchitectureBreak": true,
+          "fakeActorDeniedOreBreak": true,
+          "passed": true,
+          "journal": {
+            "pending": -9223372036854775808,
+            "completed": 1795694452,
+            "enabled": 1,
+            "faulted": 0
+          },
+          "planSha256": "4eb231987d63e1ca37ca6834ce8a42b9b3571fad3d1d90e423bcd67bf13c8c43",
+          "pavilionPlanSha256": "8008d16a593f4997dffe2408dfd2159278b671f57f38f85f1ae094d2e763ac98",
+          "originalOreStatesSubstitutedByStone": 382,
+          "bind": "127.0.0.1",
+          "pinnedMods": {
+            "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+            "create-aeronautics-bundled-1.21.1-1.3.2.jar": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e",
+            "interstice-0.7.0-preview.159-skat-docking-r10.jar": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+            "sable-neoforge-1.21.1-2.0.6.jar": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+            "azurecortex-neoforge-1.21.1-0.1.7.jar": "fee651757aeb4aee52941d1b0d0d4d4c6aadf73418cd5ebf64a78f910442332b",
+            "SmartBrainLib-neoforge-1.21.1-1.16.11.jar": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b",
+            "Modern-Industrialization-2.5.10.jar": "94e391b5a4432ec6e391a44e162e32a0475b8c0c3f101944a93297c6dfc068ca",
+            "guideme-21.1.19.jar": "2ce254edb931c3c3cf81d69abaf8f4ce5b871bf85e64984f366bf044173bd66a"
+          },
+          "runtimeSha256": "f91665ca8f2e06516127f3604cfb4df479dda86f9f46871f0980bcce9dc4c5c0",
+          "scheduledClockTestOffset": "-00:00:52",
+          "clockWindowEndsUnix": 1795695352,
+          "productionServerTouched": false,
+          "jvmHeapMiB": 3900,
+          "gracefulStop": true,
+          "exitCode": 0
+        }
+      },
+      "persist": {
+        "sha256": "65342889f0c00092fdd7cfe764f852136088e612c269c81460b5e43a7c2e9bf4",
+        "result": {
+          "authenticBlockCounts": {
+            "create:zinc_ore": 32,
+            "minecraft:air": 1,
+            "minecraft:andesite": 130,
+            "minecraft:coal_ore": 68,
+            "minecraft:copper_ore": 57,
+            "minecraft:iron_ore": 54,
+            "minecraft:stone": 1097,
+            "minecraft:tuff": 72,
+            "modern_industrialization:tin_ore": 25
+          },
+          "untouchedAuthoredCells": 16594,
+          "externalSentinelInventoryPreserved": true,
+          "sameWindowNoDuplicateRefill": true,
+          "savedPlayerInventory": true,
+          "harvestedCellStillAir": true,
+          "refillSession": 1795694452,
+          "passed": true,
+          "journal": {
+            "pending": -9223372036854775808,
+            "completed": 1795694452,
+            "enabled": 1,
+            "faulted": 0
+          },
+          "planSha256": "4eb231987d63e1ca37ca6834ce8a42b9b3571fad3d1d90e423bcd67bf13c8c43",
+          "pavilionPlanSha256": "8008d16a593f4997dffe2408dfd2159278b671f57f38f85f1ae094d2e763ac98",
+          "originalOreStatesSubstitutedByStone": 382,
+          "bind": "127.0.0.1",
+          "pinnedMods": {
+            "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+            "create-aeronautics-bundled-1.21.1-1.3.2.jar": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e",
+            "interstice-0.7.0-preview.159-skat-docking-r10.jar": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+            "sable-neoforge-1.21.1-2.0.6.jar": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+            "azurecortex-neoforge-1.21.1-0.1.7.jar": "fee651757aeb4aee52941d1b0d0d4d4c6aadf73418cd5ebf64a78f910442332b",
+            "SmartBrainLib-neoforge-1.21.1-1.16.11.jar": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b",
+            "Modern-Industrialization-2.5.10.jar": "94e391b5a4432ec6e391a44e162e32a0475b8c0c3f101944a93297c6dfc068ca",
+            "guideme-21.1.19.jar": "2ce254edb931c3c3cf81d69abaf8f4ce5b871bf85e64984f366bf044173bd66a"
+          },
+          "runtimeSha256": "f91665ca8f2e06516127f3604cfb4df479dda86f9f46871f0980bcce9dc4c5c0",
+          "scheduledClockTestOffset": "-00:00:52",
+          "clockWindowEndsUnix": 1795695352,
+          "productionServerTouched": false,
+          "jvmHeapMiB": 3900,
+          "gracefulStop": true,
+          "exitCode": 0
+        }
+      }
+    },
+    "starterDedicatedJarSha256": "f91665ca8f2e06516127f3604cfb4df479dda86f9f46871f0980bcce9dc4c5c0",
+    "allThreeDedicated": {
+      "sha256": "2ad6d63cc2e30392762db7673a6d2192b71d1fd64fc226f251a68ee69a93f06b",
+      "result": {
+        "externalSentinelInventoryPreserved": true,
+        "horizonBlockCounts": {
+          "STARTER": {
+            "create:zinc_ore": 32,
+            "minecraft:andesite": 130,
+            "minecraft:coal_ore": 68,
+            "minecraft:copper_ore": 57,
+            "minecraft:iron_ore": 54,
+            "minecraft:stone": 1098,
+            "minecraft:tuff": 72,
+            "modern_industrialization:tin_ore": 25
+          },
+          "INDUSTRIAL": {
+            "hbm:ore_aluminium": 38,
+            "mekanism:osmium_ore": 55,
+            "minecraft:andesite": 240,
+            "minecraft:stone": 580,
+            "minecraft:tuff": 2192,
+            "modern_industrialization:bauxite_ore": 49,
+            "modern_industrialization:nickel_ore": 46
+          },
+          "DEEP": {
+            "hbm:ore_cobalt_deepslate": 10,
+            "hbm:ore_coltan_deepslate": 9,
+            "hbm:ore_titanium_deepslate": 31,
+            "hbm:ore_tungsten_deepslate": 16,
+            "minecraft:deepslate": 2184,
+            "minecraft:tuff": 310
+          }
+        },
+        "refillSessions": {
+          "STARTER": 1795694400,
+          "INDUSTRIAL": 1795694820,
+          "DEEP": 1795623000
+        },
+        "allExactHorizonCells": 7296,
+        "allOpenGateCells": 27,
+        "allUnaffectedAuthoredCells": 10816,
+        "nativePistonProtectionAndBaseline": true,
+        "bucketBlockClickProtected": true,
+        "bucketNativeItemPathProtected": true,
+        "unprotectedBucketPositiveControl": true,
+        "passed": true,
+        "journals": {
+          "STARTER": {
+            "pending": -9223372036854775808,
+            "completed": 1795694400,
+            "enabled": 1,
+            "faulted": 0
+          },
+          "INDUSTRIAL": {
+            "pending": -9223372036854775808,
+            "completed": 1795694820,
+            "enabled": 1,
+            "faulted": 0
+          },
+          "DEEP": {
+            "pending": -9223372036854775808,
+            "completed": 1795623000,
+            "enabled": 1,
+            "faulted": 0
+          }
+        },
+        "planSha256": "4eb231987d63e1ca37ca6834ce8a42b9b3571fad3d1d90e423bcd67bf13c8c43",
+        "pavilionPlanSha256": "8008d16a593f4997dffe2408dfd2159278b671f57f38f85f1ae094d2e763ac98",
+        "originalOreStatesSubstitutedByStone": 382,
+        "bind": "127.0.0.1",
+        "pinnedMods": {
+          "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+          "create-aeronautics-bundled-1.21.1-1.3.2.jar": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e",
+          "interstice-0.7.0-preview.159-skat-docking-r10.jar": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+          "sable-neoforge-1.21.1-2.0.6.jar": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+          "azurecortex-neoforge-1.21.1-0.1.7.jar": "fee651757aeb4aee52941d1b0d0d4d4c6aadf73418cd5ebf64a78f910442332b",
+          "SmartBrainLib-neoforge-1.21.1-1.16.11.jar": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b",
+          "Modern-Industrialization-2.5.10.jar": "94e391b5a4432ec6e391a44e162e32a0475b8c0c3f101944a93297c6dfc068ca",
+          "guideme-21.1.19.jar": "2ce254edb931c3c3cf81d69abaf8f4ce5b871bf85e64984f366bf044173bd66a",
+          "Mekanism-1.21.1-10.7.19.85.jar": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+          "ntm-decentralized-neoforge-1.21.1-1.0.0-beta.14.jar": "13ca8d280c492993ab7b8918d5758312e019bbb4fadfb0b8028ab0c640da1891"
+        },
+        "productionConfigurationSha256": "086c8c53d26d0887b9cecd4972f9c2c9dbcd3d5c49621f180e5a132bbb06f75f",
+        "displayZone": "Asia/Yekaterinburg",
+        "runtimeSha256": "5768f6366f5e0211e1f1f335edfed028b997b01b4ea3335420000f7995acccef",
+        "productionServerTouched": false,
+        "jvmHeapMiB": 3900,
+        "gracefulStop": true,
+        "exitCode": 0
+      }
+    },
+    "runtimeStaged": true,
+    "siteConfigurationStaged": true,
+    "geometryCapture": {
+      "sourceTestWorld": "workshops-run-ljkyt0r2",
+      "beforeFinalRailingsAndSignage": true,
+      "frames": {
+        "spawn-mine-street-native.png": "33b9b85146660c088e2e80712f67a98f97ba2f0375329dd03e43442be552bfb1",
+        "spawn-mine-lobby-native.png": "cd58ef53051705818b30be48aea7f103316859a32b8bf849dc95f58bc042986d",
+        "spawn-mine-starter-native.png": "1db699367b07b27de3b7ac77fd48cebe9d723c988708ef900d49ed4b6b021d9c",
+        "spawn-mine-industrial-native.png": "c4762512b07986a8ee74421267352b61127dbae155f1b865f1115589371e7983"
+      }
+    },
+    "productionRuntimeSha256": "35b15f580724fda50a65d577f549641952eef553bb633be1ffeba72e1d4b19ba"
+  },
+  "rollout": {
+    "combinedRestartPrepared": true,
+    "lastObservedOnlineCount": 2,
+    "candidateActive": true,
+    "requiresEmptyServer": true,
+    "health": "healthy",
+    "stagedMarketWithOpacSha256": "d05fa778edb0661cf60e77bff453a9b29c0f92a632a3ed2fae319d4ed8153837",
+    "stagedMarketColdProof": "SPAWN_MARKET_OPAC_PREVIEW_COLD.json",
+    "deploymentGuardChecks": {
+      "responseCasesPassed": 14,
+      "nativeConcatenatedMineStatusAccepted": true,
+      "lostTemporaryChunkTicketRepliesRecoverable": true,
+      "restartPerformed": true
+    },
+    "productionDeploymentProof": "market-runtime-opac-deploy.json",
+    "productionRestartedAtUtc": "2026-11-26T13:30:20.480832987Z",
+    "publicMinecraftStatusAfterRestart": {
+      "host": "mc.erezcraft.com",
+      "protocol": 767,
+      "responded": true
+    },
+    "unchangedOtherJars": 106,
+    "productionMineRuntimeActiveWithThreeHorizonsClosed": true,
+    "productionMarketPrivateMerchantCount": 10,
+    "productionMarketMerchantProof": "production-market-preview-opac-apply.json",
+    "productionMarketFinish": {
+      "complete": true,
+      "verifiedCells": 874,
+      "atmPlaced": true,
+      "merchantCountPreserved": 10,
+      "proof": "production-market-preview-opac-finish.json",
+      "postLightingSavedWorldAudit": "production-market-finished-readonly.json"
+    },
+    "nextRuntimeServerCompatibility": {
+      "liveClosedMarketVerified": true,
+      "liveMarketSha256": "d05fa778edb0661cf60e77bff453a9b29c0f92a632a3ed2fae319d4ed8153837",
+      "liveMineSha256": "5768f6366f5e0211e1f1f335edfed028b997b01b4ea3335420000f7995acccef",
+      "liveMineConfigSha256": "086c8c53d26d0887b9cecd4972f9c2c9dbcd3d5c49621f180e5a132bbb06f75f",
+      "liveOpacSha256": "77eadbbb7cbd7298d9a99070ebde552b765dd91bdad5054c9f845a17d2931765",
+      "marketCandidateSha256": "446ae2628fa28df8e68fb4a5582809510871b5c88fa108f4af2532ab407f6691",
+      "onlyChangedMarketEntry": "pro/erez/portmarket/PortMarketCatalog.class",
+      "marketClientClassesAndPayloadUnchanged": true,
+      "mineAndAccessAddOnsHaveNoNetworkPayload": true,
+      "candidateAppliedToProduction": false
+    },
+    "closedShowcaseRuntime27": {
+      "deployment": {
+        "path": ".verification/spawn-design/showcase-runtime-deploy-proof.json",
+        "sha256": "ff0329894381dbb316b20056336be3a27fb99992509761b0e3d1d7f235fa7b49",
+        "data": {
+          "phase": "deployed",
+          "runtime": {
+            "market": "Рынок готов · закрыт для игроков · 539, 73, -22",
+            "mine": [
+              "Учебный · закрыт · обновление 11:00 YEKT",
+              "Промышленный · закрыт · обновление 11:07 YEKT",
+              "Глубокий · закрыт · обновление 19:10 YEKT",
+              "Аварийный выход: шагни к двери изнутри."
+            ],
+            "protectedChunks": 258,
+            "forcedClaims": 0,
+            "startedAt": "2026-11-27T05:44:34.665131108Z",
+            "online": 0,
+            "healthy": true
+          },
+          "jarCount": 111,
+          "unchangedJars": 107,
+          "artifacts": {
+            "mods/erez-port-market-0.1.0.jar": {
+              "sha256": "446ae2628fa28df8e68fb4a5582809510871b5c88fa108f4af2532ab407f6691",
+              "baseline": "d05fa778edb0661cf60e77bff453a9b29c0f92a632a3ed2fae319d4ed8153837"
+            },
+            "mods/erez-spawn-mine-0.1.0.jar": {
+              "sha256": "35b15f580724fda50a65d577f549641952eef553bb633be1ffeba72e1d4b19ba",
+              "baseline": "5768f6366f5e0211e1f1f335edfed028b997b01b4ea3335420000f7995acccef"
+            },
+            "mods/erez-market-trader-access-0.1.0.jar": {
+              "sha256": "74070522cd601b26386ad10fdf712f877635edafb91fb14bccea4bdded81bfaa",
+              "baseline": null
+            },
+            "mods/erez-showcase-controls-0.1.0.jar": {
+              "sha256": "b2c9d200cefdd897e7bd6c8a9237bd7b22c5c7208ee232c16e455726e830e643",
+              "baseline": null
+            },
+            "erezcraft/erez_market_trader_access.json": {
+              "sha256": "673510d7721fda212ce46966773ab5f155688714824c74542f7276bd0ec455fc",
+              "baseline": null
+            },
+            "erezcraft/erez_showcase_controls.json": {
+              "sha256": "a77a2f9eb1f4c877997f00ad4aca49ad2a77970918556f101ccac7e6458cec08",
+              "baseline": null
+            },
+            "erezcraft/erez_spawn_mine_egress.json": {
+              "sha256": "e187ed742ad6cc6892e93318b51ae26ea1a1aa0d9c17a9768abf2663cb80a52a",
+              "baseline": null
+            }
+          },
+          "journeyProofSha256": null
+        }
+      },
+      "network": {
+        "path": ".verification/spawn-design/showcase-runtime-tcp-proof.json",
+        "sha256": "52d3fd37f8683379e7fbc4e6509cff08547214c54950bdb30a6400970a668811",
+        "data": {
+          "public": {
+            "host": "mc.erezcraft.com",
+            "rows": [
+              {
+                "time_utc": 1795758446.492398,
+                "connect_ms": 57.41,
+                "status_ms": 136.23,
+                "pong_ms": 88.56
+              },
+              {
+                "time_utc": 1795758447.2753537,
+                "connect_ms": 26.19,
+                "status_ms": 121.23,
+                "pong_ms": 88.83
+              }
+            ]
+          },
+          "lan": {
+            "host": "192.168.10.152",
+            "rows": [
+              {
+                "time_utc": 1795758446.4934018,
+                "connect_ms": 69.39,
+                "status_ms": 1.77,
+                "pong_ms": 0.8
+              },
+              {
+                "time_utc": 1795758447.065759,
+                "connect_ms": 0.85,
+                "status_ms": 2.06,
+                "pong_ms": 0.6
+              }
+            ]
+          }
+        }
+      },
+      "marketReadback": {
+        "path": ".verification/spawn-design/production-market-lightman-shelves-readonly.json",
+        "sha256": "64edd172478fbd4e14689be045abfc05fbd157f96c37b11e31ce63202505110a",
+        "data": {
+          "passed": true,
+          "readOnly": true,
+          "marketClosed": true,
+          "worldSpawn": [
+            -208,
+            69,
+            464
+          ],
+          "candidateSha256": "d05fa778edb0661cf60e77bff453a9b29c0f92a632a3ed2fae319d4ed8153837",
+          "lightmanSha256": "eab499cef7a837020e16ce61493ff07d15fd5b43e54e18a77bfa6c4ffcea05f4",
+          "productionPurchases": false,
+          "runtimeMarketSha256": "446ae2628fa28df8e68fb4a5582809510871b5c88fa108f4af2532ab407f6691",
+          "shelves": [
+            {
+              "position": [
+                530,
+                73,
+                -26
+              ],
+              "block": "lightmanscurrency:shelf_spruce",
+              "facing": "south",
+              "variant": false,
+              "nativeTraderId": 22,
+              "blockEntityTraderId": 22,
+              "registeredAtPosition": 1,
+              "customTraderConsumed": true,
+              "networkTrader": false,
+              "ownerType": "lightmanscurrency:fake",
+              "owner": "EREZCRAFT",
+              "backupOwnerType": "lightmanscurrency:fake",
+              "backupOwner": "EREZCRAFT",
+              "tradeDirection": "SALE",
+              "tradeCount": 1,
+              "registryState": "NORMAL",
+              "ruleCount": 1,
+              "ruleType": "lightmanscurrency:player_list",
+              "ruleActive": true,
+              "whitelistMode": true,
+              "whitelistPlayers": [],
+              "item": "minecraft:bread",
+              "quantityPerSale": 3,
+              "price": 5,
+              "priceChain": "main",
+              "currency": "lightmanscurrency:coin_copper",
+              "stock": 9,
+              "till": 0,
+              "terminalListing": false,
+              "upgrades": [],
+              "bankLinked": false,
+              "creative": false
+            },
+            {
+              "position": [
+                548,
+                73,
+                -26
+              ],
+              "block": "lightmanscurrency:shelf_dark_oak",
+              "facing": "south",
+              "variant": false,
+              "nativeTraderId": 23,
+              "blockEntityTraderId": 23,
+              "registeredAtPosition": 1,
+              "customTraderConsumed": true,
+              "networkTrader": false,
+              "ownerType": "lightmanscurrency:fake",
+              "owner": "EREZCRAFT",
+              "backupOwnerType": "lightmanscurrency:fake",
+              "backupOwner": "EREZCRAFT",
+              "tradeDirection": "SALE",
+              "tradeCount": 1,
+              "registryState": "NORMAL",
+              "ruleCount": 1,
+              "ruleType": "lightmanscurrency:player_list",
+              "ruleActive": true,
+              "whitelistMode": true,
+              "whitelistPlayers": [],
+              "item": "minecraft:torch",
+              "quantityPerSale": 8,
+              "price": 6,
+              "priceChain": "main",
+              "currency": "lightmanscurrency:coin_copper",
+              "stock": 16,
+              "till": 0,
+              "terminalListing": false,
+              "upgrades": [],
+              "bankLinked": false,
+              "creative": false
+            }
+          ],
+          "nativeEvidence": {
+            "warm": "03ff8e407a67a7c04cb5acad49fa055ca5213200ebd0e706ef380441b480e8ac",
+            "cold": "2c8b5be6372fe1608d66517f44dcc9cfa7b9b28abd5ef4a119cdd167e8a50d6d"
+          },
+          "addedNativeTraderIds": [],
+          "verifiedMerchantUuids": 10,
+          "temporaryTicketsReleased": true,
+          "isolatedPurchaseEvidence": {
+            "warm": "6bab2352dd523d9b711b23b04c48d9d30252c89037251effc1a8a6236a9fd3ed",
+            "cold": "ec53497a152e33ebd188e90a3b99bb0438b0ac098c623be6899f23057dbb435a"
+          }
+        }
+      },
+      "publicOpeningPerformed": false,
+      "postRestartClaimsReadback": "showcase-runtime-production-claims.json",
+      "postRestartClaimsReadbackSha256": "005e9558d1c4be97681ec8a55d4d004a13db60f4fb4d7b66ce30af33fd164ebe",
+      "closedShowcaseAcceptancePassed": true,
+      "closedShowcaseAcceptanceProofSha256": "0bd855ad72681aa86e955e8db0ce720bf38a0c7d2ee78851a8cffa63c0bb5c80"
+    }
+  },
+  "spawnProtection": {
+    "planSha256": "9a792cd7a2145ef633a076299bbd691aaf19c807f7bdd846a10488e928d31c16",
+    "claimPlanReady": true,
+    "activeOnProduction": true,
+    "marketClaimTestProof": "SPAWN_MARKET_OPAC_PREVIEW.json",
+    "canonicalClaimBatches": 28,
+    "nativeIsolatedChecks": {
+      "passed": true,
+      "usesEmbeddedConnection": true,
+      "checks": [
+        "Native OPAC created exact subprofile erez_spawn_lock",
+        "Resident option erez_spawn_lock claims.protectClaimedChunks",
+        "Resident option erez_spawn_lock claims.protection.exceptions.blocksByExplosions",
+        "Resident option erez_spawn_lock claims.protection.exceptions.entitiesByExplosions",
+        "Resident option erez_spawn_lock claims.protection.exceptions.playersByPlayers",
+        "Resident option erez_spawn_lock claims.protection.exceptions.fireSpread",
+        "Resident option erez_spawn_lock claims.protection.fluidBarrier",
+        "Resident option erez_spawn_lock claims.protection.pistonBarrier",
+        "Resident option erez_spawn_lock claims.protection.dispenserBarrier",
+        "Resident option erez_spawn_lock claims.protection.exceptions.fullAccess",
+        "Resident option erez_spawn_lock claims.protection.exceptions.groups.entity.barrier.Players",
+        "Resident option erez_spawn_lock claims.protection.exceptions.groups.entity.barrier.Ender_Pearls",
+        "Resident option erez_spawn_lock claims.protection.exceptions.groups.block.interact.Controls",
+        "Resident option erez_spawn_lock claims.protection.exceptions.groups.block.interact.Chests",
+        "Resident option erez_spawn_lock claims.protection.exceptions.groups.block.interact.Barrels",
+        "Resident option erez_spawn_lock claims.protection.exceptions.groups.entity.interact.Traders",
+        "Native OPAC created exact subprofile erez_mine_sealed",
+        "Resident option erez_mine_sealed claims.protectClaimedChunks",
+        "Resident option erez_mine_sealed claims.protection.exceptions.blocksByExplosions",
+        "Resident option erez_mine_sealed claims.protection.exceptions.entitiesByExplosions",
+        "Resident option erez_mine_sealed claims.protection.exceptions.playersByPlayers",
+        "Resident option erez_mine_sealed claims.protection.exceptions.fireSpread",
+        "Resident option erez_mine_sealed claims.protection.fluidBarrier",
+        "Resident option erez_mine_sealed claims.protection.pistonBarrier",
+        "Resident option erez_mine_sealed claims.protection.dispenserBarrier",
+        "Resident option erez_mine_sealed claims.protection.exceptions.fullAccess",
+        "Resident option erez_mine_sealed claims.protection.exceptions.groups.entity.barrier.Players",
+        "Resident option erez_mine_sealed claims.protection.exceptions.groups.entity.barrier.Ender_Pearls",
+        "Resident option erez_mine_sealed claims.protection.exceptions.groups.block.interact.Controls",
+        "Resident option erez_mine_sealed claims.protection.exceptions.groups.block.interact.Chests",
+        "Resident option erez_mine_sealed claims.protection.exceptions.groups.block.interact.Barrels",
+        "Resident option erez_mine_sealed claims.protection.exceptions.groups.entity.interact.Traders",
+        "Canonical server owner and exact live profile erez_spawn_lock",
+        "Canonical server owner and exact live profile erez_mine_sealed",
+        "Ordinary Survival player without OP",
+        "Unclaimed positive-control movement",
+        "Unclaimed positive-control breaking",
+        "Spawn block break denied",
+        "Sealed OPAC mine prevents both exact deposit and same-column other heights",
+        "Unclaimed positive-control placement",
+        "Spawn block placement denied",
+        "Ordinary visitor cannot enter closed spawn by walking",
+        "Entry positive control permits walking when group is Every",
+        "Closing spawn does not trap a visitor already inside"
+      ],
+      "exitCode": 1,
+      "gracefulStop": false,
+      "inputs": {
+        "ownsWorld": true,
+        "bind": "127.0.0.1",
+        "gamePort": 39741,
+        "planSha256": "9a792cd7a2145ef633a076299bbd691aaf19c807f7bdd846a10488e928d31c16",
+        "mods": {
+          "erez-spawn-protection-probe.jar": "25fc08f3b56a3f515a022d5699dd962aac9951f6faf79f1839a47658a96bd37c",
+          "open-parties-and-claims-neoforge-1.21.1-0.33.0.jar": "77eadbbb7cbd7298d9a99070ebde552b765dd91bdad5054c9f845a17d2931765"
+        }
+      }
+    },
+    "applierReady": true,
+    "readOnlyProductionPreflightPassed": true,
+    "lastProductionAttempt": {
+      "verifiedClaims": 252,
+      "productionProfileIndices": {
+        "erez_spawn_lock": 1,
+        "erez_mine_sealed": 2
+      },
+      "productionNativePolicyVerified": true,
+      "nativeLiveClaims": 252,
+      "clippedClaimsReconciled": 52,
+      "nativeReceipt": "sealed-opac-native-receipts.json",
+      "savedOwnershipProof": "production-spawn-sealed-final.json",
+      "nativeAutosaveMinutes": 10,
+      "reservedUnclaimedMarketChunks": 6,
+      "finalPersistedCoverageVerified": true,
+      "resumableJournal": "spawn-opac-claims-application.json"
+    },
+    "nativeRepresentativeChunksColdShutdown": {
+      "fixture": "spawn-protection-qa-dj649yix",
+      "assertions": 44,
+      "usesEmbeddedConnection": true,
+      "exitCode": 0,
+      "gracefulStop": true
+    },
+    "productionBuilderAccess": {
+      "profile": "erez_spawn_lock",
+      "group": "spawn_builders",
+      "directMembers": [
+        "_NaveL_IL",
+        "kizya"
+      ],
+      "includedGroups": [],
+      "fullChunkAccess": true,
+      "playerBarrierException": true,
+      "savedAndLiveProof": "spawn-opac-claims-verify-builders.json",
+      "marketPreviewProtectionSeparate": true
+    },
+    "finalSavedProtection": {
+      "productionClaimedChunks": 258,
+      "marketChunksAdded": 6,
+      "allCanonicalBatchesSaved": 28,
+      "forceLoadMarkedChunks": 0,
+      "marketClosed": true,
+      "independentSavedAndLiveProof": "spawn-opac-claims-verify-builders.json",
+      "journal": "spawn-opac-claims-application.json"
+    },
+    "ordinaryTcpAcceptance": true,
+    "journeyStaticAcceptance": {
+      "fixture": "spawn-journey-kmx89wzv",
+      "routeWaypoints": 345,
+      "nativeSavedMarketAisleWaypoints": 73,
+      "finishedMarketCellsAndAtmMirrored": 876,
+      "lightsMirrored": 2,
+      "harnessJarSha256": "b4f7d6c22efa5e68198580588d18e26ebbc3bc6972383a058c27665a9288f34b",
+      "completeMarketStaticProof": "spawn-journey-kmx89wzv/static-finished-market-proof.json",
+      "obstructions": []
+    },
+    "productionSavedJourney": {
+      "passed": true,
+      "readOnly": true,
+      "waypoints": 345,
+      "verifiedCheckpointMarkers": 7,
+      "savedLightSamples": 345,
+      "minimumSavedBlockLight": 6,
+      "minimumSavedBlockLightInMarket": 8,
+      "nativeClientRun": false,
+      "proof": "production-native-journey-saved.json"
+    },
+    "exteriorJourneyPrepared": {
+      "waypoints": 530,
+      "checkpointMarkers": 9,
+      "startsAtNewLitEastLanding": true,
+      "includesEastGateWorkshopsAndHarbor": true,
+      "compiledFixture": "spawn-journey-vitghayo",
+      "harnessJarSha256": "f10762ae81fbca9543883f49cb344c51a7afb1169f4bd5b4125ba1d69a66d5f6",
+      "nativeClientRun": false,
+      "proof": "spawn-exterior-journey-prepared.json"
+    },
+    "continuousVisitorJourney": {
+      "compiledFixture": "spawn-journey-k96fy0tt",
+      "harnessJarSha256": "7fbc44e6d31eafd44c8713058536ed8afd355fa413e50b5620a011e4c10ac7fa",
+      "routeSha256": "732395e2bda522b92af499656a354d4a459462f6c33dc77110cd14ccb00cfdd8",
+      "waypoints": 1037,
+      "checkpoints": 15,
+      "savedFloorAndClearanceVerified": true,
+      "minimumSavedBlockLight": 5,
+      "savedProductionProof": "production-full-visitor-journey-saved.json",
+      "compiledWithDiagnosticTraderAccess": "spawn-journey-pztm4wro",
+      "diagnosticScopedHarnessJarSha256": "e317b55d961d7a802a0630eddae375837496ed02211fd0b7b80353a658a2e5d7",
+      "advancedWorkshopRoute": {
+        "compiledFixture": "spawn-journey-hgq2x_ut",
+        "harnessJarSha256": "b1c863af419d2a2ca82ca2743811d239c854e5a33d47b5e8330b3595222fc09f",
+        "routeSha256": "457b8507b78aedd695f4b617a5fb27a0cf9cfe6ae711ec9c2d6da8f3baf56bdd",
+        "integratedMarketProofSha256": "09c13da9318f7b61b287c7b0bb1d9892df7f033aaa232a6eeeb9fac538a610c8",
+        "waypoints": 1165,
+        "checkpoints": 19,
+        "verifiedSavedMarkers": 14,
+        "minimumSavedBlockLight": 5,
+        "zeroObstructionsAndStepViolations": true,
+        "savedWorldProof": "production-full-visitor-journey-with-workshops-saved.json",
+        "workshopDetourProof": "production-workshop-detour-saved.json",
+        "nativeClientRun": false
+      },
+      "nativeOrdinaryTcpVerified": true,
+      "completedNightRun": {
+        "fixture": "spawn-journey-0vq3gpno",
+        "proof": "spawn-journey-0vq3gpno/journey-proof.json",
+        "proofSha256": "0bd855ad72681aa86e955e8db0ce720bf38a0c7d2ee78851a8cffa63c0bb5c80",
+        "routeSha256": "8e87c93658c5be2e875d8ed59d06460dd659fea2485b887c575bc32de0e53d16",
+        "harnessJarSha256": "517bd128599645b370f1cf8ab03f78304a42aa8ed4cd2228998b184ba90e69ab",
+        "transport": "NeoForge dedicated TCP",
+        "ordinarySurvivalWithoutOp": true,
+        "waypoints": 1525,
+        "walkedBlocks": 1594.27,
+        "serverConfirmedArrival": "(596.2392563846641, 54.0, -4.499965818385263)",
+        "merchant": "Провизия · Шира",
+        "merchantScreen": "io.github.lightman314.lightmanscurrency.client.gui.screen.inventory.TraderScreen",
+        "bothWorkshopControlsPassed": true,
+        "clientAndServerCleanlyStopped": true,
+        "minimumSavedBlockLight": 5,
+        "savedProductionGeometryProof": "production-full-visitor-journey-with-lighthouse-saved.json",
+        "savedProductionGeometryProofSha256": "7ce302448446e0c648c7298f35e1db7fe8fff94b38d0ad461ad479bbdf6cd1da",
+        "savedObstructions": 0,
+        "savedStepViolations": 0,
+        "savedCheckpoints": 22,
+        "screenshotCount": 22,
+        "screenshotsDirectory": "spawn-journey-0vq3gpno/client/screenshots",
+        "screenshotSha256": {
+          "spawn-exterior-east-landing.png": "8f83af45402a0a9a5284cfdc9b86d2b6cedf583a6d883b1d28c199708defa58e",
+          "spawn-exterior-outside-east.png": "49c07529418eadd14542be966dd3324f10b20cf429c869148d357a40fe2e30fd",
+          "spawn-exterior-east-direction.png": "3044e1d5ffda7629fccb003c964aeb0998ddf294d72be7e7431663a79d5798aa",
+          "spawn-exterior-plaza-north.png": "3b78046aa5ec3ed6fd2d71e74ba2406291d9454cf0251295e137fe8603852944",
+          "spawn-exterior-workshops-direction.png": "03915eb9f5071d616aa399a7f0708479c3416520ba2233da738b3cefb192a161",
+          "spawn-exterior-workshops-press.png": "394faa10d78e54b5615f35a487df6ec9c80b06a23b8c806dea0b49afedb174ab",
+          "spawn-workshop-raised-gallery.png": "a1d2b7a17ea7ae45c0c8a45b1102946a361706ce878a12bbc20b5c04d04ada9d",
+          "spawn-workshop-reactor.png": "b35f7241bc1923abb050475eef0ea852f03952777b8df57fb6da80dea9ab020e",
+          "spawn-workshop-ae2-terminal.png": "7479c68ba24bfd33a97776156593eda096fcc1bfb5da3de81f4ad5f9651a66f1",
+          "spawn-workshop-mekanism-button.png": "de45e8ad93c38e9fe5eee5dcb958e54ab32496bde37945f619a91db19367d353",
+          "spawn-exterior-harbor-overlook.png": "20ec927a8e43d5ca251c6dd1b9759cff4b39cd3af01cbadf0579eb1aa40ab98a",
+          "spawn-journey-lighthouse.png": "abbe9823b8f2b7d66b40b47099f78d7b3a4c136735aa15be72e6194fff6e1e08",
+          "spawn-journey-lighthouse-stair.png": "ee36afe884f15e3c889c921abe2212ee8b7b8bdf9a0c90f0aa1e0946fa670204",
+          "spawn-journey-lighthouse-harbour.png": "f23377e30942627a4842cc9f261f221a43f05215ba517d5b1a9453aecca3847d",
+          "spawn-exterior-harbor-direction.png": "f58aa31e2306ee3ee38df6b19f4ad5456c6081ff541603266f8bcbd18ee35559",
+          "spawn-exterior-dry-landing.png": "4b46c910ed3555081bf5945016f6314bbe5e16e90265f834aa8afe5c0a2ba5bf",
+          "spawn-journey-market.png": "f60ded61895961e60ec7fc27af25264daef0c7268eb675cb2f9d4cd1142a5101",
+          "spawn-journey-trade.png": "39bd66088d9de09dc2c74ac68035f483efafb02927a49ed65e29468310ef3b80",
+          "spawn-journey-mine-turn.png": "bd329429c5c6b874a2b1536001728bcd02f6d55fa115ee6d5df35f4cb7c33af5",
+          "spawn-journey-approach.png": "57102cec3bde95869125f6547b365a26cde737fcebce9b8893d8f960a5c2c314",
+          "spawn-journey-mine.png": "24f59d0c363703e3d2bc3e748275922847bc7e4d9a0486da1568e81b79002d3d",
+          "spawn-journey-intake.png": "2a1f5810a09c383063f6904233552233ed43624f87d3fbd60bca468aed4ad91a"
+        }
+      }
+    },
+    "protectedWorkshopDemoControls": {
+      "knownOrdinaryBlocker": "OPAC Controls=N rejects both native buttons",
+      "exactControlPositions": [
+        [
+          535,
+          78,
+          -109
+        ],
+        [
+          574,
+          75,
+          -100
+        ]
+      ],
+      "candidateCompiled": true,
+      "candidateSha256": "b2c9d200cefdd897e7bd6c8a9237bd7b22c5c7208ee232c16e455726e830e643",
+      "candidateProof": "workshop-controls-candidate-n1gx3m9y/compile-proof.json",
+      "nativeWallButtonOutlineCheckCorrected": true,
+      "compiledVisitorFixture": "spawn-journey-_o1c3sub",
+      "harnessJarSha256": "2032f230e23b6e9a2accefcb01d54ea971552ea0fefe38495eddf9d64fa44f93",
+      "routeSha256": "ac6d898b4d5c4ed5148b461efa416be08d86bb2a0bf30703f22e6eebd474048f",
+      "visitorFixturePreflight": "spawn-journey-_o1c3sub/workshop-controls-preflight.json",
+      "nativeOrdinaryUseVerified": true,
+      "nativeScope": "Dedicated NeoForge native use-item packet handler with a registered ordinary Survival player and embedded transport",
+      "nativeOrdinaryGraphicalRunVerified": true,
+      "boundedLinuxFixture": "spawn-workshop-controls-79fli9ab",
+      "boundedLinuxWarmProofSha256": "e2ae791f7c077466b596272c9617c49e8837efd192c9cf3605439865bb6838ff",
+      "boundedLinuxColdProofSha256": "bd1de03d7f90cb20f2d358cf1328704724873f9c09c9f609809ab6dc3131b156",
+      "nativeWarmChecks": 12,
+      "nativeColdChecks": 11,
+      "createSamplesPerClick": 1,
+      "mekanismSamplesPerClick": 2,
+      "nativeInputsAndOutputsPersisted": true,
+      "candidateAppliedToProduction": true,
+      "ordinaryTcpGraphicalProof": "spawn-journey-etk54vgp/journey-proof.json",
+      "fullVisitorRouteProof": "spawn-journey-0vq3gpno/journey-proof.json"
+    },
+    "mineJunctionSignage": {
+      "verifiedOnProduction": true,
+      "positions": [
+        [
+          622,
+          76,
+          -51
+        ],
+        [
+          624,
+          76,
+          -51
+        ]
+      ],
+      "glowAndWaxPreserved": true,
+      "temporaryTicketsReleased": true,
+      "proof": "mine-junction-sign-production.json"
+    },
+    "outerApproachSignage": {
+      "verifiedOnProduction": true,
+      "signsRehung": 4,
+      "postsLightsRailsDeckPreserved": true,
+      "temporaryTicketsReleased": true,
+      "proof": "approach-sign-rehang-production.json"
+    },
+    "northLandfallSignage": {
+      "installedOnProduction": true,
+      "position": [
+        551,
+        67,
+        -197
+      ],
+      "verifiedClearApproachRays": 3,
+      "walkingLanesPreserved": 3,
+      "groundEdits": 0,
+      "placementProof": "production-north-landfall-sign-move-applied.json",
+      "independentSavedWorldProof": "production-north-landfall-sign-installed-readonly.json"
+    },
+    "harborLighthouse": {
+      "installedOnProduction": true,
+      "position": [
+        419,
+        66,
+        -18
+      ],
+      "viewingDeckY": 106,
+      "planSha256": "99cdd3cc1959b0011bd6b347ce5ab4f8e2fdbfde270f0c1e3c6c37fadaabacb9",
+      "stairCorrectionPlanSha256": "3bbeccf85486f0c503aa32e65b3d6d87b0a3b4efadcc966c30c2e2eeeac9e178",
+      "exactInstalledCells": 3685,
+      "protectedChunks": 13,
+      "retainedNaturalPileContacts": 28,
+      "terrainRemoved": 0,
+      "threeWideClearanceCells": 279,
+      "routeToTopPoints": 181,
+      "noJumpStairRises": 40,
+      "minimumSavedBlockLight": 7,
+      "retainedPromenadeLantern": true,
+      "installationProof": "production-spawn_lighthouse-apply.json",
+      "stairCorrectionProof": "production-spawn_lighthouse_stair-apply.json",
+      "independentSavedWorldProof": "production-spawn_lighthouse-verified.json",
+      "compiledIntegratedFixture": "spawn-journey-8cam3hkf",
+      "integratedRoutePoints": 1525,
+      "integratedRouteSha256": "64fcd012a43f4a896e8617797f2b5e55afb1dbc5a7313f0e9a5e0a72fb5c9b85",
+      "integratedRouteHarnessJarSha256": "88a4fb966d0b30796ab09da6701262e75998c2c3fc526c49882327a2fdeed6e9",
+      "integratedRouteSavedWorldProof": "production-full-visitor-journey-with-lighthouse-saved.json",
+      "integratedRouteSavedWorldProofSha256": "5931a2e25af2ae5ee84995af5aff8508e6cc473d3b3d7b5f635ef9fd62a4050f",
+      "integratedRouteVerifiedSavedMarkers": 17,
+      "graphicalClientRun": true,
+      "stepOverlapClearanceChecked": 40,
+      "headroomRepair": {
+        "passed": true,
+        "basePlanSha256": "99cdd3cc1959b0011bd6b347ce5ab4f8e2fdbfde270f0c1e3c6c37fadaabacb9",
+        "point": [
+          420,
+          108,
+          -15
+        ],
+        "before": "create:brass_casing",
+        "after": "minecraft:air",
+        "upperCanopyPreserved": true,
+        "temporaryTicketsReleased": true,
+        "worldSpawn": [
+          -208,
+          69,
+          464
+        ]
+      },
+      "headroomRepairProof": "production-spawn_lighthouse-headroom.json",
+      "savedLighthouseSha256": "a43edce96b8fe95e7d2df311a6b73f537ec653446dd23f079c7058f6ffab2207",
+      "nativeAscentAndDescentProof": "spawn-journey-0vq3gpno/journey-proof.json"
+    },
+    "eastLandingLighting": {
+      "installedOnProduction": true,
+      "lanterns": 2,
+      "changedCellsIncludingSupports": 4,
+      "walkingCellsVerified": 35,
+      "zeroBlockLightCellsBefore": 25,
+      "minimumSavedBlockLightAfter": 7,
+      "maximumSavedBlockLightAfter": 14,
+      "temporaryTicketsReleased": true,
+      "applyProof": "production-east-landing-lights-apply.json",
+      "independentSavedReadback": "production-east-landing-lights-verify.json"
+    },
+    "harborSwimmerExits": {
+      "installedOnProduction": true,
+      "plannedLocationsXZ": [
+        [
+          438,
+          -115
+        ],
+        [
+          459,
+          -77
+        ]
+      ],
+      "copperLadderRungs": 10,
+      "outsideSweptDepartureAndTurningArea": true,
+      "exactProductionBaseline": "production-harbor-swimmer-exits-baseline.json",
+      "applyProof": "production-harbor-swimmer-exits-apply.json",
+      "exactSavedReadback": "production-harbor-swimmer-exits-verify.json",
+      "planSha256": "1fc4bbd3790ca0a185f4686ef35c6780ccc2a0effea02d466588fbccb7099145",
+      "protectedBerthReadOnlyProof": "harbor-skat-production-readonly.json",
+      "nativeTcpFixtureCompiled": "harbor-swimmer-hlxl0v2k/compile-proof.json",
+      "nativeSwimAndClimbVerified": false
+    },
+    "savedRouteLighting": {
+      "pointsRead": 338,
+      "source": "spawn-journey-kszzb0ki/saved-light-and-screenshot-proof.json",
+      "marketSpineMinimumBefore": 1,
+      "marketSpineSupplementPrepared": true,
+      "marketSpineSupplementApplied": true,
+      "marketSpineMinimumAfter": 12,
+      "measuredLightBefore": [
+        3,
+        2,
+        1,
+        2,
+        3
+      ],
+      "measuredLightAfter": [
+        14,
+        13,
+        12,
+        13,
+        14
+      ],
+      "supplementProof": "production-market-spine-light.json"
+    },
+    "scheduledMineCompatibility": {
+      "candidateSha256": "f01cd1a422d069e81df39342a81e362b5294f76b67c7e0f6a264b8f9492589a7",
+      "compilationPassed": true,
+      "staticProof": "spawn-mine-opac-hs5v1sgp/static-proof.json",
+      "gameplayFixtureCompiled": "spawn-mine-mnohi7s6/bridge-qa-offline-validation.json",
+      "scheduledSurvivalRuntimePassed": false,
+      "addedToProductionStaging": false
+    },
+    "mineEmergencyExit": {
+      "affectedOrdinaryButtonCount": 3,
+      "closedProfileBlocksOrdinaryButtonUse": true,
+      "exactSavedGeometry": "native-mine-emergency-actuator-proof.json",
+      "coordinateScopedCandidateCompiled": true,
+      "candidateSha256": "0afdd4e3d2964b7c4c73c068c123099c711c20fefa52d9103e4c53548f82a3a9",
+      "candidateBuildProof": "spawn-mine-egress-candidate-1nv3515a/compile-proof.json",
+      "preparedWarmColdFixture": "spawn-mine-k1x4n0y8/egress-qa-inputs.json",
+      "candidateAppliedToProduction": true,
+      "ordinaryPlayerEscapeVerifiedWithProtection": true,
+      "verifiedCombinedFixture": "spawn-mine-dvhqllqg"
+    },
+    "mineScheduleAndOreStatus": {
+      "releasedScheduleBoundaryChecks": 146,
+      "currentReleasedStatusTracksOreExhaustion": false,
+      "releasedReadinessProof": "mine-current-release-readiness.json",
+      "combinedOpacEgressOreStatusCompiled": true,
+      "combinedCandidateSha256": "35b15f580724fda50a65d577f549641952eef553bb633be1ffeba72e1d4b19ba",
+      "candidateProof": "spawn-mine-ore-status-9beq9gua/compile-proof.json",
+      "combinedNativeFixtureCompiled": "spawn-mine-dvhqllqg/egress-qa-inputs.json",
+      "profileAlignmentProof": "spawn-mine-dvhqllqg/rollout-alignment.json",
+      "firstBoundedLinuxRehearsal": "spawn-mine-lgg8pxub/linux-warm-proof.json",
+      "firstBoundedLinuxFailure": "Synthetic guest joined outside the fixture's exact protected entry chunk",
+      "secondBoundedLinuxRehearsal": "spawn-mine-lep3x2ql/linux-warm-proof.json",
+      "otherClaimProfilesDeniedInNativeTest": true,
+      "boundedLinuxWarmProof": "spawn-mine-dvhqllqg/linux-warm-proof.json",
+      "boundedLinuxColdProof": "spawn-mine-dvhqllqg/linux-cold-proof.json",
+      "boundedLinuxProofSha256": {
+        "warm": "769ab9e7443b38d999129799fa3013655f514eaba14b16dedac0affc13460a43",
+        "cold": "483d591f2ebabdedf145ab49fee40d2464a41e091edcf792e1cedcf21e01f5d8"
+      },
+      "ordinarySurvivalExitsVerifiedBothPhases": 3,
+      "starterOreExhaustionDetectedAfterTicks": 20,
+      "exhaustedStarterStillAccessibleBothPhases": true,
+      "minedStockAndInventoryPreservedAfterRestart": true,
+      "nativeWarmColdVerified": true,
+      "candidateAppliedToProduction": true,
+      "productionStatusTracksOreExhaustion": true
+    }
+  }
+}

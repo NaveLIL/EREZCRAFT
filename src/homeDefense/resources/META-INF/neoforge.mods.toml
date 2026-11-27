@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Apache-2.0"
+
+[[mods]]
+modId="erez_home_defense"
+version="0.1.5"
+displayName="EREZCRAFT Home Defense"
+displayTest="IGNORE_ALL_VERSION"
+description='''Controls stock in-game NTM interceptors and AE2 reserves at separate configured sites.'''
+
+[[dependencies.erez_home_defense]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.erez_home_defense]]
+modId="hbm"
+type="required"
+versionRange="[1.0.0-beta.14]"
+ordering="AFTER"
+side="SERVER"
+
+[[dependencies.erez_home_defense]]
+modId="ae2"
+type="required"
+versionRange="[19.2.18]"
+ordering="AFTER"
+side="SERVER"

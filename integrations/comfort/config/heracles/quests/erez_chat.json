@@ -1,0 +1,39 @@
+{
+  "display": {
+    "title": "{\"text\": \"Общение и управление\"}",
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:written_book"
+      }
+    },
+    "description": [
+      "Chat Heads показывает головы рядом с сообщениями игроков. Буква **G** открывает отношения Couples Mod, **F7** — наши парные взаимодействия, **F8** — настройки внешности Wildfire.",
+      "Голосовой чат настраивается в меню Simple Voice Chat. Для поиска любой клавиши откройте управление и введите название действия.",
+      "Тёмную тему можно отключить в настройках наборов ресурсов. Громкость и личные назначения клавиш сохраняются при обновлениях."
+    ],
+    "groups": {
+      "Начало в EREZCRAFT": {
+        "position": [
+          116,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "repeatable": false,
+    "unlockNotification": false
+  },
+  "dependencies": [
+    "erez_claims"
+  ],
+  "tasks": {
+    "read": {
+      "type": "heracles:check",
+      "title": "Прочитал и разобрался"
+    }
+  },
+  "rewards": {}
+}

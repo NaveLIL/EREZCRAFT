@@ -1,0 +1,7 @@
+{
+  "text.autoconfig.chat_heads.option.threeDeeNess": "Объём головы",
+  "text.autoconfig.chat_heads.option.threeDeeNess.@Tooltip": "Внешний слой скина рисуется немного крупнее,\nчтобы голова выглядела объёмнее.\nМожет вызывать ошибки отображения.",
+  "text.autoconfig.chat_heads.option.detectNameAliases": "Определять псевдонимы автоматически",
+  "text.autoconfig.chat_heads.option.detectNameAliases.@Tooltip": "Ищет ответы на команду /realname серверов EssentialsX\nи автоматически добавляет найденные псевдонимы.",
+  "text.autoconfig.chat_heads.option.drawShadow": "Рисовать тень"
+}

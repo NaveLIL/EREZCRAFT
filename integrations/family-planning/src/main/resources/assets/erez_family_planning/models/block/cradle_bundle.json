@@ -1,0 +1,129 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/white_wool",
+    "cloth": "minecraft:block/light_blue_wool",
+    "trim": "minecraft:block/white_wool",
+    "face": "minecraft:block/white_terracotta",
+    "shade": "minecraft:block/brown_wool"
+  },
+  "elements": [
+    {
+      "name": "Wrap",
+      "from": [5.4, 6.5, 5.8],
+      "to": [10.75, 8, 10.2],
+      "faces": {
+        "north": { "texture": "#cloth" },
+        "east": { "texture": "#cloth" },
+        "south": { "texture": "#cloth" },
+        "west": { "texture": "#cloth" },
+        "up": { "texture": "#cloth" },
+        "down": { "texture": "#cloth" }
+      }
+    },
+    {
+      "name": "Folded robe",
+      "from": [5.4, 7.25, 5.9],
+      "to": [7.25, 8.4, 10.1],
+      "faces": {
+        "north": { "texture": "#trim" },
+        "east": { "texture": "#trim" },
+        "south": { "texture": "#trim" },
+        "west": { "texture": "#trim" },
+        "up": { "texture": "#trim" },
+        "down": { "texture": "#trim" }
+      }
+    },
+    {
+      "name": "Closed foot of the wrap",
+      "from": [10.75, 6.65, 6.3],
+      "to": [12, 7.8, 9.7],
+      "faces": {
+        "north": { "texture": "#cloth" },
+        "east": { "texture": "#cloth" },
+        "south": { "texture": "#cloth" },
+        "west": { "texture": "#cloth" },
+        "up": { "texture": "#cloth" },
+        "down": { "texture": "#cloth" }
+      }
+    },
+    {
+      "name": "Linen band",
+      "from": [7.8, 6.5, 5.775],
+      "to": [8.65, 8.025, 10.225],
+      "faces": {
+        "north": { "texture": "#trim" },
+        "east": { "texture": "#trim" },
+        "south": { "texture": "#trim" },
+        "west": { "texture": "#trim" },
+        "up": { "texture": "#trim" },
+        "down": { "texture": "#trim" }
+      }
+    },
+    {
+      "name": "Head",
+      "from": [3.5, 7, 6.5],
+      "to": [5.5, 8.8, 9.5],
+      "faces": {
+        "north": { "texture": "#face" },
+        "east": { "texture": "#face" },
+        "south": { "texture": "#face" },
+        "west": { "texture": "#face" },
+        "up": { "texture": "#face" },
+        "down": { "texture": "#face" }
+      }
+    },
+    {
+      "name": "Cap",
+      "from": [3.15, 7, 6.35],
+      "to": [4.15, 8.95, 9.65],
+      "faces": {
+        "north": { "texture": "#cloth" },
+        "east": { "texture": "#cloth" },
+        "south": { "texture": "#cloth" },
+        "west": { "texture": "#cloth" },
+        "up": { "texture": "#cloth" },
+        "down": { "texture": "#cloth" }
+      }
+    },
+    {
+      "name": "Cap hem",
+      "from": [4.15, 7.25, 6.4],
+      "to": [4.45, 8.9, 9.6],
+      "faces": {
+        "north": { "texture": "#trim" },
+        "east": { "texture": "#trim" },
+        "south": { "texture": "#trim" },
+        "west": { "texture": "#trim" },
+        "up": { "texture": "#trim" },
+        "down": { "texture": "#trim" }
+      }
+    },
+    {
+      "name": "Closed eye",
+      "from": [4.7, 8.8, 7.1],
+      "to": [5.1, 8.825, 7.475],
+      "faces": {
+        "north": { "texture": "#shade" },
+        "east": { "texture": "#shade" },
+        "south": { "texture": "#shade" },
+        "west": { "texture": "#shade" },
+        "up": { "texture": "#shade" },
+        "down": { "texture": "#shade" }
+      }
+    },
+    {
+      "name": "Closed eye",
+      "from": [4.7, 8.8, 8.525],
+      "to": [5.1, 8.825, 8.9],
+      "faces": {
+        "north": { "texture": "#shade" },
+        "east": { "texture": "#shade" },
+        "south": { "texture": "#shade" },
+        "west": { "texture": "#shade" },
+        "up": { "texture": "#shade" },
+        "down": { "texture": "#shade" }
+      }
+    }
+  ]
+}

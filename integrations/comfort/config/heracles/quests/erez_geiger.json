@@ -1,0 +1,40 @@
+{
+  "display": {
+    "title": "{\"text\": \"Счётчик Гейгера\"}",
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "hbm:geiger_counter"
+      }
+    },
+    "description": [
+      "Получите ручной счётчик Гейгера NTM и держите его в инвентаре. Рецепт доступен через JEI.",
+      "Проверяйте место будущего производства и подозрительные материалы. Счётчик не является защитным снаряжением."
+    ],
+    "groups": {
+      "Безопасность NTM": {
+        "position": [
+          -58,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "repeatable": false,
+    "unlockNotification": false
+  },
+  "dependencies": [
+    "erez_ntm_intro"
+  ],
+  "tasks": {
+    "obtain": {
+      "type": "heracles:item",
+      "item": "hbm:geiger_counter",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

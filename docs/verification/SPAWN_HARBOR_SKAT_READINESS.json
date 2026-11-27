@@ -1,0 +1,77 @@
+{
+  "scope": "Native Skat berth readiness, original test fixture and current main-world static survey",
+  "currentMainWorld": {
+    "passed": true,
+    "readOnly": true,
+    "worldSpawn": [
+      -208,
+      69,
+      464
+    ],
+    "siteClaimsFree": true,
+    "northHullCellsClear": 1512,
+    "southHullCellsClear": 1512,
+    "checkedTemplateCellsWithNoBlockEntity": 2054,
+    "bollard": [
+      429,
+      67,
+      -119
+    ],
+    "dryLandingSupport": [
+      428,
+      66,
+      -119
+    ],
+    "departureAndTurnColumns": 1591,
+    "waterCells": 12728,
+    "airClearanceCells": 28638,
+    "nearbySavedBodiesByAnchor": 0,
+    "liveHarborPlayerSeen": false,
+    "exactProductionJars": {
+      "interstice-0.7.0-preview.159-skat-docking-r10.jar": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+      "sable-neoforge-1.21.1-2.0.6.jar": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
+    },
+    "health": "healthy",
+    "stagingPose": {
+      "emptyEngines": 2,
+      "fixtureAnchor": [
+        428.50112127512693,
+        65.79026620803583,
+        -103.97390617057681
+      ],
+      "headingDegrees": 180,
+      "cleat": [
+        426.820000000298,
+        67.16,
+        -115.17999999970198
+      ],
+      "nativeTieLengthBlocks": 4.278691388775483,
+      "parkedWithGangwayStowed": true
+    },
+    "poweredManeuverTested": false,
+    "freeSettlingAtMooringTested": false,
+    "publicBoarding": false,
+    "permanentForceTicketsAllowed": false,
+    "readyFor": "One unpowered, targeted commissioning trial to measure natural moored stability"
+  },
+  "publishedServerChanged": false,
+  "shipPlacedInMainWorld": false,
+  "nativeClientFixture": {
+    "frame": "spawn-berth-native.png",
+    "sha256": "697c65796a41ec1896d2aea0818548a66db126226e1991878df0fc1481857b4d",
+    "realVisibleSkat": true,
+    "testWorldCapture": true
+  },
+  "passengerAccess": {
+    "ownerAndCrewOnly": true,
+    "ordinaryCaptainBoardedAndReturned": true,
+    "guestDeniedBollard": true,
+    "credentialsUsed": false
+  },
+  "remainingRuntimeChecks": [
+    "one newly created ship UUID in main world",
+    "unpowered hold at berth under normal physics",
+    "cold load without permanent tickets",
+    "authorized boarding and guest rejection"
+  ]
+}

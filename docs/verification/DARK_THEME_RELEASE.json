@@ -1,0 +1,166 @@
+{
+  "date": "2026-11-18",
+  "sequence": 52,
+  "release_id": "techmagic-0-1-0-alpha-52-dark-theme",
+  "published": {
+    "promoted": true,
+    "sequence": 52,
+    "passed": true,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 124,
+    "client_jars": 103,
+    "unchanged_files": 121,
+    "ui_sha256": "cc63184782286202742a2f009aa320030e3eb3b3c45ad776b6889abf2df76cbb"
+  },
+  "delivery": {
+    "checked": 124,
+    "live_catalog_verified": true,
+    "old_sequence": 51,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "quarantined": 0,
+    "real_https_addons_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_ui": 1,
+    "repaired_on_update": 3,
+    "repeat_repaired": 0,
+    "sequence": 52,
+    "theme_preference_marker_preserved": true
+  },
+  "native": {
+    "passed": true,
+    "platform": "Windows / NeoForge 1.21.1",
+    "candidate_sha256": "cc63184782286202742a2f009aa320030e3eb3b3c45ad776b6889abf2df76cbb",
+    "warm": {
+      "passed": true,
+      "auto_enabled": true,
+      "reload": true,
+      "shader_on_off": true,
+      "optout": true,
+      "full_pack_dh": true,
+      "screenshots": [
+        "dark-title",
+        "dark-options",
+        "dark-inventory",
+        "dark-chest",
+        "dark-book-read",
+        "dark-book-page2",
+        "dark-book-edit",
+        "dark-book-selection",
+        "dark-book-sign",
+        "dark-couples-journal",
+        "dark-couples-menu",
+        "dark-book-shaders",
+        "dark-journal-shaders",
+        "dark-journal-reload",
+        "light-book-optout",
+        "light-journal-optout"
+      ]
+    },
+    "cold": {
+      "cold_optout_preserved": true,
+      "passed": true,
+      "selection_display_cache_invalidated": true,
+      "manual_reenable": true
+    },
+    "jar_parity": {
+      "unchanged_entries": 115,
+      "changed": [
+        "erezcraft-ui.mixins.json",
+        "pro/erez/clientui/mixin/CouplesJournalMixin.class"
+      ],
+      "added": [
+        "pro/erez/clientui/DarkTheme.class",
+        "pro/erez/clientui/mixin/DarkBookEditMixin.class",
+        "pro/erez/clientui/mixin/DarkBookMixin.class"
+      ],
+      "removed": []
+    },
+    "preferences": {
+      "owner_options_sha256": "586c5f7c6ff66ecdcf542b21280dbffcd1f7be140029ff57caa8c2b61e30451f",
+      "seeded_options_sha256": "84718b8117b5869f1ab35231d92277c60bc6ea96d7054007cb4a9dd568e181f3",
+      "sound_keys_inherited": 11,
+      "overridden_keys": [
+        "fullscreen",
+        "guiScale",
+        "lang",
+        "maxFps",
+        "overrideHeight",
+        "overrideWidth",
+        "pauseOnLostFocus",
+        "renderDistance",
+        "resourcePacks",
+        "simulationDistance"
+      ],
+      "all_other_option_lines_inherited": true,
+      "owner_options_written": false,
+      "worlds_or_credentials_copied": false
+    },
+    "owner_options_still_unchanged": true,
+    "sound_preserved_after_tests": true,
+    "visual_review_passed": true,
+    "screenshots": {
+      "cold-light-menu.png": "12485466ee9c2a670f4603adc40c5c6daa7919166c7887da0ed36ec520858b85",
+      "dark-book-edit.png": "5a96ced8a386adaadc5cd0912b438e899a1051689c38654c0fbf29c15c359de9",
+      "dark-book-page2.png": "10b77312fdbf58bcd4345bc2a14f30cfe365193b1fa082c73c5bad728ed1d7ce",
+      "dark-book-read.png": "c01e23e6848156af70b871663323f8a0bf8846bf52978614412fa3b04f98498c",
+      "dark-book-selection-verified.png": "60b66a3aa4e1bfc36e4d5c7cac936162a0c69086d0abfebc102d0a9648eb9999",
+      "dark-book-selection.png": "a215d85374f27aade4b60a68778fc716b2ace9d56c22ba543c71676231e62b8d",
+      "dark-book-shaders.png": "3a3bb7a5eb16ff8eebdb004bc93e5aac5f98a1963f3a044f54135fa049eeefa5",
+      "dark-book-sign.png": "bdc8829c0156df4b73032723c025bd04a3a10a50458c37d9e68d255998333c0a",
+      "dark-chest.png": "7fdbf642c8f53b3dbeaa413e2621ae0b82317a56068c5bc630441016a3ca20cb",
+      "dark-couples-journal.png": "7f47cfe898ace3ba15e9d7bfdd86c8bbb2bae1fffc377b3227a6e42b520f7308",
+      "dark-couples-menu.png": "60b996be7e1a1edef20dde48c52e0c29d39d6583c867a46b062087cdb255a628",
+      "dark-inventory.png": "3651b4ec4d6d4f47dc1eac681eb187b7bc19e4aa5879a68b0c30c25c6d879c9e",
+      "dark-journal-reload.png": "f685ad9b3bf9195303477420739b73aeb20f4354aed11aa9bff18d24a189904b",
+      "dark-journal-shaders.png": "05942df33936995d157a44dd4ff5beadb580bc5a6b8df0fd9404aaf4603c0e24",
+      "dark-options.png": "f6146d7a86c113307c270c2149222d4881520327b678f73107f701e6164d6b9d",
+      "dark-title.png": "e39bb4b12c3fedea095fd2d836e8e3e49ae0cb95e918837fc5f3a9e8160d6281",
+      "light-book-optout.png": "3d019d5f9385ef731be9dce2e2ccca62ff729e86fc94cee89729244d97b65329",
+      "light-journal-optout.png": "ba55dc60e3dfcd14b723eaf6e5e110779972e982a36cf789499da26f475d4193"
+    },
+    "logs": {
+      "2026-11-18-1.log.gz": "2e9d0125873923979fae7b232de6599df77896de0191ecd1ff5b998c61ef8df2",
+      "2026-11-18-2.log.gz": "97aec4fa9a50258f90934898646bc818617bb1e0982b6d0001b72a65e07cc483",
+      "debug-1.log.gz": "7686160f6bd722e06a6883f47973cf3a08e714f07a4a8e8338b66ef4520d6037",
+      "debug-2.log.gz": "4f2d67a10ad55e52572d2a1bd9c1e58239b8ad4f24cc0d9b79906f42a641f61b",
+      "debug.log": "8ce2245898e6da27c9530f46f68c9abc9d3050b1bd593bb10377420fe925e13d",
+      "latest.log": "c94003dc5d4fb91344c05c61347f1395e221ec95c3b44508b4ab1c2622b4311c",
+      "launcher-process.log": "637d99fde1f90fd7e1eff16460915da7ab548c3003c2b5d031cdfce8ff860d2f",
+      "launcher-process.previous.log": "64d69cdd0e0cba70d6590b7a2122ac4eece599e8245d3cc202bad09ba7dcdb48"
+    },
+    "cold_confirmation_retry": "Fixture handles the experimental warning for its own synthetic world without making a backup"
+  },
+  "server": {
+    "healthy": true,
+    "status": "healthy",
+    "server_changed": false,
+    "restarted": false
+  },
+  "resourcepack": {
+    "project": "Default Dark Mode",
+    "author": "nebuIr",
+    "homepage": "https://modrinth.com/resourcepack/default-dark-mode",
+    "source": "https://github.com/nebuIr/Default-Dark-Mode",
+    "license": "CC-BY-NC-SA-4.0",
+    "version": "2025.5.0-1.20.2",
+    "modrinthVersionId": "S7URnfmp",
+    "minecraft": "1.21.1",
+    "url": "https://cdn.modrinth.com/data/6SLU7tS5/versions/S7URnfmp/Default-Dark-Mode-1.20.2%2B-2025.5.0.zip",
+    "sha256": "3f168a0a354a4f703ebc22b0bf011df4f2211b3e8b4b561e527c699bb7356ab2",
+    "bytes": 748843,
+    "path": "resourcepacks/erezcraft-dark-mode.zip",
+    "upstreamArchiveUnmodified": true,
+    "upstreamLicensesAndCreditsIncluded": true,
+    "bookAdaptation": "EREZ Client UI runtime page tint and accessible text colors; applies only while the pack is selected",
+    "selection": "One-time default; subsequent Resource Packs selections are respected"
+  },
+  "limitations": [
+    "Native Windows checks cover the listed screens; other mod GUIs depend on upstream pack support",
+    "macOS native UI not tested in this run"
+  ],
+  "owner_worlds_used": false,
+  "world_backups_created": false
+}

@@ -1,0 +1,886 @@
+{
+  "date": "2026-11-01",
+  "passed": true,
+  "candidate": {
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\vehicle-contacts-r1\\interstice-0.7.0-preview.149-vehicle-contacts-1fa3ac98f4.jar",
+    "sha256": "1fa3ac98f42845e0ad36077c93fc879cf48bfd65b1bc532a7255498832133d5a",
+    "version": "0.7.0-preview.149-vehicle-contacts",
+    "base_sha256": "cdf8fd487d11acea6f2217ce808450c1f98ccb6a574be796131247e503787679",
+    "changed_existing": [
+      "META-INF/neoforge.mods.toml",
+      "assets/interstice/lang/en_us.json",
+      "assets/interstice/lang/ru_ru.json",
+      "pro/erez/interstice/vehicle/VehicleAccess.class",
+      "pro/erez/interstice/vehicle/VehiclesBootstrap.class"
+    ],
+    "added": [
+      "pro/erez/interstice/vehicle/VehicleContacts$Contact.class",
+      "pro/erez/interstice/vehicle/VehicleContacts$Entry.class",
+      "pro/erez/interstice/vehicle/VehicleContacts$Sample.class",
+      "pro/erez/interstice/vehicle/VehicleContacts.class",
+      "pro/erez/interstice/vehicle/VehicleImpactMath$Hit.class",
+      "pro/erez/interstice/vehicle/VehicleImpactMath.class",
+      "data/interstice/damage_type/vehicle_impact.json"
+    ],
+    "preserved": 6740,
+    "production_touched": false
+  },
+  "patch": {
+    "passed": true,
+    "sha256": "1fa3ac98f42845e0ad36077c93fc879cf48bfd65b1bc532a7255498832133d5a",
+    "classes": [
+      {
+        "class_name": "VehicleAccess",
+        "changed_methods": [
+          "public static void register(net.minecraft.world.level.block.entity.BlockEntity);"
+        ],
+        "other_methods_preserved": 17
+      },
+      {
+        "class_name": "VehiclesBootstrap",
+        "changed_methods": [
+          "public static void register(net.neoforged.bus.api.IEventBus);"
+        ],
+        "other_methods_preserved": 1
+      }
+    ],
+    "existing_entries_preserved": 6740
+  },
+  "native_delta": {
+    "passed": true,
+    "native_sha256": "2e0341297e40cda9e16f18a3703ff2ab0d16e7fe07fedf99da07bd32d032bea7",
+    "final_sha256": "1fa3ac98f42845e0ad36077c93fc879cf48bfd65b1bc532a7255498832133d5a",
+    "changed_entries": [
+      "pro/erez/interstice/vehicle/VehicleContacts.class"
+    ],
+    "change": "Only driver resolver and its argument at the existing damage call; all collision/movement/impulse instructions preserved",
+    "process_instruction_changes": [
+      [
+        "    1343: aload_3",
+        "    1343: aload_2"
+      ],
+      [
+        "    1344: invokestatic  #                // Method driver:(Lnet/minecraft/server/level/ServerLevel;Ldev/ryanhcode/sable/sublevel/SubLevel;)Lnet/minecraft/world/entity/player/Player;",
+        "    1344: invokestatic  #                // Method driver:(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/world/entity/player/Player;"
+      ]
+    ],
+    "other_methods_preserved": 15
+  },
+  "component_math_checks": 20257,
+  "dedicated": {
+    "run": "r14",
+    "game_jars": 69,
+    "report": {
+      "dh_loaded": true,
+      "owner_world_used": false,
+      "fixture": "Actual Sable rigid bodies; fixed speed via rigid-body velocity, no moving teleports",
+      "cases": [
+        {
+          "vehicle": "hummer",
+          "case": "parked_penetration",
+          "health_before": 200.0,
+          "initial": "(-0.3505324815696263, 180.12635869547188, -2.5032679498986767)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 0.21340666214841225,
+          "tracking": false,
+          "position": "(-0.3505951851841399, 180.12635869547188, -2.716674637796206)",
+          "damage_sources": [],
+          "actual_body_mps": 0.14720251012175925,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "hummer",
+          "case": "crawl",
+          "health_before": 200.0,
+          "initial": "(-0.350304097984208, 180.12779401266476, -2.743194252618831)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.1397546888497684,
+          "separation_metres": 1.5365871936741335,
+          "tracking": false,
+          "position": "(-0.35031430792413815, 182.07417263978218, -4.279781523759058)",
+          "damage_sources": [],
+          "actual_body_mps": 0.7475912419401205,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "hummer",
+          "case": "moving_front",
+          "health_before": 200.0,
+          "initial": "(-0.38078382175599135, 180.12868070971572, -4.563041663997213)",
+          "health_after": 195.79013,
+          "outward_velocity_blocks_tick": 0.2010121869732192,
+          "separation_metres": 9.211973836957513,
+          "tracking": false,
+          "position": "(-4.763396866812772, 183.89551235445546, -13.73720339534372)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 4.2783165,
+              "tick": 257
+            }
+          ],
+          "actual_body_mps": 5.858012527013523,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "hummer",
+          "case": "moving_rear",
+          "health_before": 200.0,
+          "initial": "(-0.15610084446169287, 180.23870122867, -9.366936981040608)",
+          "health_after": 195.78622,
+          "outward_velocity_blocks_tick": 0.5817144378356501,
+          "separation_metres": 6.380778501170491,
+          "tracking": false,
+          "position": "(-1.0769967048632678, 182.18507985578742, -2.8647840667815148)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 4.282286,
+              "tick": 292
+            }
+          ],
+          "actual_body_mps": 5.861973167152548,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "hummer",
+          "case": "moving_side",
+          "health_before": 200.0,
+          "initial": "(2.838789389600961, 180.46505489339648, -1.6238973882294727)",
+          "health_after": 197.1526,
+          "outward_velocity_blocks_tick": 0.2637078933756436,
+          "separation_metres": 10.283622188541724,
+          "tracking": false,
+          "position": "(12.904097975004014, 182.54744297522709, -7.079187590587704)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 2.910804,
+              "tick": 327
+            }
+          ],
+          "actual_body_mps": 4.977829760193872,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "hummer",
+          "case": "seated_survival_player",
+          "health_before": 20.0,
+          "initial": "(9.714227207178961, 180.25804582807257, -1.4810250345538973)",
+          "health_after": 20.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 11.079245833307596,
+          "tracking": false,
+          "position": "(4.481501748328998, 180.26521921121574, -11.247376571398068)",
+          "damage_sources": [],
+          "actual_body_mps": 5.858057514064826,
+          "entity_ticks_elapsed": 35,
+          "driver_resolved_from_world_seat": true
+        },
+        {
+          "vehicle": "hummer",
+          "case": "standing_interior_floor",
+          "health_before": 200.0,
+          "initial": "(5.920361247026367, 181.26606522915748, -10.560975166687458)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 10.839126641765915,
+          "tracking": true,
+          "position": "(0.0961313711298023, 181.2124542381703, -19.70243294300506)",
+          "damage_sources": [],
+          "actual_body_mps": 5.858014520216531,
+          "entity_ticks_elapsed": 35,
+          "floor_error_m": -0.012096977283874821,
+          "floor_relative_drift_m": 0.3233265376937037
+        },
+        {
+          "vehicle": "eitan",
+          "case": "parked_penetration",
+          "health_before": 200.0,
+          "initial": "(31.496722893049835, 181.00314468714492, -4.408116111471619)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 0.15054863150858455,
+          "tracking": false,
+          "position": "(31.49667242619808, 181.0027202062971, -4.558664734522822)",
+          "damage_sources": [],
+          "actual_body_mps": 0.1565717231127547,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "eitan",
+          "case": "crawl",
+          "health_before": 200.0,
+          "initial": "(31.49667260191535, 181.02313860423968, -4.648225919707052)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.1448214628837749,
+          "separation_metres": 1.5754019128373964,
+          "tracking": false,
+          "position": "(31.496650447719624, 182.92760655402802, -6.223627917209658)",
+          "damage_sources": [],
+          "actual_body_mps": 0.8764798894983165,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "eitan",
+          "case": "moving_front",
+          "health_before": 200.0,
+          "initial": "(31.48785028307198, 181.01337416417852, -6.647615186717919)",
+          "health_after": 194.29352,
+          "outward_velocity_blocks_tick": 0.0004308927206143713,
+          "separation_metres": 9.698962927920551,
+          "tracking": false,
+          "position": "(28.915704254221456, 182.93194577808862, -16.341079371269473)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 5.799271,
+              "tick": 502
+            }
+          ],
+          "actual_body_mps": 6.901374060476026,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "eitan",
+          "case": "moving_rear",
+          "health_before": 200.0,
+          "initial": "(31.266686329826836, 181.8272565566939, -9.205056044490052)",
+          "health_after": 193.24466,
+          "outward_velocity_blocks_tick": 0.5457088406958555,
+          "separation_metres": 12.929405100641448,
+          "tracking": false,
+          "position": "(31.25979364209363, 184.14208766873395, 3.7260339560578934)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 5.9091845,
+              "tick": 537
+            },
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 1.0007298,
+              "tick": 548
+            }
+          ],
+          "actual_body_mps": 6.901277087014991,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "eitan",
+          "case": "moving_side",
+          "health_before": 200.0,
+          "initial": "(34.630569880711406, 181.03437156816233, -1.5819424873476249)",
+          "health_after": 195.14276,
+          "outward_velocity_blocks_tick": 0.31131663271590987,
+          "separation_metres": 12.219069791339809,
+          "tracking": false,
+          "position": "(46.84883321151917, 184.44073850136945, 0.34258415619411925)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 4.9362197,
+              "tick": 572
+            }
+          ],
+          "actual_body_mps": 6.326454771919651,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "eitan",
+          "case": "seated_survival_player",
+          "health_before": 20.0,
+          "initial": "(43.55817465196158, 180.77314073404293, -3.6232402007059283)",
+          "health_after": 20.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 12.545579192101151,
+          "tracking": false,
+          "position": "(45.73920375272573, 180.73712359217708, -15.977795413288257)",
+          "damage_sources": [],
+          "actual_body_mps": 6.90133678659195,
+          "entity_ticks_elapsed": 35,
+          "driver_resolved_from_world_seat": true
+        },
+        {
+          "vehicle": "eitan",
+          "case": "standing_interior_floor",
+          "health_before": 200.0,
+          "initial": "(46.021673944405535, 181.0947963019805, -12.982851825057535)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 11.969171496821916,
+          "tracking": true,
+          "position": "(47.924898039515696, 181.0719553080923, -24.799752772841956)",
+          "damage_sources": [],
+          "actual_body_mps": 6.901359669383907,
+          "entity_ticks_elapsed": 35,
+          "floor_error_m": 0.0045524905657998715,
+          "floor_relative_drift_m": 0.5988934534567515
+        },
+        {
+          "vehicle": "skat",
+          "case": "parked_penetration",
+          "health_before": 200.0,
+          "initial": "(64.49999611337094, 180.09183510895195, -8.482764953710879)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 0.13314431958015277,
+          "tracking": false,
+          "position": "(64.50150689998314, 180.0918350332025, -8.61590927390178)",
+          "damage_sources": [],
+          "actual_body_mps": 0.0,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "skat",
+          "case": "crawl",
+          "health_before": 200.0,
+          "initial": "(64.49999601635064, 180.09183510895195, -8.72276495371086)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.1426012836003612,
+          "separation_metres": 1.5447826289680076,
+          "tracking": false,
+          "position": "(64.49999601320631, 181.9963030581127, -10.267547582678992)",
+          "damage_sources": [],
+          "actual_body_mps": 0.7145899534507678,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "skat",
+          "case": "moving_front",
+          "health_before": 200.0,
+          "initial": "(64.50000100523417, 180.09183915668336, -10.64382701277628)",
+          "health_after": 190.42914,
+          "outward_velocity_blocks_tick": 0.6175934739143598,
+          "separation_metres": 14.21536936714513,
+          "tracking": true,
+          "position": "(68.63583324617893, 184.46660897494925, -24.859195794501503)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 7.283246,
+              "tick": 747
+            },
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 1.2057425,
+              "tick": 760
+            },
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 1.3369857,
+              "tick": 772
+            }
+          ],
+          "actual_body_mps": 7.683247566223321,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "skat",
+          "case": "moving_rear",
+          "health_before": 200.0,
+          "initial": "(64.07998941453931, 181.59732879368792, -1.8784142634034966)",
+          "health_after": 191.73099,
+          "outward_velocity_blocks_tick": 0.630662401996009,
+          "separation_metres": 14.301601237263935,
+          "tracking": false,
+          "position": "(62.895474980596795, 186.1483493090644, 12.423185987898718)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 7.2834854,
+              "tick": 782
+            },
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 1.1682225,
+              "tick": 795
+            }
+          ],
+          "actual_body_mps": 7.683177948043,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "skat",
+          "case": "moving_side",
+          "health_before": 200.0,
+          "initial": "(71.02999930954796, 180.3373285714185, -0.8210677512423918)",
+          "health_after": 192.83351,
+          "outward_velocity_blocks_tick": 0.057345627625077486,
+          "separation_metres": 13.813200984900545,
+          "tracking": true,
+          "position": "(84.84320301669403, 182.76372251154606, 0.7713552172942033)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 7.283022,
+              "tick": 817
+            }
+          ],
+          "actual_body_mps": 7.683200836188572,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "skat",
+          "case": "seated_survival_player",
+          "health_before": 20.0,
+          "initial": "(76.22709501350414, 184.20984630266747, -5.991027951205181)",
+          "health_after": 20.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 13.72764997325137,
+          "tracking": false,
+          "position": "(76.22707764968409, 184.20984302285362, -19.71867792559939)",
+          "damage_sources": [],
+          "actual_body_mps": 7.683222771475682,
+          "entity_ticks_elapsed": 35,
+          "driver_resolved_from_world_seat": true
+        },
+        {
+          "vehicle": "skat",
+          "case": "standing_interior_floor",
+          "health_before": 200.0,
+          "initial": "(77.87717310648118, 183.9473436728609, -14.218706528533385)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 13.250159857142501,
+          "tracking": true,
+          "position": "(77.8771740623038, 184.07234365830283, -27.46886638768869)",
+          "damage_sources": [],
+          "actual_body_mps": 7.683213235116726,
+          "entity_ticks_elapsed": 35,
+          "floor_error_m": 0.16500000410172788,
+          "floor_relative_drift_m": 0.4935901462376184
+        }
+      ],
+      "metrics": "{\"running\":true,\"ticks\":735,\"mean_ms\":18.416108753741497,\"p95_ms\":70.754406,\"p99_ms\":77.696558,\"work\":{\"eitan_clearance_ray\":{\"calls\":264,\"total_ms\":0.0},\"eitan_sync\":{\"calls\":53,\"total_ms\":0.0},\"eitan_wheel_physics\":{\"calls\":11760,\"total_ms\":141.676055},\"vehicle_contacts\":{\"calls\":2205,\"total_ms\":202.925398},\"hummer_wheel_physics\":{\"calls\":5880,\"total_ms\":117.439833},\"vehicle_impact\":{\"calls\":13,\"total_ms\":0.0},\"eitan_controller\":{\"calls\":735,\"total_ms\":13.534359}}}",
+      "passed": true
+    },
+    "contact_work_mean_per_tick_ms": 0.2760889768707483
+  },
+  "native": {
+    "profile": "vehicle-contact-native-r8",
+    "game_jars": 81,
+    "report": {
+      "dh_loaded": true,
+      "owner_world_used": false,
+      "fixture": "Actual Sable rigid bodies; fixed speed via rigid-body velocity, no moving teleports",
+      "cases": [
+        {
+          "vehicle": "hummer",
+          "case": "parked_penetration",
+          "health_before": 200.0,
+          "initial": "(-0.35053247740494486, 180.126358695742, -2.503267950512702)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 0.21340666438937336,
+          "tracking": false,
+          "position": "(-0.35059518102011356, 180.126358695742, -2.7166746406513846)",
+          "damage_sources": [],
+          "actual_body_mps": 0.14720249522060383,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "hummer",
+          "case": "crawl",
+          "health_before": 200.0,
+          "initial": "(-0.3503040934558907, 180.12779401298127, -2.743194253232572)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.13975468884852627,
+          "separation_metres": 1.536587193178792,
+          "tracking": false,
+          "position": "(-0.3503143033188535, 182.07417264009868, -4.279781523878201)",
+          "damage_sources": [],
+          "actual_body_mps": 0.7475912419392698,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "hummer",
+          "case": "moving_front",
+          "health_before": 200.0,
+          "initial": "(-0.38078382175599135, 180.12868070971572, -4.563041663997213)",
+          "health_after": 195.79013,
+          "outward_velocity_blocks_tick": 0.45554749043638487,
+          "separation_metres": 5.01976593101805,
+          "tracking": false,
+          "position": "(2.909735841821733, 182.07505933683314, -9.611649878513832)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 4.2783165,
+              "tick": 291
+            }
+          ],
+          "actual_body_mps": 5.858012527013523,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "hummer",
+          "case": "moving_rear",
+          "health_before": 200.0,
+          "initial": "(-0.1561008444615234, 180.23870122773565, -9.366936981041)",
+          "health_after": 194.41751,
+          "outward_velocity_blocks_tick": 0.5742743270868783,
+          "separation_metres": 11.462223684316646,
+          "tracking": true,
+          "position": "(1.402330096285253, 182.84388543883048, 1.9973117508546574)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 4.282286,
+              "tick": 326
+            },
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 1.4425037,
+              "tick": 344
+            }
+          ],
+          "actual_body_mps": 5.861973167152548,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "hummer",
+          "case": "moving_side",
+          "health_before": 200.0,
+          "initial": "(2.8387893895367347, 180.46505489382093, -1.6238973881490555)",
+          "health_after": 197.2086,
+          "outward_velocity_blocks_tick": 0.17556915521202554,
+          "separation_metres": 4.527816396213499,
+          "tracking": false,
+          "position": "(7.159714976184228, 187.82539157216254, -6.685130313484781)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 2.8567178,
+              "tick": 361
+            }
+          ],
+          "actual_body_mps": 4.977829758498602,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "hummer",
+          "case": "seated_survival_player",
+          "health_before": 20.0,
+          "initial": "(9.714227206635599, 180.25804582868582, -1.4810250340927447)",
+          "health_after": 20.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 11.079245833479618,
+          "tracking": false,
+          "position": "(4.481501748253622, 180.26521921131652, -11.247376571375728)",
+          "damage_sources": [],
+          "actual_body_mps": 5.858057514064826,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "hummer",
+          "case": "standing_interior_floor",
+          "health_before": 200.0,
+          "initial": "(5.920361247062975, 181.26606522912002, -10.560975166698281)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 10.839126641829177,
+          "tracking": true,
+          "position": "(0.09613137091811963, 181.21245423854114, -19.70243294293171)",
+          "damage_sources": [],
+          "actual_body_mps": 5.858014519836955,
+          "entity_ticks_elapsed": 35,
+          "floor_error_m": -0.012096977283874821,
+          "floor_relative_drift_m": 0.3233265376937037
+        },
+        {
+          "vehicle": "eitan",
+          "case": "parked_penetration",
+          "health_before": 200.0,
+          "initial": "(31.496722906894856, 181.0031446908801, -4.408116113491239)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 0.1505486304537289,
+          "tracking": false,
+          "position": "(31.496672440551702, 181.00272021009033, -4.558664735487757)",
+          "damage_sources": [],
+          "actual_body_mps": 0.15657170821174404,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "eitan",
+          "case": "crawl",
+          "health_before": 200.0,
+          "initial": "(31.49667261591468, 181.02313860804728, -4.648225921636231)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.1448214628686184,
+          "separation_metres": 1.575401911667063,
+          "tracking": false,
+          "position": "(31.496650461863375, 182.92760655783562, -6.2236279179668985)",
+          "damage_sources": [],
+          "actual_body_mps": 0.8764798868292973,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "eitan",
+          "case": "moving_front",
+          "health_before": 200.0,
+          "initial": "(31.48785029880933, 181.01337416751673, -6.647615188715087)",
+          "health_after": 194.29352,
+          "outward_velocity_blocks_tick": 0.29067152875181695,
+          "separation_metres": 12.796764467591649,
+          "tracking": false,
+          "position": "(30.11112198852298, 184.8364137315324, -19.441454006514604)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 5.799271,
+              "tick": 536
+            }
+          ],
+          "actual_body_mps": 6.90137406040747,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "eitan",
+          "case": "moving_rear",
+          "health_before": 200.0,
+          "initial": "(31.266686304777377, 181.82725654763138, -9.20505604670938)",
+          "health_after": 194.18536,
+          "outward_velocity_blocks_tick": 0.3463404980017242,
+          "separation_metres": 13.558325247967172,
+          "tracking": false,
+          "position": "(34.967826971522584, 185.26353413424076, 4.2971105449762055)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 5.9091845,
+              "tick": 571
+            }
+          ],
+          "actual_body_mps": 6.901277086146007,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "eitan",
+          "case": "moving_side",
+          "health_before": 200.0,
+          "initial": "(34.63056987956893, 181.03437156896783, -1.5819424762249705)",
+          "health_after": 195.14276,
+          "outward_velocity_blocks_tick": 0.27752384022209875,
+          "separation_metres": 8.527306721166683,
+          "tracking": false,
+          "position": "(43.15627865380519, 186.52785643596042, 2.228043955776383)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 4.9362197,
+              "tick": 606
+            }
+          ],
+          "actual_body_mps": 6.32645477145121,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "eitan",
+          "case": "seated_survival_player",
+          "health_before": 20.0,
+          "initial": "(43.558174728502124, 180.77314073033455, -3.6232402178321585)",
+          "health_after": 20.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 12.54557919366156,
+          "tracking": false,
+          "position": "(45.73920382623907, 180.73712359310935, -15.97779543166501)",
+          "damage_sources": [],
+          "actual_body_mps": 6.901336847072825,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "eitan",
+          "case": "standing_interior_floor",
+          "health_before": 200.0,
+          "initial": "(46.02167388505034, 181.0947963020834, -12.98285183080366)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 11.969171498288732,
+          "tracking": true,
+          "position": "(47.92489797968328, 181.07195530512922, -24.799752779313323)",
+          "damage_sources": [],
+          "actual_body_mps": 6.901359743557606,
+          "entity_ticks_elapsed": 35,
+          "floor_error_m": 0.004552491021684091,
+          "floor_relative_drift_m": 0.5988934533654561
+        },
+        {
+          "vehicle": "skat",
+          "case": "parked_penetration",
+          "health_before": 200.0,
+          "initial": "(64.49999611337094, 180.09183510895195, -8.482764953710879)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 0.1331443244949533,
+          "tracking": false,
+          "position": "(64.50150690117137, 180.0918350332025, -8.61590927881658)",
+          "damage_sources": [],
+          "actual_body_mps": 0.0,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "skat",
+          "case": "crawl",
+          "health_before": 200.0,
+          "initial": "(64.49999601635064, 180.09183510895195, -8.72276495371086)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.1426012836003612,
+          "separation_metres": 1.5447826289680076,
+          "tracking": false,
+          "position": "(64.49999601320631, 181.9963030581127, -10.267547582678992)",
+          "damage_sources": [],
+          "actual_body_mps": 0.7145899534507678,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "skat",
+          "case": "moving_front",
+          "health_before": 200.0,
+          "initial": "(64.50000100523417, 180.09183915668336, -10.64382701277628)",
+          "health_after": 192.83328,
+          "outward_velocity_blocks_tick": 0.25779205028353774,
+          "separation_metres": 13.441802676698538,
+          "tracking": false,
+          "position": "(63.51776672457171, 183.94268429280143, -24.08562982850855)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 7.283246,
+              "tick": 781
+            }
+          ],
+          "actual_body_mps": 7.683247566223321,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "skat",
+          "case": "moving_rear",
+          "health_before": 200.0,
+          "initial": "(64.07998941453931, 181.59732879368792, -1.8784142634034966)",
+          "health_after": 192.83305,
+          "outward_velocity_blocks_tick": 0.25778538166826875,
+          "separation_metres": 13.104307635811383,
+          "tracking": false,
+          "position": "(60.39192775903613, 185.44817256367142, 11.225890302541956)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 7.2834854,
+              "tick": 816
+            }
+          ],
+          "actual_body_mps": 7.683177948043,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "skat",
+          "case": "moving_side",
+          "health_before": 200.0,
+          "initial": "(71.02999930954796, 180.3373285714185, -0.8210677512423918)",
+          "health_after": 192.83351,
+          "outward_velocity_blocks_tick": 0.5570539557803053,
+          "separation_metres": 14.23042706116652,
+          "tracking": false,
+          "position": "(85.26042909294799, 182.76370733794974, 0.771347829127577)",
+          "damage_sources": [
+            {
+              "type": "interstice.vehicle_impact",
+              "damage": 7.283022,
+              "tick": 851
+            }
+          ],
+          "actual_body_mps": 7.683200836188572,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "skat",
+          "case": "seated_survival_player",
+          "health_before": 20.0,
+          "initial": "(76.22709501350414, 184.20984630266747, -5.991027951205181)",
+          "health_after": 20.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 13.72764997325137,
+          "tracking": false,
+          "position": "(76.22707764968409, 184.20984302285362, -19.71867792559939)",
+          "damage_sources": [],
+          "actual_body_mps": 7.683222771475682,
+          "entity_ticks_elapsed": 35
+        },
+        {
+          "vehicle": "skat",
+          "case": "standing_interior_floor",
+          "health_before": 200.0,
+          "initial": "(77.87717310648118, 183.9473436728609, -14.218706528533385)",
+          "health_after": 200.0,
+          "outward_velocity_blocks_tick": 0.0,
+          "separation_metres": 13.250159857142501,
+          "tracking": true,
+          "position": "(77.8771740623038, 184.07234365830283, -27.46886638768869)",
+          "damage_sources": [],
+          "actual_body_mps": 7.683213235116726,
+          "entity_ticks_elapsed": 35,
+          "floor_error_m": 0.16500000410172788,
+          "floor_relative_drift_m": 0.4935901462376184
+        }
+      ],
+      "metrics": "{\"running\":true,\"ticks\":735,\"mean_ms\":14.195155238095237,\"p95_ms\":26.4272,\"p99_ms\":34.4055,\"work\":{\"eitan_clearance_ray\":{\"calls\":268,\"total_ms\":0.0},\"eitan_sync\":{\"calls\":55,\"total_ms\":0.0},\"eitan_wheel_physics\":{\"calls\":11760,\"total_ms\":100.8655},\"vehicle_contacts\":{\"calls\":2205,\"total_ms\":209.1281},\"hummer_wheel_physics\":{\"calls\":5880,\"total_ms\":112.858},\"vehicle_impact\":{\"calls\":10,\"total_ms\":0.0},\"eitan_controller\":{\"calls\":735,\"total_ms\":16.7641}}}",
+      "passed": true,
+      "native_pvp_enabled": true,
+      "native_player_health_after": 181.12088,
+      "native_player_displacement_m": 13.920225710378894,
+      "native_client_server_position_gap_m": 0.0,
+      "native_client_final_health": 181.62088,
+      "native_server_final_health": 181.62088,
+      "native_real_player_contact_passed": true
+    }
+  },
+  "settings": {
+    "owner_options_sha256": "f97d8a2866d6394b77dcef18864769396774c6e6163ec6847a734df9c76a599a",
+    "seeded_options_sha256": "d48e0a96425dc366684d8ec6538cd4373f04169d3d017323a2907a5f8fc7e7ad",
+    "sound_keys_inherited": 11,
+    "overridden_keys": [
+      "enableVsync",
+      "fullscreen",
+      "guiScale",
+      "maxFps",
+      "renderDistance",
+      "simulationDistance",
+      "tutorialStep"
+    ],
+    "all_other_option_lines_inherited": true,
+    "owner_options_written": false,
+    "worlds_or_credentials_copied": false,
+    "final_owner_unchanged": true,
+    "final_sound_preserved": true,
+    "final_changed_option_keys": [
+      "enableVsync",
+      "fullscreen",
+      "guiScale",
+      "maxFps",
+      "renderDistance",
+      "simulationDistance"
+    ],
+    "runtime_overrides": {
+      "pauseOnLostFocus": false,
+      "hideGui": true,
+      "window_size": [
+        1600,
+        900
+      ]
+    }
+  },
+  "production": {
+    "name": "/erezcraft-minecraft-1",
+    "state": "running",
+    "health": "healthy",
+    "game_jars": 69,
+    "core_sha256": "1e2d540f2e5a57f8b282f3b824837f5c46de20079a109939a84fe9370275a6cf",
+    "mutated": false
+  },
+  "capacity_10_players_measured": false,
+  "real_water_collision_tested": false,
+  "scope": "Controlled actual Sable rigid-body collision tests in disposable worlds, not natural Survival or a player-capacity test"
+}

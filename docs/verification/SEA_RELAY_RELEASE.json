@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-22",
+  "client_sequence": 55,
+  "installed": {
+    "healthy": true,
+    "graceful_stop": true,
+    "same_server_settings": true,
+    "jars": 94,
+    "unchanged_jars": 93,
+    "bridge_running": true,
+    "candidate_sha256": "51b1ac84954bb9cc6545a4ef970bc0c8054424d8593b2772326c07e3df9756c8",
+    "sites": [
+      [
+        0,
+        35,
+        0
+      ],
+      [
+        -16,
+        35,
+        0
+      ],
+      [
+        0,
+        35,
+        -16
+      ],
+      [
+        -16,
+        35,
+        -16
+      ],
+      [
+        16,
+        35,
+        0
+      ],
+      [
+        16,
+        35,
+        -16
+      ]
+    ]
+  },
+  "production": {
+    "healthy": true,
+    "placed": {
+      "origin": [
+        0,
+        35,
+        0
+      ],
+      "north_approach": true,
+      "status": "НС-01 не работает. Возьмите поршень и блок красного камня, подойдите к рычагу в машинном отделении.\n",
+      "bearing_sample": "…НС-01 · нижнее море… · Ю 180°\n",
+      "saved": true,
+      "unrepaired": true,
+      "forced_chunks_removed": 2,
+      "artifact_sha256": "51b1ac84954bb9cc6545a4ef970bc0c8054424d8593b2772326c07e3df9756c8"
+    },
+    "jar_verified": true,
+    "server_jars": 94,
+    "unchanged_server_jars": 93
+  },
+  "endpoints": {
+    "lan": {
+      "valid": true,
+      "version": "1.21.1"
+    },
+    "public_game": {
+      "valid": true,
+      "version": "1.21.1"
+    },
+    "public_catalog": {
+      "alpha55_exact": true
+    }
+  },
+  "native": {
+    "dh_loaded": true,
+    "server_only_relay": true,
+    "endpoint": "127.0.0.1:26754",
+    "dedicated_tcp": true,
+    "dimension": "interstice:islands_v6",
+    "command_bearing": "…НС-01 · нижнее море… · причал рядом",
+    "skat_seat": "interstice:skat_seat",
+    "compass_in_main_hand": true,
+    "action_bar_bearing": "…НС-01 · нижнее море… · Ю 177°",
+    "relay-night-bearing.png": true,
+    "bearing_without_loading_screen": true,
+    "walked_from_pier_around_closed_grille": true,
+    "piston_placed_by_real_interaction": true,
+    "piston_extended_and_all_lamps_on": true,
+    "all_grille_blocks_open": true,
+    "exact_parts_consumed": true,
+    "walked_through_open_grille": true,
+    "relay-night-restored.png": true,
+    "phase": "FINISH_FRAME",
+    "passed": true
+  },
+  "isolated_cold": {
+    "cold": true,
+    "normal_player": true,
+    "piston": "Block{minecraft:piston}[extended=true,facing=south]",
+    "piston_head": "Block{minecraft:piston_head}[facing=south,short=false,type=normal]",
+    "power": "Block{minecraft:redstone_block}",
+    "lamp": "Block{minecraft:redstone_lamp}[lit=true]",
+    "gate": "Block{minecraft:air}",
+    "chunk_entity_ticking": true,
+    "chunk_entities_loaded": true,
+    "status_reports_restored_stage": true,
+    "extended_piston_open_gate_lit_lamp": true,
+    "restored_relay_does_not_consume_parts": true,
+    "passed": true
+  },
+  "frames": {
+    "relay-night-bearing.png": "13073eae4c4710ebfa1125864aae2b1b75e79087e1754da12bfb48091a4db245",
+    "relay-night-restored.png": "d616ecb3cfd5112b3165c9077ff226e117f35bdf5f189cd13ae90308a02fb459"
+  },
+  "playtest_boarding_and_pier_used_fixture_commands": true
+}

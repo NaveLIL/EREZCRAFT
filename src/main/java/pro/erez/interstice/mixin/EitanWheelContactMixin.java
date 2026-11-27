@@ -31,5 +31,5 @@ public abstract class EitanWheelContactMixin {
     private double interstice$clientCompressionStop(double distance){return interstice$stop(distance);}
     @Unique private double interstice$stop(double distance){if((Object)this instanceof EitanWheelEntity wheel){var c=wheel.controller();if(c!=null)return pro.erez.interstice.vehicle.EitanDynamics.terrainDistance(distance,c.suspensionAnchor);}return distance;}
     @Redirect(method={"sable$physicsTick","tick"},at=@At(value="INVOKE",target="Lnet/minecraft/world/level/Level;getSignal(Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;)I",remap=true))
-    private int interstice$pedalBrake(Level level,BlockPos pos,Direction direction){return (Object)this instanceof EitanWheelEntity wheel?wheel.brakeSignal():level.getSignal(pos,direction);}
+    private int interstice$pedalBrake(Level level,BlockPos pos,Direction direction){return (Object)this instanceof EitanWheelEntity wheel?wheel.brakeSignal():(Object)this instanceof pro.erez.interstice.vehicle.HummerWheelEntity h01?h01.brakeSignal():(Object)this instanceof pro.erez.interstice.vehicle.Rd01WheelEntity rd?rd.brakeSignal():level.getSignal(pos,direction);}
 }

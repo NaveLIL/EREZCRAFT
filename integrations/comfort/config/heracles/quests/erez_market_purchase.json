@@ -1,0 +1,40 @@
+{
+  "display": {
+    "title": "{\"text\":\"Купи товар в лавке\"}",
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:emerald"
+      }
+    },
+    "description": [
+      "Подойди к торговому блоку на площади. Проверь цену и оплати покупку шекелями."
+    ],
+    "groups": {
+      "Порт и рынок": {
+        "position": [
+          180,
+          -44
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "repeatable": false,
+    "unlockNotification": false
+  },
+  "dependencies": [
+    "erez_market_delivery"
+  ],
+  "tasks": {
+    "port": {
+      "type": "heracles:advancement",
+      "title": "Купи товар в лавке",
+      "advancements": [
+        "erez_port_market:market_purchase"
+      ]
+    }
+  },
+  "rewards": {}
+}

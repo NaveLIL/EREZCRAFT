@@ -1,0 +1,106 @@
+{
+  "publication": {
+    "promoted": true,
+    "sequence": 43,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 91,
+    "client_jars": 81,
+    "unchanged_files": 89,
+    "core_sha256": "1fa3ac98f42845e0ad36077c93fc879cf48bfd65b1bc532a7255498832133d5a"
+  },
+  "server": {
+    "passed": true,
+    "health": "healthy",
+    "running": true,
+    "errors": [],
+    "started_at": "2026-11-01T10:28:08.998953782Z",
+    "mod_version": "0.7.0-preview.149-vehicle-contacts",
+    "jar_sha256": "1fa3ac98f42845e0ad36077c93fc879cf48bfd65b1bc532a7255498832133d5a",
+    "server_jars": 69,
+    "other_server_jars_unchanged": 68,
+    "dh_loaded": true,
+    "old_vehicles_preserved": 0,
+    "settings_auth_ops_preserved": true,
+    "players": "There are 0 of a max of 10 players online:",
+    "tps": "Overworld: 20.000 TPS (0.567 ms/tick)\ninterstice:relief_lab: 20.000 TPS (0.217 ms/tick)\nThe End: 20.000 TPS (0.154 ms/tick)\ninterstice:islands_tall: 20.000 TPS (0.138 ms/tick)\ninterstice:islands_v2: 20.000 TPS (0.128 ms/tick)\ninterstice:islands_v6: 20.000 TPS (0.133 ms/tick)\ninterstice:chaotic_lab: 20.000 TPS (0.139 ms/tick)\ninterstice:islands: 20.000 TPS (0.137 ms/tick)\nThe Nether: 20.000 TPS (0.129 ms/tick)\ninterstice:fluid_lab: 20.000 TPS (0.187 ms/tick)\ninterstice:islands_v5: 20.000 TPS (0.141 ms/tick)\ninterstice:islands_v3: 20.000 TPS (0.127 ms/tick)\ninterstice:islands_v4: 20.000 TPS (0.122 ms/tick)\nSpatial Storage: 20.000 TPS (0.159 ms/tick)\nOverall: 20.000 TPS (2.565 ms/tick)",
+    "worlds_replaced": false,
+    "backups_created": false
+  },
+  "delivery": {
+    "checked": 91,
+    "old_core_quarantined": 1,
+    "old_sequence": 42,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "real_https_core_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_core": 1,
+    "repaired_on_update": 2,
+    "repeat_repaired": 0,
+    "sequence": 43
+  },
+  "https_stage": {
+    "staged": true,
+    "uploaded_bytes": 41528145,
+    "disk_before": 2212147200,
+    "disk_after": 2170609664,
+    "reserve_floor_bytes": 2147483648,
+    "catalog_changed": false,
+    "public_https_verified": true
+  },
+  "disk_housekeeping": {
+    "disk_before": 2035449856,
+    "disk_after": 2212155392,
+    "apt_generated_indexes_removed": [
+      {
+        "path": "/var/cache/apt/pkgcache.bin",
+        "bytes": 58796719
+      },
+      {
+        "path": "/var/cache/apt/srcpkgcache.bin",
+        "bytes": 58734382
+      }
+    ],
+    "journal_archive_limit_bytes": 52428800,
+    "journal_vacuum": "Vacuuming done, freed 0B of archived journals from /var/log/journal.\nDeleted archived journal /var/log/journal/84b0caacb807aad08a867571052c6936/system@a6f44cc8ad6d4302b5f048016dfeb314-0000000000447a80-00065e22e207e6fb.journal (1.7M).\nDeleted archived journal /var/log/journal/84b0caacb807aad08a867571052c6936/system@a6f44cc8ad6d4302b5f048016dfeb314-0000000000447a81-00065e22e2298d10.journal (20.3M).\nDeleted archived journal /var/log/journal/84b0caacb807aad08a867571052c6936/system@a6f44cc8ad6d4302b5f048016dfeb314-000000000044fcd6-00065e676ab43e23.journal (1.7M).\nDeleted archived journal /var/log/journal/84b0caacb807aad08a867571052c6936/system@a6f44cc8ad6d4302b5f048016dfeb314-000000000044fcda-00065e676dc2e674.journal (1.7M).\nDeleted archived journal /var/log/journal/84b0caacb807aad08a867571052c6936/system@a6f44cc8ad6d4302b5f048016dfeb314-000000000044fce3-00065e6771dd6ecc.journal (1.7M).\nDeleted archived journal /var/log/journal/84b0caacb807aad08a867571052c6936/system@a6f44cc8ad6d4302b5f048016dfeb314-000000000044fce4-00065e6771e031a8.journal (29.1M).\nVacuuming done, freed 56.4M of archived journals from /var/log/journal/84b0caacb807aad08a867571052c6936.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\n",
+    "release_files_removed": false,
+    "worlds_or_photos_touched": false
+  },
+  "public_game_status": {
+    "host": "mc.erezcraft.com",
+    "port": 25565,
+    "version": {
+      "name": "1.21.1",
+      "protocol": 767
+    },
+    "online": 0,
+    "max": 10,
+    "roundtrip_ms": 156.0
+  },
+  "passed": true,
+  "date": "2026-11-01",
+  "sequence": 43,
+  "core": {
+    "path": "mods/interstice-0.7.0-preview.149-vehicle-contacts.jar",
+    "size": 41495395,
+    "sha256": "1fa3ac98f42845e0ad36077c93fc879cf48bfd65b1bc532a7255498832133d5a",
+    "url": "https://files.erezcraft.com/blobs/1fa3ac98f42845e0ad36077c93fc879cf48bfd65b1bc532a7255498832133d5a",
+    "policy": "managed"
+  },
+  "client_jars": 81,
+  "managed_files": 91,
+  "unchanged_client_files": 89,
+  "server_jars": 69,
+  "unchanged_server_jars": 68,
+  "owner_profile_modified": false,
+  "backups_created": false,
+  "contacts_evidence": "VEHICLE_CONTACTS.json",
+  "roads_evidence": "RD01_THREE_BUILDERS.json",
+  "limits": [
+    "No ten-player capacity or natural Survival acceptance",
+    "Contact native R8 used prior driver resolver; final isolated dedicated R14 verified exact published JAR",
+    "Existing unloaded user vehicles were not forcibly loaded or moved"
+  ]
+}

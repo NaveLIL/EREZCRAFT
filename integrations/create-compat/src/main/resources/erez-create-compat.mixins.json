@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8","package":"pro.erez.createcompat.mixin","compatibilityLevel":"JAVA_21","mixins":["SableTransferMixin","BreweryBarrelMixin"],"injectors":{"defaultRequire":1}}

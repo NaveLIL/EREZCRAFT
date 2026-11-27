@@ -1,0 +1,1145 @@
+{
+  "date": "2026-10-31",
+  "revision": "H01-A10",
+  "scope": "Authored model, layout and enumerated offline checks only",
+  "model_project": "D:\\repos\\Blender\\creations\\34_hummer_h1",
+  "blender": "5.2.2 LTS",
+  "triangles": 48976,
+  "mesh_objects": 986,
+  "factory_nominals": {
+    "length_without_winch_m": 4.6863,
+    "body_width_without_mirrors_m": 2.1971,
+    "open_top_height_m": 1.9558,
+    "wheelbase_m": 3.302,
+    "track_m": 1.81864,
+    "nominal_ground_clearance_m": 0.4064,
+    "tire_diameter_m": 0.9398,
+    "tire_width_m": 0.3175,
+    "wheel_diameter_m": 0.4318,
+    "source": "GM 2002 HUMMER H1 catalogue, specification page 2. Inch values converted exactly at 25.4 mm/in. Dimensions exclude optional winch/accessories."
+  },
+  "checks": {
+    "wheelbase_m": {
+      "value": 3.302000045776367,
+      "target": 3.302,
+      "tolerance": 1e-05,
+      "passed": true
+    },
+    "track_m": {
+      "value": 1.8186400532722473,
+      "target": 1.81864,
+      "tolerance": 1e-05,
+      "passed": true
+    },
+    "nominal_bumper_length_m": {
+      "value": 4.686299800872803,
+      "target": 4.6863,
+      "tolerance": 1e-05,
+      "passed": true
+    },
+    "body_width_m": {
+      "value": 2.1970999240875244,
+      "target": 2.1971,
+      "tolerance": 1e-05,
+      "passed": true
+    },
+    "cargo_floor_length_m": {
+      "value": 1.0799999237060547,
+      "target": 1.08,
+      "tolerance": 1e-05,
+      "passed": true
+    },
+    "cargo_floor_width_m": {
+      "value": 1.0800000429153442,
+      "target": 1.08,
+      "tolerance": 1e-05,
+      "passed": true
+    },
+    "guard_clearance_m": {
+      "value": 0.40639999508857727,
+      "target": 0.4064,
+      "tolerance": 1e-05,
+      "passed": true
+    },
+    "single_glass_panes": {
+      "value": 7,
+      "target": 7,
+      "tolerance": 0,
+      "passed": true
+    },
+    "analogue_gauge_objects": {
+      "value": 0,
+      "target": 0,
+      "tolerance": 0,
+      "passed": true
+    },
+    "display_width_m": {
+      "value": 0.5959999561309814,
+      "target": 0.596,
+      "tolerance": 1e-05,
+      "passed": true
+    },
+    "display_height_m": {
+      "value": 0.19000005722045898,
+      "target": 0.19,
+      "tolerance": 1e-05,
+      "passed": true
+    },
+    "display_front_normal_y": {
+      "value": 1.0,
+      "target": 1,
+      "tolerance": 1e-05,
+      "passed": true
+    },
+    "display_front_gap_m": {
+      "value": 0.001999974250793457,
+      "target": 0.002,
+      "tolerance": 1e-05,
+      "passed": true
+    },
+    "display_uv_layers": {
+      "value": 1,
+      "target": 1,
+      "tolerance": 0,
+      "passed": true
+    },
+    "control_labels_above_switches": {
+      "value": 4,
+      "target": 4,
+      "tolerance": 0,
+      "passed": true
+    },
+    "A_arm_length_error_m": {
+      "value": 9.422592411878483e-08,
+      "target": 0,
+      "tolerance": 1e-05,
+      "passed": true
+    },
+    "chain_segment_error_m": {
+      "value": 6.150251652403682e-08,
+      "target": 0,
+      "tolerance": 1e-05,
+      "passed": true
+    },
+    "bonnet_open_deg": {
+      "value": 67.00000300280972,
+      "target": 67,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    "tailgate_open_deg": {
+      "value": 90.00000250447816,
+      "target": 90,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    "independent_FL_open_deg": {
+      "value": 82.00000000512816,
+      "target": 82,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    "other_doors_unchanged_deg": {
+      "value": 0.0,
+      "target": 0,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    "lowered_FL_glass_top_m": {
+      "value": 1.2280000448226929,
+      "target": 1.228,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    "lowered_FL_glass_bottom_m": {
+      "value": 0.6200000047683716,
+      "target": 0.62,
+      "tolerance": 0.001,
+      "passed": true
+    }
+  },
+  "suspension_audit": {
+    "revision": "H01-A10",
+    "cases": [
+      [
+        -26,
+        -10
+      ],
+      [
+        -26,
+        0
+      ],
+      [
+        -26,
+        10
+      ],
+      [
+        0,
+        -10
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        26,
+        -10
+      ],
+      [
+        26,
+        0
+      ],
+      [
+        26,
+        10
+      ]
+    ],
+    "findings": [],
+    "max_interface_error_m": 5.960464477539063e-08,
+    "shock_anchor_distance_range_m": [
+      0.4348286677804907,
+      0.47454483570632744
+    ],
+    "wheel_travel_m": 0.08335112528012656,
+    "passed": true,
+    "inputs": {
+      "assembly/EREZ_H01.blend": "fe06e24ba5ed73fa23c97a1cbd8db4ccb607319496419bc19b03ac129dc6c28b",
+      "tools/build_h1.py": "9b6a27503476a9915a3be8375fcad46bfd7d2ae2f984139190bb748c742f22b1",
+      "tools/audit_suspension.py": "9e9de86514c91af32bd6dc41aae721b5be9e8815dd0d7e27b8fceedf146b1213"
+    },
+    "limitations": [
+      "Authored equal-length parallelogram, not measured OEM hardpoints",
+      "No coupled mechanical steering linkage, spring/damper forces, friction or native vehicle dynamics",
+      "Selected discrete geometry pairs only; mounting contacts are intentional and excluded"
+    ]
+  },
+  "motion_audit": {
+    "revision": "H01-A10",
+    "findings": [],
+    "cases": [
+      {
+        "group": "HOOD",
+        "angle": 0,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 1,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 2,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 3,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 6,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 9,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 12,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 15,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 18,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 21,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 24,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 27,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 30,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 33,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 36,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 39,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 42,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 45,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 48,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 51,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 54,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 57,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 60,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 63,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 66,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "HOOD",
+        "angle": 67,
+        "moving_parts": 49,
+        "fixed_parts": 28
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 0,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 4,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 8,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 12,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 16,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 20,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 24,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 28,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 32,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 36,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 40,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 44,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 48,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 52,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 56,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 60,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 64,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 68,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 72,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 76,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 80,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FL",
+        "angle": 82,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 0,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 4,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 8,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 12,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 16,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 20,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 24,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 28,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 32,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 36,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 40,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 44,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 48,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 52,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 56,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 60,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 64,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 68,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 72,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 76,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 80,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_FR",
+        "angle": 82,
+        "moving_parts": 22,
+        "fixed_parts": 69
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 0,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 4,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 8,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 12,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 16,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 20,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 24,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 28,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 32,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 36,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 40,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 44,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 48,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 52,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 56,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 60,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 64,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 68,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 72,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 76,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 80,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RL",
+        "angle": 82,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 0,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 4,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 8,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 12,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 16,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 20,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 24,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 28,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 32,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 36,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 40,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 44,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 48,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 52,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 56,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 60,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 64,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 68,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 72,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 76,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 80,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "DOOR_RR",
+        "angle": 82,
+        "moving_parts": 21,
+        "fixed_parts": 68
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 0,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 3,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 6,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 9,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 12,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 15,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 18,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 21,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 24,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 27,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 30,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 33,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 36,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 39,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 42,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 45,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 48,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 51,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 54,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 57,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 60,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 63,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 66,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 69,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 72,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 75,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 78,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 81,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 84,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 87,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      },
+      {
+        "group": "TAILGATE",
+        "angle": 90,
+        "moving_parts": 8,
+        "fixed_parts": 21
+      }
+    ],
+    "passed": true,
+    "inputs": {
+      "assembly/EREZ_H01.blend": "fe06e24ba5ed73fa23c97a1cbd8db4ccb607319496419bc19b03ac129dc6c28b",
+      "tools/build_h1.py": "9b6a27503476a9915a3be8375fcad46bfd7d2ae2f984139190bb748c742f22b1",
+      "tools/inspect_h1.py": "6c092b281fb90484fb5720956aaf086d45f8a56019f051a2ab66bd860d06ea58",
+      "tools/audit_motion.py": "87704bd7612b67ca61eb3cfb97eeae996c1a46e48a33e248f362e252c53ebc76",
+      "source/parameters.json": "5855d1c350d46673ee06cd5ed21ac9d49ea4fcf5b91bc89b40195a5d807ce1fd"
+    },
+    "scope": "Selected hard-body mesh surface intersections at discrete 3/4 degree steps; not a continuous or all-parts clearance proof"
+  },
+  "front_jamb_rays": 312,
+  "front_jamb_misses": 0,
+  "avatar_proxy_contacts": [],
+  "tyre_fender_contacts": [],
+  "bonnet_cabin_contacts": [],
+  "lower_side_rays": 6000,
+  "floor_rays": 2000,
+  "ray_misses": 0,
+  "files": {
+    "reports/SUSPENSION_AUDIT.json": "9f84a11e9018cb70e548aafa98782b0cfb07695e0de5a921c234cd39444224d9",
+    "tools/audit_suspension.py": "9e9de86514c91af32bd6dc41aae721b5be9e8815dd0d7e27b8fceedf146b1213",
+    "preview/H01_suspension.png": "46a8373a33637fbd4ff55107a79e356990a77bf88d9cdffcc15473fd29836296",
+    "preview/H01_suspension_front.png": "f90e92c16e0d38966130c773ab368cf9217892eba347fd4b2195475b5b8ccf70",
+    "reports/MOTION_AUDIT.json": "907ccb60fb2bd3cf9203ccb312b95c2efccaa25e6ca34e7b36d3ca15cd00553d",
+    "tools/audit_motion.py": "87704bd7612b67ca61eb3cfb97eeae996c1a46e48a33e248f362e252c53ebc76",
+    "preview/H01_controls.png": "3f0166173b1023ef0d85f33f632a4ec44665cab61278f61a763bbfa25a88ca7c",
+    "preview/H01_driver.png": "1e002f2ebfeeef88ce8bd33c1bf7f5e62e31241aede2ea22899cce98631c4f15",
+    "source/parameters.json": "5855d1c350d46673ee06cd5ed21ac9d49ea4fcf5b91bc89b40195a5d807ce1fd",
+    "source/interfaces.json": "52b9e0c401fdf54f06d7a6cbd7a57da58dc81518409b8fd822e327c72e9ec44e",
+    "tools/build_h1.py": "9b6a27503476a9915a3be8375fcad46bfd7d2ae2f984139190bb748c742f22b1",
+    "tools/meshkit.py": "77367ea75af116f78d90a79096cdab0f27d2a6358b1e8ce13ccf349b62403542",
+    "assembly/EREZ_H01.blend": "fe06e24ba5ed73fa23c97a1cbd8db4ccb607319496419bc19b03ac129dc6c28b",
+    "exports/EREZ_H01_open.glb": "0bb1aad2f3f3cb586455a5c13c9138b7032954dc87985cad2989a6b1fb452fff",
+    "exports/EREZ_H01-A10_model.zip": "fa9f16dbe98b449a6640ea81e8eae05fdf46f09c81da151b37f04f9129ec0a78",
+    "reports/MODEL.json": "531b3fa330c9632cbe03e83123771191c18927d236e9b576f9aad17e5d9c6d62",
+    "reports/INSPECTION.json": "f88336267ae207a1d8248a9b5db0b21d58e43991c72a92ae38da7f6e8c47f92d",
+    "preview/H01_hero.png": "cef74efb9e064038629f2966fcdfae47386fea125ca1c3c8fbd8ad6e5012eaef",
+    "preview/H01_rear.png": "98563545171043e5f902bb2fc538d88c63b0cfaba8c766d4c87ff4a43ca2ea1d",
+    "preview/H01_underside.png": "dba75bf0adb4cad6ee5c666d700287c515ef95a705f086cedadedad326a2963b",
+    "preview/H01_mechanisms.gif": "f2e4ca93c1f495e4d8cfdf34ef5d7b33927c424b97d02c69da4dc2ff25de8c9e"
+  },
+  "native_game_tested": false,
+  "vehicle_gameplay_implemented": false,
+  "server_or_release_changed": false,
+  "passed": true,
+  "limitations": [
+    "Seat proxies are explicitly declared 0.60m torso/0.47m head boxes, not native Minecraft/armour acceptance",
+    "No continuous swept-volume, dynamics, loads or manufacturing tests",
+    "Game controls, ownership, cargo, fuel, save/load and shaders unimplemented"
+  ]
+}

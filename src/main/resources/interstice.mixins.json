@@ -24,7 +24,14 @@
     "EitanPassengerLoadMixin",
     "EitanWheelContactMixin",
     "EitanStepClearanceMixin",
-    "EitanSeatedEyeMixin"
+    "EitanSeatedEyeMixin",
+    "HummerWheelContactMixin",
+    "HummerSeatedEyeMixin",
+    "HummerPassengerLoadMixin",
+    "Rd01WheelContactMixin",
+    "Rd01SeatedEyeMixin",
+    "Rd01PassengerLoadMixin",
+    "Rd01PhysicsColliderMixin"
   ],
   "client": [
     "ClientLevelGeometryMixin",
@@ -61,7 +68,12 @@
     "EitanDhCameraMixin",
     "EitanLevelRendererAccess",
     "EitanHumanoidPoseMixin",
-    "VehicleViewBobbingMixin"
+    "SkatPassengerPoseMixin",
+    "VehicleViewBobbingMixin",
+    "HummerCameraViewMixin",
+    "HummerHumanoidPoseMixin",
+    "Rd01CameraViewMixin",
+    "Rd01HumanoidPoseMixin"
   ],
   "injectors": {
     "defaultRequire": 1

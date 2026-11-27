@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-22",
+  "release": {
+    "sourceSequence": 55,
+    "sequence": 56,
+    "releaseId": "techmagic-0-1-0-alpha-56-family",
+    "oldCatalogSha256": "8d0a5e4faebf7d30318ff60333263d9cdf9e5822e771d3ecf526c7b89bca02f4",
+    "newCatalogSha256": "55b2d3fa50f7162031830df80248146ecb3fa4ffe7ccdbbbcb967b1433891dbe",
+    "files": 149,
+    "clientJars": 111,
+    "unchangedBaseFiles": 147,
+    "changed": [
+      {
+        "path": "config/erezcraft-pack.json",
+        "size": 189,
+        "sha256": "589c1e86c41a6e7cddd11a1b8288c91cca2b8c4685086eae1f9622362af2ef75",
+        "url": "https://files.erezcraft.com/blobs/589c1e86c41a6e7cddd11a1b8288c91cca2b8c4685086eae1f9622362af2ef75",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/erez-family-planning-0.6.0.jar",
+        "size": 166518,
+        "sha256": "3617baedb7a532ec102e63a31016aa91ed737d15cee48c403bd017494159d526",
+        "url": "https://files.erezcraft.com/blobs/3617baedb7a532ec102e63a31016aa91ed737d15cee48c403bd017494159d526",
+        "policy": "managed"
+      }
+    ],
+    "removed": [],
+    "ui": {
+      "sha256": "9d47e684baee7e02b97f80d7330e7f9035128802022e7a5166cf1bacdc32b06e"
+    },
+    "source_offers": [],
+    "server_changed": true,
+    "public_catalog_changed": false
+  },
+  "published": {
+    "promoted": true,
+    "sequence": 56,
+    "passed": true,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 149,
+    "client_jars": 111,
+    "unchanged_files": 147,
+    "ui_sha256": "9d47e684baee7e02b97f80d7330e7f9035128802022e7a5166cf1bacdc32b06e"
+  },
+  "installer": {
+    "checked": 149,
+    "live_catalog_verified": true,
+    "old_sequence": 55,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "quarantined": 0,
+    "real_https_addons_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_mod": 1,
+    "repaired_on_update": 2,
+    "repeat_repaired": 0,
+    "sequence": 56,
+    "theme_preference_marker_preserved": true
+  },
+  "dedicated": {
+    "passed": true,
+    "artifactSha256": "3617baedb7a532ec102e63a31016aa91ed737d15cee48c403bd017494159d526",
+    "checks": [
+      "both caregivers choose skins from the real panel; the outsider sees the same rendered entity and cannot open the panel",
+      "nearby hostile targets the child; both caregivers receive the danger alert, the outsider does not",
+      "player damage is rejected; hostile death notifies and debuffs caregivers, preserves items without dropping copies and freezes respawn",
+      "cold server restart retains recovery; one child returns with the same UUID, appearance and equipment on all clients"
+    ],
+    "actualTcpClients": 3,
+    "productionChanged": false
+  },
+  "native": {
+    "sword": "hbm:big_sword",
+    "checks": [
+      "actual child interaction opens private panel",
+      "child notices caregiver and invites them to play",
+      "installed full pack cycles appearance and updates the rendered child",
+      "play appears in the panel history",
+      "modded sword dealt damage through the narrow doorway",
+      "child retreats and consumes bread to recover"
+    ],
+    "passed": true,
+    "mods": 144,
+    "armor": "hbm:ajr_plate"
+  },
+  "production": {
+    "installed": true,
+    "healthy": true,
+    "unchanged": 97,
+    "jars": 98,
+    "sha256": "3617baedb7a532ec102e63a31016aa91ed737d15cee48c403bd017494159d526",
+    "bridge_running": true,
+    "online": 0,
+    "family_loaded": true,
+    "graceful_stop": true,
+    "world_and_settings_preserved": true,
+    "announced_restart": false,
+    "online_before_notice": 0,
+    "online_at_shutdown": 0
+  },
+  "endpoints": {
+    "lan": {
+      "valid": true,
+      "version": "1.21.1"
+    },
+    "public_game": {
+      "valid": true,
+      "version": "1.21.1"
+    }
+  },
+  "first_attempt": {
+    "restart_notices_sent": true,
+    "boot_last_observed_stage": "authlib-injector initialization before ModLauncher",
+    "candidate_rolled_back": true,
+    "old_server_restored": true,
+    "public_sequence_while_rolled_back": 55
+  }
+}

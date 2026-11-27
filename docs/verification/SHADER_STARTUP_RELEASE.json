@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "published": true,
+  "client_sequence": 48,
+  "server_sequence": 47,
+  "server_core": 156,
+  "client_core": 157,
+  "server_restarted": false,
+  "core": {
+    "version": "0.7.0-preview.157-shader-startup",
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\shader-startup-r1\\interstice-0.7.0-preview.157-shader-startup.jar",
+    "sha256": "1928c740859238a632817e7644c62d66d97dd0d18e7cb23f2e442edb3b158e2e",
+    "base_sha256": "ed040b8829bf22e868eb6f2d12d8412b55803dabe5599ef421e81dc8d5a2b8be",
+    "changed": [
+      "META-INF/neoforge.mods.toml",
+      "pro/erez/interstice/client/V6ShaderBridge.class"
+    ],
+    "preserved_entries": 6768,
+    "base_crash_reproduced": true,
+    "null_and_state_checks_passed": true,
+    "native_verified": true,
+    "published": true
+  },
+  "native_cold": [
+    {
+      "passed": true,
+      "startup_shaders_enabled": true,
+      "shader_reload_before_world": true,
+      "resource_reload_before_world": true,
+      "cases": [
+        "Owned profile",
+        "Cold shader startup before world",
+        "Loaded interstice",
+        "Loaded iris",
+        "Loaded colorwheel",
+        "Loaded flywheel",
+        "Loaded hbm",
+        "Loaded create",
+        "Loaded distanthorizons",
+        "Same enabled shader pack as reported crash",
+        "Actual shader pack loaded",
+        "Owned profile",
+        "Shader reload without world",
+        "Owned profile",
+        "Full resource reload without world"
+      ],
+      "core_sha256": "1928c740859238a632817e7644c62d66d97dd0d18e7cb23f2e442edb3b158e2e",
+      "fresh_profile": true,
+      "normal_process_exit": 0
+    },
+    {
+      "passed": true,
+      "startup_shaders_enabled": true,
+      "shader_reload_before_world": true,
+      "resource_reload_before_world": true,
+      "cases": [
+        "Owned profile",
+        "Cold shader startup before world",
+        "Loaded interstice",
+        "Loaded iris",
+        "Loaded colorwheel",
+        "Loaded flywheel",
+        "Loaded hbm",
+        "Loaded create",
+        "Loaded distanthorizons",
+        "Same enabled shader pack as reported crash",
+        "Actual shader pack loaded",
+        "Owned profile",
+        "Shader reload without world",
+        "Owned profile",
+        "Full resource reload without world"
+      ],
+      "core_sha256": "1928c740859238a632817e7644c62d66d97dd0d18e7cb23f2e442edb3b158e2e",
+      "fresh_profile": false,
+      "normal_process_exit": 0
+    }
+  ],
+  "publication": {
+    "promoted": true,
+    "sequence": 48,
+    "passed": true,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 117,
+    "client_jars": 98,
+    "unchanged_files": 115,
+    "core_sha256": "1928c740859238a632817e7644c62d66d97dd0d18e7cb23f2e442edb3b158e2e",
+    "compat_sha256": "a747dbf69e57ed3c72d00bce99ec996e0863c60732362c14617f0379c8bc8691",
+    "ntm_sha256": "13ca8d280c492993ab7b8918d5758312e019bbb4fadfb0b8028ab0c640da1891"
+  },
+  "delivery": {
+    "checked": 117,
+    "live_catalog_verified": true,
+    "old_core_quarantined": 1,
+    "old_sequence": 47,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "real_https_addons_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_core": 1,
+    "repaired_on_update": 2,
+    "repeat_repaired": 0,
+    "sequence": 48
+  },
+  "owner_options_preserved": true,
+  "scope": "Shader-enabled cold startup and pre-world reload; network/physics/worldgen/model resources unchanged",
+  "updated_utc": "2026-11-07T08:04:33.030613+00:00"
+}

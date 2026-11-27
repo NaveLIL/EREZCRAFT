@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "pro.erez.worldeditcompat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": ["PropertyCacheMixin", "ProgressTimerMixin", "BlockStateNeighboursMixin"],
+  "injectors": {"defaultRequire": 1}
+}

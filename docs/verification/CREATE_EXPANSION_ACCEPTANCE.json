@@ -1,0 +1,1147 @@
+{
+  "passed": true,
+  "candidate": {
+    "version": "0.7.0-preview.154-industrial-performance",
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\industrial-performance-release\\client\\mods\\interstice-0.7.0-preview.154-industrial-performance.jar",
+    "sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de"
+  },
+  "addons": [
+    {
+      "project": "create-tfmg",
+      "project_id": "USgVjXsk",
+      "version_id": "uDi14nbt",
+      "version": "1.2.0",
+      "channel": "release",
+      "filename": "tfmg-1.2.0.jar",
+      "bytes": 4924243,
+      "download_url": "https://cdn.modrinth.com/data/USgVjXsk/versions/uDi14nbt/tfmg-1.2.0.jar",
+      "sha512": "03f2ad28c78ef565ef203c5650280acb0b846d6105dc5c84b2e31187f501be5c59733ef3adb623fbaa32c3233d113d608905259128661ffab06b26b270b1b38c",
+      "sha256": "fc824a91cfe22e137c9014ed608ee9bf35f16490d2162b687666332c6eb3a555",
+      "mod_ids": [
+        "tfmg"
+      ],
+      "dependencies": {
+        "tfmg": [
+          {
+            "modId": "neoforge",
+            "type": "required",
+            "versionRange": "[21,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "type": "required",
+            "versionRange": "[1.21.1,1.22)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "create",
+            "type": "required",
+            "versionRange": "[6.0.6,)",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [
+        {
+          "version_id": null,
+          "project_id": "LNytGWDc",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-MIT-NON-AI-License",
+        "name": "",
+        "url": "https://metallurgists-of-create.github.io/about-us/licence"
+      },
+      "source": "https://github.com/DrMango14/Create-The_Factory_Must_Grow"
+    },
+    {
+      "project": "create-big-cannons",
+      "project_id": "GWp4jCJj",
+      "version_id": "bOiDu0LS",
+      "version": "5.11.7",
+      "channel": "release",
+      "filename": "createbigcannons-5.11.7+mc.1.21.1.jar",
+      "bytes": 3771506,
+      "download_url": "https://cdn.modrinth.com/data/GWp4jCJj/versions/bOiDu0LS/createbigcannons-5.11.7%2Bmc.1.21.1.jar",
+      "sha512": "24f414dfbb973a0f4d9c9b2aa059edc7bed4d23b4f39eb1f7d23a1d6b437e3b5d64cca6e4b85ff7eb2815743fa711d54ad652bffe96d1eb1234544716006440d",
+      "sha256": "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca",
+      "mod_ids": [
+        "createbigcannons"
+      ],
+      "dependencies": {
+        "createbigcannons": [
+          {
+            "modId": "neoforge",
+            "type": "required",
+            "versionRange": "21.1.228",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "type": "required",
+            "versionRange": "[1.21.1]",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "create",
+            "type": "required",
+            "versionRange": "[6.0.7,6.1.0)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "ritchiesprojectilelib",
+            "type": "required",
+            "versionRange": "[2.1.2,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "copycats",
+            "type": "optional",
+            "versionRange": "[3.0.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "framedblocks",
+            "type": "optional",
+            "versionRange": "[10.0.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "curios",
+            "type": "optional",
+            "versionRange": "[9.2.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "sable",
+            "type": "optional",
+            "versionRange": "[2.0.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "simulated",
+            "type": "optional",
+            "versionRange": "[1.3.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "aeronautics",
+            "type": "optional",
+            "versionRange": "[1.3.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "offroad",
+            "type": "optional",
+            "versionRange": "[1.3.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [
+        {
+          "version_id": null,
+          "project_id": "LNytGWDc",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "B3pb093D",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-Create-Big-Cannons-License",
+        "name": "",
+        "url": "https://github.com/Cannoneers-of-Create/CreateBigCannons/blob/0b3e23456f38bac359112d82d6aad1b5430c04d1/LICENSE.md"
+      },
+      "source": "https://github.com/Cannoneers-of-Create/CreateBigCannons"
+    },
+    {
+      "project": "create-winery",
+      "project_id": "zBuk6egG",
+      "version_id": "mbnef0lU",
+      "version": "2.0.3",
+      "channel": "release",
+      "filename": "create_winery-2.0.3-neoforge-1.21.1.jar",
+      "bytes": 515392,
+      "download_url": "https://cdn.modrinth.com/data/zBuk6egG/versions/mbnef0lU/create_winery-2.0.3-neoforge-1.21.1.jar",
+      "sha512": "f27194287c41172e5f4f3c497c032537945f03e22b84993527b3efe3a6c60cf0371a7bc4121e0c7024ee0d3484d42e70996900d5d8b4b113135097120d4846ca",
+      "sha256": "c7be80af447af50406e645a24d78cb0078e68144c45a18f72cef5c8ccd5a470a",
+      "mod_ids": [
+        "create_winery"
+      ],
+      "dependencies": {
+        "create_winery": [
+          {
+            "modId": "neoforge",
+            "type": "required",
+            "versionRange": "[21.1.65,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "type": "required",
+            "versionRange": "[1.21.1]",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          },
+          {
+            "modId": "jei",
+            "type": "optional",
+            "versionRange": "[0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [
+        {
+          "version_id": null,
+          "project_id": "LNytGWDc",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "u6dRKJwZ",
+          "file_name": null,
+          "dependency_type": "optional"
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": null
+      },
+      "source": null
+    },
+    {
+      "project": "lets-do-brewery-farmcharm-compat",
+      "project_id": "b7NV2plI",
+      "version_id": "ZhOX0GeI",
+      "version": "2.1.13",
+      "channel": "release",
+      "filename": "letsdo-brewery-neoforge-2.1.13.jar",
+      "bytes": 2230362,
+      "download_url": "https://cdn.modrinth.com/data/b7NV2plI/versions/ZhOX0GeI/letsdo-brewery-neoforge-2.1.13.jar",
+      "sha512": "ff771ae7a57d8e034944bfc1163301dda25c0545525f96c16ffa761d1143a21b4be4cec32fb96f8a04931032a0c87a7036dac9926f8c9b9ee44d9d997bf03164",
+      "sha256": "86f19a428fd37fc4c6831dc940f401b178238c51f86a95da7809cc928c24df8b",
+      "mod_ids": [
+        "brewery"
+      ],
+      "dependencies": {
+        "brewery": [
+          {
+            "modId": "neoforge",
+            "type": "required",
+            "versionRange": "[21.1,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "type": "required",
+            "versionRange": "[1.21.1]",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "architectury",
+            "type": "required",
+            "versionRange": "[13.0.8,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          },
+          {
+            "modId": "foundation",
+            "type": "required",
+            "versionRange": "[1.0.6,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          },
+          {
+            "modId": "farm_and_charm",
+            "type": "required",
+            "versionRange": "[1.1.27,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [
+        {
+          "version_id": null,
+          "project_id": "HJetCzWo",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "lhGA9TYQ",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-Custom",
+        "name": "",
+        "url": "https://github.com/Team-Let-s-Do/Brewery/blob/1.20.1/License"
+      },
+      "source": "https://github.com/Let-s-Do-Collection/Brewery"
+    },
+    {
+      "project": "rpl",
+      "project_id": "B3pb093D",
+      "version_id": "hZ6B2Z0x",
+      "version": "2.1.2",
+      "channel": "release",
+      "filename": "ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+      "bytes": 76369,
+      "download_url": "https://cdn.modrinth.com/data/B3pb093D/versions/hZ6B2Z0x/ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar",
+      "sha512": "6d64c84505a5a8fbb96d106603065465c5a2314ec09636900c5c1a31014c12fa68f1a41e758313cbf0d6f95d9a1f53bd67339020f7d8db0e184c23f66aee0330",
+      "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24",
+      "mod_ids": [
+        "ritchiesprojectilelib"
+      ],
+      "dependencies": {
+        "ritchiesprojectilelib": [
+          {
+            "modId": "neoforge",
+            "mandatory": true,
+            "versionRange": "[21.1.206,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "1.21.1",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [],
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": null
+      },
+      "source": "https://github.com/Wagers-of-Industrial-Warfare/RitchiesProjectileLib"
+    },
+    {
+      "project": "lets-do-farm-charm",
+      "project_id": "HJetCzWo",
+      "version_id": "2eW1JdC8",
+      "version": "1.1.29",
+      "channel": "release",
+      "filename": "letsdo-farm_and_charm-neoforge-1.1.29.jar",
+      "bytes": 3414667,
+      "download_url": "https://cdn.modrinth.com/data/HJetCzWo/versions/2eW1JdC8/letsdo-farm_and_charm-neoforge-1.1.29.jar",
+      "sha512": "b9ac57d7fd0056310603f926dcdf5dfe5821d6bd0a573ab7f626d57b32e273e5a24d30a789f028afe90674cee18107d7a99097871484f4d98f50bb54aa0e595c",
+      "sha256": "cf5e8db36245a2d0644df364151b2b19494b4620a1b82d9e3d20eb62c1253f5f",
+      "mod_ids": [
+        "farm_and_charm"
+      ],
+      "dependencies": {
+        "farm_and_charm": [
+          {
+            "modId": "neoforge",
+            "type": "required",
+            "versionRange": "[21.1,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "type": "required",
+            "versionRange": "[1.21.1]",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "architectury",
+            "type": "required",
+            "versionRange": "[13.0.8,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          },
+          {
+            "modId": "foundation",
+            "type": "required",
+            "versionRange": "[1.0.7,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [
+        {
+          "version_id": null,
+          "project_id": "lhGA9TYQ",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "license": {
+        "id": "LicenseRef-Custom",
+        "name": "",
+        "url": "https://github.com/satisfyu/FarmAndCharm/blob/main/License"
+      },
+      "source": "https://github.com/Let-s-Do-Collection/FarmAndCharm"
+    },
+    {
+      "project": "architectury-api",
+      "project_id": "lhGA9TYQ",
+      "version_id": "1IiqEQGl",
+      "version": "13.0.11+neoforge",
+      "channel": "release",
+      "filename": "architectury-13.0.11-neoforge.jar",
+      "bytes": 584734,
+      "download_url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1IiqEQGl/architectury-13.0.11-neoforge.jar",
+      "sha512": "d9f7c3bb8162577dfb461ffdf04bd6a3563c7586934a0e2a744c14421beffb8286f0d88d4c758317003f20f99fe8072a39b9d675af061e036970d36db36027f0",
+      "sha256": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb",
+      "mod_ids": [
+        "architectury"
+      ],
+      "dependencies": {
+        "architectury": [
+          {
+            "modId": "minecraft",
+            "type": "required",
+            "versionRange": "[1.21,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "neoforge",
+            "type": "required",
+            "versionRange": "[21.0.110-beta,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [],
+      "license": {
+        "id": "LGPL-3.0-only",
+        "name": "GNU Lesser General Public License v3.0 only",
+        "url": null
+      },
+      "source": "https://github.com/architectury/architectury"
+    }
+  ],
+  "compat": {
+    "version": "0.1.0",
+    "mod_id": "erez_create_compat",
+    "filename": "erezcraft-create-compat-0.1.0.jar",
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\create-expansion-r1\\erezcraft-create-compat-0.1.0.jar",
+    "sha256": "f4155db2048f661c6ea98e7c79e83db53217b3aa5b982b7d6ebbe1291cc63aa0",
+    "bytes": 5121
+  },
+  "versions": {
+    "tfmg": "1.2.0",
+    "createbigcannons": "5.11.7",
+    "create_winery": "2.0.3",
+    "brewery": "2.1.13",
+    "farm_and_charm": "1.1.29",
+    "architectury": "13.0.11",
+    "ritchiesprojectilelib": "2.1.2",
+    "foundation": "1.0.7",
+    "create": "6.0.10",
+    "sable": "2.0.6",
+    "distanthorizons": "3.3.3"
+  },
+  "client_jars": 89,
+  "server_jars": 77,
+  "previous_core_unchanged": true,
+  "previous_recipes_preserved": true,
+  "all_addons_unmodified_official_binaries": true,
+  "proofs": {
+    "smoke_cold": {
+      "path": ".verification\\create-expansion-r1\\smoke1-status.json",
+      "sha256": "46b2327551b3cadd4700ce02c1c080996e9ba7aa670b7a345b94bbdc0728eb1f",
+      "result": {
+        "state": "exited",
+        "exit": 0,
+        "report": {
+          "cold": true,
+          "versions": {
+            "tfmg": "1.2.0",
+            "createbigcannons": "5.11.7",
+            "create_winery": "2.0.3",
+            "brewery": "2.1.13",
+            "farm_and_charm": "1.1.29",
+            "architectury": "13.0.11",
+            "ritchiesprojectilelib": "2.1.2",
+            "foundation": "1.0.7",
+            "create": "6.0.10",
+            "sable": "2.0.6",
+            "distanthorizons": "3.3.3"
+          },
+          "recipes": {
+            "tfmg": 603,
+            "createbigcannons": 148,
+            "create_winery": 28,
+            "brewery": 40,
+            "farm_and_charm": 234
+          },
+          "item_persistence": true,
+          "passed": true
+        },
+        "errors": [],
+        "tail": [
+          "[02Nov2026 02:18:07.340] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved",
+          "[02Nov2026 02:18:07.340] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands): All chunks are saved",
+          "[02Nov2026 02:18:07.340] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (relief_lab): All chunks are saved",
+          "[02Nov2026 02:18:07.340] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved",
+          "[02Nov2026 02:18:07.340] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved"
+        ]
+      }
+    },
+    "functional_warm": {
+      "path": ".verification\\create-expansion-r1\\functional9-warm-status.json",
+      "sha256": "52d9145ea0b0161275efebd098c6dd0e8a3db0631ab2fa0383168fcfe4b534cf",
+      "result": {
+        "state": "exited",
+        "exit": 0,
+        "report": {
+          "storage_only": false,
+          "cold": false,
+          "cases": [
+            {
+              "case": "Basin receives 144 mB BlockPos{x=2, y=110, z=2}",
+              "passed": true
+            },
+            {
+              "case": "Basin receives 144 mB BlockPos{x=5, y=110, z=2}",
+              "passed": true
+            },
+            {
+              "case": "Five station components BlockPos{x=10, y=110, z=4}",
+              "passed": true
+            },
+            {
+              "case": "Five station components BlockPos{x=10, y=110, z=10}",
+              "passed": true
+            },
+            {
+              "case": "No brewing without water and heat BlockPos{x=10, y=110, z=4}",
+              "passed": true
+            },
+            {
+              "case": "Water, coal and ingredients start production BlockPos{x=10, y=110, z=4}",
+              "passed": true
+            },
+            {
+              "case": "No brewing without water and heat BlockPos{x=10, y=110, z=10}",
+              "passed": true
+            },
+            {
+              "case": "Water, coal and ingredients start production BlockPos{x=10, y=110, z=10}",
+              "passed": true
+            },
+            {
+              "case": "Load cannon solid_shot",
+              "passed": true
+            },
+            {
+              "case": "Load cannon powder_charge",
+              "passed": true
+            },
+            {
+              "case": "Cannon mount assembles connected cannon",
+              "passed": true
+            },
+            {
+              "case": "Real cannon fires loaded shot with Sable installed",
+              "passed": true
+            },
+            {
+              "case": "Solid shot entity launched (not a blank charge)",
+              "passed": true
+            },
+            {
+              "case": "144 mB molten steel -> one steel ingot, no extra output",
+              "passed": true
+            },
+            {
+              "case": "Occupied casting output is preserved",
+              "passed": true
+            },
+            {
+              "case": "Wine cellar produces wine with normal 600 tick duration",
+              "passed": true
+            },
+            {
+              "case": "Full wine output retains input and output",
+              "passed": true
+            },
+            {
+              "case": "Normal brewing duration produces three quality-3 drinks BlockPos{x=10, y=110, z=4}",
+              "passed": true
+            },
+            {
+              "case": "Exactly three recipe ingredients consumed BlockPos{x=10, y=110, z=4}",
+              "passed": true
+            },
+            {
+              "case": "Normal brewing duration produces three quality-3 drinks BlockPos{x=10, y=110, z=10}",
+              "passed": true
+            },
+            {
+              "case": "Exactly three recipe ingredients consumed BlockPos{x=10, y=110, z=10}",
+              "passed": true
+            },
+            {
+              "case": "Real projectile collision dispatch reaches the Sable target",
+              "passed": true
+            }
+          ],
+          "ticks": 1400,
+          "collision_fixture_random_failures_temporarily_disabled": true,
+          "full_cellar_inventory": "{Items:[{Slot:0b,count:1,id:\"create_winery:red_grape_pomace\"},{Slot:2b,count:16,id:\"create_winery:merlot\"}],NeoForgeData:{craftingProgress:0.0d}}",
+          "beer": "3 brewery:beer_barley",
+          "whisky": "3 brewery:whiskey_jamesons_malt",
+          "impacts": [
+            {
+              "pos": "20481034, 130, 20487182",
+              "block": "minecraft:stone",
+              "velocity": "(-1.8458868070523875, -0.3867366151318376, -1.5321861124987864E-4)",
+              "sable_target": true
+            }
+          ],
+          "trajectory": [
+            {
+              "tick": 81,
+              "position": "(34.509571462065345, 112.47450388570333, 2.499834783641549)",
+              "velocity": "(-1.9804263844776977, -0.050493621260002064, -1.6438612549424827E-4)"
+            },
+            {
+              "tick": 85,
+              "position": "(26.74491966782066, 111.88001872105764, 2.4991902754516597)",
+              "velocity": "(-1.9023896830280023, -0.24552392111280916, -1.5790865624913417E-4)"
+            },
+            {
+              "tick": 90,
+              "position": "(2.0481034974979483E7, 130.65647273480306, 2.048718249869403E7)",
+              "velocity": "(0.0, 0.0, 0.0)"
+            },
+            {
+              "tick": 100,
+              "position": "(2.0481034974979483E7, 130.65647273480306, 2.048718249869403E7)",
+              "velocity": "(0.0, 0.0, 0.0)"
+            },
+            {
+              "tick": 120,
+              "position": "(2.0481034974979483E7, 130.65647273480306, 2.048718249869403E7)",
+              "velocity": "(0.0, 0.0, 0.0)"
+            }
+          ],
+          "target_blocks_lost": 0,
+          "wine_count": 1,
+          "warm_complete": true,
+          "passed": true
+        },
+        "errors": [],
+        "tail": [
+          "[02Nov2026 05:02:17.043] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_v5): All chunks are saved",
+          "[02Nov2026 05:02:17.043] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (relief_lab): All chunks are saved",
+          "[02Nov2026 05:02:17.044] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved",
+          "[02Nov2026 05:02:17.044] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved",
+          "[02Nov2026 05:02:17.044] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved"
+        ]
+      }
+    },
+    "functional_cold": {
+      "path": ".verification\\create-expansion-r1\\functional9-status.json",
+      "sha256": "0a0f5bed2f649fa7fbde91e3d1fa6506e3dfd4334b72410f6a8cd315a6f8cab0",
+      "result": {
+        "state": "exited",
+        "exit": 0,
+        "report": {
+          "storage_only": false,
+          "cold": true,
+          "barrel_component_blocks": 8,
+          "cases": [
+            {
+              "case": "Cold brewing products persist",
+              "passed": true
+            },
+            {
+              "case": "Cold wine inventory persists",
+              "passed": true
+            },
+            {
+              "case": "Extraction conserves three drinks after cold BlockPos{x=10, y=110, z=4}",
+              "passed": true
+            },
+            {
+              "case": "Extraction conserves three drinks after cold BlockPos{x=10, y=110, z=10}",
+              "passed": true
+            },
+            {
+              "case": "New biome modifiers exclude interstice:ash_islands",
+              "passed": true
+            },
+            {
+              "case": "New biome modifiers exclude interstice:crimson_thickets",
+              "passed": true
+            },
+            {
+              "case": "New biome modifiers exclude interstice:pale_gardens",
+              "passed": true
+            },
+            {
+              "case": "New biome modifiers exclude interstice:stone_vaults",
+              "passed": true
+            },
+            {
+              "case": "Unrelated barrel dismantles normally inside another source transfer scope",
+              "passed": true
+            },
+            {
+              "case": "No preexisting loose beer in disposable fixture",
+              "passed": true
+            },
+            {
+              "case": "Barrel accepts exactly seven drinks",
+              "passed": true
+            },
+            {
+              "case": "Sable relocation conserves barrel drinks without duplicate drops",
+              "passed": true
+            },
+            {
+              "case": "Breaking relocated barrel drops seven drinks exactly once",
+              "passed": true
+            }
+          ],
+          "ticks": 120,
+          "after_move_stored": 7,
+          "after_move_loose": 0,
+          "source_be_remains": false,
+          "after_break_loose": 7,
+          "passed": true
+        },
+        "errors": [],
+        "tail": [
+          "[02Nov2026 05:12:37.970] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_v4): All chunks are saved",
+          "[02Nov2026 05:12:37.970] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (relief_lab): All chunks are saved",
+          "[02Nov2026 05:12:37.970] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_v2): All chunks are saved",
+          "[02Nov2026 05:12:37.970] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved",
+          "[02Nov2026 05:12:37.970] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved"
+        ]
+      }
+    },
+    "native_warm": {
+      "path": ".verification\\expansion-native-r4\\warm-renderbench-validation.json",
+      "sha256": "999bf8fdfe337a0c5c89c8198db8e9520674149ae1cc15664907a71defa0be4b",
+      "result": {
+        "dh_loaded": true,
+        "vertex_parity": {
+          "passed": true,
+          "model_layers": 218,
+          "vertices": 517696,
+          "bytes_compared": 18637056
+        },
+        "samples": [
+          {
+            "stage": "empty",
+            "frames": 2335,
+            "frame_p50_ms": 2.6566,
+            "frame_p95_ms": 7.3696,
+            "frame_p99_ms": 11.3415,
+            "fast_draws": 0,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": false
+          },
+          {
+            "stage": "eitan3",
+            "frames": 371,
+            "frame_p50_ms": 21.2624,
+            "frame_p95_ms": 27.5494,
+            "frame_p99_ms": 31.1891,
+            "fast_draws": 0,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": false
+          },
+          {
+            "stage": "hummer3_original",
+            "frames": 316,
+            "frame_p50_ms": 24.6872,
+            "frame_p95_ms": 32.5309,
+            "frame_p99_ms": 38.3553,
+            "fast_draws": 0,
+            "fallback_draws": 70374,
+            "shader_draws": 0,
+            "shaders": false
+          },
+          {
+            "stage": "hummer3_batch",
+            "frames": 481,
+            "frame_p50_ms": 16.3178,
+            "frame_p95_ms": 21.1144,
+            "frame_p99_ms": 23.4756,
+            "fast_draws": 107004,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": false
+          },
+          {
+            "stage": "hummer3_reload",
+            "frames": 468,
+            "frame_p50_ms": 16.4092,
+            "frame_p95_ms": 21.7842,
+            "frame_p99_ms": 29.8609,
+            "fast_draws": 104118,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": false
+          },
+          {
+            "stage": "hummer_driver",
+            "frames": 682,
+            "frame_p50_ms": 8.8962,
+            "frame_p95_ms": 21.9965,
+            "frame_p99_ms": 53.3852,
+            "fast_draws": 50542,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": false,
+            "driven_metres": 95.3792798226828
+          },
+          {
+            "stage": "hummer_open",
+            "frames": 1003,
+            "frame_p50_ms": 6.7279,
+            "frame_p95_ms": 11.0507,
+            "frame_p99_ms": 14.4233,
+            "fast_draws": 74296,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": false
+          },
+          {
+            "stage": "hummer_closed",
+            "frames": 1060,
+            "frame_p50_ms": 6.6916,
+            "frame_p95_ms": 10.6496,
+            "frame_p99_ms": 14.9972,
+            "fast_draws": 78514,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": false
+          },
+          {
+            "stage": "rd013_original",
+            "frames": 276,
+            "frame_p50_ms": 25.942,
+            "frame_p95_ms": 65.1545,
+            "frame_p99_ms": 79.5758,
+            "fast_draws": 0,
+            "fallback_draws": 27423,
+            "shader_draws": 0,
+            "shaders": false
+          },
+          {
+            "stage": "rd013_batch",
+            "frames": 449,
+            "frame_p50_ms": 16.355,
+            "frame_p95_ms": 21.8551,
+            "frame_p99_ms": 72.7398,
+            "fast_draws": 44550,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": false
+          },
+          {
+            "stage": "rd01_driver",
+            "frames": 259,
+            "frame_p50_ms": 18.2526,
+            "frame_p95_ms": 75.0802,
+            "frame_p99_ms": 86.3615,
+            "fast_draws": 25740,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": false,
+            "driven_metres": 53.19947822213612
+          },
+          {
+            "stage": "rd01_open",
+            "frames": 457,
+            "frame_p50_ms": 17.3902,
+            "frame_p95_ms": 21.435,
+            "frame_p99_ms": 27.5256,
+            "fast_draws": 45342,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": false
+          },
+          {
+            "stage": "rd013_shaders",
+            "frames": 175,
+            "frame_p50_ms": 44.2354,
+            "frame_p95_ms": 55.0396,
+            "frame_p99_ms": 59.7644,
+            "fast_draws": 0,
+            "fallback_draws": 0,
+            "shader_draws": 17424,
+            "shaders": true
+          },
+          {
+            "stage": "rd013_shader_off",
+            "frames": 484,
+            "frame_p50_ms": 16.5227,
+            "frame_p95_ms": 20.1565,
+            "frame_p99_ms": 22.4861,
+            "fast_draws": 48015,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": false
+          },
+          {
+            "stage": "rd013_reload",
+            "frames": 426,
+            "frame_p50_ms": 17.6286,
+            "frame_p95_ms": 25.4002,
+            "frame_p99_ms": 33.2791,
+            "fast_draws": 42273,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": false
+          },
+          {
+            "stage": "expansion_showcase",
+            "frames": 2512,
+            "frame_p50_ms": 2.4637,
+            "frame_p95_ms": 6.0225,
+            "frame_p99_ms": 10.6321,
+            "fast_draws": 0,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": false
+          },
+          {
+            "stage": "expansion_shaders",
+            "frames": 2035,
+            "frame_p50_ms": 3.5477,
+            "frame_p95_ms": 6.745,
+            "frame_p99_ms": 8.0121,
+            "fast_draws": 0,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": true
+          },
+          {
+            "stage": "expansion_reload",
+            "frames": 2529,
+            "frame_p50_ms": 2.5493,
+            "frame_p95_ms": 5.9087,
+            "frame_p99_ms": 10.5499,
+            "fast_draws": 0,
+            "fallback_draws": 0,
+            "shader_draws": 0,
+            "shaders": false
+          }
+        ],
+        "reload_hummer3_reload": true,
+        "reload_rd013_reload": true,
+        "new_content_blocks": 8,
+        "jei_loaded": true,
+        "handbook_pages": [
+          {
+            "lang": "ru_ru",
+            "key": "industrial_start",
+            "lines": 10
+          },
+          {
+            "lang": "ru_ru",
+            "key": "industrial_workshop",
+            "lines": 10
+          },
+          {
+            "lang": "ru_ru",
+            "key": "industrial_supply",
+            "lines": 10
+          },
+          {
+            "lang": "ru_ru",
+            "key": "industrial_safety",
+            "lines": 10
+          },
+          {
+            "lang": "en_us",
+            "key": "industrial_start",
+            "lines": 10
+          },
+          {
+            "lang": "en_us",
+            "key": "industrial_workshop",
+            "lines": 8
+          },
+          {
+            "lang": "en_us",
+            "key": "industrial_supply",
+            "lines": 10
+          },
+          {
+            "lang": "en_us",
+            "key": "industrial_safety",
+            "lines": 11
+          }
+        ],
+        "cold_snapshot_saved": true,
+        "passed": true
+      }
+    },
+    "native_cold": {
+      "path": ".verification\\expansion-native-r4\\renderbench-validation.json",
+      "sha256": "ac417b5cf53c4e84420596dda6bfcc0f7f36f8f09805c020e61c6ea15ead3230",
+      "result": {
+        "all_four_cold_state_checked": true,
+        "cold_hummer_shader": true,
+        "cold_rd01_shader": true,
+        "cold_reload_passed": true,
+        "dh_loaded": true,
+        "passed": true
+      }
+    },
+    "unpatched_duplicate": {
+      "path": ".verification\\create-expansion-r1\\saved-entity-inspection.json",
+      "sha256": "9c21c5810eb6e96ca4a19461d4893ba0e17a8d5e13e958e09e52e4ca10bb193d",
+      "result": {
+        "files": 9,
+        "items": [
+          {
+            "file": "r.-1.0.mca",
+            "pos": [
+              -19.564680259674788,
+              31.632670847574843,
+              8.886804025620222
+            ],
+            "item": {
+              "components": {
+                "minecraft:custom_data": {
+                  "brewery.beer_quality": 3
+                }
+              },
+              "count": 7,
+              "id": "brewery:beer_barley"
+            }
+          },
+          {
+            "file": "r.-1.0.mca",
+            "pos": [
+              -16.735626582820895,
+              67.37754932212312,
+              10.374998747170684
+            ],
+            "item": {
+              "count": 1,
+              "id": "brewery:barrel_main"
+            }
+          },
+          {
+            "file": "r.-1.0.mca",
+            "pos": [
+              -16.488062232279326,
+              67.39562338981564,
+              7.687668341180024
+            ],
+            "item": {
+              "components": {
+                "minecraft:custom_data": {
+                  "brewery.beer_quality": 3
+                }
+              },
+              "count": 7,
+              "id": "brewery:beer_barley"
+            }
+          }
+        ],
+        "beer_count": 14
+      }
+    },
+    "patched_saved_items": {
+      "path": ".verification\\create-expansion-r1\\patched-entity-inspection.json",
+      "sha256": "da70615a4f6af9c6636b180addeb6d7ecac8841ac2f313dc17f97288ae2d75ed",
+      "result": {
+        "files": 9,
+        "items": [
+          {
+            "file": "r.-1.0.mca",
+            "pos": [
+              -20.229154052884024,
+              66.18706859986835,
+              9.201279384687357
+            ],
+            "item": {
+              "components": {
+                "minecraft:custom_data": {
+                  "brewery.beer_quality": 3
+                }
+              },
+              "count": 7,
+              "id": "brewery:beer_barley"
+            }
+          },
+          {
+            "file": "r.-1.0.mca",
+            "pos": [
+              -21.911397291922714,
+              68.19543664047103,
+              10.441757334988258
+            ],
+            "item": {
+              "count": 1,
+              "id": "brewery:barrel_main"
+            }
+          },
+          {
+            "file": "r.-1.0.mca",
+            "pos": [
+              -9.343206300326967,
+              110.0,
+              8.935583262700277
+            ],
+            "item": {
+              "count": 1,
+              "id": "brewery:barrel_main"
+            }
+          }
+        ],
+        "beer_count": 7
+      }
+    }
+  },
+  "limitations": [
+    "Prepared fixtures are not natural Survival or capacity10 acceptance.",
+    "TFMG 1.2.0 logs its own electric-diode parent, fuse/constantan texture warnings and a 24px cable mipmap warning. Third-party assets were not repacked.",
+    "The cannon collision fixture temporarily disables CBC random misfires while firing; original setting is restored immediately. Normal failure/balance probabilities are not accepted by this fixture.",
+    "No full oil refinery production chain or every cannon/ammunition combination was tested."
+  ],
+  "production_changed": false
+}

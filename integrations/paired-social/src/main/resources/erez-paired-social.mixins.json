@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "pro.erez.pairedsocial.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["EmbraceCommandsMixin"],
+  "client": ["PatPatKeyMixin"],
+  "injectors": {"defaultRequire": 1}
+}

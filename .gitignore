@@ -8,6 +8,8 @@ __pycache__/
 
 # Local chat attachments and credentials are not project sources.
 /.codex-remote-attachments/
+/.codex-attachments/
+/.local/
 /.env
 /.env.*
 !/.env.example
@@ -25,6 +27,7 @@ world_nether/
 world_the_end/
 logs/
 crash-reports/
+hs_err_pid*.log
 .cache/
 .DS_Store
 

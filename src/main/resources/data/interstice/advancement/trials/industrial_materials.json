@@ -1,0 +1,48 @@
+{
+  "parent": "interstice:trials/retort",
+  "display": {
+    "icon": {
+      "id": "interstice:pure_vitriolite_lining"
+    },
+    "title": {
+      "translate": "advancements.interstice.industrial_materials.title"
+    },
+    "description": {
+      "translate": "advancements.interstice.industrial_materials.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "material_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "interstice:pure_vitriolite_lining"
+          }
+        ]
+      }
+    },
+    "material_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "interstice:chemotrophic_fabric"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "material_0"
+    ],
+    [
+      "material_1"
+    ]
+  ]
+}

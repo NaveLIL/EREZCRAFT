@@ -19,7 +19,16 @@
     "CockpitJadeMixin",
     "VehicleFeedbackMixin",
     "VehicleAudioObserverMixin",
-    "SkatRadioObserverMixin"
+    "SkatRadioObserverMixin",
+    "CouplesJournalMixin",
+    "CouplesRelationshipMixin",
+    "DarkBookMixin",
+    "DarkBookEditMixin",
+    "BookPasteKeyMixin",
+    "WildfireKeyMixin",
+    "WildfirePlayerLayerMixin",
+    "HeraclesKeyMixin",
+    "HeraclesUiTextMixin"
   ],
   "injectors": {
     "defaultRequire": 1

@@ -1,0 +1,242 @@
+{
+  "passed": true,
+  "productionChanged": false,
+  "nativeClientTested": true,
+  "scope": "PortMarket NPCs route to the existing physical Lightman shelves in an isolated world",
+  "candidate": {
+    "candidate": "erez-port-market-merchants.candidate.jar",
+    "candidateSha256": "5d5810cb768e605a2d8893be6d3e8a63c985b51e54074266ce1656990c7397c1",
+    "baselineSha256": "f111e5bba2adb8b8485690ec82d636f46a800a7d91ce32de894a3fdfa4e86b2b",
+    "changedEntries": [
+      "assets/erez_port_market/lang/en_us.json",
+      "assets/erez_port_market/lang/ru_ru.json",
+      "pro/erez/portmarket/PortMarket.class",
+      "pro/erez/portmarket/PortOrdersStalls.class",
+      "pro/erez/portmarket/PortSites$Destination.class",
+      "pro/erez/portmarket/PortSites$Pending.class",
+      "pro/erez/portmarket/PortSites$Runtime.class",
+      "pro/erez/portmarket/PortSites$Work.class",
+      "pro/erez/portmarket/PortSites.class"
+    ],
+    "addedEntries": [
+      "pro/erez/portmarket/PortMarketMerchants$Merchant.class",
+      "pro/erez/portmarket/PortMarketMerchants.class"
+    ]
+  },
+  "warm": {
+    "lastInstallCommandResult": 2,
+    "merchants": [
+      {
+        "uuid": "b2df1097-d88d-3fe7-8269-223e03daade2",
+        "name": "Провизия · Мира",
+        "profession": "minecraft:farmer",
+        "stand": "530, 73, -27",
+        "shelfId": 1
+      },
+      {
+        "uuid": "740fb9bc-3fc8-3d97-8623-c1e8b8bd8513",
+        "name": "Снабжение · Глеб",
+        "profession": "minecraft:toolsmith",
+        "stand": "548, 73, -27",
+        "shelfId": 2
+      }
+    ],
+    "lastMenuType": "io.github.lightman314.lightmanscurrency.common.menus.TraderMenu",
+    "guestBread": 6,
+    "guestBankBalance": 2,
+    "firstShelfStock": 1,
+    "firstShelfTill": 10,
+    "phase": "warm",
+    "passed": true,
+    "checks": [
+      "The buyer is an ordinary Survival guest",
+      "Prior real market and arrival intact",
+      "The source fixture started without merchants",
+      "The populated source fixture has the two old, swapped default shelf titles",
+      "Install migrates both legacy titles to the correct counters",
+      "Exactly two Villagers at the market before the repeated command",
+      "Each booth has its own persistent entity",
+      "NPC displays the named booth at BlockPos{x=530, y=73, z=-27}",
+      "NPC remains protected and persistent at BlockPos{x=530, y=73, z=-27}",
+      "NPC wears a merchant profession at BlockPos{x=530, y=73, z=-27}",
+      "NPC has the persistent role marker",
+      "NPC displays the named booth at BlockPos{x=548, y=73, z=-27}",
+      "NPC remains protected and persistent at BlockPos{x=548, y=73, z=-27}",
+      "NPC wears a merchant profession at BlockPos{x=548, y=73, z=-27}",
+      "NPC has the persistent role marker",
+      "Repeating the command does not duplicate villagers",
+      "NPC displays the named booth at BlockPos{x=530, y=73, z=-27}",
+      "NPC remains protected and persistent at BlockPos{x=530, y=73, z=-27}",
+      "NPC wears a merchant profession at BlockPos{x=530, y=73, z=-27}",
+      "NPC has the persistent role marker",
+      "NPC displays the named booth at BlockPos{x=548, y=73, z=-27}",
+      "NPC remains protected and persistent at BlockPos{x=548, y=73, z=-27}",
+      "NPC wears a merchant profession at BlockPos{x=548, y=73, z=-27}",
+      "NPC has the persistent role marker",
+      "Repeating the command retains both entity IDs and both original shelves",
+      "Repeating installation preserves a player's explicit custom title",
+      "Fixture unrelated villager created",
+      "Unrelated villager is in the same market bounds",
+      "Unrelated villager keeps its own interaction",
+      "The off-hand cannot open a second or vanilla merchant screen",
+      "NPC interaction consumes the actual NeoForge right click at BlockPos{x=548, y=73, z=-26}",
+      "The real Lightman TraderMenu opens at BlockPos{x=548, y=73, z=-26}",
+      "The menu reads the exact existing shelf and resident seller at BlockPos{x=548, y=73, z=-26}",
+      "Native Lightman menu resolves the correct title at BlockPos{x=548, y=73, z=-26}: Снабжение",
+      "Native shelf validation allows the nearby customer at BlockPos{x=548, y=73, z=-26}",
+      "NPC shows the existing shelf price, batch size and stock at BlockPos{x=548, y=73, z=-26}",
+      "NPC interaction consumes the actual NeoForge right click at BlockPos{x=530, y=73, z=-26}",
+      "The real Lightman TraderMenu opens at BlockPos{x=530, y=73, z=-26}",
+      "The menu reads the exact existing shelf and resident seller at BlockPos{x=530, y=73, z=-26}",
+      "Native Lightman menu resolves the correct title at BlockPos{x=530, y=73, z=-26}: Провизия",
+      "Native shelf validation allows the nearby customer at BlockPos{x=530, y=73, z=-26}",
+      "NPC shows the existing shelf price, batch size and stock at BlockPos{x=530, y=73, z=-26}",
+      "Buyer already has the original market fixture trade saved",
+      "Fund five additional test coins through Lightman Bank API",
+      "Native menu has coin slots",
+      "Actual Lightman coins reached the open merchant menu",
+      "The original Lightman checkout consumes the coins",
+      "The guest has the purchased bread and unchanged initial account balance",
+      "The actual shelf inventory and owner's till reflect the paid transaction",
+      "Native shelf validator rejects the menu after walking away",
+      "Initial spawn position stays intact",
+      "Order board remains waxed and active",
+      "Waxed market wayfinding sign remains visible from the approach",
+      "Both waxed labels explain who is at each counter"
+    ],
+    "messages": [
+      "Welcome! Find jobs and shops in the Server"
+    ],
+    "exitCode": 0,
+    "gracefulStop": true
+  },
+  "cold": {
+    "lastInstallCommandResult": 2,
+    "merchants": [
+      {
+        "uuid": "b2df1097-d88d-3fe7-8269-223e03daade2",
+        "name": "Провизия · Мира",
+        "profession": "minecraft:farmer",
+        "stand": "530, 73, -27",
+        "shelfId": 1
+      },
+      {
+        "uuid": "740fb9bc-3fc8-3d97-8623-c1e8b8bd8513",
+        "name": "Снабжение · Глеб",
+        "profession": "minecraft:toolsmith",
+        "stand": "548, 73, -27",
+        "shelfId": 2
+      }
+    ],
+    "lastMenuType": "io.github.lightman314.lightmanscurrency.common.menus.TraderMenu",
+    "guestBread": 6,
+    "guestBankBalance": 2,
+    "firstShelfStock": 1,
+    "firstShelfTill": 10,
+    "phase": "cold",
+    "passed": true,
+    "checks": [
+      "The buyer is an ordinary Survival guest",
+      "Prior real market and arrival intact",
+      "Corrected shelf titles persisted before running the command again",
+      "Exactly two Villagers at the market before the repeated command",
+      "Each booth has its own persistent entity",
+      "NPC displays the named booth at BlockPos{x=530, y=73, z=-27}",
+      "NPC remains protected and persistent at BlockPos{x=530, y=73, z=-27}",
+      "NPC wears a merchant profession at BlockPos{x=530, y=73, z=-27}",
+      "NPC has the persistent role marker",
+      "NPC displays the named booth at BlockPos{x=548, y=73, z=-27}",
+      "NPC remains protected and persistent at BlockPos{x=548, y=73, z=-27}",
+      "NPC wears a merchant profession at BlockPos{x=548, y=73, z=-27}",
+      "NPC has the persistent role marker",
+      "Repeating the command does not duplicate villagers",
+      "NPC displays the named booth at BlockPos{x=530, y=73, z=-27}",
+      "NPC remains protected and persistent at BlockPos{x=530, y=73, z=-27}",
+      "NPC wears a merchant profession at BlockPos{x=530, y=73, z=-27}",
+      "NPC has the persistent role marker",
+      "NPC displays the named booth at BlockPos{x=548, y=73, z=-27}",
+      "NPC remains protected and persistent at BlockPos{x=548, y=73, z=-27}",
+      "NPC wears a merchant profession at BlockPos{x=548, y=73, z=-27}",
+      "NPC has the persistent role marker",
+      "Repeating the command retains both entity IDs and both original shelves",
+      "Both UUIDs, professions, active shelves and names survived a full restart",
+      "Fixture unrelated villager created",
+      "Unrelated villager is in the same market bounds",
+      "Unrelated villager keeps its own interaction",
+      "The off-hand cannot open a second or vanilla merchant screen",
+      "NPC interaction consumes the actual NeoForge right click at BlockPos{x=548, y=73, z=-26}",
+      "The real Lightman TraderMenu opens at BlockPos{x=548, y=73, z=-26}",
+      "The menu reads the exact existing shelf and resident seller at BlockPos{x=548, y=73, z=-26}",
+      "Native Lightman menu resolves the correct title at BlockPos{x=548, y=73, z=-26}: Снабжение",
+      "Native shelf validation allows the nearby customer at BlockPos{x=548, y=73, z=-26}",
+      "NPC shows the existing shelf price, batch size and stock at BlockPos{x=548, y=73, z=-26}",
+      "NPC interaction consumes the actual NeoForge right click at BlockPos{x=530, y=73, z=-26}",
+      "The real Lightman TraderMenu opens at BlockPos{x=530, y=73, z=-26}",
+      "The menu reads the exact existing shelf and resident seller at BlockPos{x=530, y=73, z=-26}",
+      "Native Lightman menu resolves the correct title at BlockPos{x=530, y=73, z=-26}: Провизия",
+      "Native shelf validation allows the nearby customer at BlockPos{x=530, y=73, z=-26}",
+      "NPC shows the existing shelf price, batch size and stock at BlockPos{x=530, y=73, z=-26}",
+      "The guest has the purchased bread and unchanged initial account balance",
+      "The actual shelf inventory and owner's till reflect the paid transaction",
+      "Native shelf validator rejects the menu after walking away",
+      "Initial spawn position stays intact",
+      "Order board remains waxed and active",
+      "Waxed market wayfinding sign remains visible from the approach",
+      "Both waxed labels explain who is at each counter"
+    ],
+    "messages": [
+      "Welcome! Find jobs and shops in the Server"
+    ],
+    "exitCode": 0,
+    "gracefulStop": true
+  },
+  "persistedActors": {
+    "passed": true,
+    "merchants": [
+      {
+        "position": [
+          530.5,
+          73.0,
+          -26.5
+        ],
+        "uuid": "b2df1097-d88d-3fe7-8269-223e03daade2",
+        "name": "Провизия · Мира",
+        "profession": "minecraft:farmer",
+        "shelfId": 1,
+        "shelfTitle": "Провизия"
+      },
+      {
+        "position": [
+          548.5,
+          73.0,
+          -26.5
+        ],
+        "uuid": "740fb9bc-3fc8-3d97-8623-c1e8b8bd8513",
+        "name": "Снабжение · Глеб",
+        "profession": "minecraft:toolsmith",
+        "shelfId": 2,
+        "shelfTitle": "Снабжение"
+      }
+    ]
+  },
+  "nativeClient": {
+    "windowVisible": false,
+    "mouseGrabbed": false,
+    "confirmedExperimentalWarningInOwnedCopy": true,
+    "merchants": [
+      "Провизия · Мира",
+      "Снабжение · Глеб"
+    ],
+    "survivalClient": true,
+    "interaction": "MultiPlayerGameMode.interact, main hand",
+    "screen": "io.github.lightman314.lightmanscurrency.client.gui.screen.inventory.TraderScreen",
+    "nativeTraderTitle": "Провизия",
+    "shelf": "530, 73, -26",
+    "market-merchants-native.png": 800242,
+    "market-merchant-trade-native.png": 175992,
+    "passed": true,
+    "market-merchants-native.pngSha256": "64aafa25e7d90468c13130d7c8bcaf3505f958c4ee8687da3e409320a833ea4b",
+    "market-merchant-trade-native.pngSha256": "f9e340b182be593531fade5f37691876817ef5705b307170fd0e946227cda530",
+    "candidateSha256": "5d5810cb768e605a2d8893be6d3e8a63c985b51e54074266ce1656990c7397c1"
+  }
+}

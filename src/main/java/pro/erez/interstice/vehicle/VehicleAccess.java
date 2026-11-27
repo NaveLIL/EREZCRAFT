@@ -22,17 +22,23 @@ public final class VehicleAccess {
     private static boolean available(){return net.neoforged.fml.ModList.get().isLoaded("sable")&&net.neoforged.fml.ModList.get().isLoaded("offroad");}
     private static final Map<Level,Map<UUID,BlockPos>> ANCHORS=new WeakHashMap<>();
     private static final Map<UUID,Long> PROMPTS=new HashMap<>();
-    public static boolean part(BlockState s){if(!available())return false;var b=s.getBlock();return b instanceof SkatBlock||b instanceof SkatSeatBlock||b instanceof SkatEngineBlock||b instanceof SkatPropellerBlock||b instanceof EitanBlock||b instanceof EitanBlock.Control||b instanceof EitanWheelBlock;}
-    public static VehicleSecurity security(BlockEntity e){return e instanceof EitanController c?c.security:e instanceof SkatHelmEntity h?h.security:null;}
+    public static boolean part(BlockState s){if(!available())return false;var b=s.getBlock();return b instanceof SkatBlock||b instanceof SkatSeatBlock||b instanceof SkatEngineBlock||b instanceof SkatPropellerBlock||b instanceof EitanBlock||b instanceof EitanBlock.Control||b instanceof EitanWheelBlock||b instanceof HummerBlock||b instanceof HummerBlock.Control||b instanceof HummerWheelBlock||b instanceof Rd01Block||b instanceof Rd01Block.Control||b instanceof Rd01WheelBlock;}
+    public static VehicleSecurity security(BlockEntity e){return e instanceof Rd01Controller rd?rd.security:e instanceof HummerController h01?h01.security:e instanceof EitanController c?c.security:e instanceof SkatHelmEntity h?h.security:null;}
     public static BlockEntity anchor(Level w,BlockPos p){
         if(!available()||!w.hasChunkAt(p))return null;var s=w.getBlockState(p);
+        if(s.getBlock() instanceof Rd01WheelBlock)return w.getBlockEntity(p.subtract(Rd01Data.MOUNTS.get(s.getValue(Rd01WheelBlock.SLOT)).pos()).offset(Rd01Data.CONTROL));
+        if(s.getBlock() instanceof Rd01Block.Control)return w.getBlockEntity(p);
+        if(s.getBlock() instanceof Rd01Block)return w.getBlockEntity(p.subtract(Rd01Data.CELLS.get(s.getValue(Rd01Block.CELL)).pos()).offset(Rd01Data.CONTROL));
         if(s.hasProperty(SkatData.CELL)&&part(s)){var o=p.subtract(SkatData.cell(s.getValue(SkatData.CELL)).pos());return w.getBlockEntity(o.offset(0,4,-6));}
+        if(s.getBlock() instanceof HummerWheelBlock)return w.getBlockEntity(p.subtract(HummerData.MOUNTS.get(s.getValue(HummerWheelBlock.SLOT)).pos()).offset(HummerData.CONTROL));
+        if(s.getBlock() instanceof HummerBlock.Control)return w.getBlockEntity(p);
+        if(s.getBlock() instanceof HummerBlock)return w.getBlockEntity(p.subtract(HummerData.CELLS.get(s.getValue(HummerBlock.CELL)).pos()).offset(HummerData.CONTROL));
         if(s.getBlock() instanceof EitanWheelBlock)return w.getBlockEntity(p.subtract(EitanData.MOUNTS.get(s.getValue(EitanWheelBlock.SLOT)).pos()).offset(EitanData.CONTROL));
         if(s.getBlock() instanceof EitanBlock.Control)return w.getBlockEntity(p);
         if(s.hasProperty(EitanBlock.CELL)&&part(s))return w.getBlockEntity(p.subtract(EitanData.CELLS.get(s.getValue(EitanBlock.CELL)).pos()).offset(EitanData.CONTROL));
         var container=SubLevelContainer.getContainer(w);if(container==null||!container.inBounds(p))return null;var plot=container.getPlot(new net.minecraft.world.level.ChunkPos(p));if(plot==null)return null;var key=ANCHORS.getOrDefault(w,Map.of()).get(plot.getSubLevel().getUniqueId());return key==null?null:w.getBlockEntity(key);
     }
-    public static void register(BlockEntity e){if(e.getLevel()==null||e.getLevel().isClientSide)return;var body=dev.ryanhcode.sable.Sable.HELPER.getContaining(e);if(body!=null)ANCHORS.computeIfAbsent(e.getLevel(),k->new HashMap<>()).put(body.getUniqueId(),e.getBlockPos());VehicleCommands.adoptLegacy(e);}
+    public static void register(BlockEntity e){if(e.getLevel()==null||e.getLevel().isClientSide)return;var body=dev.ryanhcode.sable.Sable.HELPER.getContaining(e);if(body!=null){ANCHORS.computeIfAbsent(e.getLevel(),k->new HashMap<>()).put(body.getUniqueId(),e.getBlockPos());VehicleContacts.register(e,body);}VehicleCommands.adoptLegacy(e);}
     public static boolean reach(Player p,BlockEntity e){if(e==null||e.isRemoved()||p.level()!=e.getLevel())return false;var v=e.getBlockPos().getCenter();var body=dev.ryanhcode.sable.Sable.HELPER.getContaining(e);if(body!=null)v=body.logicalPose().transformPosition(v);return p.distanceToSqr(v)<32*32;}
     public static void changed(BlockEntity e){e.setChanged();if(e.getLevel()!=null&&!e.getLevel().isClientSide)e.getLevel().sendBlockUpdated(e.getBlockPos(),e.getBlockState(),e.getBlockState(),3);}
     public static boolean allowed(Player p,BlockEntity e){var s=security(e);return s!=null&&s.allowed(p);}

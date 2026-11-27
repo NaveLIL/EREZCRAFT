@@ -1,0 +1,40 @@
+{
+  "display": {
+    "title": "{\"text\":\"Заработай первые шекели\"}",
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:coal"
+      }
+    },
+    "description": [
+      "Возьми заказ на вкладке «Заказы». Закрепи его, собери нужное количество и принеси товар к доске на площади."
+    ],
+    "groups": {
+      "Порт и рынок": {
+        "position": [
+          90,
+          -44
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "repeatable": false,
+    "unlockNotification": false
+  },
+  "dependencies": [
+    "erez_market_visit"
+  ],
+  "tasks": {
+    "port": {
+      "type": "heracles:advancement",
+      "title": "Заработай первые шекели",
+      "advancements": [
+        "erez_port_market:market_delivery"
+      ]
+    }
+  },
+  "rewards": {}
+}

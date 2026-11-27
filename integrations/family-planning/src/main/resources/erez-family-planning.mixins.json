@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "package": "pro.erez.familyplanning.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CouplesFamilyButtonMixin",
+    "CouplesJournalNameMixin",
+    "WildfireStageMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

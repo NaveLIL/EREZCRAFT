@@ -1,0 +1,7 @@
+[interactions]
+maxInteractionDistance = 3.0
+requestTimeoutSeconds = 30
+interactionCloseDistance = 1.0
+autoThirdPerson = false
+showHeartParticles = true
+cinematicCamera = false

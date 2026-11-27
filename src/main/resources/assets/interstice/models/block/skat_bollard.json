@@ -1,0 +1,24 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "body": "minecraft:block/iron_block",
+    "cap": "minecraft:block/polished_blackstone",
+    "particle": "minecraft:block/iron_block"
+  },
+  "elements": [
+    { "from": [3, 0, 3], "to": [13, 2, 13], "faces": {
+      "north": { "texture": "#cap" }, "south": { "texture": "#cap" },
+      "west": { "texture": "#cap" }, "east": { "texture": "#cap" },
+      "up": { "texture": "#cap" }, "down": { "texture": "#cap", "cullface": "down" }
+    }},
+    { "from": [5, 2, 5], "to": [11, 9, 11], "faces": {
+      "north": { "texture": "#body" }, "south": { "texture": "#body" },
+      "west": { "texture": "#body" }, "east": { "texture": "#body" }
+    }},
+    { "from": [3, 8, 4], "to": [13, 11, 12], "faces": {
+      "north": { "texture": "#cap" }, "south": { "texture": "#cap" },
+      "west": { "texture": "#cap" }, "east": { "texture": "#cap" },
+      "up": { "texture": "#cap" }, "down": { "texture": "#cap" }
+    }}
+  ]
+}

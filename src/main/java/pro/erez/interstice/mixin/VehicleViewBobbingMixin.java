@@ -13,6 +13,6 @@ public abstract class VehicleViewBobbingMixin {
  private void interstice$seatedView(PoseStack stack,float partial,CallbackInfo ci){
   var mc=Minecraft.getInstance();if(mc.getCameraEntity()!=mc.player||mc.player==null)return;
   var seat=mc.player.getVehicle();
-  if(seat instanceof pro.erez.interstice.vehicle.EitanSeatEntity||seat instanceof pro.erez.interstice.ship.SkatSeatEntity)ci.cancel();
+  if(seat instanceof pro.erez.interstice.vehicle.Rd01SeatEntity||seat instanceof pro.erez.interstice.vehicle.HummerSeatEntity||seat instanceof pro.erez.interstice.vehicle.EitanSeatEntity||seat instanceof pro.erez.interstice.ship.SkatSeatEntity)ci.cancel();
  }
 }

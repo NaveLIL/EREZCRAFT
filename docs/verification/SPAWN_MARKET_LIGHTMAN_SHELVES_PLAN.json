@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "mode": "offline_plan",
+  "candidateSha256": "d05fa778edb0661cf60e77bff453a9b29c0f92a632a3ed2fae319d4ed8153837",
+  "lightmanSha256": "eab499cef7a837020e16ce61493ff07d15fd5b43e54e18a77bfa6c4ffcea05f4",
+  "nativeTestFixture": ".verification/spawn-design/market-run-6iojw5pv",
+  "closedTargetFixture": ".verification/spawn-design/market-preview-opac-jf7rhjsq/owned-market-claims-preview",
+  "verifiedNativeCheckoutFixture": ".verification/spawn-design/merchants-run-hjwup_0x",
+  "sameNativeSetupClassSha256": "c3ec2b829bf5c590662094e2031c52ebe39407321511384ee81fcb0b674f8bde",
+  "booths": [
+    {
+      "number": 1,
+      "position": [
+        530,
+        73,
+        -26
+      ],
+      "block": {
+        "Properties": {
+          "variant": "false",
+          "facing": "south"
+        },
+        "Name": "lightmanscurrency:shelf_spruce"
+      },
+      "friendlyMerchants": "Шира",
+      "traderType": "lightmanscurrency:item_trader",
+      "item": "minecraft:bread",
+      "quantityPerSale": 3,
+      "priceMainChain": 5,
+      "initialStockItems": 9,
+      "initialStockBundles": 3,
+      "nativeInstallCommand": "/erezmarket stall 1 3 5"
+    },
+    {
+      "number": 2,
+      "position": [
+        548,
+        73,
+        -26
+      ],
+      "block": {
+        "Properties": {
+          "variant": "false",
+          "facing": "south"
+        },
+        "Name": "lightmanscurrency:shelf_dark_oak"
+      },
+      "friendlyMerchants": "Даниэль",
+      "traderType": "lightmanscurrency:item_trader",
+      "item": "minecraft:torch",
+      "quantityPerSale": 8,
+      "priceMainChain": 6,
+      "initialStockItems": 16,
+      "initialStockBundles": 2,
+      "nativeInstallCommand": "/erezmarket stall 2 8 6"
+    }
+  ],
+  "productionWrites": false,
+  "productionPurchases": false,
+  "liveTargetRecheckRequired": true,
+  "operatorProvisioning": {
+    "requiresAnAuthorizedInGameOperator": true,
+    "serverConsoleOnly": false,
+    "closedMarketInteractionRequiresPermissionLevel": 4,
+    "installUsesProductInMainHand": true,
+    "survivalUsesMatchingShelfInOffhand": true,
+    "installBeforeCanonicalMarketClaims": true,
+    "mustSetOwnerOnlyTradeWhitelistBeforeStock": true,
+    "noNetworkUpgradeOrForcedTerminalListings": true,
+    "startWithEmptyTills": true
+  },
+  "doNotTransferFromFixture": [
+    "trader IDs",
+    "owners",
+    "stored money",
+    "customer records",
+    "market public state"
+  ],
+  "scopes": {
+    "nativeStagedPurchase": "synthetic funds in isolated fixture",
+    "closedD05Target": "save and region inspection",
+    "closedOwnerWhitelist": "native rule API inspected, full live scenario not executed"
+  }
+}

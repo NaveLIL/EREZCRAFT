@@ -1,0 +1,79 @@
+{
+  "published": true,
+  "baseline": "alpha.56 + preview.158-skat-overhaul-r2",
+  "candidate": ".verification/skat-dock/interstice-0.7.0-preview.159-skat-docking-r10.jar",
+  "sha256": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+  "candidate_entry_delta_manifest": ".verification/skat-dock/candidate.json",
+  "native_gameplay_and_render": ".verification/skat-dock-native-05/skat-trial-proof.json",
+  "native_gameplay_and_render_sha256": "592288835c109ffa97a298532b439fc584d7c3a9b946d345d396d088fcb35747",
+  "candidate_changes_since_gameplay_and_render": [
+    "META-INF/neoforge.mods.toml",
+    "assets/interstice/lang/en_us.json",
+    "assets/interstice/lang/ru_ru.json",
+    "pro/erez/interstice/ship/SkatEmergency$Candidate.class",
+    "pro/erez/interstice/ship/SkatEmergency$Recovery.class",
+    "pro/erez/interstice/ship/SkatEmergency.class"
+  ],
+  "native_recovery": ".verification/skat-recovery-native-06/skat-recovery-proof.json",
+  "native_recovery_passed": true,
+  "native_audio_retry": ".verification/skat-dock-native-06/skat-trial-proof.json",
+  "native_audio_retry_passed": true,
+  "candidate_changes_since_audio_retry": [
+    "META-INF/neoforge.mods.toml",
+    "pro/erez/interstice/ship/SkatEmergency$Candidate.class",
+    "pro/erez/interstice/ship/SkatEmergency$Recovery.class",
+    "pro/erez/interstice/ship/SkatEmergency.class"
+  ],
+  "native_gameplay_and_render_passed": true,
+  "native_exceptions": {
+    "sound_error": "java.util.concurrent.CompletionException: java.lang.IllegalStateException: hatch actually latched closed"
+  },
+  "capture": {
+    "width": 1280,
+    "height": 800,
+    "render_distance": 5,
+    "shader_pack": "ComplementaryReimagined_r5.9.3.zip"
+  },
+  "frame_time_ms": {
+    "one_ship": {
+      "max_ms": 24.5154,
+      "p50_ms": 10.5742,
+      "p95_ms": 17.1267,
+      "tracked_skat_hulls": 1,
+      "camera": "(12.999999985098839, 94.0, 66.0)",
+      "frame_count": 180
+    },
+    "three_ships": {
+      "max_ms": 19.6002,
+      "p50_ms": 10.1058,
+      "p95_ms": 15.8571,
+      "tracked_skat_hulls": 3,
+      "camera": "(12.999999985098839, 94.0, 66.0)",
+      "frame_count": 180
+    },
+    "one_ship_warm_replay": {
+      "max_ms": 16.5289,
+      "p50_ms": 6.2222,
+      "p95_ms": 13.255,
+      "tracked_skat_hulls": 1,
+      "camera": "(12.999999985098839, 94.0, 66.0)",
+      "frame_count": 180
+    }
+  },
+  "attachments": {
+    "deck_screenshot": ".verification/skat-dock-native-05/screenshots/skat-trial-closed-day.png",
+    "cabin_screenshot": ".verification/skat-dock-native-05/screenshots/skat-trial-cabin-night.png",
+    "materials_before_after": ".verification/skat-dock/material-finish/skat-surface-before-after.png",
+    "bollard_blender_model": ".verification/skat-dock/skat_bollard.blend"
+  },
+  "test_scope": [
+    "The benchmark uses a controlled static pose, one client, one view, and 180 actual frame samples.",
+    "The crew test uses ordinary survival server players and the real NeoForge registered handlers with embedded packet connections.",
+    "Heavy toxin rescue uses the actual fluid in an isolated Overworld basin."
+  ],
+  "unverified": [
+    "Full two-client route on natural generated Lower Sea water.",
+    "Wave slap playback during a measured sailing trial."
+  ],
+  "production_release": "docs/verification/SKAT_DOCKING_RELEASE.json"
+}

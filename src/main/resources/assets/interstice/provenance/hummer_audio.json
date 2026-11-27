@@ -1,0 +1,30 @@
+{
+  "origin": "Original deterministic EREZ Dev DSP. Diesel-inspired artistic sound, not an OEM recording or simulated RPM measurement.",
+  "generator": "tools/hummer/BuildSounds.py",
+  "files": {
+    "idle": {
+      "seconds": 4.0,
+      "channels": 1,
+      "sha256": "07989e0b3644e1e6c9fa4939654f5fbe2c2ec517896ec22c1304236906aa3280",
+      "bytes": 62788
+    },
+    "load": {
+      "seconds": 4.0,
+      "channels": 1,
+      "sha256": "5eaf86463812a6284377623477a4140a83e7782c07231467e6be8c4c313b78b4",
+      "bytes": 68945
+    },
+    "latch": {
+      "seconds": 0.26,
+      "channels": 1,
+      "sha256": "7efccf6f2ee141cf777b74e1090f2f7f8174a13fdef6b7618c9b4c4c82a03ac0",
+      "bytes": 5646
+    },
+    "hinge": {
+      "seconds": 0.65,
+      "channels": 1,
+      "sha256": "1531b2d3671a73a13ffb793bdc657d7499566180eb14ef46992fe7e9be672bb1",
+      "bytes": 9553
+    }
+  }
+}

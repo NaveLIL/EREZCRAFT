@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "minecraft:brick"
+    },
+    {
+      "item": "minecraft:brick"
+    },
+    {
+      "item": "minecraft:brick"
+    },
+    {
+      "item": "minecraft:brick"
+    },
+    {
+      "item": "interstice:pure_vitriolite_lining"
+    }
+  ],
+  "results": [
+    {
+      "id": "interstice:ceramic_substrate",
+      "count": 2
+    }
+  ],
+  "processing_time": 200
+}

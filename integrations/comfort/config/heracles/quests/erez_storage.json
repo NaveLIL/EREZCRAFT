@@ -1,0 +1,38 @@
+{
+  "display": {
+    "title": "{\"text\": \"Что внутри шалкера?\"}",
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:shulker_box"
+      }
+    },
+    "description": [
+      "Наведите курсор на шалкеровый ящик в инвентаре и удерживайте **Shift**. Сочетание **Alt + Shift** показывает размещение предметов по ячейкам.",
+      "Настройки предпросмотра доступны в списке модов → ShulkerBoxTooltip. Содержимое обычного сундука другого игрока через стены этот мод не открывает."
+    ],
+    "groups": {
+      "Начало в EREZCRAFT": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "repeatable": false,
+    "unlockNotification": false
+  },
+  "dependencies": [
+    "erez_recipes"
+  ],
+  "tasks": {
+    "read": {
+      "type": "heracles:check",
+      "title": "Прочитал и разобрался"
+    }
+  },
+  "rewards": {}
+}

@@ -1,0 +1,38 @@
+{
+  "display": {
+    "title": "{\"text\":\"Найди торговую площадь\"}",
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:compass"
+      }
+    },
+    "description": [
+      "Открой меню «Сервер» через Esc или /hub. На вкладке «Куда пойти» выбери рынок и найди доску заказов."
+    ],
+    "groups": {
+      "Порт и рынок": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "repeatable": false,
+    "unlockNotification": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "port": {
+      "type": "heracles:advancement",
+      "title": "Найди торговую площадь",
+      "advancements": [
+        "erez_port_market:market_visit"
+      ]
+    }
+  },
+  "rewards": {}
+}

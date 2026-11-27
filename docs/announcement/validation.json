@@ -1,0 +1,23 @@
+{
+  "validated": true,
+  "release": "0.1.0-alpha.46",
+  "sections": 13,
+  "detail_pages": 47,
+  "root_buttons": 15,
+  "registered_options_entries": 284,
+  "extra_jar_defaults": 3,
+  "client_jars": 95,
+  "max_embed_total_utf16": 2624,
+  "all_routes_resolve": true,
+  "discord_limits_valid": true,
+  "public_messages_sent": 0,
+  "runtime_deployed": false,
+  "minecraft_launched": false,
+  "options_source_sha256": "a317b6612d61b445d0739c216b18a0cf4a8949238b57545748cc067a5e1f326d",
+  "content_sha256": "b28c7e7363912d14411003cb43305b7c09c5e2503db0feb5e727d63cdeeda13d",
+  "limitations": [
+    "Content and payload validation; no live Discord interaction test or new gameplay test.",
+    "Main server availability must be verified separately before announcing an immediate opening.",
+    "All-key list covers the saved KeyMapping snapshot plus named defaults, not every custom input subsystem."
+  ]
+}

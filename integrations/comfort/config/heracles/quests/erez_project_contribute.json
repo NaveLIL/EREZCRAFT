@@ -1,0 +1,40 @@
+{
+  "display": {
+    "title": "{\"text\":\"Поучаствуй в стройке НС‑01\"}",
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:stone_bricks"
+      }
+    },
+    "description": [
+      "В Междуморье открой «Сервер» → «Стройки», найди причал НС‑01 и передай материалы для текущего этапа."
+    ],
+    "groups": {
+      "Порт и рынок": {
+        "position": [
+          90,
+          44
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "repeatable": false,
+    "unlockNotification": false
+  },
+  "dependencies": [
+    "erez_market_visit"
+  ],
+  "tasks": {
+    "port": {
+      "type": "heracles:advancement",
+      "title": "Поучаствуй в стройке НС‑01",
+      "advancements": [
+        "erez_port_market:project_contribute"
+      ]
+    }
+  },
+  "rewards": {}
+}

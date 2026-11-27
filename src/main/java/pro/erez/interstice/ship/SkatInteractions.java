@@ -40,6 +40,7 @@ public final class SkatInteractions {
             case "fuel"->{openCargo(p,target.origin(),0);yield InteractionResult.CONSUME;}
             case "cargo"->{PacketDistributor.sendToPlayer(p,new SkatNetwork.CargoPanel(target.origin(),target.id()));yield InteractionResult.CONSUME;}
             case "doors","hatch"->SkatOpeningBlock.toggle(world,target.origin(),target.kind(),p);
+            case "horn"->{helm.soundEffects.horn(p,helm);yield InteractionResult.CONSUME;}
             case "workbench","grindstone","stonecutter"->{SkatWorkshops.open(p,target.origin(),target.kind());yield InteractionResult.CONSUME;}
             default->InteractionResult.PASS;
         };

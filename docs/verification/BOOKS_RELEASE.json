@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-18",
+  "release": {
+    "sourceSequence": 53,
+    "sequence": 54,
+    "releaseId": "techmagic-0-1-0-alpha-54-books",
+    "oldCatalogSha256": "12547b7146c1d5772885c374d2a3df7c5d30e8ae64dc8d2a66ddd6f961cceb03",
+    "newCatalogSha256": "a45e3f9d3bb4c1d58863164be459fa69de0ca4cc9c84ecd9533640f8489630de",
+    "files": 147,
+    "clientJars": 109,
+    "unchangedBaseFiles": 143,
+    "changed": [
+      {
+        "path": "config/erezcraft-pack.json",
+        "size": 197,
+        "sha256": "45aacdfb29ba304715081708df86bdc40811a4c68edd36d5844e0069ae6650bf",
+        "url": "https://files.erezcraft.com/blobs/45aacdfb29ba304715081708df86bdc40811a4c68edd36d5844e0069ae6650bf",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/Scribble-1.5.1-mc1.21-neoforge.jar",
+        "size": 86944,
+        "sha256": "91f6851e331c5694a92da1b335ec1e8026d962924e6f78ef5bdce8ff2b2fb2f1",
+        "url": "https://cdn.modrinth.com/data/yXAvIk0x/versions/I0KbSlL9/Scribble-1.5.1%2Bmc1.21-neoforge.jar",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/bookpaste-neo-2.2-1.21-1.21.1.jar",
+        "size": 169099,
+        "sha256": "a3433141feb95123701ea171c0f5394942349b4c914615a98f66c1fcec9c44d4",
+        "url": "https://cdn.modrinth.com/data/pfokf5Ct/versions/aM7OYW4I/bookpaste-neo-2.2%2B1.21-1.21.1.jar",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/erezcraft-client-ui-0.5.0.jar",
+        "size": 22225660,
+        "sha256": "9d47e684baee7e02b97f80d7330e7f9035128802022e7a5166cf1bacdc32b06e",
+        "url": "https://files.erezcraft.com/blobs/9d47e684baee7e02b97f80d7330e7f9035128802022e7a5166cf1bacdc32b06e",
+        "policy": "managed"
+      }
+    ],
+    "removed": [],
+    "ui": {
+      "sha256": "9d47e684baee7e02b97f80d7330e7f9035128802022e7a5166cf1bacdc32b06e"
+    },
+    "source_offers": [],
+    "server_changed": false,
+    "public_catalog_changed": false
+  },
+  "published": {
+    "promoted": true,
+    "sequence": 54,
+    "passed": true,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 147,
+    "client_jars": 109,
+    "unchanged_files": 143,
+    "ui_sha256": "9d47e684baee7e02b97f80d7330e7f9035128802022e7a5166cf1bacdc32b06e"
+  },
+  "delivery": {
+    "checked": 147,
+    "live_catalog_verified": true,
+    "old_sequence": 53,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "quarantined": 0,
+    "real_https_addons_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_ui": 1,
+    "repaired_on_update": 4,
+    "repeat_repaired": 0,
+    "sequence": 54,
+    "theme_preference_marker_preserved": true
+  },
+  "native_books": {
+    "variant": "patched",
+    "formatting_applied": true,
+    "draft_jump_and_cancel": true,
+    "pages": 11,
+    "all_64_lines_preserved": true,
+    "reader_jump": true,
+    "light_theme_jump": true,
+    "gift_same_components": true,
+    "page_turn": true,
+    "passed": true,
+    "ui_visual_test_sha256": "beb1e49decaa3f8d6346e95763645f2de00636bc203207530d206247f1f2f6f2",
+    "ui_release_sha256": "9d47e684baee7e02b97f80d7330e7f9035128802022e7a5166cf1bacdc32b06e",
+    "only_post_native_change": "Unassign BookPaste default F8 by an optional mixin"
+  },
+  "addons": [
+    {
+      "project": "scribble",
+      "name": "Scribble-1.5.1-mc1.21-neoforge.jar",
+      "sha256": "91f6851e331c5694a92da1b335ec1e8026d962924e6f78ef5bdce8ff2b2fb2f1",
+      "url": "https://cdn.modrinth.com/data/yXAvIk0x/versions/I0KbSlL9/Scribble-1.5.1%2Bmc1.21-neoforge.jar"
+    },
+    {
+      "project": "bookpaste",
+      "name": "bookpaste-neo-2.2-1.21-1.21.1.jar",
+      "sha256": "a3433141feb95123701ea171c0f5394942349b4c914615a98f66c1fcec9c44d4",
+      "url": "https://cdn.modrinth.com/data/pfokf5Ct/versions/aM7OYW4I/bookpaste-neo-2.2%2B1.21-1.21.1.jar"
+    }
+  ],
+  "game_server_changed": false
+}

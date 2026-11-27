@@ -27,6 +27,7 @@ public final class SkatOpeningBlock extends SkatBlock {
                 if(occupied(w,pos,aabb)){player.displayClientMessage(net.minecraft.network.chat.Component.translatable("interstice.skat.opening_occupied"),true);return InteractionResult.FAIL;}
             }
             for(var other:cells){var pos=origin.offset(other.pos());var state=w.getBlockState(pos);if(state.is(SkatShips.OPENING.get()))w.setBlock(pos,state.setValue(OPEN,open),3);}
+        if(type.equals("hatch")&&w instanceof net.minecraft.server.level.ServerLevel server)helm.soundEffects.hatch(server,helm,open);
         return InteractionResult.CONSUME;
     }
     public static boolean isOpen(Level w,BlockPos origin,String type){for(var c:SkatData.opening(type)){var s=w.getBlockState(origin.offset(c.pos()));return s.hasProperty(OPEN)&&s.getValue(OPEN);}return false;}

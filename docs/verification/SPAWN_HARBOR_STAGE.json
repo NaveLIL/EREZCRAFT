@@ -1,0 +1,219 @@
+{
+  "passed": true,
+  "sourceGateWorldPreserved": true,
+  "productionChanged": false,
+  "poweredManeuverTested": false,
+  "focus": "Plaza, walkway, berth and stationary actual Skat docking",
+  "layout": {
+    "anchor": [
+      497,
+      66,
+      -56
+    ],
+    "size": [
+      120,
+      41,
+      87
+    ],
+    "fromBlock": [
+      426,
+      42,
+      -124
+    ],
+    "toBlock": [
+      545,
+      82,
+      -38
+    ],
+    "exactSchematicBlocks": 9717,
+    "palette": [
+      "minecraft:air",
+      "create:brass_block",
+      "create:cut_asurine_bricks",
+      "create:cut_limestone_bricks",
+      "create:framed_glass",
+      "minecraft:deepslate_bricks",
+      "minecraft:polished_andesite",
+      "minecraft:polished_andesite_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]",
+      "minecraft:polished_deepslate",
+      "minecraft:polished_tuff",
+      "minecraft:sea_lantern",
+      "minecraft:smooth_stone",
+      "minecraft:spruce_planks",
+      "minecraft:spruce_slab[type=bottom,waterlogged=false]",
+      "minecraft:stripped_spruce_log[axis=x]",
+      "minecraft:stripped_spruce_log[axis=y]",
+      "minecraft:stripped_spruce_log[axis=z]",
+      "minecraft:tuff_bricks",
+      "minecraft:waxed_copper_bulb[lit=true,powered=false]",
+      "minecraft:waxed_oxidized_cut_copper",
+      "minecraft:waxed_weathered_cut_copper"
+    ]
+  },
+  "dedicated": {
+    "carvedBlocks": 0,
+    "verifiedSchematicBlocks": 9717,
+    "clearRouteCells": 1845,
+    "navigableWaterCells": 22920,
+    "walkableRouteFloorCells": 179,
+    "skat": {
+      "realSableBody": "a550df5e-df86-492b-be49-570fc8b6b85f",
+      "collisionCells": 1512,
+      "controlledStationaryPose": true,
+      "boardingActor": "normal Survival, no operator permissions",
+      "actualHullMinMaxXAndZ": [
+        422.0,
+        435.0,
+        -116.0,
+        -89.0
+      ],
+      "bollard": [
+        429.5,
+        67.48,
+        -118.5
+      ],
+      "lineBlocks": 4.278691388775483,
+      "unauthorisedGuestDenied": true,
+      "gangwayLanding": [
+        428.5,
+        67.08,
+        -118.5
+      ],
+      "captainAboardLocal": [
+        0.9999133720993996,
+        3.8847609205902245,
+        11.770014300942421
+      ],
+      "captainAshore": [
+        428.5,
+        67.08,
+        -118.5
+      ],
+      "tiedAtEndOfControlledTest": true,
+      "passed": true
+    },
+    "passed": true,
+    "checks": [
+      "Sponge schematic origin preserved by WorldEdit",
+      "all 9717 harbour schematic blocks match server states",
+      "block at 495, 73, -56 matches create:cut_limestone_bricks",
+      "block at 494, 72, -70 matches minecraft:polished_andesite_stairs",
+      "stair at 494, 72, -70 faces east",
+      "block at 491, 71, -70 matches minecraft:polished_andesite_stairs",
+      "stair at 491, 71, -70 faces east",
+      "block at 488, 70, -70 matches minecraft:polished_andesite_stairs",
+      "stair at 488, 70, -70 faces east",
+      "block at 485, 69, -70 matches minecraft:polished_andesite_stairs",
+      "stair at 485, 69, -70 faces east",
+      "block at 482, 68, -70 matches minecraft:polished_andesite_stairs",
+      "stair at 482, 68, -70 faces east",
+      "block at 479, 67, -70 matches minecraft:polished_andesite_stairs",
+      "stair at 479, 67, -70 faces east",
+      "sightline lookoutToWater has expected visibility true",
+      "sightline lookoutToBerth has expected visibility true",
+      "original east gate and passage preserved after harbour paste",
+      "ship operator is an ordinary survival player"
+    ],
+    "commands": [
+      "//schem load spawn-harbor",
+      "//paste -a",
+      "spawn-harbor loaded. Paste it with //paste",
+      "The clipboard has been pasted at (497, 66, -56)",
+      "9717 blocks affected",
+      "0 biomes affected",
+      "0 entities affected",
+      "Mooring secured. Right-click the bollard to deploy the gangway.",
+      "HarborGuestQA joined the game",
+      "Gangway lowered. Right-click to cross or sneak and right-click to raise it.",
+      "You are aboard.",
+      "You are on the pier.",
+      "Mooring released.",
+      "Mooring secured. Right-click the bollard to deploy the gangway."
+    ],
+    "views": {
+      "lookoutToWater": {
+        "clear": true,
+        "horizontalBlocks": 51.0
+      },
+      "lookoutToBerth": {
+        "clear": true,
+        "horizontalBlocks": 82.09750300709517
+      }
+    },
+    "exitCode": 0,
+    "gracefulStop": true
+  },
+  "persistedRegion": {
+    "passed": true,
+    "matchedSavedHarbourBlocks": 9717,
+    "eastGatePassageRetested": true,
+    "savedShip": {
+      "uuid": "a550df5e-df86-492b-be49-570fc8b6b85f",
+      "helmBollard": [
+        429,
+        67,
+        -119
+      ],
+      "savedPosePosition": {
+        "x": 428.50112127512693,
+        "y": 65.79026620803583,
+        "z": -103.97390617057681
+      }
+    }
+  },
+  "sweptClearance": {
+    "checked": "offline static departure and rotation clearance",
+    "passed": true,
+    "inputs": {
+      "intersticeJar": "interstice-0.7.0-preview.159-skat-docking-r10.jar",
+      "intersticeJarSha256": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+      "exactHullCollisionResource": "data/interstice/skat/sk03.json",
+      "hullCollisionResourceSha256": "384a31b46768b0d22e97042452723efe3cdb355f1f1e2ce56f0436150f57b773",
+      "harborSchematicSha256": "0acc6225a6b51d3dd73559d627a3c768d3eee9d0bce79b0376b5911a87e6d743",
+      "terrainSurveySha256": "a900044edbaf7f7d1d23fd6b7eb5d118adedcc45a3e2cc83b32dcf2dfb15e82d"
+    },
+    "hullCollisionCells": 1512,
+    "maximumHorizontalHullCollisionRadiusBlocks": 14.034393467478385,
+    "departure": {
+      "initialOrigin": [
+        429,
+        63,
+        -103
+      ],
+      "heading": "+Z",
+      "testedColumnRectangleInclusive": [
+        422,
+        435,
+        -116,
+        -42
+      ]
+    },
+    "turn": {
+      "centerXZ": [
+        429,
+        -56
+      ],
+      "squareRadiusBlocks": 15
+    },
+    "checkedColumns": 1591,
+    "wetColumns": 1591,
+    "minimumSurveyedWaterDepthBlocks": 10,
+    "checkedSchematicYInclusive": [
+      55,
+      80
+    ],
+    "obstructingSchematicBlocks": 0,
+    "scope": "Conservative axis-aligned static clearance. Only exact schematic and surveyed ground and water columns were checked. No powered motion, current, waves, drift, or sailing time was simulated."
+  },
+  "nativeClient": {
+    "windowVisible": false,
+    "mouseGrabbed": false,
+    "confirmedExperimentalWarningInOwnedCopy": true,
+    "spawn-plaza-native.png": 1535934,
+    "clientSkatHelmInBerth": true,
+    "spawn-berth-native.png": 1616612,
+    "passed": true,
+    "spawn-plaza-native.pngSha256": "fa117566ef891c09d73310e82840ae3ef05e39aa1ec69d1497c5b8d80ddabaef",
+    "spawn-berth-native.pngSha256": "697c65796a41ec1896d2aea0818548a66db126226e1991878df0fc1481857b4d"
+  }
+}

@@ -79,6 +79,10 @@ target('hold_deck','hatch',[-1.08,3.97,9.4,-.5,4.30,9.96],'hold_hatch')
 labels.append(dict(key='hold_hatch',at=[-.79,4.165,9.67],pitch=-90,yaw=0,width=.34))
 plate('hold_inside','hatch',[-.79,3.18,4.38],.40,.34,'hold_hatch')
 
+# The pilot's existing dark control grip doubles as the horn switch.
+target('bridge_horn','horn',[-.775,5.60,-5.11,-.525,5.74,-4.97],'horn')
+labels.append(dict(key='horn',at=[-.65,5.69,-4.975],yaw=0,width=.20))
+
 # Old inventories stay where they were. Expand only the deck crates' front access.
 for c in data['cargo']:
     if c.get('deck'):

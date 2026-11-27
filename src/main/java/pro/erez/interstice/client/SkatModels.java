@@ -1,14 +1,31 @@
 package pro.erez.interstice.client;
-import com.google.gson.*;
-import java.util.*;
+
+import com.google.gson.JsonParseException;
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.List;
 import java.util.function.Function;
+import net.minecraft.client.renderer.RenderType;
+import net.minecraft.client.renderer.block.model.BakedQuad;
 import net.minecraft.client.renderer.block.model.ItemOverrides;
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
-import net.minecraft.client.resources.model.*;
+import net.minecraft.client.resources.model.BakedModel;
+import net.minecraft.client.resources.model.Material;
+import net.minecraft.client.resources.model.ModelBaker;
+import net.minecraft.client.resources.model.ModelResourceLocation;
+import net.minecraft.client.resources.model.ModelState;
+import net.minecraft.client.resources.model.SimpleBakedModel;
 import net.minecraft.core.Direction;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.level.block.state.BlockState;
+import net.neoforged.neoforge.client.ChunkRenderTypeSet;
 import net.neoforged.neoforge.client.event.ModelEvent;
-import net.neoforged.neoforge.client.model.geometry.*;
+import net.neoforged.neoforge.client.model.BakedModelWrapper;
+import net.neoforged.neoforge.client.model.data.ModelData;
+import net.neoforged.neoforge.client.model.geometry.IGeometryBakingContext;
+import net.neoforged.neoforge.client.model.geometry.IGeometryLoader;
+import net.neoforged.neoforge.client.model.geometry.IUnbakedGeometry;
 import net.neoforged.neoforge.client.model.pipeline.QuadBakingVertexConsumer;
 import org.joml.Vector3f;
 import pro.erez.interstice.Interstice;
@@ -16,35 +33,110 @@ import pro.erez.interstice.ship.SkatLampBlock;
 
 /** Exact saved Blender polygons, tiled UVs and authored textures baked once into ordinary quads. */
 public final class SkatModels {
-    public static ModelResourceLocation id(String name){return ModelResourceLocation.standalone(ResourceLocation.fromNamespaceAndPath(Interstice.ID,"block/skat/"+name));}
-    public static void geometry(ModelEvent.RegisterGeometryLoaders event){event.register(ResourceLocation.fromNamespaceAndPath(Interstice.ID,"skat"),(IGeometryLoader<Mesh>)(json,context)->new Mesh(json.getAsJsonArray("quads")));}
-    public static void additional(ModelEvent.RegisterAdditional event){for(String name:List.of("rotor","door_port","door_starboard","hatch"))event.register(id(name));}
-    private record Mesh(JsonArray faces) implements IUnbakedGeometry<Mesh> {
-        @Override public BakedModel bake(IGeometryBakingContext context,ModelBaker baker,Function<Material,TextureAtlasSprite> sprites,ModelState state,ItemOverrides overrides){
-            var builder=new SimpleBakedModel.Builder(false,true,false,context.getTransforms(),overrides).particle(sprites.apply(context.getMaterial("particle")));
-            var dark=new SimpleBakedModel.Builder(false,true,false,context.getTransforms(),overrides).particle(sprites.apply(context.getMaterial("particle")));
-            var glassBuilder=new SimpleBakedModel.Builder(false,true,false,context.getTransforms(),overrides).particle(sprites.apply(context.getMaterial("particle")));
-            boolean glass=false;for(var value:faces){var face=value.getAsJsonObject();var points=new ArrayList<Vector3f>();
-                for(var v:face.getAsJsonArray("vertices")){var a=v.getAsJsonArray();points.add(new Vector3f(a.get(0).getAsFloat(),a.get(1).getAsFloat(),a.get(2).getAsFloat()));}
-                var normal=new Vector3f(points.get(1)).sub(points.get(0)).cross(new Vector3f(points.get(2)).sub(points.get(0))).normalize();if(!normal.isFinite())throw new JsonParseException("Invalid SK02 face");
-                String material=face.get("material").getAsString();boolean transparent=material.equals("glass");glass|=transparent;
-                var sprite=sprites.apply(context.getMaterial(material));boolean emits=face.has("light_channel");
-                var lit=quad(points,face,sprite,normal,transparent,emits);if(transparent)glassBuilder.addUnculledFace(lit);else{builder.addUnculledFace(lit);dark.addUnculledFace(emits?quad(points,face,sprite,normal,false,false):lit);}
+    public static ModelResourceLocation id(String name) {
+        return ModelResourceLocation.standalone(ResourceLocation.fromNamespaceAndPath(Interstice.ID, "block/skat/" + name));
+    }
+
+    public static void geometry(ModelEvent.RegisterGeometryLoaders event) {
+        event.register(ResourceLocation.fromNamespaceAndPath(Interstice.ID, "skat"),
+                (IGeometryLoader<Mesh>) (json, context) -> new Mesh(VehicleMeshData.read(json.getAsJsonArray("quads"))));
+    }
+
+    public static void additional(ModelEvent.RegisterAdditional event) {
+        for (String name : List.of("rotor", "door_port", "door_starboard", "hatch")) event.register(id(name));
+    }
+
+    private record Mesh(VehicleMeshData.Face[] faces) implements IUnbakedGeometry<Mesh> {
+        @Override
+        public BakedModel bake(IGeometryBakingContext context, ModelBaker baker, Function<Material, TextureAtlasSprite> sprites,
+                ModelState state, ItemOverrides overrides) {
+            var particle = sprites.apply(context.getMaterial("particle"));
+            var solid = builder(context, overrides, particle);
+            boolean emissive = Arrays.stream(faces).anyMatch(face -> face.light() && !face.material().equals("glass"));
+            var dark = emissive ? builder(context, overrides, particle) : null;
+            SimpleBakedModel.Builder glass = null;
+            var materialSprites = new HashMap<String, TextureAtlasSprite>();
+            for (int i = 0; i < faces.length; i++) {
+                var face = faces[i];
+                var normal = SkatMesh.normal(face);
+                if (!normal.isFinite()) throw new JsonParseException("Invalid Skat face");
+                if (i + 1 < faces.length) {
+                    var joined = SkatMesh.join(face, faces[i + 1], normal);
+                    if (joined != null) {
+                        face = joined;
+                        i++;
+                    }
+                }
+                var sprite = materialSprites.computeIfAbsent(face.material(), name -> sprites.apply(context.getMaterial(name)));
+                var lit = quad(face, sprite, normal, face.light());
+                if (face.material().equals("glass")) {
+                    if (glass == null) glass = builder(context, overrides, particle);
+                    glass.addUnculledFace(lit);
+                } else {
+                    solid.addUnculledFace(lit);
+                    if (dark != null) dark.addUnculledFace(face.light() ? quad(face, sprite, normal, false) : lit);
+                }
             }
-            return new Switchable(builder.build(),dark.build(),glass?glassBuilder.build():null);
+            BakedModel lit = solid.build();
+            return new Switchable(lit, dark == null ? lit : dark.build(), glass == null ? null : glass.build());
         }
     }
-    private static net.minecraft.client.renderer.block.model.BakedQuad quad(List<Vector3f> points,JsonObject face,TextureAtlasSprite sprite,Vector3f normal,boolean transparent,boolean emits){
-        var quad=new QuadBakingVertexConsumer();quad.setSprite(sprite);quad.setTintIndex(-1);quad.setShade(!emits);quad.setHasAmbientOcclusion(false);quad.setDirection(Direction.getNearest(normal.x,normal.y,normal.z));
-        for(int i=0;i<4;i++){var p=points.get(i);var uv=face.getAsJsonArray("uv").get(i).getAsJsonArray();quad.addVertex(p.x,p.y,p.z).setColor(255,255,255,255).setUv(sprite.getU(uv.get(0).getAsFloat()),sprite.getV(uv.get(1).getAsFloat())).setUv2(emits?240:0,emits?240:0).setNormal(normal.x,normal.y,normal.z);}return quad.bakeQuad();
+
+    private static SimpleBakedModel.Builder builder(IGeometryBakingContext context, ItemOverrides overrides, TextureAtlasSprite particle) {
+        return new SimpleBakedModel.Builder(false, true, false, context.getTransforms(), overrides).particle(particle);
     }
-    public static boolean hasGlass(BakedModel model){return model instanceof Switchable s&&s.glass!=null;}
-    private static final class Switchable extends net.neoforged.neoforge.client.model.BakedModelWrapper<BakedModel>{
-        private final BakedModel dark,glass;Switchable(BakedModel lit,BakedModel dark,BakedModel glass){super(lit);this.dark=dark;this.glass=glass;}
-        private BakedModel selected(net.minecraft.world.level.block.state.BlockState s){return s!=null&&s.hasProperty(SkatLampBlock.LIT)&&!s.getValue(SkatLampBlock.LIT)?dark:originalModel;}
-        @Override public net.neoforged.neoforge.client.ChunkRenderTypeSet getRenderTypes(net.minecraft.world.level.block.state.BlockState s,net.minecraft.util.RandomSource random,net.neoforged.neoforge.client.model.data.ModelData data){return glass==null?net.neoforged.neoforge.client.ChunkRenderTypeSet.of(net.minecraft.client.renderer.RenderType.solid()):net.neoforged.neoforge.client.ChunkRenderTypeSet.of(net.minecraft.client.renderer.RenderType.solid(),net.minecraft.client.renderer.RenderType.translucent());}
-        @Override public List<net.minecraft.client.renderer.block.model.BakedQuad> getQuads(net.minecraft.world.level.block.state.BlockState s,Direction d,net.minecraft.util.RandomSource r){return selected(s).getQuads(s,d,r);}
-        @Override public List<net.minecraft.client.renderer.block.model.BakedQuad> getQuads(net.minecraft.world.level.block.state.BlockState s,Direction d,net.minecraft.util.RandomSource r,net.neoforged.neoforge.client.model.data.ModelData data,net.minecraft.client.renderer.RenderType type){return type==net.minecraft.client.renderer.RenderType.translucent()?(glass==null?List.of():glass.getQuads(s,d,r)):selected(s).getQuads(s,d,r);}
+
+    private static BakedQuad quad(VehicleMeshData.Face face, TextureAtlasSprite sprite, Vector3f normal, boolean emits) {
+        var quad = new QuadBakingVertexConsumer();
+        quad.setSprite(sprite);
+        quad.setTintIndex(-1);
+        quad.setShade(!emits);
+        quad.setHasAmbientOcclusion(false);
+        quad.setDirection(Direction.getNearest(normal.x, normal.y, normal.z));
+        float[] positions = face.vertices();
+        float[] uv = face.uv();
+        int light = emits ? 240 : 0;
+        for (int i = 0; i < 4; i++) {
+            quad.addVertex(positions[3 * i], positions[3 * i + 1], positions[3 * i + 2]).setColor(255, 255, 255, 255)
+                    .setUv(sprite.getU(uv[2 * i]), sprite.getV(uv[2 * i + 1])).setUv2(light, light)
+                    .setNormal(normal.x, normal.y, normal.z);
+        }
+        return quad.bakeQuad();
     }
-    private SkatModels(){}
+
+    public static boolean hasGlass(BakedModel model) {
+        return model instanceof Switchable s && s.glass != null;
+    }
+
+    private static final class Switchable extends BakedModelWrapper<BakedModel> {
+        private static final ChunkRenderTypeSet SOLID = ChunkRenderTypeSet.of(RenderType.solid());
+        private static final ChunkRenderTypeSet GLAZED = ChunkRenderTypeSet.of(RenderType.solid(), RenderType.translucent());
+        private final BakedModel dark;
+        private final BakedModel glass;
+
+        Switchable(BakedModel lit, BakedModel dark, BakedModel glass) {
+            super(lit);
+            this.dark = dark;
+            this.glass = glass;
+        }
+
+        private BakedModel selected(BlockState state) {
+            return state != null && state.hasProperty(SkatLampBlock.LIT) && !state.getValue(SkatLampBlock.LIT) ? dark : originalModel;
+        }
+
+        @Override public ChunkRenderTypeSet getRenderTypes(BlockState state, RandomSource random, ModelData data) {
+            return glass == null ? SOLID : GLAZED;
+        }
+
+        @Override public List<BakedQuad> getQuads(BlockState state, Direction side, RandomSource random) {
+            return selected(state).getQuads(state, side, random);
+        }
+
+        @Override public List<BakedQuad> getQuads(BlockState state, Direction side, RandomSource random, ModelData data, RenderType type) {
+            return type == RenderType.translucent() ? (glass == null ? List.of() : glass.getQuads(state, side, random))
+                    : selected(state).getQuads(state, side, random);
+        }
+    }
+
+    private SkatModels() {}
 }

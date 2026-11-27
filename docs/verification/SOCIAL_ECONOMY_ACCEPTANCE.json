@@ -1,0 +1,883 @@
+{
+  "passed": true,
+  "sequence": 46,
+  "core": {
+    "version": "0.7.0-preview.155-compact-vehicle-models",
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\social-economy-r1\\interstice-0.7.0-preview.155-compact-vehicle-models-618a6e6780.jar",
+    "sha256": "618a6e678051a4c48129b52899ff641c7342d3f17730a137233632506e3f896a",
+    "base_sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de",
+    "changed_existing": [
+      "META-INF/neoforge.mods.toml",
+      "pro/erez/interstice/client/EitanModels$Mesh.class",
+      "pro/erez/interstice/client/EitanModels$Model.class",
+      "pro/erez/interstice/client/EitanModels.class",
+      "pro/erez/interstice/client/EitanVehicleModels$Mesh.class",
+      "pro/erez/interstice/client/EitanVehicleModels$Model.class",
+      "pro/erez/interstice/client/EitanVehicleModels.class",
+      "pro/erez/interstice/client/HummerModels$Mesh.class",
+      "pro/erez/interstice/client/HummerModels$Model.class",
+      "pro/erez/interstice/client/HummerModels.class",
+      "pro/erez/interstice/client/Rd01Models$Mesh.class",
+      "pro/erez/interstice/client/Rd01Models$Model.class",
+      "pro/erez/interstice/client/Rd01Models.class",
+      "pro/erez/interstice/client/SkatModels$Mesh.class",
+      "pro/erez/interstice/client/SkatModels$Switchable.class",
+      "pro/erez/interstice/client/SkatModels.class"
+    ],
+    "added": [
+      "pro/erez/interstice/client/VehicleMeshData$Face.class",
+      "pro/erez/interstice/client/VehicleMeshData.class"
+    ],
+    "all_assets_data_preserved": true,
+    "all_server_vehicle_and_ship_classes_preserved": true,
+    "runtime_verified": true
+  },
+  "social": {
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\social-economy-r1\\erez-social-0.1.0.jar",
+    "sha256": "41c8f06ead7a80cd9918754cf3c9149bc2af1e412aa4e62282e02c8d77d210e0",
+    "compiled": true,
+    "runtime_verified": true
+  },
+  "addons": [
+    {
+      "project": "couples-mod",
+      "project_id": "lmaKgtxP",
+      "version_id": "o6nyqdS5",
+      "version": "1.0.3",
+      "channel": "release",
+      "filename": "couplesmod-1.0.3.jar",
+      "installed_filename": "couplesmod-1.0.3.jar",
+      "bytes": 159739,
+      "download_url": "https://cdn.modrinth.com/data/lmaKgtxP/versions/o6nyqdS5/couplesmod-1.0.3.jar",
+      "sha512": "19e3a8a8fe0128688d886cfb063cb6d3e9fc3fbbb90be72b387e08ee0c002c6046b3b1c7cf4e4808671d740ec37db2e637cb4bd9aea3a02a26d16b30f0edb4f3",
+      "sha256": "d6b7c0eb646145052d02300702546d4b4da8795aca87aee0ef86472425467945",
+      "mod_ids": [
+        "couplesmod"
+      ],
+      "dependencies": {
+        "couplesmod": [
+          {
+            "modId": "neoforge",
+            "type": "required",
+            "versionRange": "[21.1.233,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "type": "required",
+            "versionRange": "[1.21.1]",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [],
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": null
+      },
+      "source": null
+    },
+    {
+      "project": "emotecraft",
+      "project_id": "pZ2wrerK",
+      "version_id": "fu6N0NgM",
+      "version": "2.4.12+1.21.1-forge",
+      "channel": "release",
+      "filename": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+      "installed_filename": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+      "bytes": 861829,
+      "download_url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+      "sha512": "b9e59249f1fd2ad33c042561bdcebad74b3c1c82de86e4e11d0066e500c0c231ddf79487685367b47386370c8f7c763138ab5ba3f84d03e3b87667ecd2576dd1",
+      "sha256": "8cff63e900acd55bb39d41978cc2a70a974e326e2038c30ff20ccfde4c953a43",
+      "mod_ids": [
+        "emotecraft"
+      ],
+      "dependencies": {
+        "emotecraft": [
+          {
+            "modId": "playeranimator",
+            "mandatory": true,
+            "type": "required",
+            "versionRange": "[2.0.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [
+        {
+          "version_id": null,
+          "project_id": "aRnIEV0F",
+          "file_name": null,
+          "dependency_type": "embedded"
+        },
+        {
+          "version_id": null,
+          "project_id": "gedNE4y2",
+          "file_name": null,
+          "dependency_type": "embedded"
+        }
+      ],
+      "license": {
+        "id": "GPL-3.0-or-later",
+        "name": "GNU General Public License v3.0 or later",
+        "url": null
+      },
+      "source": "https://github.com/KosmX/emotes"
+    },
+    {
+      "project": "exposure",
+      "project_id": "hB899VmG",
+      "version_id": "iBvaR6AK",
+      "version": "1.9.19",
+      "channel": "release",
+      "filename": "exposure-neoforge-1.21.1-1.9.19.jar",
+      "installed_filename": "exposure-neoforge-1.21.1-1.9.19.jar",
+      "bytes": 2206392,
+      "download_url": "https://cdn.modrinth.com/data/hB899VmG/versions/iBvaR6AK/exposure-neoforge-1.21.1-1.9.19.jar",
+      "sha512": "b6b18638d61196c3b579dcb5cd977b125586c848822ffa3bb247b3d34dc019e3ca53629303cbb57c0875f7e29be30ae036e81d90dd8feb5dd87090b2b81c08b7",
+      "sha256": "c3579a314f77a9368c8312a1ace1dc8d510590869f7589b8ab3df24c42adca2f",
+      "mod_ids": [
+        "exposure"
+      ],
+      "dependencies": {
+        "exposure": [
+          {
+            "modId": "neoforge",
+            "required": true,
+            "versionRange": "[21,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "type": "required",
+            "versionRange": "[1.21,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "create",
+            "type": "optional",
+            "reason": "Exposure 1.9.12+ needs Create 6.0.7+ for sequenced film developing recipes to work. Downgrade Exposure if you want to use older Create versions.",
+            "versionRange": "[6.0.7,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [
+        {
+          "version_id": null,
+          "project_id": "u6dRKJwZ",
+          "file_name": null,
+          "dependency_type": "optional"
+        }
+      ],
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": null
+      },
+      "source": "https://github.com/mortuusars/Exposure"
+    },
+    {
+      "project": "lightmans-currency",
+      "project_id": "wvMc8AJt",
+      "version_id": "XMHRtEIk",
+      "version": "1.21-2.3.0.6",
+      "channel": "release",
+      "filename": "lightmanscurrency-1.21-2.3.0.6.jar",
+      "installed_filename": "lightmanscurrency-1.21-2.3.0.6.jar",
+      "bytes": 8073221,
+      "download_url": "https://cdn.modrinth.com/data/wvMc8AJt/versions/XMHRtEIk/lightmanscurrency-1.21-2.3.0.6.jar",
+      "sha512": "47ed278271e852ce76cee225b3c8dd762fce4c5a26c4351e449d5553578cd416c056627423597a9cac89228a240c2addf91748d2c5134b902d7da12e41e292a8",
+      "sha256": "eab499cef7a837020e16ce61493ff07d15fd5b43e54e18a77bfa6c4ffcea05f4",
+      "mod_ids": [
+        "lightmanscurrency"
+      ],
+      "dependencies": {
+        "lightmanscurrency": [
+          {
+            "modId": "neoforge",
+            "mandatory": true,
+            "versionRange": "[21.1.197,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.21.1,1.21.2)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [
+        {
+          "version_id": null,
+          "project_id": "vvuO3ImH",
+          "file_name": null,
+          "dependency_type": "optional"
+        },
+        {
+          "version_id": null,
+          "project_id": "nU0bVIaL",
+          "file_name": null,
+          "dependency_type": "optional"
+        }
+      ],
+      "license": {
+        "id": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": null
+      },
+      "source": "https://github.com/Lightman314/LightmansCurrency"
+    },
+    {
+      "project": "open-parties-and-claims",
+      "project_id": "gF3BGWvG",
+      "version_id": "yWmXD7GW",
+      "version": "neoforge-1.21.1-0.33.0",
+      "channel": "beta",
+      "filename": "open-parties-and-claims-neoforge-1.21.1-0.33.0.jar",
+      "installed_filename": "open-parties-and-claims-neoforge-1.21.1-0.33.0.jar",
+      "bytes": 1903256,
+      "download_url": "https://cdn.modrinth.com/data/gF3BGWvG/versions/yWmXD7GW/open-parties-and-claims-neoforge-1.21.1-0.33.0.jar",
+      "sha512": "646fd9796ef2dfd1132e22aacf1a417639233d90fb7eb862a718badfed955d54714c88327b7ddc651f98cd5b7d2a80e8c91233d2232680d4998fdd10ef392ffb",
+      "sha256": "77eadbbb7cbd7298d9a99070ebde552b765dd91bdad5054c9f845a17d2931765",
+      "mod_ids": [
+        "openpartiesandclaims"
+      ],
+      "dependencies": {
+        "openpartiesandclaims": [
+          {
+            "modId": "neoforge",
+            "type": "required",
+            "versionRange": "[21.0.0-beta, 21.2)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "type": "required",
+            "versionRange": "[1.21, 1.21.1]",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "create",
+            "type": "optional",
+            "versionRange": "[6.0.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [],
+      "license": {
+        "id": "LGPL-3.0-only",
+        "name": "GNU Lesser General Public License v3.0 only",
+        "url": null
+      },
+      "source": "https://github.com/thexaero/open-parties-and-claims"
+    }
+  ],
+  "evidence": {
+    "family-model-test": {
+      "passed": true,
+      "family_behavior_checks": 34
+    },
+    "transfer-model-test": {
+      "passed": true,
+      "checks": 69,
+      "scope": "transfer state machine, atomic failure rollback and cold replay"
+    },
+    "atomic-test": {
+      "passed": true,
+      "checks": 9,
+      "scope": "real NBT atomic replacement, rollback and corrupt bank refusal without overwriting"
+    },
+    "bot-unit-tests": {
+      "passed": true,
+      "test_files": 11,
+      "tail": [
+        "\u001b[2mError: Delivery failed for \"Safe item\" at command 1: server offline",
+        "    at purchaseMinecraftShopItem (D:\\repos\\bublik-worktrees\\minecraft-social-economy\\src\\modules\\minecraft\\services\\economy-bridge.ts:480:9)",
+        "    at async TestContext.<anonymous> (D:\\repos\\bublik-worktrees\\minecraft-social-economy\\tests\\minecraft\\shop-reliability.test.ts:223:18)",
+        "    at async Test.run (node:internal/test_runner/test:1113:7)",
+        "    at async Test.processPendingSubtests (node:internal/test_runner/test:788:7)\u001b[0m",
+        "\u001b[2m15:27:29\u001b[0m \u001b[31mERROR  \u001b[0m \u001b[34m[Minecraft:EconomyBridge]\u001b[0m Minecraft-покупка audit-1 доставлена частично и требует ручной сверки: Delivery failed for \"Safe item\" at command 2: second delivery failed",
+        "\u001b[2mError: Delivery failed for \"Safe item\" at command 2: second delivery failed",
+        "    at purchaseMinecraftShopItem (D:\\repos\\bublik-worktrees\\minecraft-social-economy\\src\\modules\\minecraft\\services\\economy-bridge.ts:459:9)",
+        "    at async TestContext.<anonymous> (D:\\repos\\bublik-worktrees\\minecraft-social-economy\\tests\\minecraft\\shop-reliability.test.ts:248:18)",
+        "    at async Test.run (node:internal/test_runner/test:1113:7)",
+        "    at async Test.processPendingSubtests (node:internal/test_runner/test:788:7)\u001b[0m",
+        "\u001b[2m15:27:29\u001b[0m \u001b[36mINFO   \u001b[0m \u001b[34m[Minecraft:EconomyBridge]\u001b[0m Игрок SafePlayer (user) купил \"Safe item\" за 100 ₪",
+        "\u001b[2m15:27:29\u001b[0m \u001b[31mERROR  \u001b[0m \u001b[34m[Minecraft:EconomyBridge]\u001b[0m Отклонена Minecraft-покупка товара item с небезопасной ценой",
+        "✔ EREZ ID purchases deliver to the verified UUID instead of a reusable nickname (4.6178ms)",
+        "✔ shop command policy permits current give templates and rejects generic RCON (0.3268ms)",
+        "✔ shop price policy rejects zero, negative, fractional and overflowing values (0.113ms)",
+        "✔ purchase requests the item in the current guild and atomically debits the wallet (1.4548ms)",
+        "✔ an unsuccessful RCON result fails the purchase and restores the wallet with audit (3.365ms)",
+        "✔ partial bundle delivery is audited without an exploitable full refund (0.992ms)",
+        "✔ two concurrent purchases cannot spend the same balance (0.6118ms)",
+        "✔ unsafe stored item is rejected before wallet or RCON access (0.4511ms)",
+        "✔ purchase failures explain refund and partial-delivery state to the user (16.8621ms)",
+        "✔ TPS parser reads the first reported interval without inventing a value (1.04ms)",
+        "✔ online status embed labels unavailable runtime metrics honestly (1.8991ms)",
+        "✔ status respects current pack metadata, long player lists and hidden status samples (1.1297ms)",
+        "✔ status ping handles fragmented real protocol frames and Cyrillic JSON (32.2008ms)",
+        "✔ closed peers and oversized declared frames resolve offline without waiting for another poll (5.6355ms)",
+        "ℹ tests 48",
+        "ℹ suites 0",
+        "ℹ pass 47",
+        "ℹ fail 0",
+        "ℹ cancelled 0",
+        "ℹ skipped 1",
+        "ℹ todo 0",
+        "ℹ duration_ms 45075.9964"
+      ]
+    },
+    "bot-protected-runtime": {
+      "passed": true,
+      "protectedRuntimeImports": true,
+      "actualRcon": true,
+      "actualHttpsIdentity": true,
+      "secretReadAsNode": true,
+      "unsafeCommandDenied": true,
+      "discordLogin": false,
+      "productionSqlWrites": false,
+      "image": "sha256:4f2368bde74f4ed591cc6868e7a736e56da572646afefb1fd67957939a144819",
+      "tag": "bublik-n-bot:minecraft-social-2aa4541cf749",
+      "protected_files": 13,
+      "unchanged_runtime_files": 383,
+      "source_revision": "df3004a7f3fa1f883090da945c7aa78112f8e331",
+      "other_modules_unchanged": true
+    },
+    "runtime1": {
+      "state": "exited",
+      "exit": 0,
+      "report": {
+        "passed": true,
+        "cold": true,
+        "ticks": 80,
+        "cases": [
+          {
+            "case": "Owned fixture marker",
+            "passed": true
+          },
+          {
+            "case": "Bridge flags loaded only in owned fixture",
+            "passed": true
+          },
+          {
+            "case": "Loaded couplesmod",
+            "passed": true
+          },
+          {
+            "case": "Loaded emotecraft",
+            "passed": true
+          },
+          {
+            "case": "Loaded playeranimator",
+            "passed": true
+          },
+          {
+            "case": "Loaded exposure",
+            "passed": true
+          },
+          {
+            "case": "Loaded lightmanscurrency",
+            "passed": true
+          },
+          {
+            "case": "Loaded openpartiesandclaims",
+            "passed": true
+          },
+          {
+            "case": "Loaded erez_social",
+            "passed": true
+          },
+          {
+            "case": "Loaded create",
+            "passed": true
+          },
+          {
+            "case": "Loaded sable",
+            "passed": true
+          },
+          {
+            "case": "Loaded distanthorizons",
+            "passed": true
+          },
+          {
+            "case": "Real console status protocol",
+            "passed": true
+          },
+          {
+            "case": "Cold bank balance",
+            "passed": true
+          },
+          {
+            "case": "Four cold bank receipts",
+            "passed": true
+          },
+          {
+            "case": "Cold terminal receipt",
+            "passed": true
+          },
+          {
+            "case": "Cold terminal receipt",
+            "passed": true
+          },
+          {
+            "case": "Cold terminal receipt",
+            "passed": true
+          },
+          {
+            "case": "Cold terminal receipt",
+            "passed": true
+          },
+          {
+            "case": "Cold voluntary family graph",
+            "passed": true
+          },
+          {
+            "case": "Cold family vehicle grant preserves ownership",
+            "passed": true
+          },
+          {
+            "case": "Cold unacknowledged chat survives",
+            "passed": true
+          },
+          {
+            "case": "Repeated chat acknowledgement",
+            "passed": true
+          },
+          {
+            "case": "Final bank balance 90 shekels",
+            "passed": true
+          }
+        ],
+        "error": ""
+      },
+      "errors": [
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.ConnectException",
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.ConnectException",
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.ConnectException",
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.ConnectException",
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.ConnectException",
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.ConnectException",
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.ConnectException",
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.UnknownHostException: api.minecraftservices.com"
+      ],
+      "tail": [
+        "[02Nov2026 09:19:09.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved",
+        "[02Nov2026 09:19:09.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved",
+        "[02Nov2026 09:19:09.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (relief_lab): All chunks are saved",
+        "[02Nov2026 09:19:09.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (fluid_lab): All chunks are saved",
+        "[02Nov2026 09:19:09.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_v5): All chunks are saved",
+        "[02Nov2026 09:19:09.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_v6): All chunks are saved",
+        "[02Nov2026 09:19:09.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (chaotic_lab): All chunks are saved",
+        "[02Nov2026 09:19:09.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_tall): All chunks are saved",
+        "[02Nov2026 09:19:09.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_v2): All chunks are saved",
+        "[02Nov2026 09:19:09.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_v3): All chunks are saved",
+        "[02Nov2026 09:19:09.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved",
+        "[02Nov2026 09:19:09.626] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved"
+      ]
+    },
+    "claims2": {
+      "state": "exited",
+      "exit": 0,
+      "report": {
+        "passed": true,
+        "cases": [
+          {
+            "case": "Owned disposable claim fixture",
+            "passed": true
+          },
+          {
+            "case": "No automatic chunk forceload allowance",
+            "passed": true
+          },
+          {
+            "case": "Actual foreign chunk claim",
+            "passed": true
+          },
+          {
+            "case": "Foreign actor has no claim access",
+            "passed": true
+          },
+          {
+            "case": "Claim owner retains access",
+            "passed": true
+          },
+          {
+            "case": "NeoForge block break denied inside foreign claim",
+            "passed": true
+          },
+          {
+            "case": "Actual RD01 assembly with OPAC enabled",
+            "passed": true
+          },
+          {
+            "case": "Real RD01 transaction stops on foreign claim",
+            "passed": true
+          },
+          {
+            "case": "Protected terrain retained -3",
+            "passed": true
+          },
+          {
+            "case": "Protected terrain retained -2",
+            "passed": true
+          },
+          {
+            "case": "Protected terrain retained -1",
+            "passed": true
+          },
+          {
+            "case": "Protected terrain retained 0",
+            "passed": true
+          },
+          {
+            "case": "Protected terrain retained 1",
+            "passed": true
+          },
+          {
+            "case": "Protected terrain retained 2",
+            "passed": true
+          },
+          {
+            "case": "Protected terrain retained 3",
+            "passed": true
+          },
+          {
+            "case": "Unplaced reserved road material refunded exactly",
+            "passed": true
+          },
+          {
+            "case": "Owner can build in own claim",
+            "passed": true
+          },
+          {
+            "case": "Owner RD01 builds its claimed road",
+            "passed": true
+          },
+          {
+            "case": "Seven foundation cells charged exactly",
+            "passed": true
+          }
+        ],
+        "error": "",
+        "actor": "ServerPlayer with packet sink; not network load"
+      },
+      "errors": [
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.ConnectException",
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.ConnectException",
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.ConnectException",
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.ConnectException",
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.ConnectException",
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.ConnectException",
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.ConnectException",
+        "Caused by: java.nio.channels.UnresolvedAddressException",
+        "Caused by: java.net.UnknownHostException: api.minecraftservices.com"
+      ],
+      "tail": [
+        "[02Nov2026 09:47:38.120] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_v5): All chunks are saved",
+        "[02Nov2026 09:47:38.120] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (fluid_lab): All chunks are saved",
+        "[02Nov2026 09:47:38.120] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (relief_lab): All chunks are saved",
+        "[02Nov2026 09:47:38.120] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (chaotic_lab): All chunks are saved",
+        "[02Nov2026 09:47:38.120] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved",
+        "[02Nov2026 09:47:38.120] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_v3): All chunks are saved",
+        "[02Nov2026 09:47:38.120] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_v2): All chunks are saved",
+        "[02Nov2026 09:47:38.120] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved",
+        "[02Nov2026 09:47:38.120] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands): All chunks are saved",
+        "[02Nov2026 09:47:38.120] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_v6): All chunks are saved",
+        "[02Nov2026 09:47:38.120] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved",
+        "[02Nov2026 09:47:38.120] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved"
+      ]
+    },
+    "finance-postgres": {
+      "passed": true,
+      "postgres": "16-alpine",
+      "isolation": "new synthetic schema, private SSH loopback",
+      "production_changed": false
+    },
+    "economy-e2e1": {
+      "passed": true,
+      "phases": [
+        {
+          "phase": "commit",
+          "passed": true,
+          "actualRcon": true,
+          "actualPostgres": true,
+          "actualErezIdHttps": true,
+          "productionWalletsChanged": false,
+          "sqlCommitBeforeLostReply": true
+        },
+        {
+          "phase": "resume",
+          "passed": true,
+          "actualRcon": true,
+          "actualPostgres": true,
+          "actualErezIdHttps": true,
+          "productionWalletsChanged": false,
+          "recoveredAfterColdRestart": true,
+          "lostAckAfterBothCommits": true
+        },
+        {
+          "phase": "finish",
+          "passed": true,
+          "actualRcon": true,
+          "actualPostgres": true,
+          "actualErezIdHttps": true,
+          "productionWalletsChanged": false,
+          "repeatedDeliveryNoDuplicate": true,
+          "rejectedReservationRefunded": true,
+          "finalCombinedShekels": 200,
+          "auditEntries": 2
+        }
+      ],
+      "cold_restarts": 2,
+      "actual_game_sql_https": true,
+      "production_wallets_changed": false,
+      "discord_test_messages_sent": 0,
+      "backups_created": false
+    },
+    "native": {
+      "model_parity": {
+        "models": 2641,
+        "quad_comparisons": 2018956,
+        "vertex_bits_identical": true,
+        "live_atlas_used": true
+      },
+      "heap_armor-emote": {
+        "used": 6230638592,
+        "max": 10737418240
+      },
+      "cases": [
+        {
+          "case": "Owned isolated profile",
+          "passed": true
+        },
+        {
+          "case": "Full client loaded couplesmod",
+          "passed": true
+        },
+        {
+          "case": "Full client loaded emotecraft",
+          "passed": true
+        },
+        {
+          "case": "Full client loaded playeranimator",
+          "passed": true
+        },
+        {
+          "case": "Full client loaded exposure",
+          "passed": true
+        },
+        {
+          "case": "Full client loaded lightmanscurrency",
+          "passed": true
+        },
+        {
+          "case": "Full client loaded openpartiesandclaims",
+          "passed": true
+        },
+        {
+          "case": "Full client loaded erez_social",
+          "passed": true
+        },
+        {
+          "case": "Full client loaded distanthorizons",
+          "passed": true
+        },
+        {
+          "case": "Full client loaded cpm",
+          "passed": true
+        },
+        {
+          "case": "Shekel glyph localization",
+          "passed": true
+        },
+        {
+          "case": "Registry item interstice:engineer_boots",
+          "passed": true
+        },
+        {
+          "case": "Registry item interstice:engineer_leggings",
+          "passed": true
+        },
+        {
+          "case": "Registry item interstice:engineer_chestplate",
+          "passed": true
+        },
+        {
+          "case": "Registry item interstice:engineer_helmet",
+          "passed": true
+        },
+        {
+          "case": "Real client family command packet",
+          "passed": true
+        },
+        {
+          "case": "Published model vertex and lighting parity",
+          "passed": true
+        },
+        {
+          "case": "Built-in emotes available",
+          "passed": true
+        },
+        {
+          "case": "Emote starts with engineer armor and CPM installed",
+          "passed": true
+        },
+        {
+          "case": "Actual player animation active",
+          "passed": true
+        },
+        {
+          "case": "Registry item exposure:camera",
+          "passed": true
+        },
+        {
+          "case": "Registry item exposure:color_film",
+          "passed": true
+        },
+        {
+          "case": "Exposure viewfinder activated by real use packet",
+          "passed": true
+        },
+        {
+          "case": "Film remains installed after capture",
+          "passed": true
+        },
+        {
+          "case": "Photo frame persisted on server film",
+          "passed": true
+        },
+        {
+          "case": "Registry item lightmanscurrency:portable_terminal",
+          "passed": true
+        },
+        {
+          "case": "LC terminal opens across actual client connection",
+          "passed": true
+        },
+        {
+          "case": "Iris shader state true",
+          "passed": true
+        },
+        {
+          "case": "Iris shader state false",
+          "passed": true
+        },
+        {
+          "case": "Resources reload with all social addons",
+          "passed": true
+        }
+      ],
+      "heap_viewfinder": {
+        "used": 4817158144,
+        "max": 10737418240
+      },
+      "heap_photo-capture": {
+        "used": 6253707264,
+        "max": 10737418240
+      },
+      "camera_after_capture_nbt": "{components:{\"exposure:camera_active\":1b,\"exposure:camera_film\":{components:{\"exposure:film_frames\":[{extra_data:{biome:\"minecraft:plains\",day_time:6000,dimension:\"minecraft:overworld\",focal_length:18,light_level:15,pitch:0.0f,pos:[0.0d,101.0d,2.0d],shutter_speed:\"1/60\",timestamp:1793615022L,weather:\"Clear\",yaw:-180.0f},identifier:\"SocialProbe_342\",photographer:{name:\"SocialProbe\",uuid:[I;305419896,305414708,-1842081228,1450741931]}}]},count:1,id:\"exposure:color_film\"},\"exposure:camera_id\":[I;151845025,1280199385,-1293897562,-59901314],\"exposure:camera_shutter_state\":{}},count:1,id:\"exposure:camera\"}",
+      "terminal_screen": "io.github.lightman314.lightmanscurrency.client.gui.screen.NetworkTerminalScreen",
+      "heap_terminal": {
+        "used": 8040480768,
+        "max": 10737418240
+      },
+      "heap_complementary": {
+        "used": 4567597056,
+        "max": 10737418240
+      },
+      "heap_shader-off": {
+        "used": 5662310400,
+        "max": 10737418240
+      },
+      "heap_reload": {
+        "used": 8506048512,
+        "max": 10737418240
+      },
+      "passed": true
+    }
+  },
+  "client_jars": 95,
+  "managed_files": 111,
+  "server_jars": 83,
+  "geometry_and_assets_unchanged": true,
+  "production_wallets_used_for_tests": false,
+  "discord_synthetic_posts": 0,
+  "limitations": [
+    "Capacity10 not measured",
+    "Natural long-term Survival not measured",
+    "E2E guild membership was stubbed; identity used real EREZ ID HTTPS",
+    "Native CPM loaded with armor/emote; custom Kyza model not separately revalidated",
+    "No production player transfers used during acceptance"
+  ],
+  "backups_created": false,
+  "production_discord_access": {
+    "passed": true,
+    "guild": "1389991640151621643",
+    "identity_member_bank_status": {
+      "passed": true,
+      "pack": "0.1.0-alpha.46",
+      "core": "0.7.0-preview.155-compact-vehicle-models",
+      "players": 1,
+      "privateBankProtocol": true,
+      "actualErezIdMemberRead": true,
+      "statusExistingMessageRefreshed": true,
+      "statusAddressCorrect": true,
+      "discordChatConfigured": true,
+      "discordSyntheticPosts": 0,
+      "productionWalletsChangedByProbe": false
+    },
+    "chat_permissions": {
+      "passed": true,
+      "guild": "1389991640151621643",
+      "chatChannel": "1530284750462386297",
+      "statusChannel": "1530284121622843472",
+      "statusMessage": "1544909231432400977",
+      "viewChannel": true,
+      "sendMessages": true,
+      "readHistory": true,
+      "existingMessagesReadable": 10,
+      "syntheticMessagesSent": 0,
+      "roleOrChannelPermissionsChanged": false,
+      "balancesChanged": false
+    },
+    "previous_guild_channels_and_status_message_preserved": true,
+    "minecraft_restarted": false,
+    "bot_restarted": false,
+    "wallet_or_history_migration": false,
+    "production_wallets_changed_by_probe": false,
+    "synthetic_public_messages": 0,
+    "manual_live_money_transfer_performed": false,
+    "manual_live_chat_roundtrip_performed": false
+  }
+}

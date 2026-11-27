@@ -1,0 +1,607 @@
+{
+  "passed": true,
+  "worldOpened": false,
+  "restartPerformed": false,
+  "schematicSha256": "ccbfacfbb905386aadf5a84e15bc519f63a197255dac869c846fd66b43387b70",
+  "testStage": "workshops-run-ljkyt0r2",
+  "isolatedExactWorkshop": {
+    "warm": {
+      "sha256": "d9977e9bdd2fc94d3b78f40b99109415bb99602876c9351552f049d0a66b1545",
+      "checks": 131,
+      "nativeNtm": {
+        "radarPower": 99500,
+        "radarScreenLinked": true,
+        "zirnoxEmptyAndOff": true,
+        "displayPadDryAndUnpowered": true,
+        "soliniumMuseumPropEmpty": true
+      },
+      "soyuz": {
+        "cold": false,
+        "stockCellsVerified": 1155,
+        "formTicks": 2,
+        "nativeBlockEntity": true,
+        "rocketItem": "hbm:missile_soyuz_0",
+        "modelVariant": 0,
+        "fuel": 0,
+        "oxygen": 0,
+        "power": 0,
+        "idleStable": true
+      },
+      "create": {
+        "pulses": [
+          {
+            "ticks": 362,
+            "outputTotal": 1,
+            "inputRemaining": 7
+          },
+          {
+            "ticks": 344,
+            "outputTotal": 2,
+            "inputRemaining": 6
+          }
+        ],
+        "cold": false,
+        "initialInput": 8,
+        "initialOutput": 0,
+        "beltRpm": -32.0,
+        "pressRpm": 64.0,
+        "idleStable": true,
+        "finalOutput": 2,
+        "finalInput": 6
+      }
+    },
+    "cold": {
+      "sha256": "4925ec8a4acea6116a92bd686c1e020a34fda705044b4f12ee290e3308565722",
+      "checks": 133,
+      "nativeNtm": {
+        "radarPower": 99500,
+        "radarScreenLinked": true,
+        "zirnoxEmptyAndOff": true,
+        "displayPadDryAndUnpowered": true,
+        "soliniumMuseumPropEmpty": true
+      },
+      "soyuz": {
+        "cold": true,
+        "nativeBlockEntity": true,
+        "rocketItem": "hbm:missile_soyuz_0",
+        "modelVariant": 0,
+        "fuel": 0,
+        "oxygen": 0,
+        "power": 0,
+        "idleStable": true
+      },
+      "create": {
+        "pulses": [
+          {
+            "ticks": 207,
+            "outputTotal": 3,
+            "inputRemaining": 5
+          }
+        ],
+        "cold": true,
+        "initialInput": 6,
+        "initialOutput": 2,
+        "beltRpm": -32.0,
+        "pressRpm": 64.0,
+        "idleStable": true,
+        "finalOutput": 3,
+        "finalInput": 5
+      }
+    }
+  },
+  "liveInstallation": {
+    "status": "placed",
+    "stage": "workshops",
+    "planSha256": "9e441967701a443962022eb3343da680961a6dc505523928c9ab65acc1320654",
+    "cells": 13298,
+    "chunks": 19,
+    "templates": 59,
+    "signs": 14,
+    "blockEntities": 33,
+    "worldSpawn": [
+      -208,
+      69,
+      464
+    ],
+    "marketClosed": true,
+    "pathRepairs": [
+      0,
+      []
+    ],
+    "nativeNtm": {
+      "soyuz": [
+        590,
+        75,
+        -129
+      ],
+      "rocket": "hbm:missile_soyuz_0",
+      "dryRocket": true,
+      "radarPower": 100000,
+      "reactor": [
+        562,
+        75,
+        -115
+      ],
+      "displayPad": [
+        617,
+        79,
+        -113
+      ],
+      "solinium": [
+        620,
+        81,
+        -106
+      ]
+    },
+    "createLine": {
+      "stock": 8,
+      "beltLinks": 11,
+      "motorRpm": {
+        "belt": -32,
+        "press": 64
+      }
+    },
+    "health": "healthy"
+  },
+  "liveRoutes": {
+    "passed": true,
+    "routes": {
+      "Plaza to Create": {
+        "points": 43,
+        "minBlockLight": 6
+      },
+      "Press visitor approach": {
+        "points": 12,
+        "minBlockLight": 5
+      },
+      "Raised gallery": {
+        "points": 26,
+        "minBlockLight": 7
+      },
+      "Upper court to NTM": {
+        "points": 31,
+        "minBlockLight": 8
+      },
+      "Indoor link": {
+        "points": 16,
+        "minBlockLight": 8
+      },
+      "Outdoor route to Soyuz": {
+        "points": 53,
+        "minBlockLight": 4
+      },
+      "Outdoor route to museum": {
+        "points": 17,
+        "minBlockLight": 9
+      }
+    },
+    "liveNativeExhibits": 6,
+    "publicSpawn": [
+      -208,
+      69,
+      464
+    ]
+  },
+  "nativeClientScreenshotsCaptured": true,
+  "sourceTitle": "EREZCRAFT Northern Workshops",
+  "ae2Workshop": {
+    "nativeTemplateSha256": "b37d969ac96295d34b2e7bac553f179a1400c3787fe735bd877d9c0f29c5cb19",
+    "sameUncompressedTemplateOnBothBenches": true,
+    "dedicatedModHashes": {
+      "ntm-decentralized-neoforge-1.21.1-1.0.0-beta.14.jar": "13ca8d280c492993ab7b8918d5758312e019bbb4fadfb0b8028ab0c640da1891",
+      "appliedenergistics2-19.2.18.jar": "df15a07f86ca1ca93aa66373f9d5d84dd3d4586631fceb38f4fbc85dad591e39",
+      "guideme-21.1.19.jar": "2ce254edb931c3c3cf81d69abaf8f4ce5b871bf85e64984f366bf044173bd66a",
+      "flywheel-neoforge-1.21.1-1.0.6.jar": "31dda15c205eb596d3b3449ef03f6af7363a6cd35b3da4bfe916b304f9e5337e"
+    },
+    "freshOrder": {
+      "sha256": "b52e48ac2cfbca39f3b106f3c045cfac9b113e85bbed2c72116a149adfbb18b7",
+      "indexedBurnerSurfaceCells": 7,
+      "result": {
+        "cold": false,
+        "cpuStorageBytes": 1024,
+        "linkedPhysicalGrid": true,
+        "initialCellPlanks": 12,
+        "initialGeneratorLogs": 6,
+        "initialGeneratorStoredLogs": 5,
+        "initialPrimedFuelTicks": 1200,
+        "jobsSubmitted": 1,
+        "patternStages": 2,
+        "craftingLink": "5f742836-b794-47f9-957b-c8d7d26c5f21",
+        "ticksToComplete": 185,
+        "maxShredderHe": 2805,
+        "maxPressHe": 7928,
+        "fuelTicksUsed": 185,
+        "additionalLogsLoaded": 0,
+        "terminalBriquettes": 4,
+        "cellBriquettes": 4,
+        "remainingCellPlanks": 8,
+        "finished": true
+      }
+    },
+    "coldAfterFreshOrder": {
+      "sha256": "d3bca2b1403a1c5bd7ae3541d316aaeda4a102daa3bbe62806394392e9e80d5d",
+      "indexedBurnerSurfaceCells": 7,
+      "result": {
+        "cold": true,
+        "cpuStorageBytes": 1024,
+        "linkedPhysicalGrid": true,
+        "terminalBriquettes": 4,
+        "cellBriquettes": 4,
+        "remainingCellPlanks": 8,
+        "finished": true
+      }
+    },
+    "recoveredExistingOrder": {
+      "sha256": "056e16dee129f957ebd79fcd9c5e54b349c1a1345d5d6318201f56f20c0f4379",
+      "indexedBurnerSurfaceCells": 7,
+      "result": {
+        "cold": false,
+        "cpuStorageBytes": 1024,
+        "linkedPhysicalGrid": true,
+        "jobsSubmitted": 0,
+        "recoveredCraftingLink": "40690ea3-a80e-438b-8037-f299c757d26d",
+        "recoveredExistingJob": true,
+        "ticksToComplete": 185,
+        "maxShredderHe": 10000,
+        "maxPressHe": 50000,
+        "fuelTicksUsed": 181,
+        "additionalLogsLoaded": 0,
+        "terminalBriquettes": 4,
+        "cellBriquettes": 4,
+        "remainingCellPlanks": 8,
+        "finished": true
+      }
+    },
+    "coldAfterRecovery": {
+      "sha256": "5e8038671d4f0c5bc6debeb0991571c8d580bfcece851485147bdc2fe6d0c75d",
+      "indexedBurnerSurfaceCells": 7,
+      "result": {
+        "cold": true,
+        "cpuStorageBytes": 1024,
+        "linkedPhysicalGrid": true,
+        "terminalBriquettes": 4,
+        "cellBriquettes": 4,
+        "remainingCellPlanks": 8,
+        "finished": true
+      }
+    },
+    "liveInstallation": {
+      "status": "placed",
+      "stage": "workshops_factory",
+      "planSha256": "7af84456edf0a489b1c209fef8db8328a6a8ca211b45a31cda9490a57d7f38b5",
+      "cells": 55,
+      "chunks": 2,
+      "templates": 1,
+      "signs": 0,
+      "blockEntities": 31,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "marketClosed": true,
+      "pathRepairs": [
+        0,
+        []
+      ],
+      "nativeNtm": {},
+      "createLine": {},
+      "factory": {
+        "terminal": [
+          566,
+          75,
+          -109
+        ],
+        "freshPlanks": 12,
+        "spareLogs": 5,
+        "primedLogs": 1,
+        "burnTicksRemaining": 1200,
+        "patterns": {
+          "shredderPattern": [
+            "minecraft:oak_planks",
+            "hbm:powder_sawdust"
+          ],
+          "pressPattern": [
+            "hbm:powder_sawdust",
+            "hbm:briquette_wood"
+          ]
+        },
+        "burnerOff": true
+      },
+      "health": "healthy"
+    },
+    "liveNativeChunkLoad": {
+      "passed": true,
+      "siteChunks": [
+        [
+          35,
+          -8
+        ],
+        [
+          35,
+          -7
+        ]
+      ],
+      "burner": [
+        572,
+        77,
+        -116
+      ],
+      "burnerFacadeCells": [
+        [
+          572,
+          77,
+          -115
+        ],
+        [
+          572,
+          78,
+          -116
+        ],
+        [
+          572,
+          78,
+          -115
+        ],
+        [
+          573,
+          77,
+          -116
+        ],
+        [
+          573,
+          77,
+          -115
+        ],
+        [
+          573,
+          78,
+          -116
+        ],
+        [
+          573,
+          78,
+          -115
+        ]
+      ],
+      "powerOutlet": [
+        572,
+        77,
+        -115
+      ],
+      "temporaryTicketsReleased": true,
+      "chunksUnloadedAfterVerification": true,
+      "marketClosed": true,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "health": "healthy",
+      "burnerIndexEntriesBeforeNativeChunkReload": 0
+    },
+    "liveWireRefresh": {
+      "passed": true,
+      "wire": [
+        572,
+        77,
+        -114
+      ],
+      "wireBlock": "hbm:red_wire_coated",
+      "burnerTerminalAndInputStockPreserved": true,
+      "temporaryTicketsReleased": true,
+      "marketClosed": true,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "health": "healthy"
+    },
+    "liveOrderPlaced": false,
+    "liveModHashes": {
+      "ntm-decentralized-neoforge-1.21.1-1.0.0-beta.14.jar": "13ca8d280c492993ab7b8918d5758312e019bbb4fadfb0b8028ab0c640da1891",
+      "appliedenergistics2-19.2.18.jar": "df15a07f86ca1ca93aa66373f9d5d84dd3d4586631fceb38f4fbc85dad591e39"
+    }
+  },
+  "rocketGallery": {
+    "productionPlacement": {
+      "status": "placed",
+      "stage": "workshops_rocket_gallery",
+      "planSha256": "d8c92e1ccfbd780f1738a024954088de0f17439c57604223ca629da21a2596b2",
+      "cells": 1404,
+      "chunks": 4,
+      "templates": 10,
+      "signs": 1,
+      "blockEntities": 2,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "marketClosed": true,
+      "pathRepairs": [
+        0,
+        []
+      ],
+      "nativeNtm": {},
+      "createLine": {},
+      "factory": {},
+      "rocketGallery": {
+        "pad": [
+          611,
+          79,
+          -124
+        ],
+        "item": "hbm:missile_nuclear",
+        "fuel": 0,
+        "oxidizer": 0,
+        "power": 0,
+        "signals": 0,
+        "nativeModelRecognized": true,
+        "modelVariant": 5
+      },
+      "health": "healthy"
+    },
+    "productionFollowup": {
+      "passed": true,
+      "pad": [
+        611,
+        79,
+        -124
+      ],
+      "clearApproach": [
+        [
+          613,
+          79,
+          -115
+        ],
+        [
+          613,
+          79,
+          -116
+        ],
+        [
+          613,
+          79,
+          -117
+        ],
+        [
+          613,
+          79,
+          -118
+        ],
+        [
+          613,
+          79,
+          -119
+        ],
+        [
+          614,
+          79,
+          -119
+        ]
+      ],
+      "nativeIndexedFacadeCells": 80,
+      "previousRadarAndAbmVerified": true,
+      "temporaryTicketsReleased": true,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "marketClosed": true,
+      "health": "healthy"
+    },
+    "nativeTemplateSha256": "e2ffdfbaafaec632c0deb456bb3161adad8042d9752f7cb0bcecd8c1cf422ffd",
+    "nativeClientCapture": {
+      "sourceTestWorld": "workshops-run-ljkyt0r2",
+      "liveServerCapture": false,
+      "confirmedExactLivePlanSha256": "d8c92e1ccfbd780f1738a024954088de0f17439c57604223ca629da21a2596b2",
+      "frames": {
+        "workshops-soyuz-full-native.png": "674fb25e37adc5b75352a79a2af3491a8374eb8be79b8e49828ca8a905b8b37c",
+        "workshops-rocket-yard-native.png": "b209e5aab5b981a71206c595d828987b77af035fd133413eb250632063f71bcd"
+      }
+    }
+  },
+  "mekanismExhibit": {
+    "productionPlacement": {
+      "status": "placed",
+      "stage": "workshops_mekanism",
+      "planSha256": "97bbb05a78378968fccc7eeb76587d626d908dc3e1942e41a9c6a86f75ea6750",
+      "cells": 7,
+      "chunks": 2,
+      "templates": 1,
+      "signs": 2,
+      "blockEntities": 6,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "marketClosed": true,
+      "pathRepairs": [
+        0,
+        []
+      ],
+      "nativeNtm": {},
+      "createLine": {},
+      "factory": {},
+      "rocketGallery": {},
+      "mekanismBench": {
+        "factory": [
+          575,
+          75,
+          -101
+        ],
+        "button": [
+          574,
+          75,
+          -100
+        ],
+        "output": [
+          575,
+          75,
+          -102
+        ],
+        "freshOre": 4,
+        "finiteStoredEnergy": 4000000,
+        "approachChecked": 12
+      },
+      "health": "healthy"
+    },
+    "warm": {
+      "sampleSha256": "f5084dc67da36d1e2500823b03b93cdfdabe354129fe9c318ac3b249f6ba70d6",
+      "cold": false,
+      "pulses": [
+        {
+          "ticksToBarrel": 29,
+          "remainingOre": 3,
+          "totalDust": 2
+        },
+        {
+          "ticksToBarrel": 31,
+          "remainingOre": 2,
+          "totalDust": 4
+        }
+      ],
+      "factoryEnergy": 900000,
+      "cubeEnergy": 3080000,
+      "passed": true,
+      "templateSha256": "547eab5f0427e2da7662f027b70361a6481a747974f44bb2f04630f4ed61f289",
+      "mekanismSha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+      "gracefulStop": true,
+      "exitCode": 0,
+      "network": "127.0.0.1"
+    },
+    "cold": {
+      "sampleSha256": "83f2cc018d36ed52166ab13daa98d8d63154869c91df075b2850fa48860cd04d",
+      "cold": true,
+      "pulses": [
+        {
+          "ticksToBarrel": 33,
+          "remainingOre": 1,
+          "totalDust": 6
+        }
+      ],
+      "factoryEnergy": 900000,
+      "cubeEnergy": 3070000,
+      "passed": true,
+      "templateSha256": "547eab5f0427e2da7662f027b70361a6481a747974f44bb2f04630f4ed61f289",
+      "mekanismSha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+      "gracefulStop": true,
+      "exitCode": 0,
+      "network": "127.0.0.1"
+    }
+  },
+  "clientCapture": {
+    "sourceTestWorld": "workshops-run-ljkyt0r2",
+    "liveServerCapture": false,
+    "frames": {
+      "workshops-create-native.png": "36080493830890b783be32b6020cb63afcf03dc7520e8e45fd7f669e0488f8c2",
+      "workshops-reactor-native.png": "155c217c8ed548a2c0a0f4c568672fe7d4db91f5d5f4418bf5ebbf09a4ca46c4",
+      "workshops-soyuz-native.png": "494debca0f4b5266368c996288b554536db3ee5cd42bca807bc8c80b446b1c2e",
+      "workshops-radar-native.png": "9a8ed8831a7f903bd385d5ff2b33ca3b5ee1a32a08f9c849769f1aee9752ff3f"
+    }
+  }
+}

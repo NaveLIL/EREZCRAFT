@@ -1,0 +1,103 @@
+{
+  "pack_version": "0.1.0-alpha.53",
+  "sequence": 53,
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.252",
+  "addons": [
+    {
+      "project": "polymorph",
+      "version": "1.1.0+1.21.1",
+      "version_id": "VEburL70",
+      "name": "polymorph-neoforge-1.1.0-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/VEburL70/polymorph-neoforge-1.1.0%2B1.21.1.jar",
+      "sha256": "bec8118978adeb052de9c4eaf9a595830621d82515a764f32f9c8a4dd52ab94b",
+      "bytes": 174972,
+      "dependencies": [],
+      "license": "LGPL-3.0-only",
+      "side": "both",
+      "unmodified_upstream_jar": true
+    },
+    {
+      "project": "shulkerboxtooltip",
+      "version": "5.1.9+1.21.1-neoforge",
+      "version_id": "IuqNIoAi",
+      "name": "shulkerboxtooltip-neoforge-5.1.9-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/IuqNIoAi/shulkerboxtooltip-neoforge-5.1.9%2B1.21.1.jar",
+      "sha256": "36c6ab0fd4b6e684e2d554c67d783067dced9906cfd2b75cae56dd9ede53407a",
+      "bytes": 381204,
+      "dependencies": [],
+      "license": "MIT",
+      "side": "client",
+      "unmodified_upstream_jar": true
+    },
+    {
+      "project": "chat-heads",
+      "version": "0.15.7",
+      "version_id": "ZPylso9i",
+      "name": "chat_heads-0.15.7-neoforge-1.21.jar",
+      "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/ZPylso9i/chat_heads-0.15.7-neoforge-1.21.jar",
+      "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391",
+      "bytes": 91948,
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "9s6osm5g",
+          "file_name": null,
+          "dependency_type": "optional"
+        }
+      ],
+      "license": "MPL-2.0",
+      "side": "client",
+      "unmodified_upstream_jar": true
+    },
+    {
+      "project": "odyssey-quests",
+      "version": "2.0.3",
+      "version_id": "DYaRmc9w",
+      "name": "heracles-neoforge-1.21.1-2.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/lo90fZoB/versions/DYaRmc9w/heracles-neoforge-1.21.1-2.0.3.jar",
+      "sha256": "2b720c56b0628caf9de4a094a9b930124700fa9174c3b441c06df9f1eee08c6b",
+      "bytes": 2297249,
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "G1hIVOrD",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "license": "MIT",
+      "side": "both",
+      "unmodified_upstream_jar": true
+    }
+  ],
+  "quest_loader": "Heracles (Odyssey Quests)",
+  "replacement_for": "FTB Quests; owner approved custom-launcher-compatible alternative",
+  "quest_count": 14,
+  "individual_progress": true,
+  "rewards": false,
+  "default_key": "F10",
+  "ui_sha256": "6a537ef20e84cb964a83c211c6de22c8a812793fb163ee5e01f56a37763f259d",
+  "managed_config": [
+    "config/erezcraft-notices/comfort.txt",
+    "config/heracles/groups.txt",
+    "config/heracles/tutorial.html",
+    "config/heracles/quests/erez_chat.json",
+    "config/heracles/quests/erez_claims.json",
+    "config/heracles/quests/erez_cogwheel.json",
+    "config/heracles/quests/erez_create_start.json",
+    "config/heracles/quests/erez_dose.json",
+    "config/heracles/quests/erez_geiger.json",
+    "config/heracles/quests/erez_millstone.json",
+    "config/heracles/quests/erez_ntm_intro.json",
+    "config/heracles/quests/erez_press.json",
+    "config/heracles/quests/erez_reactor.json",
+    "config/heracles/quests/erez_recipes.json",
+    "config/heracles/quests/erez_storage.json",
+    "config/heracles/quests/erez_transport.json",
+    "config/heracles/quests/erez_welcome.json"
+  ],
+  "upstream_heracles_client_bug": "https://github.com/terrarium-earth/Heracles/issues/292",
+  "native_test": "tools/comfort53/NativeCheck.java",
+  "dedicated_test": "tools/comfort53/ServerCheck.java"
+}

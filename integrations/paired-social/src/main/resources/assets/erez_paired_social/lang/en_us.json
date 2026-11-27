@@ -1,0 +1,13 @@
+{
+  "erez_paired_social.request.hug": "%s wants to hug you.",
+  "erez_paired_social.request.kiss": "%s wants to kiss you.",
+  "erez_paired_social.accept": "[Accept]",
+  "erez_paired_social.deny": "[Decline]",
+  "erez_paired_social.sent": "Invitation sent to %s.",
+  "erez_paired_social.declined": "%s declined the invitation.",
+  "erez_paired_social.denied": "Invitation declined.",
+  "erez_paired_social.pending": "This player already has an invitation.",
+  "erez_paired_social.missing": "The invitation is missing or has expired.",
+  "erez_paired_social.unknown": "Available animations are hug and kiss.",
+  "erez_paired_social.nearby": "Stand near each other on open, level ground."
+}

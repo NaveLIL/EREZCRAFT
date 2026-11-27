@@ -1,0 +1,278 @@
+{
+  "schema": 1,
+  "sequence": 46,
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.252",
+  "base_sequence": 45,
+  "core": {
+    "version": "0.7.0-preview.155-compact-vehicle-models",
+    "sha256": "618a6e678051a4c48129b52899ff641c7342d3f17730a137233632506e3f896a",
+    "base_sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de"
+  },
+  "social": {
+    "version": "0.1.0",
+    "sha256": "41c8f06ead7a80cd9918754cf3c9149bc2af1e412aa4e62282e02c8d77d210e0"
+  },
+  "mods": [
+    {
+      "project": "couples-mod",
+      "project_id": "lmaKgtxP",
+      "version_id": "o6nyqdS5",
+      "version": "1.0.3",
+      "channel": "release",
+      "filename": "couplesmod-1.0.3.jar",
+      "installed_filename": "couplesmod-1.0.3.jar",
+      "bytes": 159739,
+      "download_url": "https://cdn.modrinth.com/data/lmaKgtxP/versions/o6nyqdS5/couplesmod-1.0.3.jar",
+      "sha512": "19e3a8a8fe0128688d886cfb063cb6d3e9fc3fbbb90be72b387e08ee0c002c6046b3b1c7cf4e4808671d740ec37db2e637cb4bd9aea3a02a26d16b30f0edb4f3",
+      "sha256": "d6b7c0eb646145052d02300702546d4b4da8795aca87aee0ef86472425467945",
+      "mod_ids": [
+        "couplesmod"
+      ],
+      "dependencies": {
+        "couplesmod": [
+          {
+            "modId": "neoforge",
+            "type": "required",
+            "versionRange": "[21.1.233,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "type": "required",
+            "versionRange": "[1.21.1]",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [],
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": null
+      },
+      "source": null
+    },
+    {
+      "project": "emotecraft",
+      "project_id": "pZ2wrerK",
+      "version_id": "fu6N0NgM",
+      "version": "2.4.12+1.21.1-forge",
+      "channel": "release",
+      "filename": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+      "installed_filename": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+      "bytes": 861829,
+      "download_url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+      "sha512": "b9e59249f1fd2ad33c042561bdcebad74b3c1c82de86e4e11d0066e500c0c231ddf79487685367b47386370c8f7c763138ab5ba3f84d03e3b87667ecd2576dd1",
+      "sha256": "8cff63e900acd55bb39d41978cc2a70a974e326e2038c30ff20ccfde4c953a43",
+      "mod_ids": [
+        "emotecraft"
+      ],
+      "dependencies": {
+        "emotecraft": [
+          {
+            "modId": "playeranimator",
+            "mandatory": true,
+            "type": "required",
+            "versionRange": "[2.0.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [
+        {
+          "version_id": null,
+          "project_id": "aRnIEV0F",
+          "file_name": null,
+          "dependency_type": "embedded"
+        },
+        {
+          "version_id": null,
+          "project_id": "gedNE4y2",
+          "file_name": null,
+          "dependency_type": "embedded"
+        }
+      ],
+      "license": {
+        "id": "GPL-3.0-or-later",
+        "name": "GNU General Public License v3.0 or later",
+        "url": null
+      },
+      "source": "https://github.com/KosmX/emotes"
+    },
+    {
+      "project": "exposure",
+      "project_id": "hB899VmG",
+      "version_id": "iBvaR6AK",
+      "version": "1.9.19",
+      "channel": "release",
+      "filename": "exposure-neoforge-1.21.1-1.9.19.jar",
+      "installed_filename": "exposure-neoforge-1.21.1-1.9.19.jar",
+      "bytes": 2206392,
+      "download_url": "https://cdn.modrinth.com/data/hB899VmG/versions/iBvaR6AK/exposure-neoforge-1.21.1-1.9.19.jar",
+      "sha512": "b6b18638d61196c3b579dcb5cd977b125586c848822ffa3bb247b3d34dc019e3ca53629303cbb57c0875f7e29be30ae036e81d90dd8feb5dd87090b2b81c08b7",
+      "sha256": "c3579a314f77a9368c8312a1ace1dc8d510590869f7589b8ab3df24c42adca2f",
+      "mod_ids": [
+        "exposure"
+      ],
+      "dependencies": {
+        "exposure": [
+          {
+            "modId": "neoforge",
+            "required": true,
+            "versionRange": "[21,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "type": "required",
+            "versionRange": "[1.21,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "create",
+            "type": "optional",
+            "reason": "Exposure 1.9.12+ needs Create 6.0.7+ for sequenced film developing recipes to work. Downgrade Exposure if you want to use older Create versions.",
+            "versionRange": "[6.0.7,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [
+        {
+          "version_id": null,
+          "project_id": "u6dRKJwZ",
+          "file_name": null,
+          "dependency_type": "optional"
+        }
+      ],
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": null
+      },
+      "source": "https://github.com/mortuusars/Exposure"
+    },
+    {
+      "project": "lightmans-currency",
+      "project_id": "wvMc8AJt",
+      "version_id": "XMHRtEIk",
+      "version": "1.21-2.3.0.6",
+      "channel": "release",
+      "filename": "lightmanscurrency-1.21-2.3.0.6.jar",
+      "installed_filename": "lightmanscurrency-1.21-2.3.0.6.jar",
+      "bytes": 8073221,
+      "download_url": "https://cdn.modrinth.com/data/wvMc8AJt/versions/XMHRtEIk/lightmanscurrency-1.21-2.3.0.6.jar",
+      "sha512": "47ed278271e852ce76cee225b3c8dd762fce4c5a26c4351e449d5553578cd416c056627423597a9cac89228a240c2addf91748d2c5134b902d7da12e41e292a8",
+      "sha256": "eab499cef7a837020e16ce61493ff07d15fd5b43e54e18a77bfa6c4ffcea05f4",
+      "mod_ids": [
+        "lightmanscurrency"
+      ],
+      "dependencies": {
+        "lightmanscurrency": [
+          {
+            "modId": "neoforge",
+            "mandatory": true,
+            "versionRange": "[21.1.197,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.21.1,1.21.2)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [
+        {
+          "version_id": null,
+          "project_id": "vvuO3ImH",
+          "file_name": null,
+          "dependency_type": "optional"
+        },
+        {
+          "version_id": null,
+          "project_id": "nU0bVIaL",
+          "file_name": null,
+          "dependency_type": "optional"
+        }
+      ],
+      "license": {
+        "id": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": null
+      },
+      "source": "https://github.com/Lightman314/LightmansCurrency"
+    },
+    {
+      "project": "open-parties-and-claims",
+      "project_id": "gF3BGWvG",
+      "version_id": "yWmXD7GW",
+      "version": "neoforge-1.21.1-0.33.0",
+      "channel": "beta",
+      "filename": "open-parties-and-claims-neoforge-1.21.1-0.33.0.jar",
+      "installed_filename": "open-parties-and-claims-neoforge-1.21.1-0.33.0.jar",
+      "bytes": 1903256,
+      "download_url": "https://cdn.modrinth.com/data/gF3BGWvG/versions/yWmXD7GW/open-parties-and-claims-neoforge-1.21.1-0.33.0.jar",
+      "sha512": "646fd9796ef2dfd1132e22aacf1a417639233d90fb7eb862a718badfed955d54714c88327b7ddc651f98cd5b7d2a80e8c91233d2232680d4998fdd10ef392ffb",
+      "sha256": "77eadbbb7cbd7298d9a99070ebde552b765dd91bdad5054c9f845a17d2931765",
+      "mod_ids": [
+        "openpartiesandclaims"
+      ],
+      "dependencies": {
+        "openpartiesandclaims": [
+          {
+            "modId": "neoforge",
+            "type": "required",
+            "versionRange": "[21.0.0-beta, 21.2)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "type": "required",
+            "versionRange": "[1.21, 1.21.1]",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "create",
+            "type": "optional",
+            "versionRange": "[6.0.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "project_dependencies": [],
+      "license": {
+        "id": "LGPL-3.0-only",
+        "name": "GNU Lesser General Public License v3.0 only",
+        "url": null
+      },
+      "source": "https://github.com/thexaero/open-parties-and-claims"
+    }
+  ],
+  "managed_configs": [
+    "couplesmod-common.toml",
+    "erez-social.json",
+    "lightmanscurrency-common.txt",
+    "lightmanscurrency-server.txt",
+    "openpartiesandclaims-server.toml",
+    "lightmanscurrency/MasterCoinList.json"
+  ],
+  "client_jars": 95,
+  "server_jars": 83,
+  "game_release_passed": true,
+  "discord_bridge_ready": true,
+  "acceptance": "docs/verification/SOCIAL_ECONOMY_ACCEPTANCE.json"
+}

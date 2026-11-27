@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "productionChanged": false,
+  "actualClientTested": false,
+  "gracefulStop": true,
+  "terrain": {
+    "x": [
+      400,
+      668
+    ],
+    "z": [
+      -126,
+      -16
+    ],
+    "columns": 29859,
+    "source": "Persisted overworld heights and surface water, reconstructed in a disposable flat world",
+    "productionViewDistanceChunks": 8
+  },
+  "gate": {
+    "anchor": [
+      649,
+      72,
+      -56
+    ],
+    "roadSurfaceY": 74,
+    "clockwiseRotation": 90
+  },
+  "artifacts": {
+    "neoForgeVersion": "21.1.252",
+    "modSha256": {
+      "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+      "worldedit-mod-7.3.8.jar": "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca",
+      "erez-worldedit-compat-0.2.0.jar": "c2c1de93bc240c08b8a8e91367700967760b17dfa2d74afde63ee83a1e7c0da1"
+    },
+    "runtimeInventorySha256": "2d082d92a204ab12f04596f71cea989283d8940d2b78db35cde74b5e20c0c51e",
+    "schematicSha256": "1fb26216a1da846cabd670dd858ee87f569ab9f766c878c17cffdffefb431f8c",
+    "terrainSha256": "a900044edbaf7f7d1d23fd6b7eb5d118adedcc45a3e2cc83b32dcf2dfb15e82d"
+  },
+  "dedicated": {
+    "fixtureFoundationBlocksBelowGate": 5594,
+    "fixtureCutBlocksInGateFootprint": 150,
+    "surfaceColumns": 29859,
+    "verifiedSchematicBlocks": 25495,
+    "passed": true,
+    "checks": [
+      "owned flat-world base y=45",
+      "all surveyed columns represented with generated terrain",
+      "Sponge v3 origin preserved by WorldEdit",
+      "every non-air schematic block placed at the rotated coordinates",
+      "all 3025 cells of the 11×11 straight passage empty over 25 continuous rows",
+      "gate overlaps curved wall at Z=-80 in 12 solid columns",
+      "gate overlaps curved wall at Z=-32 in 12 solid columns",
+      "continuous graded road with two stair strips",
+      "plaza approach in sight from first arrival",
+      "raised plaza obstructs direct water view from gate height",
+      "clear view of harbour water from seaward plaza edge",
+      "clear view of berth's upper envelope from plaza, before quay is built",
+      "water surface preserved at basin target",
+      "fixture player now has ordinary survival permissions"
+    ],
+    "commands": [
+      "//schem load east-gate",
+      "//rotate 90",
+      "The clipboard copy has been rotated.",
+      "east-gate loaded. Paste it with //paste",
+      "//paste -a",
+      "The clipboard has been pasted at (649, 72, -56)",
+      "25495 blocks affected",
+      "0 biomes affected",
+      "0 entities affected"
+    ],
+    "views": {
+      "arrivalToPlaza": {
+        "visibleInBlocks": true,
+        "horizontalBlocks": 98.0
+      },
+      "arrivalToWater": {
+        "visibleInBlocks": false,
+        "horizontalBlocks": 188.0,
+        "blockedBy": "598, 73, -56"
+      },
+      "forecourtToWater": {
+        "visibleInBlocks": true,
+        "horizontalBlocks": 51.0
+      },
+      "forecourtToBerthEnvelope": {
+        "visibleInBlocks": true,
+        "horizontalBlocks": 82.09750300709517
+      }
+    }
+  },
+  "persistedRegion": {
+    "matchedSavedBlocks": 25495,
+    "clearPassageCells": 3025,
+    "passed": true
+  }
+}

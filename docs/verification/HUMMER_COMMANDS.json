@@ -1,0 +1,66 @@
+{
+  "core": {
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\hummer-command-fix\\interstice-0.7.0-preview.147-hummer-commands-1e2d540f2e.jar",
+    "sha256": "1e2d540f2e5a57f8b282f3b824837f5c46de20079a109939a84fe9370275a6cf",
+    "version": "0.7.0-preview.147-hummer-commands",
+    "base_sha256": "2b01d441aef30497d331dd585eca22b3755219e03c79b821537e9bca4b291884",
+    "base_jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\hummer-r1\\interstice-0.7.0-preview.146-hummer-r1-2b01d441ae.jar",
+    "changed": [
+      "META-INF/neoforge.mods.toml",
+      "pro/erez/interstice/vehicle/HummerBlueprintItem.class",
+      "pro/erez/interstice/vehicle/VehicleCommands.class"
+    ],
+    "all_resources_registrations_and_network_byte_identical": true,
+    "server_only": true
+  },
+  "probe": {
+    "passed": true,
+    "state": "exited",
+    "report": {
+      "passed": true,
+      "nearby_spawn": true,
+      "coordinate_spawn": true,
+      "admin_permission": true,
+      "ownership": true,
+      "blocked_and_duplicate_rejected": true,
+      "terrain_preserved": true,
+      "snapshot_type": true,
+      "created_count": 2,
+      "owner_world_used": false
+    },
+    "dh_loaded": true,
+    "errors": []
+  },
+  "server": {
+    "passed": true,
+    "health": "healthy",
+    "running": true,
+    "errors": [],
+    "started_at": "2026-10-31T18:50:22.370468008Z",
+    "previously_loaded_fleet": 0,
+    "currently_loaded_fleet": 0,
+    "mod_version": "0.7.0-preview.147-hummer-commands",
+    "client_update_required": false,
+    "jar_sha256": "1e2d540f2e5a57f8b282f3b824837f5c46de20079a109939a84fe9370275a6cf",
+    "server_jars": 69,
+    "other_server_jars_unchanged": 68,
+    "dh_loaded": true,
+    "old_vehicles_preserved": 0,
+    "settings_auth_ops_preserved": true,
+    "players": "There are 0 of a max of 10 players online:",
+    "tps": "Overworld: 20.000 TPS (0.672 ms/tick)\nThe End: 20.000 TPS (0.181 ms/tick)\ninterstice:fluid_lab: 20.000 TPS (0.127 ms/tick)\ninterstice:islands_v3: 20.000 TPS (0.119 ms/tick)\ninterstice:islands_v4: 20.000 TPS (0.118 ms/tick)\ninterstice:chaotic_lab: 20.000 TPS (0.142 ms/tick)\ninterstice:islands_v2: 20.000 TPS (0.116 ms/tick)\ninterstice:relief_lab: 20.000 TPS (0.127 ms/tick)\ninterstice:islands_tall: 20.000 TPS (0.129 ms/tick)\nThe Nether: 20.000 TPS (0.115 ms/tick)\ninterstice:islands: 20.000 TPS (0.117 ms/tick)\ninterstice:islands_v5: 20.000 TPS (0.116 ms/tick)\ninterstice:islands_v6: 20.000 TPS (0.116 ms/tick)\nSpatial Storage: 20.000 TPS (0.123 ms/tick)\nOverall: 20.000 TPS (2.418 ms/tick)",
+    "worlds_replaced": false,
+    "backups_created": false
+  },
+  "command": {
+    "help": "/erezvehicle admin spawn hummer [<at>] [<owner>]",
+    "players": "There are 0 of a max of 10 players online:"
+  },
+  "passed": true,
+  "client_sequence": 42,
+  "client_core": 146,
+  "server_core": 147,
+  "client_catalog_changed": false,
+  "owner_world_used_in_test": false,
+  "main_world_saved": true
+}

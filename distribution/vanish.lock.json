@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "mod_id": "erez_vanish",
+  "version": "0.1.0",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.252",
+  "side": "server",
+  "filename": "erez-vanish-0.1.0.jar",
+  "bytes": 52430,
+  "sha256": "0644e23900590345fa7b205b7b4fe6918764c75e351136c065baf39682a94580",
+  "gradle_task": "vanishJar",
+  "license": "Apache-2.0",
+  "client_release": "alpha.63"
+}

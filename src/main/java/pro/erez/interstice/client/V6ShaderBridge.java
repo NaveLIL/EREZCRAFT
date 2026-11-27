@@ -21,6 +21,9 @@ public final class V6ShaderBridge {
     }
 
     public static Object programSet(Object pack, Object dimension, Object original) {
+        // Colorwheel probes shader support before Iris has selected a world.
+        // A probe must neither adapt sources nor reset the active V6 pipeline.
+        if (dimension == null) return original;
         adaptedPipeline = false;
         if (!dimension.toString().equals("interstice:islands_v6")) return original;
         try {

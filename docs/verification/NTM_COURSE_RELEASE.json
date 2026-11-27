@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-24",
+  "release": "alpha.63",
+  "base": "alpha.62",
+  "published": true,
+  "ntmVersion": "1.0.0-beta.14",
+  "courseJarSha256": "47778e301fe6728edda1d340396bd76d55e2d14c3a44f87d8a41eaee97c19a88",
+  "publicManifestSha256": "bb6bd9e0022fb15ee3acc904612e570dbe4780eea6149b6539d90738029c2a13",
+  "course": {
+    "chapters": 15,
+    "quests": 121,
+    "recipes": 5942,
+    "faq": 229,
+    "diagrams": 47,
+    "armoryItems": 187
+  },
+  "verification": {
+    "nativeQuestCardsPerScale": [
+      121,
+      121
+    ],
+    "newQuestsCompletedAsPlayer": 9,
+    "renderComparisons": 44,
+    "previousHeraclesTaskIdsPreserved": 72,
+    "productionJarCount": 100,
+    "playersAtRestart": 0,
+    "liveLauncherFilesChecked": 273,
+    "publicStatusPings": 3
+  },
+  "scope": "The new chapter was completed as a player. A continuous survival playthrough of the entire course from a fresh world is still open.",
+  "evidence": {
+    "registry": "../../.verification/ntm-course-book-audit/data-28.json",
+    "dedicated": "../../.verification/ntm-course-workshop/run-ugsi0jya/proof.json",
+    "clientOnlyDiff": "../../.verification/ntm-course-book-audit/27-to-28.json",
+    "native": "../../.verification/ntm-course-catalogue-native/native-5/proof.json",
+    "render": "../../.verification/ntm-course-catalogue-native/native-5/render-comparison.json",
+    "keys": "../../.verification/ntm-course-book-audit/62-to-63-progress-keys.json",
+    "candidate": "../../.verification/ntm-course-catalogue-native/native-5/candidate.json",
+    "installer": "../../.verification/today-release63/delivery63.json",
+    "production": "../../.verification/today-release63/server63.json",
+    "catalog": "../../.verification/today-release63/published63.json",
+    "liveInstaller": "../../.verification/today-release63/delivery63-live.json",
+    "minecraftStatus": "../../.verification/today-release63/public-tcp63.json"
+  }
+}

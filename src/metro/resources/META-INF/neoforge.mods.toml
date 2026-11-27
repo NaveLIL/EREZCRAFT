@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Apache-2.0"
+
+[[mods]]
+modId="erez_metro"
+version="0.1.2"
+displayName="EREZCRAFT Metro"
+displayTest="IGNORE_ALL_VERSION"
+description='''Native Create passenger trains for the Lower Sea and Overworld. Uses blocks and seats already in the modpack.'''
+
+[[dependencies.erez_metro]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.erez_metro]]
+modId="create"
+type="required"
+versionRange="[6.0.10,6.1)"
+ordering="AFTER"
+side="SERVER"
+
+[[dependencies.erez_metro]]
+modId="erez_expedition_port"
+type="required"
+versionRange="[0.1.0,0.2)"
+ordering="AFTER"
+side="SERVER"

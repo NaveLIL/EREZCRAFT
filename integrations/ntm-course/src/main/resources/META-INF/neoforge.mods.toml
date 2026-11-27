@@ -1,0 +1,41 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Apache-2.0"
+
+[[mods]]
+modId="erez_ntm"
+version="0.1.0"
+displayName="EREZ NTM Course"
+authors="EREZ Dev"
+description="Russian NTM progression, machine milestones and an in-game recipe reference for EREZCRAFT."
+
+[[dependencies.erez_ntm]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.erez_ntm]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.252,21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.erez_ntm]]
+modId="hbm"
+type="required"
+versionRange="[1.0.0-beta.14]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.erez_ntm]]
+modId="heracles"
+type="required"
+versionRange="[2.0.3]"
+ordering="AFTER"
+side="CLIENT"
+
+[[mixins]]
+config="erez-ntm-course.mixins.json"

@@ -30,7 +30,7 @@ public final class EitanController extends BlockEntity {
     private final Map<UUID,Boarding> boarding=new HashMap<>();
     private final EitanWheelEntity[] wheels=new EitanWheelEntity[8];
     public EitanWheelEntity wheel(int slot){var w=wheels[slot];if(w!=null&&!w.isRemoved()&&w.getLevel()==level)return w;return wheels[slot]=level.getBlockEntity(origin().offset(EitanData.MOUNTS.get(slot).pos())) instanceof EitanWheelEntity e?e:null;}
-    private final Map<Integer,EitanSeatEntity> seatActors=new HashMap<>();private int[] collisionCache;private boolean rideActive,seatDirty;
+    private final Map<Integer,EitanSeatEntity> seatActors=new HashMap<>();private volatile int[] collisionCache=new int[EitanData.GROUPS.size()];private boolean rideActive,seatDirty;
     private int forward,turn,ticks;private boolean brakePedal,boost,parking=true;
     private long lastInput=-1000,lastSpeedTick=-1;private Vector3d lastPosition;
     private int[] lastCollision=new int[EitanData.GROUPS.size()];
@@ -52,11 +52,13 @@ public final class EitanController extends BlockEntity {
     public boolean parking(){return parking;}
     public boolean powered(){return engine&&fuelTicks>0;}
     public void input(ServerPlayer p,int f,int t,boolean braking,boolean sprint){if(!pilot(p)||!VehicleAccess.require(p,this)||f< -1||f>1||t< -1||t>1)return;forward=f;turn=t;brakePedal=braking;boost=sprint;lastInput=level.getGameTime();if(f!=0&&fuelTicks>0){engine=true;parking=false;}}
-    public int[] collisionStates(){if(collisionCache!=null)return collisionCache;var result=new int[EitanData.GROUPS.size()];int n=EitanData.STEPS;
+    public int[] collisionStates(){return collisionCache;}
+    /** Read-only snapshots keep asynchronous mesh workers away from mutable animation arrays. */
+    private void publishCollisionStates(){var result=new int[EitanData.GROUPS.size()];int n=EitanData.STEPS;
         if(progress[0]>.0001||target[0]>.0001){int v=EitanDynamics.pose(progress[0],target[0],n);result[0]=v<=n?v:2*n+1+v-(n+1);}
         else if(progress[1]>.0001||target[1]>.0001){int v=EitanDynamics.pose(progress[1],target[1],n);result[0]=v<=n?(v==0?0:n+v):3*n+1+v-(n+1);}
         for(int i=1;i<result.length;i++)result[i]=EitanDynamics.pose(progress[i+1],target[i+1],n);
-        return collisionCache=result;
+        if(!Arrays.equals(result,collisionCache))collisionCache=result;
     }
     private boolean occupiedSweep(int channel){int group=channel<2?0:channel-1;var area=worldBounds(EitanData.GROUPS.get(group).sweep()).deflate(.005);return !level.getEntitiesOfClass(LivingEntity.class,area,Entity::isAlive).isEmpty();}
     public boolean mechanism(Player player,int channel,boolean open){if(channel<0||channel>=target.length||!nearby(player)||!VehicleAccess.require(player,this))return false;
@@ -64,7 +66,7 @@ public final class EitanController extends BlockEntity {
         if(open&&channel==0&&(progress[1]>.001||target[1]>.001)||open&&channel==1&&(progress[0]>.001||target[0]>.001)){message(player,"interstice.eitan.close_rear_first");return false;}
         if(channel>=6){var id=EitanData.CHANNELS.get(channel);var seat=EitanData.SEATS.stream().filter(s->s.id().equals(id)).findFirst().orElseThrow();if(seatOccupied(seat.index())){message(player,"interstice.eitan.seat_occupied");return false;}}
         if(occupiedSweep(channel)){message(player,"interstice.eitan.access_blocked");return false;}
-        target[channel]=open?1:0;collisionCache=null;setChanged();sync();return true;
+        target[channel]=open?1:0;publishCollisionStates();setChanged();sync();return true;
     }
     public void action(ServerPlayer p,int action,int index){if(!nearby(p)||action!=3&&!VehicleAccess.require(p,this))return;boolean crew=p.getVehicle() instanceof EitanSeatEntity s&&s.matches(this)&&s.seatIndex()<3;
         if((action==0||action==1||action==4||action==7)&&!crew){message(p,"interstice.eitan.front_seat_required");return;}
@@ -97,13 +99,14 @@ public final class EitanController extends BlockEntity {
     }
     public boolean fuelClick(Player p,ItemStack stack,Vec3 at){var point=at.subtract(origin().getX(),origin().getY(),origin().getZ());if(point.z> -1.1||point.z< -4.1||point.y<.5||point.x<.15)return false;int burn=stack.getBurnTime(null);if(burn<=0)return false;if(level.isClientSide)return true;if(!nearby(p)||!VehicleAccess.require(p,this))return false;int count=p.isShiftKeyDown()?stack.getCount():1;count=Math.min(count,Math.max(0,(240000-fuelTicks)/burn));if(count<=0)return true;fuelTicks+=count*burn;if(!p.isCreative())stack.shrink(count);setChanged();sync();return true;}
     private static void message(Player p,String key){p.displayClientMessage(net.minecraft.network.chat.Component.translatable(key),true);}
-    public void tick(){long perf=level.isClientSide?0:VehicleMetrics.begin();if(!accessRegistered&&body()!=null&&!level.isClientSide){VehicleAccess.register(this);accessRegistered=true;}ticks++;System.arraycopy(progress,0,previous,0,progress.length);for(int i=0;i<progress.length;i++){
+    public void tick(){long perf=level.isClientSide?0:VehicleMetrics.begin();if(!accessRegistered&&body()!=null&&!level.isClientSide){VehicleAccess.register(this);accessRegistered=true;}ticks++;System.arraycopy(progress,0,previous,0,progress.length);boolean collisionMoving=false;for(int i=0;i<progress.length;i++){
             boolean moving=Math.abs(progress[i]-target[i])>.001;
             if(moving&&level.isClientSide&&(blockedMask&(1<<i))!=0)continue;
-            if(moving)collisionCache=null;
+            collisionMoving|=moving;
             if(moving&&!level.isClientSide&&occupiedSweep(i)){blockedMask|=1<<i;continue;}
             blockedMask&=~(1<<i);progress[i]=EitanDynamics.approach(progress[i],target[i],i<2?.025f:.04f);
         }
+        if(collisionMoving)publishCollisionStates();
         var body=body();if(body!=null){var point=world(0,1,0);long now=level.getGameTime();rideActive=lastPosition==null||lastPosition.distanceSquared(point.x,point.y,point.z)>1e-6;if(lastPosition!=null&&now>lastSpeedTick){double raw=Math.hypot(point.x-lastPosition.x,point.z-lastPosition.z)*20/(now-lastSpeedTick);if(raw<60)speed=(float)(speed*.65+raw*.35);}lastPosition=new Vector3d(point.x,point.y,point.z);lastSpeedTick=now;}
         if(level.isClientSide)return;
         if(body instanceof ServerSubLevel server&&(mass<=0||ticks%20==0)){mass=server.getMassTracker().getMass();if(Double.isFinite(mass)&&mass>0){suspensionStrength=EitanDynamics.strength(mass);suspensionAnchor=EitanDynamics.anchor(mass,suspensionStrength);}}
@@ -131,7 +134,7 @@ public final class EitanController extends BlockEntity {
     }
     public void sync(){VehicleMetrics.hit("eitan_sync");if(level!=null&&!level.isClientSide)level.sendBlockUpdated(worldPosition,getBlockState(),getBlockState(),3);}
     @Override protected void saveAdditional(CompoundTag tag,HolderLookup.Provider provider){super.saveAdditional(tag,provider);tag.put("VehicleAccess",security.save());tag.putInt("EitanSchema",1);tag.putInt("RadioStation",radioStation);tag.putInt("Fuel",fuelTicks);tag.putBoolean("Engine",engine);tag.putBoolean("Lights",lights);tag.putFloat("Steer",steer);tag.putFloat("Speed",speed);tag.putFloat("Drive",driveEffort);tag.putBoolean("Brake",brake);tag.putBoolean("Parking",parking);tag.putInt("Occupants",occupiedMask);tag.putInt("Blocked",blockedMask);tag.putInt("Spring",suspensionStrength);tag.putDouble("Anchor",suspensionAnchor);tag.putFloat("ClearanceLift",clearanceLift);for(int i=0;i<15;i++){tag.putFloat("Motion"+i,progress[i]);tag.putFloat("Target"+i,target[i]);}}
-    @Override protected void loadAdditional(CompoundTag tag,HolderLookup.Provider provider){super.loadAdditional(tag,provider);security.load(tag.getCompound("VehicleAccess"));radioStation=Math.clamp(tag.getInt("RadioStation"),0,2);radioHosted=tag.getBoolean("RadioHosted");collisionCache=null;fuelTicks=Math.max(0,Math.min(240000,tag.getInt("Fuel")));engine=tag.getBoolean("Engine");lights=!tag.contains("Lights")||tag.getBoolean("Lights");steer=tag.getFloat("Steer");speed=tag.getFloat("Speed");driveEffort=tag.getFloat("Drive");brake=tag.getBoolean("Brake");parking=!tag.contains("Parking")||tag.getBoolean("Parking");occupiedMask=tag.getInt("Occupants");blockedMask=tag.getInt("Blocked");suspensionStrength=Math.max(1,Math.min(180,tag.getInt("Spring")));suspensionAnchor=tag.contains("Anchor")?tag.getDouble("Anchor"):1.1;for(int i=0;i<15;i++){progress[i]=previous[i]=net.minecraft.util.Mth.clamp(tag.getFloat("Motion"+i),0,1);target[i]=net.minecraft.util.Mth.clamp(tag.getFloat("Target"+i),0,1);}clearanceTarget=clearanceLift=net.minecraft.util.Mth.clamp(tag.getFloat("ClearanceLift"),0,.60f);lastInput=-1000;lightingDirty=true;}
+    @Override protected void loadAdditional(CompoundTag tag,HolderLookup.Provider provider){super.loadAdditional(tag,provider);security.load(tag.getCompound("VehicleAccess"));radioStation=Math.clamp(tag.getInt("RadioStation"),0,2);radioHosted=tag.getBoolean("RadioHosted");fuelTicks=Math.max(0,Math.min(240000,tag.getInt("Fuel")));engine=tag.getBoolean("Engine");lights=!tag.contains("Lights")||tag.getBoolean("Lights");steer=tag.getFloat("Steer");speed=tag.getFloat("Speed");driveEffort=tag.getFloat("Drive");brake=tag.getBoolean("Brake");parking=!tag.contains("Parking")||tag.getBoolean("Parking");occupiedMask=tag.getInt("Occupants");blockedMask=tag.getInt("Blocked");suspensionStrength=Math.max(1,Math.min(180,tag.getInt("Spring")));suspensionAnchor=tag.contains("Anchor")?tag.getDouble("Anchor"):1.1;for(int i=0;i<15;i++){progress[i]=previous[i]=net.minecraft.util.Mth.clamp(tag.getFloat("Motion"+i),0,1);target[i]=net.minecraft.util.Mth.clamp(tag.getFloat("Target"+i),0,1);}clearanceTarget=clearanceLift=net.minecraft.util.Mth.clamp(tag.getFloat("ClearanceLift"),0,.60f);publishCollisionStates();lastInput=-1000;lightingDirty=true;}
     @Override public CompoundTag getUpdateTag(HolderLookup.Provider provider){var tag=saveWithoutMetadata(provider);tag.putBoolean("RadioHosted",radioHosted);tag.put("VehicleAccess",security.publicTag(level==null?0:level.getGameTime()));return tag;}
     @Override public ClientboundBlockEntityDataPacket getUpdatePacket(){return ClientboundBlockEntityDataPacket.create(this);}
 }

@@ -1,0 +1,626 @@
+{
+  "date": "2026-11-02",
+  "passed": true,
+  "candidate": {
+    "version": "0.7.0-preview.154-industrial-performance",
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\renderbench-r1\\interstice-0.7.0-preview.154-industrial-performance-3814537270.jar",
+    "sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de",
+    "base_sha256": "e95102ae3e1ac92c0116940c97c0ed0594c703d69eb10e13a6ac73027478b08c",
+    "changed_existing": [
+      "META-INF/neoforge.mods.toml",
+      "assets/interstice/lang/en_us.json",
+      "assets/interstice/lang/ru_ru.json"
+    ],
+    "preserved": 6765,
+    "all_classes_models_textures_recipes_preserved": true,
+    "production_changed": false
+  },
+  "comparisons": [
+    {
+      "stage": "hummer3_batch",
+      "shaders": false,
+      "p50_ms": 14.1577,
+      "p95_ms": 22.9819,
+      "eitan_p50_ms": 18.8644,
+      "eitan_p95_ms": 25.8036
+    },
+    {
+      "stage": "rd013_batch",
+      "shaders": false,
+      "p50_ms": 15.7165,
+      "p95_ms": 19.8418,
+      "eitan_p50_ms": 18.8644,
+      "eitan_p95_ms": 25.8036
+    },
+    {
+      "stage": "hummer3_shaders",
+      "shaders": true,
+      "p50_ms": 37.8153,
+      "p95_ms": 51.7343,
+      "eitan_p50_ms": 64.2267,
+      "eitan_p95_ms": 81.2324
+    },
+    {
+      "stage": "rd013_shaders",
+      "shaders": true,
+      "p50_ms": 40.7719,
+      "p95_ms": 50.7522,
+      "eitan_p50_ms": 64.2267,
+      "eitan_p95_ms": 81.2324
+    }
+  ],
+  "native_warm": {
+    "profile": "renderbench-native-final-r3",
+    "report_sha256": "931549215214953a25dadaf45cb10392ba2b3bbb855a05ef30db2f6a7f684cb2",
+    "core_sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de",
+    "result": {
+      "dh_loaded": true,
+      "vertex_parity": {
+        "passed": true,
+        "model_layers": 218,
+        "vertices": 517696,
+        "bytes_compared": 18637056
+      },
+      "samples": [
+        {
+          "stage": "empty",
+          "frames": 2613,
+          "frame_p50_ms": 2.3891,
+          "frame_p95_ms": 6.8956,
+          "frame_p99_ms": 11.2199,
+          "fast_draws": 0,
+          "fallback_draws": 0,
+          "shader_draws": 0,
+          "shaders": false
+        },
+        {
+          "stage": "eitan3",
+          "frames": 407,
+          "frame_p50_ms": 18.8644,
+          "frame_p95_ms": 25.8036,
+          "frame_p99_ms": 28.1422,
+          "fast_draws": 0,
+          "fallback_draws": 0,
+          "shader_draws": 0,
+          "shaders": false
+        },
+        {
+          "stage": "hummer3_original",
+          "frames": 334,
+          "frame_p50_ms": 23.4422,
+          "frame_p95_ms": 34.3136,
+          "frame_p99_ms": 42.4103,
+          "fast_draws": 0,
+          "fallback_draws": 74370,
+          "shader_draws": 0,
+          "shaders": false
+        },
+        {
+          "stage": "hummer3_batch",
+          "frames": 518,
+          "frame_p50_ms": 14.1577,
+          "frame_p95_ms": 22.9819,
+          "frame_p99_ms": 26.2679,
+          "fast_draws": 115218,
+          "fallback_draws": 0,
+          "shader_draws": 0,
+          "shaders": false
+        },
+        {
+          "stage": "hummer3_reload",
+          "frames": 499,
+          "frame_p50_ms": 14.9482,
+          "frame_p95_ms": 23.8236,
+          "frame_p99_ms": 36.5195,
+          "fast_draws": 111000,
+          "fallback_draws": 0,
+          "shader_draws": 0,
+          "shaders": false
+        },
+        {
+          "stage": "hummer_driver",
+          "frames": 670,
+          "frame_p50_ms": 9.4207,
+          "frame_p95_ms": 23.9671,
+          "frame_p99_ms": 31.7085,
+          "fast_draws": 49654,
+          "fallback_draws": 0,
+          "shader_draws": 0,
+          "shaders": false,
+          "driven_metres": 94.54334230957161
+        },
+        {
+          "stage": "hummer_open",
+          "frames": 1115,
+          "frame_p50_ms": 6.1869,
+          "frame_p95_ms": 10.6497,
+          "frame_p99_ms": 13.3468,
+          "fast_draws": 82584,
+          "fallback_draws": 0,
+          "shader_draws": 0,
+          "shaders": false
+        },
+        {
+          "stage": "hummer_closed",
+          "frames": 1181,
+          "frame_p50_ms": 6.2484,
+          "frame_p95_ms": 10.1249,
+          "frame_p99_ms": 11.6896,
+          "fast_draws": 87468,
+          "fallback_draws": 0,
+          "shader_draws": 0,
+          "shaders": false
+        },
+        {
+          "stage": "rd013_original",
+          "frames": 322,
+          "frame_p50_ms": 24.7294,
+          "frame_p95_ms": 32.0698,
+          "frame_p99_ms": 34.1744,
+          "fast_draws": 0,
+          "fallback_draws": 31977,
+          "shader_draws": 0,
+          "shaders": false
+        },
+        {
+          "stage": "rd013_batch",
+          "frames": 509,
+          "frame_p50_ms": 15.7165,
+          "frame_p95_ms": 19.8418,
+          "frame_p99_ms": 21.902,
+          "fast_draws": 50490,
+          "fallback_draws": 0,
+          "shader_draws": 0,
+          "shaders": false
+        },
+        {
+          "stage": "rd01_driver",
+          "frames": 484,
+          "frame_p50_ms": 15.7079,
+          "frame_p95_ms": 22.1986,
+          "frame_p99_ms": 25.9582,
+          "fast_draws": 48015,
+          "fallback_draws": 0,
+          "shader_draws": 0,
+          "shaders": false,
+          "driven_metres": 62.96595838929323
+        },
+        {
+          "stage": "rd01_open",
+          "frames": 558,
+          "frame_p50_ms": 14.1112,
+          "frame_p95_ms": 18.503,
+          "frame_p99_ms": 21.0431,
+          "fast_draws": 55341,
+          "fallback_draws": 0,
+          "shader_draws": 0,
+          "shaders": false
+        },
+        {
+          "stage": "rd013_shaders",
+          "frames": 195,
+          "frame_p50_ms": 38.6683,
+          "frame_p95_ms": 53.7588,
+          "frame_p99_ms": 62.8714,
+          "fast_draws": 0,
+          "fallback_draws": 0,
+          "shader_draws": 19404,
+          "shaders": true
+        },
+        {
+          "stage": "rd013_shader_off",
+          "frames": 524,
+          "frame_p50_ms": 15.1279,
+          "frame_p95_ms": 19.641,
+          "frame_p99_ms": 22.0183,
+          "fast_draws": 51975,
+          "fallback_draws": 0,
+          "shader_draws": 0,
+          "shaders": false
+        },
+        {
+          "stage": "rd013_reload",
+          "frames": 450,
+          "frame_p50_ms": 16.259,
+          "frame_p95_ms": 33.2849,
+          "frame_p99_ms": 41.3714,
+          "fast_draws": 44649,
+          "fallback_draws": 0,
+          "shader_draws": 0,
+          "shaders": false
+        }
+      ],
+      "reload_hummer3_reload": true,
+      "reload_rd013_reload": true,
+      "handbook_pages": [
+        {
+          "lang": "ru_ru",
+          "key": "industrial_start",
+          "lines": 10
+        },
+        {
+          "lang": "ru_ru",
+          "key": "industrial_workshop",
+          "lines": 10
+        },
+        {
+          "lang": "ru_ru",
+          "key": "industrial_supply",
+          "lines": 10
+        },
+        {
+          "lang": "ru_ru",
+          "key": "industrial_safety",
+          "lines": 10
+        },
+        {
+          "lang": "en_us",
+          "key": "industrial_start",
+          "lines": 10
+        },
+        {
+          "lang": "en_us",
+          "key": "industrial_workshop",
+          "lines": 8
+        },
+        {
+          "lang": "en_us",
+          "key": "industrial_supply",
+          "lines": 10
+        },
+        {
+          "lang": "en_us",
+          "key": "industrial_safety",
+          "lines": 11
+        }
+      ],
+      "cold_snapshot_saved": true,
+      "passed": true
+    }
+  },
+  "native_cold": {
+    "profile": "renderbench-native-final-r3",
+    "report_sha256": "ac417b5cf53c4e84420596dda6bfcc0f7f36f8f09805c020e61c6ea15ead3230",
+    "core_sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de",
+    "result": {
+      "all_four_cold_state_checked": true,
+      "cold_hummer_shader": true,
+      "cold_rd01_shader": true,
+      "cold_reload_passed": true,
+      "dh_loaded": true,
+      "passed": true
+    }
+  },
+  "native_shaders": {
+    "profile": "renderbench-native-shader-r2",
+    "report_sha256": "444d79aa57d10538de5dbb23beab93983062652e502cdba20e4c47e8fa78856b",
+    "core_sha256": "e95102ae3e1ac92c0116940c97c0ed0594c703d69eb10e13a6ac73027478b08c",
+    "result": {
+      "shaders": true,
+      "shader_vertex_parity": {
+        "passed": true,
+        "model_layers": 218,
+        "vertices": 517696,
+        "bytes_compared": 22778624
+      },
+      "vertex_parity": {
+        "passed": true,
+        "model_layers": 218,
+        "vertices": 517696,
+        "bytes_compared": 18637056
+      },
+      "dh_loaded": true,
+      "window": "1280x800",
+      "fov": 70,
+      "render_distance": 8,
+      "vsync": false,
+      "max_fps": 260,
+      "samples": [
+        {
+          "stage": "empty_before",
+          "frames": 837,
+          "frame_p50_ms": 7.146,
+          "frame_p95_ms": 17.5212,
+          "frame_p99_ms": 22.0852,
+          "gpu_samples": 835,
+          "gpu_p50_ms": 4.47368,
+          "gpu_p95_ms": 4.75216,
+          "fast_draws": 0,
+          "fallback_draws": 0,
+          "shader_draws": 0
+        },
+        {
+          "stage": "eitan3_shaders",
+          "frames": 121,
+          "frame_p50_ms": 64.2267,
+          "frame_p95_ms": 81.2324,
+          "frame_p99_ms": 90.0811,
+          "gpu_samples": 121,
+          "gpu_p50_ms": 13.69226,
+          "gpu_p95_ms": 15.14836,
+          "fast_draws": 0,
+          "fallback_draws": 0,
+          "shader_draws": 0
+        },
+        {
+          "stage": "empty_between",
+          "frames": 2177,
+          "frame_p50_ms": 3.1847,
+          "frame_p95_ms": 7.16,
+          "frame_p99_ms": 9.3371,
+          "gpu_samples": 2175,
+          "gpu_p50_ms": 1.70448,
+          "gpu_p95_ms": 4.61096,
+          "fast_draws": 0,
+          "fallback_draws": 0,
+          "shader_draws": 0
+        },
+        {
+          "stage": "hummer3_shaders",
+          "frames": 200,
+          "frame_p50_ms": 37.8153,
+          "frame_p95_ms": 51.7343,
+          "frame_p99_ms": 64.4531,
+          "gpu_samples": 199,
+          "gpu_p50_ms": 13.45444,
+          "gpu_p95_ms": 31.24848,
+          "fast_draws": 0,
+          "fallback_draws": 0,
+          "shader_draws": 64306
+        },
+        {
+          "stage": "empty_rd",
+          "frames": 2595,
+          "frame_p50_ms": 2.6173,
+          "frame_p95_ms": 6.2896,
+          "frame_p99_ms": 9.4413,
+          "gpu_samples": 2594,
+          "gpu_p50_ms": 1.2216,
+          "gpu_p95_ms": 4.7238,
+          "fast_draws": 0,
+          "fallback_draws": 0,
+          "shader_draws": 64528
+        },
+        {
+          "stage": "rd013_shaders",
+          "frames": 193,
+          "frame_p50_ms": 40.7719,
+          "frame_p95_ms": 50.7522,
+          "frame_p99_ms": 53.4101,
+          "gpu_samples": 192,
+          "gpu_p50_ms": 13.59908,
+          "gpu_p95_ms": 38.9442,
+          "fast_draws": 0,
+          "fallback_draws": 0,
+          "shader_draws": 84724
+        },
+        {
+          "stage": "empty_after",
+          "frames": 2802,
+          "frame_p50_ms": 2.4915,
+          "frame_p95_ms": 6.0311,
+          "frame_p99_ms": 6.937,
+          "gpu_samples": 2801,
+          "gpu_p50_ms": 1.19684,
+          "gpu_p95_ms": 4.73316,
+          "fast_draws": 0,
+          "fallback_draws": 0,
+          "shader_draws": 84823
+        }
+      ],
+      "passed": true
+    }
+  },
+  "mesh": {
+    "passed": true,
+    "algorithm_cases": 8,
+    "models_checked": 214,
+    "candidate_sha256": "1e626dcfdf6910ba24d87933268da480ac2eab69ca60b2da1b72677ecc158ea7",
+    "all_classes_data_textures_eitan_unchanged_from151": true,
+    "geometry": {
+      "algorithm": "Coplanar convex surface joins; affine UV continuity; no new vertex positions; original glass order",
+      "source_sha256": "263fc4e2c0a7993728276d39cd6226e9538bfc9062726eabf12949b09c7d34b9",
+      "optimizer_sha256": "9ab11dccdaefb71577b9985cfa0da01d299595f6558544d68376650f23136dc6",
+      "vehicles": [
+        {
+          "vehicle": "hummer",
+          "animated_quads_before": 52365,
+          "animated_quads_after": 31157
+        },
+        {
+          "vehicle": "rd01",
+          "animated_quads_before": 61663,
+          "animated_quads_after": 35833
+        }
+      ],
+      "physics_and_animations_unchanged": true,
+      "authored_blender_assemblies_untouched": true
+    },
+    "bounds_material_area_uv_and_glass_checks": true
+  },
+  "patch": {
+    "passed": true,
+    "methods": [
+      {
+        "name": "HummerRenderer",
+        "changed": [
+          "public void render(pro.erez.interstice.vehicle.HummerController, float, com.mojang.blaze3d.vertex.PoseStack, net.minecraft.client.renderer.MultiBufferSource, int, int);"
+        ],
+        "other_methods_preserved": 14
+      },
+      {
+        "name": "Rd01Renderer",
+        "changed": [
+          "public void render(pro.erez.interstice.vehicle.Rd01Controller, float, com.mojang.blaze3d.vertex.PoseStack, net.minecraft.client.renderer.MultiBufferSource, int, int);"
+        ],
+        "other_methods_preserved": 11
+      }
+    ],
+    "all_data_models_textures_physics_and_network_preserved": true
+  },
+  "blender": [
+    {
+      "path": "D:\\repos\\Blender\\creations\\34_hummer_h1\\verification\\runtime153\\inspection.json",
+      "sha256": "dc64f8487017773adc8cc01c436594338a10fc060a96d61d9be1f23f605c036f",
+      "result": {
+        "vehicle": "hummer",
+        "blender": "5.2.2 LTS",
+        "engine": "BLENDER_EEVEE",
+        "assembly_sha256": "fe06e24ba5ed73fa23c97a1cbd8db4ccb607319496419bc19b03ac129dc6c28b",
+        "assembly_written": false,
+        "candidate_sha256": "e95102ae3e1ac92c0116940c97c0ed0594c703d69eb10e13a6ac73027478b08c",
+        "before": {
+          "vertices": 282174,
+          "faces": 94058,
+          "triangles": 94058,
+          "bounds": [
+            [
+              -1.3125,
+              -2.3441498,
+              0.0
+            ],
+            [
+              1.3125,
+              2.3447001,
+              1.9558001
+            ]
+          ]
+        },
+        "after": {
+          "vertices": 236061,
+          "faces": 72850,
+          "triangles": 90361,
+          "bounds": [
+            [
+              -1.3125,
+              -2.3441498,
+              0.0
+            ],
+            [
+              1.3125,
+              2.3447001,
+              1.9558001
+            ]
+          ]
+        },
+        "views": [
+          {
+            "view": "front",
+            "silhouette_iou": 1.0,
+            "rgb_p99_difference": 0.0,
+            "max_difference": 0.02352944016456604
+          },
+          {
+            "view": "rear",
+            "silhouette_iou": 1.0,
+            "rgb_p99_difference": 0.0,
+            "max_difference": 0.01568630337715149
+          },
+          {
+            "view": "side",
+            "silhouette_iou": 1.0,
+            "rgb_p99_difference": 0.0,
+            "max_difference": 0.10588235408067703
+          }
+        ],
+        "passed": true,
+        "scope": "Derived geometry visual inspection in Blender, not in-game screenshots or an engineering certification"
+      }
+    },
+    {
+      "path": "D:\\repos\\Blender\\creations\\33_road_builder\\verification\\runtime153\\inspection.json",
+      "sha256": "8abec0c3d48dd66ff6b118198795c79f18dd6b6b5923d1579f2b348ec25e409d",
+      "result": {
+        "vehicle": "rd01",
+        "blender": "5.2.2 LTS",
+        "engine": "BLENDER_EEVEE",
+        "assembly_sha256": "9a6308a309bc715e59c6fcb7154008d9ad07abca1de0247ed638fb64ca761f33",
+        "assembly_written": false,
+        "candidate_sha256": "e95102ae3e1ac92c0116940c97c0ed0594c703d69eb10e13a6ac73027478b08c",
+        "before": {
+          "vertices": 300312,
+          "faces": 100104,
+          "triangles": 100104,
+          "bounds": [
+            [
+              -2.74,
+              -4.4800005,
+              -0.0075
+            ],
+            [
+              2.6064999,
+              5.3099999,
+              4.4200001
+            ]
+          ]
+        },
+        "after": {
+          "vertices": 244340,
+          "faces": 74274,
+          "triangles": 95792,
+          "bounds": [
+            [
+              -2.74,
+              -4.4800005,
+              -0.0075
+            ],
+            [
+              2.6064999,
+              5.3099999,
+              4.4200001
+            ]
+          ]
+        },
+        "views": [
+          {
+            "view": "front",
+            "silhouette_iou": 1.0,
+            "rgb_p99_difference": 0.0,
+            "max_difference": 0.023529410362243652
+          },
+          {
+            "view": "rear",
+            "silhouette_iou": 1.0,
+            "rgb_p99_difference": 0.0,
+            "max_difference": 0.01568630337715149
+          },
+          {
+            "view": "side",
+            "silhouette_iou": 0.9999940896598599,
+            "rgb_p99_difference": 0.0,
+            "max_difference": 0.08235295116901398
+          }
+        ],
+        "passed": true,
+        "scope": "Derived geometry visual inspection in Blender, not in-game screenshots or an engineering certification"
+      }
+    }
+  ],
+  "settings": {
+    "owner_options_sha256": "028cf9cde46953ea14db59a907c5b1a185bf8cbc171dc268d009bd83416db8bd",
+    "seeded_options_sha256": "a317b6612d61b445d0739c216b18a0cf4a8949238b57545748cc067a5e1f326d",
+    "sound_keys_inherited": 11,
+    "overridden_keys": [
+      "enableVsync",
+      "fullscreen",
+      "guiScale",
+      "maxFps",
+      "renderDistance",
+      "simulationDistance",
+      "tutorialStep"
+    ],
+    "all_other_option_lines_inherited": true,
+    "owner_options_written": false,
+    "worlds_or_credentials_copied": false
+  },
+  "production_changed": false,
+  "limits": [
+    "Measured on RX6800XT/i7-10700 with three vehicles; not a universal FPS guarantee.",
+    "No ten-player production capacity or natural Survival acceptance.",
+    "I0 broad Eitan/Skat terrain and long-term capacity remain follow-up work.",
+    "Historical unused eitan_preview model-loader errors remain identical to core149; active Eitan vehicle renderer was loaded and measured."
+  ],
+  "published": true,
+  "release_sequence": 44,
+  "release_evidence": "INDUSTRIAL_PERFORMANCE_RELEASE.json"
+}

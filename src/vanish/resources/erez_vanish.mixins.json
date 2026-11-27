@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "pro.erez.vanish.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "VanishAdvancements",
+    "VanishChunkMapAccess",
+    "VanishDeath",
+    "VanishOpacMap",
+    "VanishPermissions",
+    "VanishPpeMenuContent",
+    "VanishPpeTeleports",
+    "VanishPlayerInfoEntries",
+    "VanishPlayerInfoProtocol",
+    "VanishPlayerListCommand",
+    "VanishPlayerListJoins",
+    "VanishPlayerListQuits",
+    "VanishPlayerListStatus",
+    "VanishPlayerTargets",
+    "VanishSuggestions",
+    "VanishTracking",
+    "VanishVoiceDisconnect",
+    "VanishVoiceMicrophone",
+    "VanishVoiceState"
+  ],
+  "injectors": {"defaultRequire": 1}
+}

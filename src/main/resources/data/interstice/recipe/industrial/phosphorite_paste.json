@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "interstice:phosphorite_crystal"
+    },
+    {
+      "item": "interstice:plant_fiber"
+    }
+  ],
+  "results": [
+    {
+      "id": "interstice:phosphorite_paste",
+      "count": 2
+    }
+  ],
+  "processing_time": 200
+}

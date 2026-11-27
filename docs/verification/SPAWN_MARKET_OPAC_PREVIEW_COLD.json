@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "runtimeCandidate": {
+    "candidate": "erez-port-market-opac-preview.candidate.jar",
+    "candidateSha256": "d05fa778edb0661cf60e77bff453a9b29c0f92a632a3ed2fae319d4ed8153837",
+    "baselineSha256": "4a80f8a21cf6755ce9bcb706d52814e7903f3d4eb7d88104bfdb3668da2fc165",
+    "changedEntries": [
+      "pro/erez/portmarket/PortSitesClaims$1.class",
+      "pro/erez/portmarket/PortSitesClaims.class"
+    ],
+    "addedEntries": [],
+    "opacSha256": "77eadbbb7cbd7298d9a99070ebde552b765dd91bdad5054c9f845a17d2931765"
+  },
+  "fixture": ".verification/spawn-design/market-preview-opac-jf7rhjsq",
+  "proofSha256": {
+    "warm": "ba9927d6d9cbc96f316217a911d58fc25603ae500e4b6402f797e8b14d719e09",
+    "cold": "5839d3a0b8bb8e2260b5a82416b8db5fa54cbd6b28dcfa70a13f3880109fa5e7"
+  },
+  "checks": {
+    "warm": 23,
+    "cold": 18
+  },
+  "persistedClosedMarket": true,
+  "persistedSiteSha256": "04e25e7fb55f336d90c93a02dc3b030529301585b42a63eda6f0025c6be31d24",
+  "persistedClaimsSha256": "62aebe6b98292fdcc002edd5ca9b57b62d42c71527e4bff159b10c75eec6d641",
+  "sameNamedMerchantCountAfterCold": 10,
+  "canonicalOwner": "00000000-0000-0000-0000-000000000000",
+  "protectedChunks": [
+    [
+      32,
+      -2
+    ],
+    [
+      32,
+      -1
+    ],
+    [
+      33,
+      -2
+    ],
+    [
+      33,
+      -1
+    ],
+    [
+      34,
+      -2
+    ],
+    [
+      34,
+      -1
+    ]
+  ],
+  "forcedClaimCount": 0,
+  "profile": "erez_spawn_lock",
+  "profileIndex": 1,
+  "appliedToProduction": false
+}

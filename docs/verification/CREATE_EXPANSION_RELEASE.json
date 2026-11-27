@@ -1,0 +1,652 @@
+{
+  "passed": true,
+  "date": "2026-11-02",
+  "sequence": 45,
+  "core": {
+    "path": "mods/interstice-0.7.0-preview.154-industrial-performance.jar",
+    "size": 40220935,
+    "sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de",
+    "url": "https://files.erezcraft.com/blobs/381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de",
+    "policy": "managed"
+  },
+  "proof": {
+    "published": {
+      "promoted": true,
+      "sequence": 45,
+      "public_https_verified": true,
+      "signatures_verified": true,
+      "files": 99,
+      "client_jars": 89,
+      "unchanged_files": 90,
+      "core_sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de"
+    },
+    "publication": {
+      "sourceSequence": 44,
+      "sequence": 45,
+      "releaseId": "techmagic-0-1-0-alpha-45-create-expansion",
+      "oldCatalogSha256": "ac85f88e1ade5a36f5a948206303db60a618c3fdd8c05e2ae16bce7ccf11620e",
+      "newCatalogSha256": "0ef6ddf804d8977ef7ca7b419fb1fa044ccc9d8d270dafc39c75578ed3cdcc1b",
+      "files": 99,
+      "clientJars": 89,
+      "unchangedBaseFiles": 90,
+      "removed": [],
+      "changed": [
+        {
+          "path": "config/erezcraft-pack.json",
+          "size": 189,
+          "sha256": "6b39e3cc19f6c200efc39f690423f889e128e9609476485435e78560a549a3f9",
+          "url": "https://files.erezcraft.com/blobs/6b39e3cc19f6c200efc39f690423f889e128e9609476485435e78560a549a3f9",
+          "policy": "managed"
+        },
+        {
+          "path": "mods/architectury-13.0.11-neoforge.jar",
+          "size": 584734,
+          "sha256": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb",
+          "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1IiqEQGl/architectury-13.0.11-neoforge.jar",
+          "policy": "managed"
+        },
+        {
+          "path": "mods/create_winery-2.0.3-neoforge-1.21.1.jar",
+          "size": 515392,
+          "sha256": "c7be80af447af50406e645a24d78cb0078e68144c45a18f72cef5c8ccd5a470a",
+          "url": "https://cdn.modrinth.com/data/zBuk6egG/versions/mbnef0lU/create_winery-2.0.3-neoforge-1.21.1.jar",
+          "policy": "managed"
+        },
+        {
+          "path": "mods/createbigcannons-5.11.7-mc.1.21.1.jar",
+          "size": 3771506,
+          "sha256": "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca",
+          "url": "https://cdn.modrinth.com/data/GWp4jCJj/versions/bOiDu0LS/createbigcannons-5.11.7%2Bmc.1.21.1.jar",
+          "policy": "managed"
+        },
+        {
+          "path": "mods/erezcraft-create-compat-0.1.0.jar",
+          "size": 5121,
+          "sha256": "f4155db2048f661c6ea98e7c79e83db53217b3aa5b982b7d6ebbe1291cc63aa0",
+          "url": "https://files.erezcraft.com/blobs/f4155db2048f661c6ea98e7c79e83db53217b3aa5b982b7d6ebbe1291cc63aa0",
+          "policy": "managed"
+        },
+        {
+          "path": "mods/letsdo-brewery-neoforge-2.1.13.jar",
+          "size": 2230362,
+          "sha256": "86f19a428fd37fc4c6831dc940f401b178238c51f86a95da7809cc928c24df8b",
+          "url": "https://cdn.modrinth.com/data/b7NV2plI/versions/ZhOX0GeI/letsdo-brewery-neoforge-2.1.13.jar",
+          "policy": "managed"
+        },
+        {
+          "path": "mods/letsdo-farm_and_charm-neoforge-1.1.29.jar",
+          "size": 3414667,
+          "sha256": "cf5e8db36245a2d0644df364151b2b19494b4620a1b82d9e3d20eb62c1253f5f",
+          "url": "https://cdn.modrinth.com/data/HJetCzWo/versions/2eW1JdC8/letsdo-farm_and_charm-neoforge-1.1.29.jar",
+          "policy": "managed"
+        },
+        {
+          "path": "mods/ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
+          "size": 76369,
+          "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24",
+          "url": "https://cdn.modrinth.com/data/B3pb093D/versions/hZ6B2Z0x/ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar",
+          "policy": "managed"
+        },
+        {
+          "path": "mods/tfmg-1.2.0.jar",
+          "size": 4924243,
+          "sha256": "fc824a91cfe22e137c9014ed608ee9bf35f16490d2162b687666332c6eb3a555",
+          "url": "https://cdn.modrinth.com/data/USgVjXsk/versions/uDi14nbt/tfmg-1.2.0.jar",
+          "policy": "managed"
+        }
+      ],
+      "core": {
+        "version": "0.7.0-preview.154-industrial-performance",
+        "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\industrial-performance-release\\client\\mods\\interstice-0.7.0-preview.154-industrial-performance.jar",
+        "sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de"
+      },
+      "addons": [
+        {
+          "project": "create-tfmg",
+          "project_id": "USgVjXsk",
+          "version_id": "uDi14nbt",
+          "version": "1.2.0",
+          "channel": "release",
+          "filename": "tfmg-1.2.0.jar",
+          "bytes": 4924243,
+          "download_url": "https://cdn.modrinth.com/data/USgVjXsk/versions/uDi14nbt/tfmg-1.2.0.jar",
+          "sha512": "03f2ad28c78ef565ef203c5650280acb0b846d6105dc5c84b2e31187f501be5c59733ef3adb623fbaa32c3233d113d608905259128661ffab06b26b270b1b38c",
+          "sha256": "fc824a91cfe22e137c9014ed608ee9bf35f16490d2162b687666332c6eb3a555",
+          "mod_ids": [
+            "tfmg"
+          ],
+          "dependencies": {
+            "tfmg": [
+              {
+                "modId": "neoforge",
+                "type": "required",
+                "versionRange": "[21,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "minecraft",
+                "type": "required",
+                "versionRange": "[1.21.1,1.22)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "create",
+                "type": "required",
+                "versionRange": "[6.0.6,)",
+                "side": "BOTH"
+              }
+            ]
+          },
+          "project_dependencies": [
+            {
+              "version_id": null,
+              "project_id": "LNytGWDc",
+              "file_name": null,
+              "dependency_type": "required"
+            }
+          ],
+          "license": {
+            "id": "LicenseRef-MIT-NON-AI-License",
+            "name": "",
+            "url": "https://metallurgists-of-create.github.io/about-us/licence"
+          },
+          "source": "https://github.com/DrMango14/Create-The_Factory_Must_Grow",
+          "installed_filename": "tfmg-1.2.0.jar"
+        },
+        {
+          "project": "create-big-cannons",
+          "project_id": "GWp4jCJj",
+          "version_id": "bOiDu0LS",
+          "version": "5.11.7",
+          "channel": "release",
+          "filename": "createbigcannons-5.11.7+mc.1.21.1.jar",
+          "bytes": 3771506,
+          "download_url": "https://cdn.modrinth.com/data/GWp4jCJj/versions/bOiDu0LS/createbigcannons-5.11.7%2Bmc.1.21.1.jar",
+          "sha512": "24f414dfbb973a0f4d9c9b2aa059edc7bed4d23b4f39eb1f7d23a1d6b437e3b5d64cca6e4b85ff7eb2815743fa711d54ad652bffe96d1eb1234544716006440d",
+          "sha256": "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca",
+          "mod_ids": [
+            "createbigcannons"
+          ],
+          "dependencies": {
+            "createbigcannons": [
+              {
+                "modId": "neoforge",
+                "type": "required",
+                "versionRange": "21.1.228",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "minecraft",
+                "type": "required",
+                "versionRange": "[1.21.1]",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "create",
+                "type": "required",
+                "versionRange": "[6.0.7,6.1.0)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "ritchiesprojectilelib",
+                "type": "required",
+                "versionRange": "[2.1.2,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "copycats",
+                "type": "optional",
+                "versionRange": "[3.0.0,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "framedblocks",
+                "type": "optional",
+                "versionRange": "[10.0.0,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "curios",
+                "type": "optional",
+                "versionRange": "[9.2.0,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "sable",
+                "type": "optional",
+                "versionRange": "[2.0.0,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "simulated",
+                "type": "optional",
+                "versionRange": "[1.3.0,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "aeronautics",
+                "type": "optional",
+                "versionRange": "[1.3.0,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "offroad",
+                "type": "optional",
+                "versionRange": "[1.3.0,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              }
+            ]
+          },
+          "project_dependencies": [
+            {
+              "version_id": null,
+              "project_id": "LNytGWDc",
+              "file_name": null,
+              "dependency_type": "required"
+            },
+            {
+              "version_id": null,
+              "project_id": "B3pb093D",
+              "file_name": null,
+              "dependency_type": "required"
+            }
+          ],
+          "license": {
+            "id": "LicenseRef-Create-Big-Cannons-License",
+            "name": "",
+            "url": "https://github.com/Cannoneers-of-Create/CreateBigCannons/blob/0b3e23456f38bac359112d82d6aad1b5430c04d1/LICENSE.md"
+          },
+          "source": "https://github.com/Cannoneers-of-Create/CreateBigCannons",
+          "installed_filename": "createbigcannons-5.11.7-mc.1.21.1.jar"
+        },
+        {
+          "project": "create-winery",
+          "project_id": "zBuk6egG",
+          "version_id": "mbnef0lU",
+          "version": "2.0.3",
+          "channel": "release",
+          "filename": "create_winery-2.0.3-neoforge-1.21.1.jar",
+          "bytes": 515392,
+          "download_url": "https://cdn.modrinth.com/data/zBuk6egG/versions/mbnef0lU/create_winery-2.0.3-neoforge-1.21.1.jar",
+          "sha512": "f27194287c41172e5f4f3c497c032537945f03e22b84993527b3efe3a6c60cf0371a7bc4121e0c7024ee0d3484d42e70996900d5d8b4b113135097120d4846ca",
+          "sha256": "c7be80af447af50406e645a24d78cb0078e68144c45a18f72cef5c8ccd5a470a",
+          "mod_ids": [
+            "create_winery"
+          ],
+          "dependencies": {
+            "create_winery": [
+              {
+                "modId": "neoforge",
+                "type": "required",
+                "versionRange": "[21.1.65,)",
+                "ordering": "AFTER",
+                "side": "BOTH"
+              },
+              {
+                "modId": "minecraft",
+                "type": "required",
+                "versionRange": "[1.21.1]",
+                "ordering": "AFTER",
+                "side": "BOTH"
+              },
+              {
+                "modId": "jei",
+                "type": "optional",
+                "versionRange": "[0,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              }
+            ]
+          },
+          "project_dependencies": [
+            {
+              "version_id": null,
+              "project_id": "LNytGWDc",
+              "file_name": null,
+              "dependency_type": "required"
+            },
+            {
+              "version_id": null,
+              "project_id": "u6dRKJwZ",
+              "file_name": null,
+              "dependency_type": "optional"
+            }
+          ],
+          "license": {
+            "id": "LicenseRef-All-Rights-Reserved",
+            "name": "",
+            "url": null
+          },
+          "source": null,
+          "installed_filename": "create_winery-2.0.3-neoforge-1.21.1.jar"
+        },
+        {
+          "project": "lets-do-brewery-farmcharm-compat",
+          "project_id": "b7NV2plI",
+          "version_id": "ZhOX0GeI",
+          "version": "2.1.13",
+          "channel": "release",
+          "filename": "letsdo-brewery-neoforge-2.1.13.jar",
+          "bytes": 2230362,
+          "download_url": "https://cdn.modrinth.com/data/b7NV2plI/versions/ZhOX0GeI/letsdo-brewery-neoforge-2.1.13.jar",
+          "sha512": "ff771ae7a57d8e034944bfc1163301dda25c0545525f96c16ffa761d1143a21b4be4cec32fb96f8a04931032a0c87a7036dac9926f8c9b9ee44d9d997bf03164",
+          "sha256": "86f19a428fd37fc4c6831dc940f401b178238c51f86a95da7809cc928c24df8b",
+          "mod_ids": [
+            "brewery"
+          ],
+          "dependencies": {
+            "brewery": [
+              {
+                "modId": "neoforge",
+                "type": "required",
+                "versionRange": "[21.1,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "minecraft",
+                "type": "required",
+                "versionRange": "[1.21.1]",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "architectury",
+                "type": "required",
+                "versionRange": "[13.0.8,)",
+                "ordering": "AFTER",
+                "side": "BOTH"
+              },
+              {
+                "modId": "foundation",
+                "type": "required",
+                "versionRange": "[1.0.6,)",
+                "ordering": "AFTER",
+                "side": "BOTH"
+              },
+              {
+                "modId": "farm_and_charm",
+                "type": "required",
+                "versionRange": "[1.1.27,)",
+                "ordering": "AFTER",
+                "side": "BOTH"
+              }
+            ]
+          },
+          "project_dependencies": [
+            {
+              "version_id": null,
+              "project_id": "HJetCzWo",
+              "file_name": null,
+              "dependency_type": "required"
+            },
+            {
+              "version_id": null,
+              "project_id": "lhGA9TYQ",
+              "file_name": null,
+              "dependency_type": "required"
+            }
+          ],
+          "license": {
+            "id": "LicenseRef-Custom",
+            "name": "",
+            "url": "https://github.com/Team-Let-s-Do/Brewery/blob/1.20.1/License"
+          },
+          "source": "https://github.com/Let-s-Do-Collection/Brewery",
+          "installed_filename": "letsdo-brewery-neoforge-2.1.13.jar"
+        },
+        {
+          "project": "rpl",
+          "project_id": "B3pb093D",
+          "version_id": "hZ6B2Z0x",
+          "version": "2.1.2",
+          "channel": "release",
+          "filename": "ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+          "bytes": 76369,
+          "download_url": "https://cdn.modrinth.com/data/B3pb093D/versions/hZ6B2Z0x/ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar",
+          "sha512": "6d64c84505a5a8fbb96d106603065465c5a2314ec09636900c5c1a31014c12fa68f1a41e758313cbf0d6f95d9a1f53bd67339020f7d8db0e184c23f66aee0330",
+          "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24",
+          "mod_ids": [
+            "ritchiesprojectilelib"
+          ],
+          "dependencies": {
+            "ritchiesprojectilelib": [
+              {
+                "modId": "neoforge",
+                "mandatory": true,
+                "versionRange": "[21.1.206,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "minecraft",
+                "mandatory": true,
+                "versionRange": "1.21.1",
+                "ordering": "NONE",
+                "side": "BOTH"
+              }
+            ]
+          },
+          "project_dependencies": [],
+          "license": {
+            "id": "MIT",
+            "name": "MIT License",
+            "url": null
+          },
+          "source": "https://github.com/Wagers-of-Industrial-Warfare/RitchiesProjectileLib",
+          "installed_filename": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar"
+        },
+        {
+          "project": "lets-do-farm-charm",
+          "project_id": "HJetCzWo",
+          "version_id": "2eW1JdC8",
+          "version": "1.1.29",
+          "channel": "release",
+          "filename": "letsdo-farm_and_charm-neoforge-1.1.29.jar",
+          "bytes": 3414667,
+          "download_url": "https://cdn.modrinth.com/data/HJetCzWo/versions/2eW1JdC8/letsdo-farm_and_charm-neoforge-1.1.29.jar",
+          "sha512": "b9ac57d7fd0056310603f926dcdf5dfe5821d6bd0a573ab7f626d57b32e273e5a24d30a789f028afe90674cee18107d7a99097871484f4d98f50bb54aa0e595c",
+          "sha256": "cf5e8db36245a2d0644df364151b2b19494b4620a1b82d9e3d20eb62c1253f5f",
+          "mod_ids": [
+            "farm_and_charm"
+          ],
+          "dependencies": {
+            "farm_and_charm": [
+              {
+                "modId": "neoforge",
+                "type": "required",
+                "versionRange": "[21.1,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "minecraft",
+                "type": "required",
+                "versionRange": "[1.21.1]",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "architectury",
+                "type": "required",
+                "versionRange": "[13.0.8,)",
+                "ordering": "AFTER",
+                "side": "BOTH"
+              },
+              {
+                "modId": "foundation",
+                "type": "required",
+                "versionRange": "[1.0.7,)",
+                "ordering": "AFTER",
+                "side": "BOTH"
+              }
+            ]
+          },
+          "project_dependencies": [
+            {
+              "version_id": null,
+              "project_id": "lhGA9TYQ",
+              "file_name": null,
+              "dependency_type": "required"
+            }
+          ],
+          "license": {
+            "id": "LicenseRef-Custom",
+            "name": "",
+            "url": "https://github.com/satisfyu/FarmAndCharm/blob/main/License"
+          },
+          "source": "https://github.com/Let-s-Do-Collection/FarmAndCharm",
+          "installed_filename": "letsdo-farm_and_charm-neoforge-1.1.29.jar"
+        },
+        {
+          "project": "architectury-api",
+          "project_id": "lhGA9TYQ",
+          "version_id": "1IiqEQGl",
+          "version": "13.0.11+neoforge",
+          "channel": "release",
+          "filename": "architectury-13.0.11-neoforge.jar",
+          "bytes": 584734,
+          "download_url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1IiqEQGl/architectury-13.0.11-neoforge.jar",
+          "sha512": "d9f7c3bb8162577dfb461ffdf04bd6a3563c7586934a0e2a744c14421beffb8286f0d88d4c758317003f20f99fe8072a39b9d675af061e036970d36db36027f0",
+          "sha256": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb",
+          "mod_ids": [
+            "architectury"
+          ],
+          "dependencies": {
+            "architectury": [
+              {
+                "modId": "minecraft",
+                "type": "required",
+                "versionRange": "[1.21,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "neoforge",
+                "type": "required",
+                "versionRange": "[21.0.110-beta,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              }
+            ]
+          },
+          "project_dependencies": [],
+          "license": {
+            "id": "LGPL-3.0-only",
+            "name": "GNU Lesser General Public License v3.0 only",
+            "url": null
+          },
+          "source": "https://github.com/architectury/architectury",
+          "installed_filename": "architectury-13.0.11-neoforge.jar"
+        }
+      ],
+      "compat": {
+        "version": "0.1.0",
+        "mod_id": "erez_create_compat",
+        "filename": "erezcraft-create-compat-0.1.0.jar",
+        "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\create-expansion-r1\\erezcraft-create-compat-0.1.0.jar",
+        "sha256": "f4155db2048f661c6ea98e7c79e83db53217b3aa5b982b7d6ebbe1291cc63aa0",
+        "bytes": 5121
+      },
+      "stage": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\create-expansion-release"
+    },
+    "server-installed": {
+      "installed": true,
+      "starting": true,
+      "addons": 8,
+      "server_jars": 77,
+      "all_previous_jars_unchanged": 69,
+      "world_unchanged_during_swap": true,
+      "worlds_copied": false,
+      "backups_created": false,
+      "empty_server_atomic_stop": true,
+      "players_before_restart": "There are 0 of a max of 10 players online:"
+    },
+    "server-deployed": {
+      "passed": true,
+      "health": "healthy",
+      "errors": [],
+      "started_at": "2026-11-02T05:39:35.698003623Z",
+      "server_jars": 77,
+      "all_previous_jars_unchanged": 69,
+      "added_mods": [
+        "create-tfmg",
+        "create-big-cannons",
+        "create-winery",
+        "lets-do-brewery-farmcharm-compat",
+        "rpl",
+        "lets-do-farm-charm",
+        "architectury-api",
+        "erez_create_compat"
+      ],
+      "compat_sha256": "f4155db2048f661c6ea98e7c79e83db53217b3aa5b982b7d6ebbe1291cc63aa0",
+      "core_sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de",
+      "dh_loaded": true,
+      "settings_auth_ops_preserved": true,
+      "old_vehicles_preserved": 0,
+      "players": "There are 0 of a max of 10 players online:",
+      "tps": "Overworld: 20.000 TPS (0.543 ms/tick)\ninterstice:islands_v4: 20.000 TPS (0.143 ms/tick)\ninterstice:relief_lab: 20.000 TPS (0.088 ms/tick)\ninterstice:chaotic_lab: 20.000 TPS (0.071 ms/tick)\ninterstice:islands_v5: 20.000 TPS (0.068 ms/tick)\ninterstice:islands: 20.000 TPS (0.064 ms/tick)\nThe Nether: 20.000 TPS (0.065 ms/tick)\ninterstice:islands_v2: 20.000 TPS (0.060 ms/tick)\ninterstice:islands_v3: 20.000 TPS (0.060 ms/tick)\ninterstice:islands_v6: 20.000 TPS (0.066 ms/tick)\ninterstice:islands_tall: 20.000 TPS (0.067 ms/tick)\ninterstice:fluid_lab: 20.000 TPS (0.060 ms/tick)\nThe End: 20.000 TPS (0.078 ms/tick)\nSpatial Storage: 20.000 TPS (0.059 ms/tick)\nOverall: 20.000 TPS (1.558 ms/tick)",
+      "worlds_replaced": false,
+      "backups_created": false
+    },
+    "delivery": {
+      "checked": 99,
+      "old_core_quarantined": 0,
+      "old_sequence": 44,
+      "owner_profile_used": false,
+      "passed": true,
+      "personal_options_world_serverlist_ui_config_preserved": true,
+      "real_https_addons_downloaded": true,
+      "repair_same_size_same_mtime": true,
+      "repaired_corrupt_addon": 1,
+      "repaired_on_update": 9,
+      "repeat_repaired": 0,
+      "sequence": 45
+    },
+    "https-staged": {
+      "staged": true,
+      "uploaded_bytes": 40699,
+      "disk_before": 2160226304,
+      "disk_after": 2160173056,
+      "reserve_floor_bytes": 2147483648,
+      "catalog_changed": false,
+      "public_https_verified": true
+    }
+  },
+  "acceptance_sha256": "dc1fb3f9e499138956b9a2bcf119f50cf72900890b9ba9b60f9a7a67da9ef222",
+  "public_status": {
+    "version": {
+      "name": "1.21.1",
+      "protocol": 767
+    },
+    "online": 0,
+    "roundtrip_ms": 140.0
+  },
+  "client_jars": 89,
+  "managed_files": 99,
+  "unchanged_client_files": 90,
+  "server_jars": 77,
+  "unchanged_server_jars": 69,
+  "owner_profile_modified": false,
+  "worlds_copied": false,
+  "backups_created": false,
+  "limitations": [
+    "Prepared fixtures are not natural Survival or capacity10 acceptance.",
+    "TFMG 1.2.0 logs its own electric-diode parent, fuse/constantan texture warnings and a 24px cable mipmap warning. Third-party assets were not repacked.",
+    "The cannon collision fixture temporarily disables CBC random misfires while firing; original setting is restored immediately. Normal failure/balance probabilities are not accepted by this fixture.",
+    "No full oil refinery production chain or every cannon/ammunition combination was tested."
+  ]
+}

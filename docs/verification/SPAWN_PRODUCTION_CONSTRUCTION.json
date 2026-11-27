@@ -1,0 +1,134 @@
+{
+  "passed": true,
+  "closedConstruction": true,
+  "dimension": "minecraft:overworld",
+  "dryRunReadOnlySurvey": {
+    "columns": 66167,
+    "persistedChunks": 296
+  },
+  "plannedCellsVerified": 270876,
+  "stagingLayers": {
+    "east": {
+      "grade": 14858,
+      "east-seams-foundations": 801,
+      "gate": 25495,
+      "east-seams": 8738,
+      "harbor-tailoring": 18,
+      "harbor": 9830,
+      "market-shell-tailoring": 26,
+      "market-shell": 5997,
+      "route": 1747
+    },
+    "ring": {
+      "ring-foundations": 22912,
+      "ring-body-outside-east-seams": 182696
+    }
+  },
+  "persisted": {
+    "east": {
+      "status": "placed",
+      "stage": "east",
+      "planSha256": "773cef6619377f05d8b833e175d53c258bb65ea0bd62f0c78597be2a7dfa7d97",
+      "cells": 65268,
+      "chunks": 63,
+      "templates": 161,
+      "signs": 10,
+      "blockEntities": 11,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "marketClosed": true,
+      "pathRepairs": [
+        4,
+        [
+          [
+            675,
+            72,
+            -58
+          ],
+          [
+            675,
+            72,
+            -57
+          ],
+          [
+            675,
+            72,
+            -56
+          ],
+          [
+            675,
+            72,
+            -55
+          ],
+          [
+            676,
+            72,
+            -58
+          ],
+          [
+            676,
+            72,
+            -57
+          ],
+          [
+            676,
+            72,
+            -56
+          ]
+        ]
+      ],
+      "health": "healthy"
+    },
+    "ring": {
+      "status": "placed",
+      "stage": "ring",
+      "planSha256": "bce16384f9bcb1ce9ba4df8c079fb39e513b0ede4488c35a39c7d1fc711277d8",
+      "cells": 205608,
+      "chunks": 90,
+      "templates": 358,
+      "signs": 0,
+      "blockEntities": 0,
+      "worldSpawn": [
+        -208,
+        69,
+        464
+      ],
+      "marketClosed": true,
+      "pathRepairs": [
+        0,
+        []
+      ],
+      "health": "healthy"
+    }
+  },
+  "walking": {
+    "passed": true,
+    "routes": {
+      "Eastern gate to the plaza and west overlook": 171,
+      "Plaza to Lightman arrivals": 59,
+      "Plaza to the Skat gangway": 162,
+      "Overlook off the promenade": 11
+    },
+    "eastApproachClearCells": 655,
+    "forestTrailFloorY": 70,
+    "verifiedSigns": 10,
+    "verifiedLitFixtures": 64,
+    "eastSeamColumns": [
+      11,
+      10
+    ],
+    "westChannelWaterAtY62": 29,
+    "protectedWorldSpawn": [
+      -208,
+      69,
+      464
+    ]
+  },
+  "restartPerformed": false,
+  "nativeVisualReview": false,
+  "publicWarpPublished": false,
+  "marketInitializationDeferred": true
+}

@@ -1,0 +1,598 @@
+{
+  "date": "2026-11-01",
+  "passed": true,
+  "candidate": {
+    "version": "0.7.0-preview.150-industrial-bootstrap",
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\industrial-bootstrap-r1\\interstice-0.7.0-preview.150-industrial-bootstrap-5f226f0fc4.jar",
+    "sha256": "5f226f0fc4e91b7ff82d24cc04dc9bd69c2d5bec28fbaf292610f82878e32f8c",
+    "base_sha256": "1fa3ac98f42845e0ad36077c93fc879cf48bfd65b1bc532a7255498832133d5a",
+    "changed_existing": [
+      "META-INF/neoforge.mods.toml",
+      "assets/interstice/lang/en_us.json",
+      "assets/interstice/lang/ru_ru.json",
+      "pro/erez/interstice/gear/FieldJournal.class"
+    ],
+    "added": [
+      "data/interstice/recipe/industrial/bridge_modules.json",
+      "data/interstice/recipe/industrial/ceramic_substrate.json",
+      "data/interstice/recipe/industrial/chemotrophic_fabric.json",
+      "data/interstice/recipe/industrial/phosphorite_paste.json",
+      "data/interstice/recipe/industrial/protective_coating.json",
+      "data/interstice/recipe/industrial/pure_vitriolite_lining.json",
+      "data/interstice/recipe/industrial/road_mix.json",
+      "data/interstice/recipe/industrial/umbral_sorbent.json",
+      "data/interstice/recipe/industrial/vitriolite_shards.json",
+      "data/interstice/advancement/trials/industrial_coating.json",
+      "data/interstice/advancement/trials/industrial_materials.json",
+      "data/interstice/advancement/trials/industrial_supply.json"
+    ],
+    "preserved": 6748,
+    "material_balance": [
+      {
+        "recipe": "vitriolite_shards",
+        "same_cost_as_existing": true,
+        "output_count": 4
+      },
+      {
+        "recipe": "phosphorite_paste",
+        "same_cost_as_existing": true,
+        "output_count": 2
+      },
+      {
+        "recipe": "pure_vitriolite_lining",
+        "same_cost_as_existing": true,
+        "output_count": 1
+      },
+      {
+        "recipe": "chemotrophic_fabric",
+        "same_cost_as_existing": true,
+        "output_count": 2
+      },
+      {
+        "recipe": "umbral_sorbent",
+        "same_cost_as_existing": true,
+        "output_count": 2
+      },
+      {
+        "recipe": "protective_coating",
+        "same_cost_as_existing": true,
+        "output_count": 1
+      },
+      {
+        "recipe": "ceramic_substrate",
+        "same_cost_as_existing": true,
+        "output_count": 2
+      },
+      {
+        "recipe": "road_mix",
+        "same_cost_as_existing": true,
+        "output_count": 8
+      },
+      {
+        "recipe": "bridge_modules",
+        "same_cost_as_existing": true,
+        "output_count": 8
+      }
+    ],
+    "production_changed": false
+  },
+  "patch": {
+    "passed": true,
+    "changed_methods": [
+      "public static void refresh(net.minecraft.world.item.ItemStack, net.minecraft.server.level.ServerPlayer);",
+      "static {};"
+    ],
+    "other_methods_preserved": 6,
+    "all_old_data_models_textures_classes_except_journal_preserved": true,
+    "all_old_translations_preserved": true
+  },
+  "dedicated": {
+    "warm": {
+      "state": "exited",
+      "exit": 0,
+      "core_sha256": "5f226f0fc4e91b7ff82d24cc04dc9bd69c2d5bec28fbaf292610f82878e32f8c",
+      "report": {
+        "dh_loaded": true,
+        "cases": [
+          {
+            "name": "kernel_phosphorite_paste",
+            "passed": true
+          },
+          {
+            "name": "kernel_pure_vitriolite_lining",
+            "passed": true
+          },
+          {
+            "name": "kernel_chemotrophic_fabric",
+            "passed": true
+          },
+          {
+            "name": "kernel_umbral_sorbent",
+            "passed": true
+          },
+          {
+            "name": "kernel_protective_coating",
+            "passed": true
+          },
+          {
+            "name": "kernel_ceramic_substrate",
+            "passed": true
+          },
+          {
+            "name": "kernel_road_mix",
+            "passed": true
+          },
+          {
+            "name": "kernel_bridge_modules",
+            "passed": true
+          },
+          {
+            "name": "missing_duplicate_ingredient",
+            "passed": true
+          },
+          {
+            "name": "full_output_no_spend",
+            "passed": true
+          },
+          {
+            "name": "basin_automation_capability",
+            "passed": true
+          },
+          {
+            "name": "backpack_from_workshop_materials",
+            "passed": true
+          },
+          {
+            "name": "unpowered_no_work",
+            "passed": true
+          },
+          {
+            "name": "ticked_millstone",
+            "passed": true
+          },
+          {
+            "name": "ticked_mixer",
+            "passed": true
+          },
+          {
+            "name": "ticked_retort",
+            "passed": true
+          },
+          {
+            "name": "ticked_press",
+            "passed": true
+          }
+        ],
+        "retort_state": "{Batch:0b,Heat:2600,Items:[{Slot:7b,count:1,id:\"interstice:pure_vitriolite_lining\"}],Pending:{Items:[]},Progress:0,Reserved:{Items:[]},SelectedRecipe:\"interstice:retort_pure_vitriolite_lining\",Total:0,id:\"interstice:reaction_retort\",x:18,y:100,z:8}",
+        "passed": true,
+        "world_ticks": 830,
+        "scope": "Prepared machine fixtures with external test shaft speed; not Survival or ten-player capacity"
+      },
+      "tail": [
+        "[01Nov2026 12:57:48.882] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved",
+        "[01Nov2026 12:57:48.882] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (fluid_lab): All chunks are saved",
+        "[01Nov2026 12:57:48.882] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_v6): All chunks are saved",
+        "[01Nov2026 12:57:48.882] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved",
+        "[01Nov2026 12:57:48.882] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved"
+      ]
+    },
+    "cold": {
+      "state": "exited",
+      "exit": 0,
+      "core_sha256": "5f226f0fc4e91b7ff82d24cc04dc9bd69c2d5bec28fbaf292610f82878e32f8c",
+      "report": {
+        "cold_passed": true,
+        "passed": true,
+        "cases": [
+          {
+            "name": "cold_machine_outputs",
+            "passed": true
+          }
+        ]
+      },
+      "tail": [
+        "[01Nov2026 13:02:29.992] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_v5): All chunks are saved",
+        "[01Nov2026 13:02:29.992] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved",
+        "[01Nov2026 13:02:29.992] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (relief_lab): All chunks are saved",
+        "[01Nov2026 13:02:29.992] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved",
+        "[01Nov2026 13:02:29.992] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved"
+      ]
+    },
+    "game_jars": 69,
+    "container_cpus": 1,
+    "container_memory_gib": 4,
+    "java_heap_gib": 3
+  },
+  "native": {
+    "profile": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\industrial-native-r4",
+    "game_jars": 81,
+    "java_heap_gib": 10,
+    "machines": {
+      "dh_loaded": true,
+      "cases": [
+        {
+          "name": "kernel_phosphorite_paste",
+          "passed": true
+        },
+        {
+          "name": "kernel_pure_vitriolite_lining",
+          "passed": true
+        },
+        {
+          "name": "kernel_chemotrophic_fabric",
+          "passed": true
+        },
+        {
+          "name": "kernel_umbral_sorbent",
+          "passed": true
+        },
+        {
+          "name": "kernel_protective_coating",
+          "passed": true
+        },
+        {
+          "name": "kernel_ceramic_substrate",
+          "passed": true
+        },
+        {
+          "name": "kernel_road_mix",
+          "passed": true
+        },
+        {
+          "name": "kernel_bridge_modules",
+          "passed": true
+        },
+        {
+          "name": "missing_duplicate_ingredient",
+          "passed": true
+        },
+        {
+          "name": "full_output_no_spend",
+          "passed": true
+        },
+        {
+          "name": "basin_automation_capability",
+          "passed": true
+        },
+        {
+          "name": "backpack_from_workshop_materials",
+          "passed": true
+        },
+        {
+          "name": "unpowered_no_work",
+          "passed": true
+        },
+        {
+          "name": "ticked_millstone",
+          "passed": true
+        },
+        {
+          "name": "ticked_mixer",
+          "passed": true
+        },
+        {
+          "name": "ticked_retort",
+          "passed": true
+        },
+        {
+          "name": "ticked_press",
+          "passed": true
+        }
+      ],
+      "retort_state": "{Batch:0b,Heat:2600,Items:[{Slot:7b,count:1,id:\"interstice:pure_vitriolite_lining\"}],Pending:{Items:[]},Progress:0,Reserved:{Items:[]},SelectedRecipe:\"interstice:retort_pure_vitriolite_lining\",Total:0,id:\"interstice:reaction_retort\",x:18,y:100,z:8}",
+      "passed": true,
+      "world_ticks": 830,
+      "scope": "Prepared machine fixtures with external test shaft speed; not Survival or ten-player capacity"
+    },
+    "client": {
+      "guide_page_count": 21,
+      "milestones": 26,
+      "dh_loaded": true,
+      "jei_loaded": true,
+      "resource_reload_passed": true,
+      "passed": true,
+      "page_checks": [
+        {
+          "lang": "ru_ru",
+          "key": "industrial_start",
+          "lines": 10
+        },
+        {
+          "lang": "ru_ru",
+          "key": "industrial_workshop",
+          "lines": 10
+        },
+        {
+          "lang": "ru_ru",
+          "key": "industrial_supply",
+          "lines": 10
+        },
+        {
+          "lang": "ru_ru",
+          "key": "industrial_safety",
+          "lines": 11
+        },
+        {
+          "lang": "en_us",
+          "key": "industrial_start",
+          "lines": 10
+        },
+        {
+          "lang": "en_us",
+          "key": "industrial_workshop",
+          "lines": 8
+        },
+        {
+          "lang": "en_us",
+          "key": "industrial_supply",
+          "lines": 10
+        },
+        {
+          "lang": "en_us",
+          "key": "industrial_safety",
+          "lines": 10
+        },
+        {
+          "lang": "ru_ru",
+          "key": "industrial_start",
+          "lines": 10
+        },
+        {
+          "lang": "ru_ru",
+          "key": "industrial_workshop",
+          "lines": 10
+        },
+        {
+          "lang": "ru_ru",
+          "key": "industrial_supply",
+          "lines": 10
+        },
+        {
+          "lang": "ru_ru",
+          "key": "industrial_safety",
+          "lines": 11
+        },
+        {
+          "lang": "en_us",
+          "key": "industrial_start",
+          "lines": 10
+        },
+        {
+          "lang": "en_us",
+          "key": "industrial_workshop",
+          "lines": 8
+        },
+        {
+          "lang": "en_us",
+          "key": "industrial_supply",
+          "lines": 10
+        },
+        {
+          "lang": "en_us",
+          "key": "industrial_safety",
+          "lines": 10
+        }
+      ]
+    },
+    "settings": {
+      "owner_options_sha256": "028cf9cde46953ea14db59a907c5b1a185bf8cbc171dc268d009bd83416db8bd",
+      "seeded_options_sha256": "7ee386951d07897bdcc41c62ce5042b1f0b8cf1d01607023b319e685446c344c",
+      "sound_keys_inherited": 11,
+      "overridden_keys": [
+        "enableVsync",
+        "fullscreen",
+        "guiScale",
+        "maxFps",
+        "renderDistance",
+        "simulationDistance",
+        "tutorialStep"
+      ],
+      "all_other_option_lines_inherited": true,
+      "owner_options_written": false,
+      "worlds_or_credentials_copied": false,
+      "final_owner_unchanged": true,
+      "final_sound_preserved": true,
+      "runtime_overrides": [
+        "pauseOnLostFocus=false",
+        "window=1280x800",
+        "guiScale=2"
+      ]
+    }
+  },
+  "transport_mesh_audit": {
+    "scope": "Exact shipped mesh inventory and renderer path; no FPS/GPU measurements",
+    "production_changed": false,
+    "vehicles": [
+      {
+        "type": "hummer",
+        "animated_bones": 74,
+        "animated_quads": 52365,
+        "submitted_vertices_per_visible_frame": 209460,
+        "largest_bones": [
+          {
+            "name": "WHEEL_FL",
+            "quads": 5968,
+            "materials": {
+              "alloy": 260,
+              "chassis": 164,
+              "tread": 4356,
+              "rubber": 1028,
+              "steel": 160
+            }
+          },
+          {
+            "name": "WHEEL_FR",
+            "quads": 5964,
+            "materials": {
+              "alloy": 256,
+              "chassis": 164,
+              "tread": 4356,
+              "rubber": 1028,
+              "steel": 160
+            }
+          },
+          {
+            "name": "WHEEL_RR",
+            "quads": 5960,
+            "materials": {
+              "alloy": 260,
+              "chassis": 164,
+              "tread": 4348,
+              "rubber": 1028,
+              "steel": 160
+            }
+          },
+          {
+            "name": "WHEEL_RL",
+            "quads": 5956,
+            "materials": {
+              "alloy": 256,
+              "chassis": 164,
+              "tread": 4348,
+              "rubber": 1028,
+              "steel": 160
+            }
+          },
+          {
+            "name": "HOOD",
+            "quads": 5556,
+            "materials": {
+              "ivory": 948,
+              "paint": 2166,
+              "amber": 224,
+              "seal": 1492,
+              "alloy": 328,
+              "headlamp": 310,
+              "steel": 88
+            }
+          },
+          {
+            "name": "DOOR_FL",
+            "quads": 1996,
+            "materials": {
+              "floor": 248,
+              "lining": 108,
+              "steel": 140,
+              "paint": 752,
+              "seal": 704,
+              "needle": 44
+            }
+          }
+        ],
+        "cpu_quad_submission": true,
+        "source_geometry_sha256": "5855d1c350d46673ee06cd5ed21ac9d49ea4fcf5b91bc89b40195a5d807ce1fd",
+        "renderer_sha256": "76ae25d9450991349494c66972d7df530f3c0b02785b0d595cc0db847d50f5bf"
+      },
+      {
+        "type": "rd01",
+        "animated_bones": 32,
+        "animated_quads": 61663,
+        "submitted_vertices_per_visible_frame": 246652,
+        "largest_bones": [
+          {
+            "name": "WHEEL_2_-1",
+            "quads": 7376,
+            "materials": {
+              "orange": 60,
+              "steel": 216,
+              "graphite": 248,
+              "rubber": 1192,
+              "tread": 5660
+            }
+          },
+          {
+            "name": "WHEEL_2_1",
+            "quads": 7376,
+            "materials": {
+              "orange": 60,
+              "steel": 216,
+              "graphite": 248,
+              "rubber": 1192,
+              "tread": 5660
+            }
+          },
+          {
+            "name": "WHEEL_1_-1",
+            "quads": 6960,
+            "materials": {
+              "orange": 92,
+              "steel": 216,
+              "graphite": 232,
+              "rubber": 1276,
+              "tread": 5144
+            }
+          },
+          {
+            "name": "WHEEL_1_1",
+            "quads": 6956,
+            "materials": {
+              "orange": 92,
+              "steel": 216,
+              "graphite": 228,
+              "rubber": 1276,
+              "tread": 5144
+            }
+          },
+          {
+            "name": "WHEEL_0_-1",
+            "quads": 6922,
+            "materials": {
+              "orange": 90,
+              "steel": 216,
+              "graphite": 244,
+              "rubber": 1272,
+              "tread": 5100
+            }
+          },
+          {
+            "name": "WHEEL_0_1",
+            "quads": 6922,
+            "materials": {
+              "orange": 90,
+              "steel": 216,
+              "graphite": 244,
+              "rubber": 1272,
+              "tread": 5100
+            }
+          }
+        ],
+        "cpu_quad_submission": true,
+        "source_geometry_sha256": "fffee068ad530b77154b35b087d2549a16a6a655af1852c4fd7eee969936dcbb",
+        "renderer_sha256": "a76600a32321f60afeb3db1bd804b9bb364f47c2819af2d5780a09650947ca81"
+      }
+    ]
+  },
+  "negative_runs": [
+    {
+      "run": "dedicated-r1",
+      "reason": "Fixture path guard rejected /data"
+    },
+    {
+      "run": "dedicated-r2/native-r1",
+      "reason": "Compared Create bookkeeping NBT rather than inventory transaction"
+    },
+    {
+      "run": "dedicated-r3",
+      "reason": "Second fixture chunk was not guaranteed to tick"
+    },
+    {
+      "run": "native-r2",
+      "reason": "Test changed book page before screen initialisation"
+    },
+    {
+      "run": "native-r3",
+      "reason": "Full-pack resource reload exhausted the reduced 8 GiB test heap; not accepted"
+    }
+  ],
+  "production_changed": false,
+  "backups_created": false,
+  "limits": [
+    "I0 transport FPS issue remains open; mesh counts are not an FPS benchmark",
+    "Final 10 GiB resource reload passed, but DH reported transient memory pressure; no memory optimisation is claimed",
+    "Prepared actual machine operators use externally supplied test shaft speed; no natural Survival or full energy-network acceptance",
+    "Capability and transaction checks do not prove a complete player-built hopper or belt line",
+    "The second native screenshot captured the reload overlay, not a workshop beauty shot",
+    "No ten-player capacity measurement",
+    "No production or launcher publication; alpha43 remains current"
+  ]
+}

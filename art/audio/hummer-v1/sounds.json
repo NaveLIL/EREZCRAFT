@@ -1,0 +1,38 @@
+{
+  "hummer.idle": {
+    "sounds": [
+      {
+        "name": "interstice:hummer/idle",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "hummer.load": {
+    "sounds": [
+      {
+        "name": "interstice:hummer/load",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "hummer.latch": {
+    "sounds": [
+      {
+        "name": "interstice:hummer/latch",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "hummer.hinge": {
+    "sounds": [
+      {
+        "name": "interstice:hummer/hinge",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  }
+}

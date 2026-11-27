@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Apache-2.0"
+
+[[mods]]
+modId="erez_spawn_mine"
+version="0.1.0"
+displayName="EREZCRAFT Spawn Mine"
+displayTest="IGNORE_ALL_VERSION"
+
+[[dependencies.erez_spawn_mine]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="SERVER"

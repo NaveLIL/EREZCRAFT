@@ -1,0 +1,749 @@
+{
+  "date": "2026-11-01",
+  "passed": true,
+  "scope": "Three physical builders and bounded resource/persistence checks, not Survival or ten network clients",
+  "final_candidate": {
+    "version": "0.7.0-preview.148-roadbuilder-r1",
+    "sha256": "cdf8fd487d11acea6f2217ce808450c1f98ccb6a574be796131247e503787679",
+    "base_sha256": "1e2d540f2e5a57f8b282f3b824837f5c46de20079a109939a84fe9370275a6cf",
+    "preserved_base_entries": 4781
+  },
+  "fleet_tested_sha256": "a9e33157682881c67a6593e2ba38570b27c8b19bfd94e09940fd52069f0c8dd0",
+  "final_delta": {
+    "entries": [
+      "pro/erez/interstice/vehicle/RoadJob.class"
+    ],
+    "description": "Emergency runway observation moved before construction admission; geometry, tools, scheduler, inventory and resources are byte-identical",
+    "method_check": {
+      "passed": true,
+      "changed_methods": [
+        "public void tick(net.minecraft.server.level.ServerPlayer);"
+      ],
+      "other_methods_preserved": 40,
+      "old_sha256": "a9e33157682881c67a6593e2ba38570b27c8b19bfd94e09940fd52069f0c8dd0",
+      "new_sha256": "cdf8fd487d11acea6f2217ce808450c1f98ccb6a574be796131247e503787679"
+    }
+  },
+  "dedicated": {
+    "r15": {
+      "warm": {
+        "target_road_metres_per_lane": 100,
+        "continuous_segment_metres": 100,
+        "cold": false,
+        "dh_loaded": true,
+        "owner_world_used": false,
+        "dimension": "minecraft:overworld",
+        "world_kind": "NORMAL seed 20261101; natural terrain, no synthetic platform",
+        "driver_kind": "three ServerPlayer entities with packet sinks, not three network clients",
+        "search_regions": 1,
+        "loaded_region_chunks": 48,
+        "phase": 6,
+        "site_probe_458": "[458, 71, 16, 70, 76]",
+        "site_probe_468": "[468, 71, 16, 70, 74]",
+        "site_probe_478": "[478, 71, 16, 70, 74]",
+        "natural_sites_xyz_min_max": [
+          [
+            458,
+            71,
+            16,
+            70,
+            76
+          ],
+          [
+            468,
+            71,
+            16,
+            70,
+            74
+          ],
+          [
+            478,
+            71,
+            16,
+            70,
+            74
+          ]
+        ],
+        "terrain_flattening_writes": 0,
+        "retained_test_forced_chunks": 55,
+        "staging_site_logs_cleared_0": 6,
+        "site_plants_cleared_0": 22,
+        "staging_site_logs_cleared_1": 5,
+        "site_plants_cleared_1": 4,
+        "staging_site_logs_cleared_2": 4,
+        "site_plants_cleared_2": 46,
+        "fauna_safety_stop_observed": true,
+        "test_operator_relocated_living_fauna": 5,
+        "profile_attempts": [
+          {
+            "lane": 0,
+            "grade": 0,
+            "segment": 0,
+            "reason": "obstacle",
+            "detail": "BlockPos{x=455, y=71, z=-39} Block{minecraft:stone}",
+            "surveyed": 59,
+            "nearby_entities": []
+          }
+        ],
+        "chosen_grade_1": 0,
+        "chosen_grade_2": 0,
+        "protected_nest_safety_stop_observed": true,
+        "test_operator_relocated_protected_nests": 1,
+        "chosen_grade_0": 1,
+        "all_three_started": true,
+        "progress": [
+          {
+            "lane": 0,
+            "finished": 82,
+            "prepared": 112,
+            "status": "preparing",
+            "kmh": 4.524893474578858,
+            "distance": 105.36960490852093,
+            "cross_track": -0.03184944630879727,
+            "can_drive": false,
+            "brake": true,
+            "powered": true,
+            "drive_effort": 0.0,
+            "bridge_target": 0.0,
+            "bridge_progress": 0.0,
+            "phase": "WORK"
+          },
+          {
+            "lane": 1,
+            "finished": 84,
+            "prepared": 112,
+            "status": "preparing",
+            "kmh": 1.6612344145774842,
+            "distance": 105.90143832289972,
+            "cross_track": -0.007592252801430277,
+            "can_drive": false,
+            "brake": true,
+            "powered": true,
+            "drive_effort": 0.0,
+            "bridge_target": 0.0,
+            "bridge_progress": 0.0,
+            "phase": "WORK"
+          },
+          {
+            "lane": 2,
+            "finished": 100,
+            "prepared": 112,
+            "status": "complete",
+            "kmh": 0.003034798591397703,
+            "distance": 106.33656343273795,
+            "cross_track": -0.0016066933640672687,
+            "can_drive": false,
+            "brake": true,
+            "powered": true,
+            "drive_effort": 0.0,
+            "bridge_target": 0.0,
+            "bridge_progress": 0.0,
+            "phase": "DONE"
+          }
+        ],
+        "all_ticks": {
+          "samples": 2940,
+          "p50_ms": 24.729355,
+          "p95_ms": 77.716888,
+          "p99_ms": 188.144028,
+          "max_ms": 1202.963395
+        },
+        "three_parked": {
+          "samples": 239,
+          "p50_ms": 30.634287,
+          "p95_ms": 81.534376,
+          "p99_ms": 84.260853,
+          "max_ms": 91.792175
+        },
+        "three_building": {
+          "samples": 1877,
+          "p50_ms": 25.458809,
+          "p95_ms": 52.237446,
+          "p99_ms": 110.804797,
+          "max_ms": 729.049422
+        },
+        "three_working_ticks": 1644,
+        "three_moving_ticks": 587,
+        "max_road_placements_per_tick": 8,
+        "heap_used_bytes": 2665480192,
+        "capacity_10_players_measured": false,
+        "mix_shortage_at_row": 24,
+        "mix_shortage_safe_stop_and_refill": true,
+        "stalled_contacts_lane_0": [],
+        "stalled_contact_boxes_checked_0": 1794,
+        "stalled_origin_0": "(458.4937612014153, 73.58979923525376, -34.85685705147598)",
+        "stalled_contacts_lane_2": [],
+        "stalled_contact_boxes_checked_2": 1674,
+        "stalled_origin_2": "(478.49863167193877, 71.03590610100814, -42.01043590869108)",
+        "stalled_contacts_lane_1": [],
+        "stalled_contact_boxes_checked_1": 1674,
+        "stalled_origin_1": "(468.49267435071465, 71.03590610709256, -39.89428359546242)",
+        "lanes": [
+          {
+            "lane": 0,
+            "asphalt_blocks": 525,
+            "finished_m": 100,
+            "completed_segments": 1,
+            "max_kmh": 13.315601348876953,
+            "grade": 1,
+            "spent_fill_base_mix_bridge": [
+              104,
+              808,
+              525,
+              24
+            ],
+            "collected_soil_removed": 901
+          },
+          {
+            "lane": 1,
+            "asphalt_blocks": 500,
+            "finished_m": 100,
+            "completed_segments": 1,
+            "max_kmh": 9.52023868560791,
+            "grade": 0,
+            "spent_fill_base_mix_bridge": [
+              2,
+              780,
+              500,
+              10
+            ],
+            "collected_soil_removed": 2068
+          },
+          {
+            "lane": 2,
+            "asphalt_blocks": 500,
+            "finished_m": 100,
+            "completed_segments": 1,
+            "max_kmh": 9.600557327270508,
+            "grade": 0,
+            "spent_fill_base_mix_bridge": [
+              44,
+              775,
+              500,
+              18
+            ],
+            "collected_soil_removed": 1127
+          }
+        ],
+        "off_corridor_sentinel_cells_unchanged": 4354,
+        "all_three_actual_100m_completed": true,
+        "all_three_actual_metres_completed": 100,
+        "passed": true,
+        "error": ""
+      },
+      "cold": {
+        "target_road_metres_per_lane": 100,
+        "continuous_segment_metres": 100,
+        "cold": true,
+        "dh_loaded": true,
+        "owner_world_used": false,
+        "dimension": "minecraft:overworld",
+        "world_kind": "NORMAL seed 20261101; natural terrain, no synthetic platform",
+        "driver_kind": "three ServerPlayer entities with packet sinks, not three network clients",
+        "cold_all_three_100m_stock_owner_safe": true,
+        "passed": true,
+        "error": "",
+        "all_ticks": {
+          "samples": 19,
+          "p50_ms": 14.548709,
+          "p95_ms": 15.813999,
+          "p99_ms": 15.813999,
+          "max_ms": 16.504131
+        },
+        "three_working_ticks": 0,
+        "three_moving_ticks": 0,
+        "max_road_placements_per_tick": 0,
+        "heap_used_bytes": 2805989376,
+        "capacity_10_players_measured": false
+      },
+      "core_sha256": "a9e33157682881c67a6593e2ba38570b27c8b19bfd94e09940fd52069f0c8dd0",
+      "game_jars": 69
+    },
+    "r17": {
+      "warm": {
+        "cold": false,
+        "owner_world_used": false,
+        "dh_loaded": true,
+        "phase": 9,
+        "driver_kind": "server entity with packet sink; not a networked player load test",
+        "tree_ore_full_output_no_writes_or_charge": true,
+        "actual_tree_four_logs_and_normal_coal_diamond_iron_copper_drops": true,
+        "tree_ore_exact_foundation_cost": 7,
+        "fuel_bucket_conserved": true,
+        "container_survey_unchanged": true,
+        "unsupported_gap_no_road_no_charge": true,
+        "supported_water_estimated_bridge": 50,
+        "survey_inventory_preserved": true,
+        "work_status": "working",
+        "prepared": 28,
+        "finished": 12,
+        "position": "(192.2634272931276, 200.02999847110928, -11.453535757871833)",
+        "real_autopilot_80_asphalt": true,
+        "destroyed_prepared_runway_stops_without_charge": true,
+        "existing_sable_body_blocks_survey": true,
+        "clean_pending_reservation_saved": true,
+        "passed": true,
+        "all_ticks": {
+          "p50_ms": 11.890235,
+          "p95_ms": 55.339874,
+          "max_ms": 196.594709,
+          "samples": 525
+        },
+        "parked_baseline": {
+          "p50_ms": 8.620386,
+          "p95_ms": 31.009364,
+          "max_ms": 45.232059,
+          "samples": 125
+        },
+        "road_work": {
+          "p50_ms": 11.587892,
+          "p95_ms": 15.25648,
+          "max_ms": 101.140069,
+          "samples": 94
+        },
+        "capacity_10_players_measured": false
+      },
+      "cold": {
+        "cold": true,
+        "owner_world_used": false,
+        "dh_loaded": true,
+        "cold_reservation_inventory_owner_fuel": true,
+        "driver_kind": "server entity with packet sink; not a networked player load test",
+        "cold_cancel_exact_refund_soil_world": true,
+        "passed": true,
+        "capacity_10_players_measured": false
+      },
+      "core_sha256": "cdf8fd487d11acea6f2217ce808450c1f98ccb6a574be796131247e503787679",
+      "game_jars": 67
+    },
+    "r18": {
+      "warm": {
+        "cold": false,
+        "dimension": "interstice:islands_v6",
+        "lower_sea_top": 34,
+        "dh_loaded": true,
+        "owner_world_used": false,
+        "driver_kind": "server entity with packet sink; not a networked player load test",
+        "phase": 5,
+        "toxin_fixture": "Actual lower sea Y, 20 m pond, explicit finite stock, fresh disposable V6 terrain",
+        "v6_20m_unsupported_gap_refused": true,
+        "v6_low_deck_refused_for_wave_crest": true,
+        "status": "working",
+        "prepared": 44,
+        "finished": 27,
+        "position": "(512.6001669271745, 36.028960077908366, -27.34031562984525)",
+        "v6_bridge_finished": 32,
+        "v6_beam_cells": 140,
+        "v6_pier_cells": 50,
+        "bridge_modules_spent": 330,
+        "seven_wide_bridge_exact_material_accounting": true,
+        "passed": true
+      },
+      "cold": {
+        "cold": true,
+        "dimension": "interstice:islands_v6",
+        "lower_sea_top": 34,
+        "dh_loaded": true,
+        "owner_world_used": false,
+        "driver_kind": "server entity with packet sink; not a networked player load test",
+        "cold_v6_bridge_owner_inventory_paused": true,
+        "passed": true
+      },
+      "core_sha256": "cdf8fd487d11acea6f2217ce808450c1f98ccb6a574be796131247e503787679",
+      "game_jars": 67
+    },
+    "production": {
+      "status": "running",
+      "health": "healthy",
+      "game_jars": 69,
+      "core_sha256": "1e2d540f2e5a57f8b282f3b824837f5c46de20079a109939a84fe9370275a6cf",
+      "mutated": false
+    }
+  },
+  "native": {
+    "warm": {
+      "target_road_metres_per_lane": 128,
+      "continuous_segment_metres": 32,
+      "cold": false,
+      "dh_loaded": true,
+      "owner_world_used": false,
+      "dimension": "minecraft:overworld",
+      "world_kind": "NORMAL seed 20261101; natural terrain, no synthetic platform",
+      "driver_kind": "three ServerPlayer entities with packet sinks, not three network clients",
+      "search_regions": 1,
+      "loaded_region_chunks": 48,
+      "phase": 6,
+      "site_probe_458": "[458, 71, 16, 70, 76]",
+      "site_probe_468": "[468, 71, 16, 70, 74]",
+      "site_probe_478": "[478, 71, 16, 70, 74]",
+      "natural_sites_xyz_min_max": [
+        [
+          458,
+          71,
+          16,
+          70,
+          76
+        ],
+        [
+          468,
+          71,
+          16,
+          70,
+          74
+        ],
+        [
+          478,
+          71,
+          16,
+          70,
+          74
+        ]
+      ],
+      "terrain_flattening_writes": 0,
+      "retained_test_forced_chunks": 55,
+      "staging_site_logs_cleared_0": 6,
+      "site_plants_cleared_0": 22,
+      "staging_site_logs_cleared_1": 5,
+      "site_plants_cleared_1": 4,
+      "staging_site_logs_cleared_2": 4,
+      "site_plants_cleared_2": 46,
+      "fauna_safety_stop_observed": true,
+      "test_operator_relocated_living_fauna": 7,
+      "profile_attempts": [
+        {
+          "lane": 0,
+          "grade": 0,
+          "segment": 1,
+          "reason": "obstacle",
+          "detail": "BlockPos{x=455, y=71, z=-39} Block{minecraft:stone}",
+          "surveyed": 27,
+          "nearby_entities": []
+        },
+        {
+          "lane": 0,
+          "grade": 1,
+          "segment": 1,
+          "reason": "obstacle",
+          "detail": "BlockPos{x=455, y=72, z=-39} Block{minecraft:stone}",
+          "surveyed": 27,
+          "nearby_entities": []
+        }
+      ],
+      "chosen_grade_1": 0,
+      "chosen_grade_2": 0,
+      "chosen_grade_0": 2,
+      "all_three_started": true,
+      "progress": [
+        {
+          "lane": 0,
+          "finished": 127,
+          "prepared": 44,
+          "status": "working",
+          "kmh": 9.017101764678955,
+          "distance": 35.85369134217051,
+          "cross_track": -0.025692914660453425,
+          "can_drive": true,
+          "brake": false,
+          "powered": true,
+          "drive_effort": 2.3585763,
+          "bridge_target": 0.0,
+          "bridge_progress": 0.0,
+          "phase": "WORK"
+        },
+        {
+          "lane": 1,
+          "finished": 128,
+          "prepared": 44,
+          "status": "complete",
+          "kmh": 0.0009439707733690739,
+          "distance": 37.875308637641,
+          "cross_track": 0.004334363787336315,
+          "can_drive": false,
+          "brake": true,
+          "powered": true,
+          "drive_effort": 0.0,
+          "bridge_target": 0.0,
+          "bridge_progress": 0.0,
+          "phase": "DONE"
+        },
+        {
+          "lane": 2,
+          "finished": 128,
+          "prepared": 44,
+          "status": "complete",
+          "kmh": 0.0025352359050884845,
+          "distance": 37.82618664641258,
+          "cross_track": -0.02259098628769607,
+          "can_drive": false,
+          "brake": true,
+          "powered": true,
+          "drive_effort": 0.0,
+          "bridge_target": 0.0,
+          "bridge_progress": 0.0,
+          "phase": "DONE"
+        }
+      ],
+      "all_ticks": {
+        "samples": 5082,
+        "p50_ms": 20.7003,
+        "p95_ms": 37.9597,
+        "p99_ms": 55.7292,
+        "max_ms": 905.2188
+      },
+      "three_parked": {
+        "samples": 239,
+        "p50_ms": 23.2056,
+        "p95_ms": 49.541,
+        "p99_ms": 62.2137,
+        "max_ms": 72.9238
+      },
+      "three_building": {
+        "samples": 4203,
+        "p50_ms": 19.886,
+        "p95_ms": 36.842,
+        "p99_ms": 50.3965,
+        "max_ms": 434.6789
+      },
+      "three_working_ticks": 1852,
+      "three_moving_ticks": 646,
+      "max_road_placements_per_tick": 8,
+      "heap_used_bytes": 8942256128,
+      "capacity_10_players_measured": false,
+      "mix_shortage_at_row": 24,
+      "mix_shortage_safe_stop_and_refill": true,
+      "stalled_contacts_lane_0": [],
+      "stalled_contact_boxes_checked_0": 1682,
+      "stalled_origin_0": "(458.4713711182138, 73.48857494239081, -34.783969117697104)",
+      "stalled_contacts_lane_2": [],
+      "stalled_contact_boxes_checked_2": 1674,
+      "stalled_origin_2": "(478.47759966706303, 71.03590610765185, -42.04516310405021)",
+      "stalled_contacts_lane_1": [],
+      "stalled_contact_boxes_checked_1": 1674,
+      "stalled_origin_1": "(468.50441807030353, 71.03590610031635, -40.2543664468655)",
+      "lanes": [
+        {
+          "lane": 0,
+          "asphalt_blocks": 670,
+          "finished_m": 128,
+          "completed_segments": 4,
+          "max_kmh": 14.131334495544435,
+          "grade": 2,
+          "spent_fill_base_mix_bridge": [
+            208,
+            893,
+            670,
+            283
+          ],
+          "collected_soil_removed": 775
+        },
+        {
+          "lane": 1,
+          "asphalt_blocks": 640,
+          "finished_m": 128,
+          "completed_segments": 4,
+          "max_kmh": 9.233951282501222,
+          "grade": 0,
+          "spent_fill_base_mix_bridge": [
+            15,
+            979,
+            640,
+            10
+          ],
+          "collected_soil_removed": 2591
+        },
+        {
+          "lane": 2,
+          "asphalt_blocks": 640,
+          "finished_m": 128,
+          "completed_segments": 4,
+          "max_kmh": 9.583343982696533,
+          "grade": 0,
+          "spent_fill_base_mix_bridge": [
+            44,
+            980,
+            640,
+            18
+          ],
+          "collected_soil_removed": 1547
+        }
+      ],
+      "off_corridor_sentinel_cells_unchanged": 4354,
+      "all_three_actual_100m_completed": true,
+      "all_three_actual_metres_completed": 128,
+      "passed": true,
+      "error": "",
+      "shutdown": {
+        "purpose": "rd01-three-normal-shutdown",
+        "server_tick": 5514,
+        "elapsed_actual_server_ticks": 301,
+        "stable_actual_server_ticks": 0,
+        "holders_checked": 3037,
+        "generation_ref_count": 0,
+        "save_futures_pending": 0,
+        "holders_not_ready_for_saving": 3,
+        "pending_generation_tasks": 0,
+        "save_futures_failed": 0,
+        "timed_out": true,
+        "non_quiet_examples": [
+          {
+            "dimension": "minecraft:overworld",
+            "chunk": "[1280064, 1280064]",
+            "generation_refs": 0,
+            "save_done": true
+          },
+          {
+            "dimension": "minecraft:overworld",
+            "chunk": "[1280064, 1280192]",
+            "generation_refs": 0,
+            "save_done": true
+          },
+          {
+            "dimension": "minecraft:overworld",
+            "chunk": "[1280064, 1280320]",
+            "generation_refs": 0,
+            "save_done": true
+          }
+        ]
+      }
+    },
+    "cold": {
+      "target_road_metres_per_lane": 128,
+      "continuous_segment_metres": 32,
+      "cold": true,
+      "dh_loaded": true,
+      "owner_world_used": false,
+      "dimension": "minecraft:overworld",
+      "world_kind": "NORMAL seed 20261101; natural terrain, no synthetic platform",
+      "driver_kind": "three ServerPlayer entities with packet sinks, not three network clients",
+      "cold_all_three_100m_stock_owner_safe": true,
+      "passed": true,
+      "error": "",
+      "all_ticks": {
+        "samples": 19,
+        "p50_ms": 20.2853,
+        "p95_ms": 24.3404,
+        "p99_ms": 24.3404,
+        "max_ms": 25.3903
+      },
+      "three_working_ticks": 0,
+      "three_moving_ticks": 0,
+      "max_road_placements_per_tick": 0,
+      "heap_used_bytes": 7467958272,
+      "capacity_10_players_measured": false,
+      "shutdown": {
+        "purpose": "rd01-three-normal-shutdown",
+        "server_tick": 5969,
+        "elapsed_actual_server_ticks": 301,
+        "stable_actual_server_ticks": 0,
+        "holders_checked": 2693,
+        "generation_ref_count": 0,
+        "save_futures_pending": 0,
+        "holders_not_ready_for_saving": 3,
+        "pending_generation_tasks": 0,
+        "save_futures_failed": 0,
+        "timed_out": true,
+        "non_quiet_examples": [
+          {
+            "dimension": "minecraft:overworld",
+            "chunk": "[1280064, 1280192]",
+            "generation_refs": 0,
+            "save_done": true
+          },
+          {
+            "dimension": "minecraft:overworld",
+            "chunk": "[1280064, 1280320]",
+            "generation_refs": 0,
+            "save_done": true
+          },
+          {
+            "dimension": "minecraft:overworld",
+            "chunk": "[1280064, 1280064]",
+            "generation_refs": 0,
+            "save_done": true
+          }
+        ]
+      }
+    },
+    "saved_roads": {
+      "passed": true,
+      "read_only": true,
+      "owner_world_used": false,
+      "profile": "rd01-native-r23",
+      "lanes": [
+        {
+          "lane": 0,
+          "metres": 128,
+          "asphalt_cells": 670,
+          "profiled_shoulder_cells": 268,
+          "all_five_columns_complete": true,
+          "all_profile_joins_exact": true
+        },
+        {
+          "lane": 1,
+          "metres": 128,
+          "asphalt_cells": 640,
+          "profiled_shoulder_cells": 256,
+          "all_five_columns_complete": true,
+          "all_profile_joins_exact": true
+        },
+        {
+          "lane": 2,
+          "metres": 128,
+          "asphalt_cells": 640,
+          "profiled_shoulder_cells": 256,
+          "all_five_columns_complete": true,
+          "all_profile_joins_exact": true
+        }
+      ],
+      "files_read": 2,
+      "chunks_decoded": 30
+    },
+    "settings": {
+      "owner_options_sha256": "f97d8a2866d6394b77dcef18864769396774c6e6163ec6847a734df9c76a599a",
+      "seeded_options_sha256": "8aeed841b5b48ef5461df995ce903e5d8ea3e9804ad14ca81180cf87a44c5a59",
+      "sound_keys_inherited": 11,
+      "overridden_keys": [
+        "enableVsync",
+        "fullscreen",
+        "guiScale",
+        "maxFps",
+        "renderDistance",
+        "simulationDistance",
+        "tutorialStep"
+      ],
+      "all_other_option_lines_inherited": true,
+      "owner_options_written": false,
+      "worlds_or_credentials_copied": false
+    },
+    "final_preferences": {
+      "owner_options_hash_preserved": true,
+      "sound_keys_preserved": true,
+      "sound_keys": 11,
+      "owner_options_written": false
+    },
+    "game_jars": 81
+  },
+  "components": {
+    "road_math_checks": 24906,
+    "queue_turns_in_120_ticks": [
+      41,
+      39,
+      40
+    ],
+    "global_write_cap": 48,
+    "fleet_brake": {
+      "passed": true,
+      "changed_method": "private int interstice$pedalBrake(net.minecraft.world.level.Level, net.minecraft.core.BlockPos, net.minecraft.core.Direction);",
+      "other_methods_preserved": 9,
+      "base_sha256": "1e2d540f2e5a57f8b282f3b824837f5c46de20079a109939a84fe9370275a6cf"
+    }
+  },
+  "limitations": [
+    "No ten-player capacity or Survival acceptance",
+    "Final emergency-check ordering covered by final-candidate dedicated regression; fleet runs used prior artifact with otherwise identical code",
+    "Sable storage holders did not satisfy generic quietness predicate; save futures completed, normal client exit and cold state verification passed",
+    "Test operators relocated animals and protected natural bee nests; gameplay never removes occupied/protected blocks automatically"
+  ],
+  "production_changed": false,
+  "backups_created": false
+}

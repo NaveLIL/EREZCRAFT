@@ -1,0 +1,40 @@
+{
+  "display": {
+    "title": "{\"text\": \"Первое измельчение\"}",
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:millstone"
+      }
+    },
+    "description": [
+      "Изготовьте жернова Create, подключите вращение и найдите подходящие рецепты измельчения в JEI.",
+      "Подачу и вывод предметов можно автоматизировать. Начните с небольшой линии, которую легко остановить и проверить."
+    ],
+    "groups": {
+      "Производство": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "repeatable": false,
+    "unlockNotification": false
+  },
+  "dependencies": [
+    "erez_cogwheel"
+  ],
+  "tasks": {
+    "obtain": {
+      "type": "heracles:item",
+      "item": "create:millstone",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

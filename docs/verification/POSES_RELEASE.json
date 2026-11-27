@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-19",
+  "release": {
+    "sourceSequence": 54,
+    "sequence": 55,
+    "releaseId": "techmagic-0-1-0-alpha-55-poses",
+    "oldCatalogSha256": "a45e3f9d3bb4c1d58863164be459fa69de0ca4cc9c84ecd9533640f8489630de",
+    "newCatalogSha256": "8d0a5e4faebf7d30318ff60333263d9cdf9e5822e771d3ecf526c7b89bca02f4",
+    "files": 148,
+    "clientJars": 110,
+    "unchangedBaseFiles": 146,
+    "changed": [
+      {
+        "path": "config/erezcraft-pack.json",
+        "size": 197,
+        "sha256": "490634ef7429b60c4caf1abe6c1de1670802391f6dde62a6cf1a1815cf6bec92",
+        "url": "https://files.erezcraft.com/blobs/490634ef7429b60c4caf1abe6c1de1670802391f6dde62a6cf1a1815cf6bec92",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/sitandlay-1.6.jar",
+        "size": 484240,
+        "sha256": "ad57addd4b53749954a001764e1d3419fdd95af7af132228fd35602b71e23cc2",
+        "url": "https://cdn.modrinth.com/data/nvUQKhK3/versions/hspZyTrN/sitandlay-1.6.jar",
+        "policy": "managed"
+      }
+    ],
+    "removed": [],
+    "ui": {
+      "sha256": "9d47e684baee7e02b97f80d7330e7f9035128802022e7a5166cf1bacdc32b06e"
+    },
+    "source_offers": [],
+    "server_changed": true,
+    "public_catalog_changed": false
+  },
+  "published": {
+    "promoted": true,
+    "sequence": 55,
+    "passed": true,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 148,
+    "client_jars": 110,
+    "unchanged_files": 146,
+    "ui_sha256": "9d47e684baee7e02b97f80d7330e7f9035128802022e7a5166cf1bacdc32b06e"
+  },
+  "installer": {
+    "checked": 148,
+    "live_catalog_verified": true,
+    "old_sequence": 54,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "quarantined": 0,
+    "real_https_addons_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_mod": 1,
+    "repaired_on_update": 2,
+    "repeat_repaired": 0,
+    "sequence": 55,
+    "theme_preference_marker_preserved": true
+  },
+  "upstream": [
+    {
+      "project": "sit-and-lay",
+      "version": "sitandlay-1.6-neoforge+1.21.1",
+      "version_id": "hspZyTrN",
+      "name": "sitandlay-1.6.jar",
+      "sha256": "ad57addd4b53749954a001764e1d3419fdd95af7af132228fd35602b71e23cc2",
+      "url": "https://cdn.modrinth.com/data/nvUQKhK3/versions/hspZyTrN/sitandlay-1.6.jar"
+    }
+  ],
+  "dedicated_probe": {
+    "state": "exited",
+    "exit": 0,
+    "ready": true,
+    "passed": true,
+    "proof": {
+      "passed": true,
+      "seven_commands_toggle": true,
+      "normal_player": true
+    },
+    "tail": [
+      "[19Nov2026 17:36:59.201] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[poses-owned]'/minecraft:the_end",
+      "[19Nov2026 17:36:59.203] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[poses-owned]'/minecraft:the_nether",
+      "[19Nov2026 17:36:59.208] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (poses-owned): All chunks are saved",
+      "[19Nov2026 17:36:59.208] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved",
+      "[19Nov2026 17:36:59.208] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved",
+      "[19Nov2026 17:36:59.208] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved"
+    ]
+  },
+  "native": {
+    "passed": true,
+    "full_pack_client_pose_render": true,
+    "sit_layback_stand": true,
+    "profile": "books-native-poses55",
+    "exact_mod": "ad57addd4b53749954a001764e1d3419fdd95af7af132228fd35602b71e23cc2"
+  },
+  "production": {
+    "installed": true,
+    "healthy": true,
+    "mods": 93,
+    "unchanged": 92,
+    "online_before": 0,
+    "server_command_registration": true,
+    "announced_restart": true,
+    "graceful_stop": true,
+    "world_preserved_during_install": true,
+    "bridge_running": true,
+    "sha256": "ad57addd4b53749954a001764e1d3419fdd95af7af132228fd35602b71e23cc2"
+  },
+  "first_attempt": "Production booted with the new JAR. The RCON help check did not handle leaf commands and triggered a rollback. The retry verifies registration using a conditional command from the console with no entity.",
+  "open": [
+    "Rendering between two networked clients was not checked.",
+    "In the tested low third-person layback camera angle, the floor obscured the lower part of the frame."
+  ]
+}

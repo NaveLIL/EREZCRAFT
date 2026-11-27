@@ -1,0 +1,740 @@
+{
+  "date": "2026-11-18",
+  "sequence": 53,
+  "release_id": "techmagic-0-1-0-alpha-53-comfort-quests",
+  "published": {
+    "promoted": true,
+    "sequence": 53,
+    "passed": true,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 145,
+    "client_jars": 107,
+    "unchanged_files": 122,
+    "ui_sha256": "6a537ef20e84cb964a83c211c6de22c8a812793fb163ee5e01f56a37763f259d"
+  },
+  "delivery": {
+    "checked": 145,
+    "live_catalog_verified": true,
+    "old_sequence": 52,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "quarantined": 0,
+    "real_https_addons_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_ui": 1,
+    "repaired_on_update": 23,
+    "repeat_repaired": 0,
+    "sequence": 53,
+    "theme_preference_marker_preserved": true
+  },
+  "native": {
+    "cold": true,
+    "received_quests": 14,
+    "received_groups": 3,
+    "passed": true,
+    "dedicated_tcp": true,
+    "dh_loaded": true,
+    "cases": [
+      {
+        "case": "Owned private TCP profile",
+        "passed": true
+      },
+      {
+        "case": "Fixed loopback tunnel only",
+        "passed": true
+      },
+      {
+        "case": "Heracles client registry initialized before any server",
+        "passed": true
+      },
+      {
+        "case": "Quest default key F10",
+        "passed": true
+      },
+      {
+        "case": "F10 does not collide with another installed action",
+        "passed": true
+      },
+      {
+        "case": "Russian Heracles loaded",
+        "passed": true
+      },
+      {
+        "case": "Chat Heads translation overlay",
+        "passed": true
+      },
+      {
+        "case": "All 431 upstream language keys rendered in Russian",
+        "passed": true
+      },
+      {
+        "case": "Actual dedicated TCP connection",
+        "passed": true
+      },
+      {
+        "case": "NeoForge network handshake",
+        "passed": true
+      },
+      {
+        "case": "Fourteen quests decoded over TCP",
+        "passed": true
+      },
+      {
+        "case": "Three Russian chapters decoded",
+        "passed": true
+      },
+      {
+        "case": "Russian quest title survives codec and TCP",
+        "passed": true
+      },
+      {
+        "case": "Hardcoded UI label translation present",
+        "passed": true
+      },
+      {
+        "case": "Quest key opens server-backed menu",
+        "passed": true
+      },
+      {
+        "case": "Cold quest progress synchronized after opening quest",
+        "passed": true
+      },
+      {
+        "case": "Checkbox acknowledged by dedicated server",
+        "passed": true
+      },
+      {
+        "case": "Polymorph crafting widget available",
+        "passed": true
+      },
+      {
+        "case": "Both conflicting recipes offered",
+        "passed": true
+      },
+      {
+        "case": "Alternative crafting output synchronized",
+        "passed": true
+      },
+      {
+        "case": "Crafted selected item once",
+        "passed": true
+      },
+      {
+        "case": "Shulker preview reads seven original diamonds",
+        "passed": true
+      },
+      {
+        "case": "Real online player info for chat head",
+        "passed": true
+      },
+      {
+        "case": "Chat head matches sender UUID",
+        "passed": true
+      },
+      {
+        "case": "Actual shader state true",
+        "passed": true
+      },
+      {
+        "case": "Dedicated connection survived resource reload",
+        "passed": true
+      },
+      {
+        "case": "Quest network still works after reload",
+        "passed": true
+      }
+    ],
+    "screenshots": [
+      "cold-tutorial",
+      "cold-quests",
+      "russian-quest-details",
+      "quest-completed",
+      "polymorph-choices",
+      "polymorph-selected",
+      "shulker-preview",
+      "chat-heads",
+      "shulker-russian-settings",
+      "chat-heads-russian-settings",
+      "quests-shaders",
+      "quests-reload"
+    ]
+  },
+  "dedicated": {
+    "state": "exited",
+    "exit": 0,
+    "report": {
+      "cold": true,
+      "cases": [
+        {
+          "case": "Owned disposable server",
+          "passed": true
+        },
+        {
+          "case": "Heracles quest loading succeeded",
+          "passed": true
+        },
+        {
+          "case": "Fourteen Russian starter quests",
+          "passed": true
+        },
+        {
+          "case": "Valid individual quest without repeatable rewards: erez_claims",
+          "passed": true
+        },
+        {
+          "case": "Valid individual quest without repeatable rewards: erez_dose",
+          "passed": true
+        },
+        {
+          "case": "Valid individual quest without repeatable rewards: erez_storage",
+          "passed": true
+        },
+        {
+          "case": "Valid individual quest without repeatable rewards: erez_chat",
+          "passed": true
+        },
+        {
+          "case": "Valid individual quest without repeatable rewards: erez_ntm_intro",
+          "passed": true
+        },
+        {
+          "case": "Valid individual quest without repeatable rewards: erez_press",
+          "passed": true
+        },
+        {
+          "case": "Valid individual quest without repeatable rewards: erez_welcome",
+          "passed": true
+        },
+        {
+          "case": "Valid individual quest without repeatable rewards: erez_cogwheel",
+          "passed": true
+        },
+        {
+          "case": "Valid individual quest without repeatable rewards: erez_geiger",
+          "passed": true
+        },
+        {
+          "case": "Valid individual quest without repeatable rewards: erez_reactor",
+          "passed": true
+        },
+        {
+          "case": "Valid individual quest without repeatable rewards: erez_create_start",
+          "passed": true
+        },
+        {
+          "case": "Valid individual quest without repeatable rewards: erez_recipes",
+          "passed": true
+        },
+        {
+          "case": "Valid individual quest without repeatable rewards: erez_transport",
+          "passed": true
+        },
+        {
+          "case": "Valid individual quest without repeatable rewards: erez_millstone",
+          "passed": true
+        },
+        {
+          "case": "Dedicated fixtures initialized before login",
+          "passed": true
+        },
+        {
+          "case": "Quest reader is not an operator",
+          "passed": true
+        },
+        {
+          "case": "Test foreign claim registered",
+          "passed": true
+        },
+        {
+          "case": "Quest reader has no foreign claim access",
+          "passed": true
+        },
+        {
+          "case": "Claim owner retains access",
+          "passed": true
+        },
+        {
+          "case": "Foreign block break remains denied",
+          "passed": true
+        },
+        {
+          "case": "Quest progress survived dedicated restart",
+          "passed": true
+        },
+        {
+          "case": "Dedicated fixtures initialized before login",
+          "passed": true
+        },
+        {
+          "case": "Quest reader is not an operator",
+          "passed": true
+        },
+        {
+          "case": "Test foreign claim registered",
+          "passed": true
+        },
+        {
+          "case": "Quest reader has no foreign claim access",
+          "passed": true
+        },
+        {
+          "case": "Claim owner retains access",
+          "passed": true
+        },
+        {
+          "case": "Foreign block break remains denied",
+          "passed": true
+        },
+        {
+          "case": "Quest progress survived dedicated restart",
+          "passed": true
+        },
+        {
+          "case": "Real checkbox packet completed welcome quest",
+          "passed": true
+        },
+        {
+          "case": "Other player's progress remains separate",
+          "passed": true
+        },
+        {
+          "case": "Selected alternative was crafted once over TCP",
+          "passed": true
+        },
+        {
+          "case": "Crafting consumed each ingredient once",
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    "errors": [],
+    "tail": [
+      "[18Nov2026 09:00:44.148] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (islands_v4): All chunks are saved",
+      "[18Nov2026 09:00:44.148] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved",
+      "[18Nov2026 09:00:44.148] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved",
+      "[18Nov2026 09:00:44.148] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved"
+    ],
+    "ready": true
+  },
+  "production": {
+    "installed": true,
+    "healthy": true,
+    "mods": 92,
+    "unchanged": 90,
+    "online_before": 0,
+    "graceful_exit": 0,
+    "saved_world_unchanged_during_install": true,
+    "ops_and_server_properties_preserved": true,
+    "quest_files": 14,
+    "files": {
+      "config/erezcraft-notices/comfort.txt": "b2075348cf1e994a17a4a5f0e6cf852abb8f8ed973299ec0bc5125d1dc574d96",
+      "config/heracles/groups.txt": "5b8f111de2d0a80f39baf6c15186e06ac743bcd0260d11c852cd307eed9f9548",
+      "config/heracles/quests/erez_chat.json": "ec871e1b6d071a06573150c75bc44d2fd67515ceaff38d2cae023f69c69ad951",
+      "config/heracles/quests/erez_claims.json": "4dce8e0db5972badc838b7514511638292c8e45b5e507e08caeb0c1f246a1a4c",
+      "config/heracles/quests/erez_cogwheel.json": "ca5be76cacb6a471143bb99bccfad0866096b161287835800086693383359c57",
+      "config/heracles/quests/erez_create_start.json": "b5f59aaf7beaa37af52be16f83a8141098008cf4d7e212d4bbc4f6f91293aebf",
+      "config/heracles/quests/erez_dose.json": "43a97f18d322db861c2d1330c17d615e22bcee8cdba8a287a23d3508d8b3e722",
+      "config/heracles/quests/erez_geiger.json": "36d035038913d5ea874c2847b0df8f1278c36020135763110a4ef728eba43324",
+      "config/heracles/quests/erez_millstone.json": "f18957088e214192fb9cd350097262154a31a35d6823789b47719530b9de229c",
+      "config/heracles/quests/erez_ntm_intro.json": "d63a16552bbeb8c0c16aa0b41cb051bd013e09ecb724c6b19e3d6ca8558db476",
+      "config/heracles/quests/erez_press.json": "400bb7736e36d6bf88d58a2009d78b88f9374c8618a8274e57fbacdd06c61992",
+      "config/heracles/quests/erez_reactor.json": "beed4e12b7aa9bd97c19a86b2816464ea2ebd725c94f90eb5a9d29be554f0ce1",
+      "config/heracles/quests/erez_recipes.json": "64835e0eefb9b8d7bb19e1acef89e6ad44b0e9a6a997bb3d59a0b348b30b1277",
+      "config/heracles/quests/erez_storage.json": "5b2f24ad08a2227fc80b13e7a38b20297070fbc139c0bdcda2092a41474ec38f",
+      "config/heracles/quests/erez_transport.json": "fa04c68aa49c932ad36458b040e4b22cd6bb77152699777890bd60474b71d322",
+      "config/heracles/quests/erez_welcome.json": "3fd8f1b4a27363b121725a4aa37c2ad281aab472dc24262857c88e0d178effb3",
+      "config/heracles/tutorial.html": "72434c639adedf03fbc2cc806a5fc98ac60c787f465a009e891ca98ba1e8c786",
+      "mods/heracles-neoforge-1.21.1-2.0.3.jar": "2b720c56b0628caf9de4a094a9b930124700fa9174c3b441c06df9f1eee08c6b",
+      "mods/polymorph-neoforge-1.1.0-1.21.1.jar": "bec8118978adeb052de9c4eaf9a595830621d82515a764f32f9c8a4dd52ab94b"
+    },
+    "baseline": {
+      "craftingtweaks-neoforge-1.21.1-21.1.11.jar": "0964fefc4a07120a53232b2d934fac4baf15fdaa99b69add30a18a642bc1cf98",
+      "FarmersDelight-1.21.1-1.3.4.jar": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+      "voicechat-neoforge-1.21.1-2.6.22.jar": "63116a4d21bd57221482d971dd85822f7c723c210b60411670cdb0aa26873cac",
+      "rechiseledcreate-1.1.1-neoforge-mc1.21.jar": "ba89cd5d1221621ed226cc7f1c26dc84a660cc4f6d122753052429f96d71248d",
+      "Chunky-NeoForge-1.4.23.jar": "d72f235cf1f56f2c374f52c00bdda5034524b28142305a84cfc123a3f92ad274",
+      "kotlinforforge-5.12.0-all.jar": "2785a4dd6de5c6c56065fd8eb789c82771bd2ee773c30794c23160a3b2c39139",
+      "extended-industrialization-1.16.4-1.21.1.jar": "a440f8416b6ed0f3a56009f175a7cb07d7585d985126dd6d23d58fc370061d80",
+      "createaddition-1.6.0.jar": "41876c3780b70365a1848994d146a73423cc19fbe86485885795d9e7d855e7e9",
+      "open-parties-and-claims-neoforge-1.21.1-0.33.0.jar": "77eadbbb7cbd7298d9a99070ebde552b765dd91bdad5054c9f845a17d2931765",
+      "create-aeronautics-bundled-1.21.1-1.3.2.jar": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e",
+      "PackagedAuto-1.21.1-4.0.8.21.jar": "1dd7eaf0e695855d98b322d62ef145f41457b90fb80f5ce08139ea4d197079ea",
+      "erezcraft-create-compat-0.1.0.jar": "f4155db2048f661c6ea98e7c79e83db53217b3aa5b982b7d6ebbe1291cc63aa0",
+      "sable-neoforge-1.21.1-2.0.6.jar": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+      "sliceanddice-4.3.4-neoforge.jar": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201",
+      "BrandonsCore-1.21.1-3.2.1.309.jar": "076b44de51c606e6cdd89694ac0a879fc028d4f0103880ef44f47dbcc69f1d23",
+      "supermartijn642corelib-1.1.25-neoforge-mc1.21.jar": "0824bdd7cd5b5654eeb05dc9b62b42003b081b781009c38dc83ee1e106ca4ce2",
+      "guideme-21.1.19.jar": "2ce254edb931c3c3cf81d69abaf8f4ce5b871bf85e64984f366bf044173bd66a",
+      "interstice-0.7.0-preview.156-vehicle-snapshots.jar": "ed040b8829bf22e868eb6f2d12d8412b55803dabe5599ef421e81dc8d5a2b8be",
+      "mcw-doors-1.1.5-mc1.21.1neoforge.jar": "87261e309f5e10c9910169d5acbba613cab3a2d2270698b0bd47e657a45b0518",
+      "PackagedDraconic-1.21.1-4.0.0.1.jar": "5b97b3a3d620d74ab00b826ededbc5508f22b70025eb12aebff40a248f6b5a35",
+      "ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24",
+      "CustomPlayerModels-1.21-0.6.27a.jar": "b5d3a473998648eefdf646e10a48af95dac57add0df681ca4407e83c716d6c84",
+      "tfmg-1.2.0.jar": "fc824a91cfe22e137c9014ed608ee9bf35f16490d2162b687666332c6eb3a555",
+      "Super-Factory-Manager-SFM-MC1.21.1-4.34.0.jar": "4b589e0b310133998f26f0c12c3ee8d367360be1771e0e96c951322cea6c7ad0",
+      "tesseract-api-neoforge-1.12.18-1.21.1.jar": "1f976407e94222f76dc9132b7debc979e4c732d126138f7f371caa0f65dc224a",
+      "jei-1.21.1-neoforge-19.51.0.418.jar": "8bc3936d869e4040a5649c58b7e8be1c78c82a245c0dc07bdd68ab49121a222c",
+      "Jade-1.21.1-NeoForge-15.10.6.jar": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
+      "another_furniture-neoforge-4.0.3.jar": "a416cb33333d7a489c7a7314e918f564787838630b014c281b83adde014457d0",
+      "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+      "fusion-1.3.16-neoforge-mc1.21.1.jar": "29920a6838f4f942947d208349480d7f5737f9fac6411c6eac5f3e824a438048",
+      "ntm-decentralized-neoforge-1.21.1-1.0.0-beta.14.jar": "13ca8d280c492993ab7b8918d5758312e019bbb4fadfb0b8028ab0c640da1891",
+      "rechiseled-1.2.6-neoforge-mc1.21.jar": "cd638bb122d7e1afce4f38b1c7da3af99be7b9f523869cfbc15e5347db5f8d9a",
+      "erez-social-0.1.0.jar": "41c8f06ead7a80cd9918754cf3c9149bc2af1e412aa4e62282e02c8d77d210e0",
+      "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar": "8cff63e900acd55bb39d41978cc2a70a974e326e2038c30ff20ccfde4c953a43",
+      "Female-Gender-Mod-neoforge-1.21-3.2.2.jar": "3e5660b4c6734261f267d9ad6650496438befd0d4c04a5677db4ad16a63d9825",
+      "letsdo-farm_and_charm-neoforge-1.1.29.jar": "cf5e8db36245a2d0644df364151b2b19494b4620a1b82d9e3d20eb62c1253f5f",
+      "railways-0.3.0-beta.2-neoforge-mc1.21.1.jar": "64b74ddad661deae1cfe7e8334cfa3d39bb8ef7b761f83595ba0476c4a9bb1d5",
+      "Modern-Industrialization-2.5.10.jar": "94e391b5a4432ec6e391a44e162e32a0475b8c0c3f101944a93297c6dfc068ca",
+      "Patchouli-1.21.1-93-NEOFORGE.jar": "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993",
+      "mcw-lights-1.1.5-mc1.21.1neoforge.jar": "b27cd68a7673874b0f6d765bdef2a022666cc07ca0e5057209a16d1a535da9e4",
+      "handcrafted-neoforge-1.21.1-4.0.3.jar": "6f2a776fb28ed07d370899814e5e711fbeebe31396097d78a3b550439b364948",
+      "erez-ntm-compat-0.1.0.jar": "a747dbf69e57ed3c72d00bce99ec996e0863c60732362c14617f0379c8bc8691",
+      "FramedBlocks-10.6.1.jar": "3337f29e1fa3331e8740eef9c20b0750d81fd86d1057fb81012a5c4792aa3369",
+      "MekanismGenerators-1.21.1-10.7.19.85.jar": "0e5783b111e756f27b48c62b2f0e02fff750c77f7985ff809bfadc5f444ba4ac",
+      "create-enchantment-industry-2.5.4b.jar": "0230b4dfa5af59bc91aef6a26f13165aeeec7026969ce39c823fc3d198e2241d",
+      "Mekanism-1.21.1-10.7.19.85.jar": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+      "lootr-neoforge-1.21.1-1.11.38.127.jar": "5c74de4709d1c13b25880fdd241a89d5d9f331346d20edc76f80ccd4d99dc66c",
+      "SmartBrainLib-neoforge-1.21.1-1.16.11.jar": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b",
+      "pneumaticcraft-repressurized-8.2.23-mc1.21.1.jar": "647ce20d52cf139f3b693b9b4c4753966a95a6dafc82d9e538ae4ae5b0249f9c",
+      "create_winery-2.0.3-neoforge-1.21.1.jar": "c7be80af447af50406e645a24d78cb0078e68144c45a18f72cef5c8ccd5a470a",
+      "embrace-0.1.0.jar": "90f28dc3a1dcfc71d69914260576895ebf4427176ec43b16757eb8b15e41c4cf",
+      "architectury-13.0.11-neoforge.jar": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb",
+      "athena-neoforge-1.21.1-4.0.6.jar": "43699885bbce3343916d4c5c4940cf0e3f9f6f02fdeb46e8655e121b42282ec5",
+      "chipped-neoforge-1.21.1-4.0.2.jar": "18ac6fd6b30db4922ccc6ee8bea5b113f69587505b7529834f37ace506427291",
+      "couplesmod-1.0.3.jar": "d6b7c0eb646145052d02300702546d4b4da8795aca87aee0ef86472425467945",
+      "create_connected-1.3.3-mc1.21.1.jar": "0c5eb9ffb5c8d71e6e2a39023feb85c51adfb10d38949bc47c4abbd53b351a4f",
+      "appliedenergistics2-19.2.18.jar": "df15a07f86ca1ca93aa66373f9d5d84dd3d4586631fceb38f4fbc85dad591e39",
+      "amendments-1.21-2.1.10-neoforge.jar": "a2cbc46342c5f466f3b6e244f8820aa01f9d8381586b2c008b72fb77ae56045e",
+      "resourcefullib-neoforge-1.21-3.0.12.jar": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261",
+      "curios-neoforge-9.5.1-1.21.1.jar": "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde",
+      "youre-in-grave-danger-neoforge-2.0.13.jar": "dd2142a3c6a9d5b990ab36220be482f7aa9f528755f93b8fef8996f509ddcda2",
+      "mcw-furniture-3.4.1-mc1.21.1neoforge.jar": "819fda8059b210e9de8b9275c8b8e0d931054af5a5ad47771c72d9fd4ab85e88",
+      "geckolib-neoforge-1.21.1-4.9.3.jar": "20a1995e4074f387ff549e2c57ea79dd7d41ee83c6afb9dd6a6e840e592d1c47",
+      "PlayerAnimationLibNeoforge-1.1.6-mc.1.21.1.jar": "e41ee06000fc95444a482018ec24b3f1e79eb111ca6b8ca119e61ceabf9136c5",
+      "buildinggadgets2-1.3.9.jar": "acae3b628fa60ae8d34059b40c696ea282c01d20b14d32a506c4f85dd357b114",
+      "mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar": "8970c40ec622edd34c9b055226b403af08ab441c77303a6dc625ae18005f8184",
+      "mcw-roofs-2.3.2-mc1.21.1neoforge.jar": "25c79def993a24b05b0f8494ee9417717d469bc000d5ed7c219b47dcc3b3e9c8",
+      "CreateDragonsPlus-1.11.9.jar": "37f05a6775bbe811fe8c2833fa6289a1c704d0b25bdd5f239d343a5c6f62ed8a",
+      "Draconic-Additions-1.21.1-2.6.0.4.jar": "e803fa61de434cd8fe65601e7fd9db77ad18e93ad8f275eb4edfdc548fc5e9ea",
+      "StorageDrawers-neoforge-1.21.1-13.11.4.jar": "7d768aaaecbd0228c57d3a3c1fcee0c04469a42ea218925f93763ed33afe566c",
+      "lightmanscurrency-1.21-2.3.0.6.jar": "eab499cef7a837020e16ce61493ff07d15fd5b43e54e18a77bfa6c4ffcea05f4",
+      "ppe_essentials-neoforge-1.21.1-1.7.0.jar": "1cece6bbd8da85c6013e02ccafd5ec45058ffe4e1578fdb8b7832547990ebb16",
+      "ferritecore-7.0.3-neoforge.jar": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+      "balm-neoforge-1.21.1-21.0.66.jar": "6be660e1f6d169553bf44f66d4f78bb9e96a1d66ce108d9608819e3ce6bfba34",
+      "exposure-neoforge-1.21.1-1.9.19.jar": "c3579a314f77a9368c8312a1ace1dc8d510590869f7589b8ab3df24c42adca2f",
+      "supplementaries-1.21.1-3.9.9-neoforge.jar": "d6876ad959d0da4bab0ba182839a0af0e38ef3571345e5e7aea0be572f958e05",
+      "CodeChickenLib-1.21.1-4.6.1.529.jar": "8c453d5c49092860e9d7a692eb858ea54c15d0f9598daae524f9590f8edf276f",
+      "createbigcannons-5.11.7+mc.1.21.1.jar": "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca",
+      "modernfix-neoforge-5.27.26-mc1.21.1.jar": "09f6842c63d14b3f1707f1f4a6f4602052f237f7efa9be135e41d3d97acf2a13",
+      "PatPat-1.3.1-1.21.1-neoforge.jar": "f4589ff2b58c08821851d49019ef5ebb7e55c40439727ccca37a70615f0add80",
+      "azurecortex-neoforge-1.21.1-0.1.7.jar": "fee651757aeb4aee52941d1b0d0d4d4c6aadf73418cd5ebf64a78f910442332b",
+      "Draconic-Evolution-1.21.1-3.1.4.633.jar": "e89f3a23a5478e35099905d7c08f9f6a2ff70289e964904e91f06a7ceeed39b5",
+      "erez-avatars-0.3.0.jar": "7b2dca360966d9a099a59921ebacefde67a5bb80e111fd2bc76c8cc6e0760830",
+      "erez-paired-social-0.1.0.jar": "d2b38cd839c00edc4cfea9a93b11a7584a6c578af7dd8a3b713d28102aee1d81",
+      "moonlight-1.21.1-3.7.1-neoforge.jar": "0a755b1f5bfc40e1553c55471ebe42096eb537d5c7fa5fb6b5a5f145656604db",
+      "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar": "d2ba7b839a2268e4e223457e813d11aa2476c3bf708a7bba691d8fc851778a4b",
+      "ars_nouveau-1.21.1-5.13.3.jar": "45c1b6022d8e63464177c1f822bda22c3d6fb66970857fd7677e4e3ccffd259f",
+      "letsdo-brewery-neoforge-2.1.13.jar": "86f19a428fd37fc4c6831dc940f401b178238c51f86a95da7809cc928c24df8b",
+      "cloth-config-15.0.140-neoforge.jar": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+      "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar": "864e70def5b0d54d619b940b66bb2784e91d3f3fc253064fdc1b3fc5786cbfab"
+    },
+    "normal_rcon_restored": true
+  },
+  "final_health": {
+    "healthy": true,
+    "bridge_running": true,
+    "new_files_sha256_verified": 19,
+    "players": "There are 0 of a max of 10 players online: \n\u001b[0m",
+    "heracles_log": [
+      "[18Nov2026 14:02:17.165] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file \"heracles-neoforge-1.21.1-2.0.3.jar\" [locator: {mods folder locator at /data/mods}, reader: mod manifest]",
+      "[18Nov2026 14:02:18.717] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file \"olympus-neoforge-1.21-1.0.19.jar\" [parent: heracles-neoforge-1.21.1-2.0.3.jar, locator: jarinjar, reader: mod manifest]",
+      "[18Nov2026 14:02:18.719] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file \"hermes-neoforge-1.21.1-2.0.5.jar\" [parent: heracles-neoforge-1.21.1-2.0.3.jar, locator: jarinjar, reader: mod manifest]",
+      "\t\tHeracles 2.0.3 (heracles)",
+      "[18Nov2026 14:03:05.218] [main/INFO] [earth.terrarium.heracles.Heracles/]: Loading quests"
+    ]
+  },
+  "closure": {
+    "passed": true,
+    "files": 145,
+    "client_jars": 107,
+    "unchanged": 122,
+    "removed": [],
+    "owner_options_preserved": true,
+    "ui_sha256": "6a537ef20e84cb964a83c211c6de22c8a812793fb163ee5e01f56a37763f259d"
+  },
+  "upstream_downloads": [
+    {
+      "project": "polymorph",
+      "version": "1.1.0+1.21.1",
+      "version_id": "VEburL70",
+      "name": "polymorph-neoforge-1.1.0-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/VEburL70/polymorph-neoforge-1.1.0%2B1.21.1.jar",
+      "sha256": "bec8118978adeb052de9c4eaf9a595830621d82515a764f32f9c8a4dd52ab94b",
+      "bytes": 174972,
+      "dependencies": [],
+      "jar_metadata": {
+        "modLoader": "javafml",
+        "loaderVersion": "[1,)",
+        "license": "LGPL-3.0-or-later",
+        "issueTrackerURL": "https://github.com/illusivesoulworks/polymorph/issues",
+        "mods": [
+          {
+            "modId": "polymorph",
+            "version": "1.1.0+1.21.1",
+            "displayName": "Polymorph",
+            "displayURL": "https://github.com/illusivesoulworks/polymorph",
+            "logoFile": "polymorph_icon.png",
+            "logoBlur": false,
+            "authors": "Illusive Soulworks",
+            "description": "No more recipe conflicts! Adds an option to choose the crafting result if more than one is available."
+          }
+        ],
+        "mixins": [
+          {
+            "config": "polymorph.mixins.json"
+          },
+          {
+            "config": "polymorph-compatibility.mixins.json"
+          },
+          {
+            "config": "polymorph-compatibility.neoforge.mixins.json"
+          }
+        ],
+        "dependencies": {
+          "polymorph": [
+            {
+              "modId": "neoforge",
+              "type": "required",
+              "versionRange": "[21.0.67,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "type": "required",
+              "versionRange": "[1.21, 1.22)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "project": "shulkerboxtooltip",
+      "version": "5.1.9+1.21.1-neoforge",
+      "version_id": "IuqNIoAi",
+      "name": "shulkerboxtooltip-neoforge-5.1.9-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/IuqNIoAi/shulkerboxtooltip-neoforge-5.1.9%2B1.21.1.jar",
+      "sha256": "36c6ab0fd4b6e684e2d554c67d783067dced9906cfd2b75cae56dd9ede53407a",
+      "bytes": 381204,
+      "dependencies": [],
+      "jar_metadata": {
+        "modLoader": "javafml",
+        "loaderVersion": "[1,)",
+        "issueTrackerURL": "https://github.com/MisterPeModder/ShulkerBoxTooltip/issues",
+        "displayURL": "https://www.curseforge.com/minecraft/mc-mods/shulkerboxtooltip/",
+        "license": "MIT",
+        "mods": [
+          {
+            "modId": "shulkerboxtooltip",
+            "version": "5.1.9+1.21.1",
+            "displayName": "ShulkerBoxTooltip",
+            "authors": "MisterPeModder",
+            "description": "What's in my shulker box?",
+            "logoFile": "icon.png"
+          }
+        ],
+        "mixins": [
+          {
+            "config": "shulkerboxtooltip-common.mixins.json"
+          },
+          {
+            "config": "shulkerboxtooltip-neoforge.mixins.json"
+          }
+        ],
+        "accessTransformers": [
+          {
+            "file": "META-INF/accesstransformer.cfg"
+          }
+        ],
+        "dependencies": {
+          "shulkerboxtooltip": [
+            {
+              "modId": "neoforge",
+              "mandatory": true,
+              "versionRange": "[20.6.0-beta,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "mandatory": true,
+              "versionRange": "[1.21.1,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "project": "chat-heads",
+      "version": "0.15.7",
+      "version_id": "ZPylso9i",
+      "name": "chat_heads-0.15.7-neoforge-1.21.jar",
+      "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/ZPylso9i/chat_heads-0.15.7-neoforge-1.21.jar",
+      "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391",
+      "bytes": 91948,
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "9s6osm5g",
+          "file_name": null,
+          "dependency_type": "optional"
+        }
+      ],
+      "jar_metadata": {
+        "modLoader": "javafml",
+        "loaderVersion": "[1,)",
+        "issueTrackerURL": "https://github.com/dzwdz/chat_heads/issues",
+        "license": "MPL-2.0",
+        "mods": [
+          {
+            "modId": "chat_heads",
+            "version": "0.15.7",
+            "displayName": "Chat Heads",
+            "authors": "dzwdz, Fourmisain",
+            "description": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.\n",
+            "logoFile": "icon.png",
+            "displayTest": "IGNORE_ALL_VERSION"
+          }
+        ],
+        "dependencies": {
+          "chat_heads": [
+            {
+              "modId": "neoforge",
+              "mandatory": true,
+              "versionRange": "[21.0.110-beta,)",
+              "ordering": "NONE",
+              "side": "CLIENT"
+            },
+            {
+              "modId": "minecraft",
+              "mandatory": true,
+              "versionRange": "[1.21, 1.21.1]",
+              "ordering": "NONE",
+              "side": "CLIENT"
+            }
+          ]
+        },
+        "mixins": [
+          {
+            "config": "chat_heads.mixins.json"
+          },
+          {
+            "config": "chat_heads.neoforge.mixins.json"
+          }
+        ]
+      }
+    },
+    {
+      "project": "odyssey-quests",
+      "version": "2.0.3",
+      "version_id": "DYaRmc9w",
+      "name": "heracles-neoforge-1.21.1-2.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/lo90fZoB/versions/DYaRmc9w/heracles-neoforge-1.21.1-2.0.3.jar",
+      "sha256": "2b720c56b0628caf9de4a094a9b930124700fa9174c3b441c06df9f1eee08c6b",
+      "bytes": 2297249,
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "G1hIVOrD",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "jar_metadata": {
+        "modLoader": "javafml",
+        "loaderVersion": "[2,)",
+        "license": "MIT",
+        "mods": [
+          {
+            "modId": "heracles",
+            "version": "2.0.3",
+            "displayName": "Heracles",
+            "authors": "ThatGravyBoat",
+            "description": "Heracles is a comprehensive questing mod that allows pack makers to create tree style quests that can be distributed via the config folder for users to play and complete."
+          }
+        ],
+        "dependencies": {
+          "heracles": [
+            {
+              "modId": "neoforge",
+              "mandatory": true,
+              "versionRange": "[21,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "mandatory": true,
+              "versionRange": "[1.21.1,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "resourcefullib",
+              "mandatory": true,
+              "versionRange": "[2.1.17,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        },
+        "mixins": [
+          {
+            "config": "heracles-common.mixins.json"
+          }
+        ]
+      }
+    }
+  ],
+  "preferences": {
+    "owner_options_sha256": "586c5f7c6ff66ecdcf542b21280dbffcd1f7be140029ff57caa8c2b61e30451f",
+    "seeded_options_sha256": "83a781be0240ce6f6321aeb3713aa6aaee920eec7b8f10b8923c149491514997",
+    "sound_keys_inherited": 11,
+    "overridden_keys": [
+      "fullscreen",
+      "guiScale",
+      "lang",
+      "maxFps",
+      "pauseOnLostFocus",
+      "renderDistance",
+      "resourcePacks",
+      "simulationDistance"
+    ],
+    "all_other_option_lines_inherited": true,
+    "owner_options_written": false,
+    "worlds_or_credentials_copied": false
+  },
+  "diagnostics_not_acceptance": [
+    "Original Heracles registry supplier null was reproduced before applying integration",
+    "F9 conflicted with FramedBlocks; final binding F10 verified",
+    "QuestDisplay title requires serialized Component string; final decoded Russian title verified",
+    "Native fixture progress assertion moved after OpenQuestPacket because progress is sent on request"
+  ],
+  "limitations": [
+    "No ten-player capacity benchmark",
+    "No long Survival run",
+    "Full quest editor not exercised",
+    "No macOS native verification",
+    "Existing NTM limitations unchanged"
+  ],
+  "world_backups_created": false,
+  "production_worlds_used_in_tests": false
+}

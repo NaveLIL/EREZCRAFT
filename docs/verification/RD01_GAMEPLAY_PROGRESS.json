@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-01",
+  "historical_checkpoint": "R13 native and R4 dedicated on 0ba942130b; preserved as prior evidence",
+  "superseded_by": "RD01_TERRAIN_TESTS.json",
+  "status": "tested scenarios; full project acceptance open",
+  "candidate_sha256": "0ba942130b6de98f9b12dee8ee87d1222860c837dd9361bcb240267a39ae33e2",
+  "base_sha256": "1e2d540f2e5a57f8b282f3b824837f5c46de20079a109939a84fe9370275a6cf",
+  "preserved_entries": 4781,
+  "added_entries": 1949,
+  "production_touched": false,
+  "owner_world_used": false,
+  "settings": {
+    "owner_options_sha256": "f97d8a2866d6394b77dcef18864769396774c6e6163ec6847a734df9c76a599a",
+    "seeded_options_sha256": "8aeed841b5b48ef5461df995ce903e5d8ea3e9804ad14ca81180cf87a44c5a59",
+    "sound_keys_inherited": 11,
+    "overridden_keys": [
+      "enableVsync",
+      "fullscreen",
+      "guiScale",
+      "maxFps",
+      "renderDistance",
+      "simulationDistance",
+      "tutorialStep"
+    ],
+    "all_other_option_lines_inherited": true,
+    "owner_options_written": false,
+    "worlds_or_credentials_copied": false
+  },
+  "math_assertions": 22936,
+  "assets": {
+    "cells": 231,
+    "bones": 32,
+    "mechanisms": 5,
+    "source_unchanged": true,
+    "road_states": 2520,
+    "road_faces_checked": 8328,
+    "native_passed": false,
+    "dedicated_passed": false
+  },
+  "native": {
+    "profile": ".verification/rd01-native-r13",
+    "dh_loaded": true,
+    "passed": true,
+    "asphalt_blocks": 80,
+    "mixture_spent": 80,
+    "slope_rows": 32,
+    "hummer_climbed_m": 1.793893311469347,
+    "eitan_climbed_m": 1.4917627017459836,
+    "supported_bridge_completed": true,
+    "shutdown": {
+      "purpose": "rd01-shutdown",
+      "server_tick": 2928,
+      "elapsed_actual_server_ticks": 301,
+      "stable_actual_server_ticks": 0,
+      "holders_checked": 1852,
+      "generation_ref_count": 0,
+      "save_futures_pending": 0,
+      "holders_not_ready_for_saving": 3,
+      "pending_generation_tasks": 0,
+      "save_futures_failed": 0,
+      "timed_out": true,
+      "non_quiet_examples": [
+        {
+          "dimension": "minecraft:overworld",
+          "chunk": "[1280064, 1280064]",
+          "generation_refs": 0,
+          "save_done": true
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "chunk": "[1280064, 1280192]",
+          "generation_refs": 0,
+          "save_done": true
+        },
+        {
+          "dimension": "minecraft:overworld",
+          "chunk": "[1280064, 1280320]",
+          "generation_refs": 0,
+          "save_done": true
+        }
+      ]
+    }
+  },
+  "dedicated": {
+    "run": "r4",
+    "heap_gb": 3,
+    "container_limit_gb": 4,
+    "cpu_limit": 2,
+    "other_jars": 66,
+    "cold_report": {
+      "cold": true,
+      "owner_world_used": false,
+      "dh_loaded": true,
+      "cold_reservation_inventory_owner_fuel": true,
+      "driver_kind": "server entity with packet sink; not a networked player load test",
+      "cold_cancel_exact_refund_soil_world": true,
+      "passed": true,
+      "capacity_10_players_measured": false
+    }
+  },
+  "open": [
+    "prepared road destruction before wheels",
+    "multiple builders/intersections",
+    "actual V6 lower toxin and DH",
+    "marker turns and road shoulders/guardrails",
+    "minimum UI and night lights",
+    "long load and Survival",
+    "storage holder shutdown quietness"
+  ]
+}

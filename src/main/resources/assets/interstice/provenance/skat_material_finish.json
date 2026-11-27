@@ -1,0 +1,130 @@
+{
+  "tile_size": [
+    64,
+    64
+  ],
+  "license": "CC0-1.0",
+  "generator": "art/sources/erez-studio/25_skat/tools/refine_surface_materials.py",
+  "palette_provenance": "art/sources/erez-studio/25_skat/source/ASSET_PROVENANCE_SK02.json",
+  "comparison_order": [
+    "wood",
+    "deck",
+    "steel",
+    "graphite",
+    "ivory",
+    "teal",
+    "copper",
+    "brass",
+    "rubber"
+  ],
+  "materials": {
+    "wood": {
+      "finish": "Oil-finished timber with longitudinal staves",
+      "palette_reference": "art/sources/erez-studio/25_skat/source/textures_SK02/wood.png",
+      "prior_sha256": "81482b9726acebd956a59c3010f90de818986559080241523fd7eb52578541de",
+      "sha256": "84ef5387eccbc063f18be566fb29e4dc5053fa5234002bb235682e038c5341a1",
+      "unique_rgb_before": 4,
+      "unique_rgb_after": 115,
+      "adjacent_difference_p98_u": 21.0,
+      "adjacent_difference_p98_v": 2.0,
+      "maximum_texture_wrap_difference_u": 6,
+      "maximum_texture_wrap_difference_v": 2
+    },
+    "deck": {
+      "finish": "Textured anti-slip paint",
+      "palette_reference": "art/sources/erez-studio/25_skat/source/textures_SK02/deck.png",
+      "prior_sha256": "4bd0b6e6077ab071a9d1b8d95c8f36bd5065ac14d0655bd69d49ebe12fa641a8",
+      "sha256": "d81bdc55ab9265e4ec472f21f6b929c2b32b02f310142f0dc700f60f24388846",
+      "unique_rgb_before": 7,
+      "unique_rgb_after": 50,
+      "adjacent_difference_p98_u": 6.0,
+      "adjacent_difference_p98_v": 6.0,
+      "maximum_texture_wrap_difference_u": 7,
+      "maximum_texture_wrap_difference_v": 6
+    },
+    "steel": {
+      "finish": "Brushed steel",
+      "palette_reference": "art/sources/erez-studio/25_skat/source/textures_SK02/steel.png",
+      "prior_sha256": "bdbc9226911f0a2f403e239c2f37fec0ae99aa1f1bbbdd8d55691da5e13ff012",
+      "sha256": "094c67d93230ecddbb1f3eabe1e9e02097ee091c423b004123d8cbcd95e9ffdf",
+      "unique_rgb_before": 7,
+      "unique_rgb_after": 44,
+      "adjacent_difference_p98_u": 6.0,
+      "adjacent_difference_p98_v": 4.0,
+      "maximum_texture_wrap_difference_u": 6,
+      "maximum_texture_wrap_difference_v": 4
+    },
+    "graphite": {
+      "finish": "Powder-coated dark metal",
+      "palette_reference": "art/sources/erez-studio/25_skat/source/textures_SK02/graphite.png",
+      "prior_sha256": "6219cdacd7168c83e74a780ca99a45beee3478ec5f1042a55dab8c637a96150d",
+      "sha256": "e4bf3b1b7ab324dc5ff3650e868e311b1064692aa46f175db168cf8787eb1d75",
+      "unique_rgb_before": 7,
+      "unique_rgb_after": 23,
+      "adjacent_difference_p98_u": 3.0,
+      "adjacent_difference_p98_v": 3.0,
+      "maximum_texture_wrap_difference_u": 3,
+      "maximum_texture_wrap_difference_v": 3
+    },
+    "ivory": {
+      "finish": "Light painted hull panels",
+      "palette_reference": "art/sources/erez-studio/25_skat/source/textures_SK02/ivory.png",
+      "prior_sha256": "334b32f136013de7666f12b4f36652757d12a2d32711f1ed784ee2d9ce655018",
+      "sha256": "f7ca5b63dc6d6d8ba44a54855ad59572728c85aad4f73e7561ab11008b01c8ea",
+      "unique_rgb_before": 7,
+      "unique_rgb_after": 41,
+      "adjacent_difference_p98_u": 4.0,
+      "adjacent_difference_p98_v": 3.0,
+      "maximum_texture_wrap_difference_u": 5,
+      "maximum_texture_wrap_difference_v": 4
+    },
+    "teal": {
+      "finish": "Painted machinery and console",
+      "palette_reference": "art/sources/erez-studio/25_skat/source/textures_SK02/teal.png",
+      "prior_sha256": "9dde6332b73ba9bde8faa76cd24d58265c9530f1f7057e827465e8e3ff831789",
+      "sha256": "a2f5a946123095098caa1fd20bd95f46cf228a329630e6725a12333de0a6520f",
+      "unique_rgb_before": 7,
+      "unique_rgb_after": 37,
+      "adjacent_difference_p98_u": 4.0,
+      "adjacent_difference_p98_v": 3.0,
+      "maximum_texture_wrap_difference_u": 4,
+      "maximum_texture_wrap_difference_v": 4
+    },
+    "copper": {
+      "finish": "Brushed copper trim",
+      "palette_reference": "art/sources/erez-studio/25_skat/source/textures_SK02/copper.png",
+      "prior_sha256": "1f2d1a762c56722a83fa1b63c25c2de447224713ea00dc87a1c9fa0c90deaa4c",
+      "sha256": "0094196168977506cbeb3d1e056035b2676641aa9bc495eddfbe14ff138bdc93",
+      "unique_rgb_before": 7,
+      "unique_rgb_after": 59,
+      "adjacent_difference_p98_u": 8.0,
+      "adjacent_difference_p98_v": 3.0,
+      "maximum_texture_wrap_difference_u": 8,
+      "maximum_texture_wrap_difference_v": 3
+    },
+    "brass": {
+      "finish": "Brushed brass fittings",
+      "palette_reference": "art/sources/erez-studio/25_skat/source/textures_SK02/brass.png",
+      "prior_sha256": "86239279a152a98922f568898b5527b592cc9d18414d7d9c71cd548d6de69920",
+      "sha256": "5f8b2b6f74a752dc32d4b1ddf717883c465cd647fd6c13d79d7f1b286554e85a",
+      "unique_rgb_before": 7,
+      "unique_rgb_after": 53,
+      "adjacent_difference_p98_u": 7.0,
+      "adjacent_difference_p98_v": 3.0,
+      "maximum_texture_wrap_difference_u": 6,
+      "maximum_texture_wrap_difference_v": 3
+    },
+    "rubber": {
+      "finish": "Fine grained rubber",
+      "palette_reference": "art/sources/erez-studio/25_skat/source/textures_SK02/rubber.png",
+      "prior_sha256": "8d316f023600d5ea88c043ff588806b3bb6b4a2e7c9c42f8351e0de53265f51e",
+      "sha256": "77a547e0aad8ae78b59a7a13ef6d1fb7d8c611406ec8c00f95f6d43d4cf3055a",
+      "unique_rgb_before": 7,
+      "unique_rgb_after": 41,
+      "adjacent_difference_p98_u": 5.0,
+      "adjacent_difference_p98_v": 5.0,
+      "maximum_texture_wrap_difference_u": 5,
+      "maximum_texture_wrap_difference_v": 5
+    }
+  }
+}

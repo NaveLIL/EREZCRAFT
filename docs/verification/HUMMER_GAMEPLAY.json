@@ -1,0 +1,258 @@
+{
+  "date": "2026-10-31",
+  "status": "Published alpha.42 / sequence42; server146 healthy",
+  "candidate": {
+    "version": "0.7.0-preview.146-hummer-r1",
+    "sha256": "2b01d441aef30497d331dd585eca22b3755219e03c79b821537e9bca4b291884",
+    "preserved_entries": 4434,
+    "production_touched": false
+  },
+  "asset_audit": {
+    "passed": true,
+    "source_unchanged": true,
+    "source_sha256": "fe06e24ba5ed73fa23c97a1cbd8db4ccb607319496419bc19b03ac129dc6c28b",
+    "materials": 21,
+    "cells": 60,
+    "bones": 75,
+    "kinematic_tracks": 46,
+    "stored_faces_both_light_states": 192574,
+    "float32_zero_area_fragments_skipped_by_loader": 0,
+    "display": "Live telemetry, no camera capture",
+    "texture_origin": "Original generated material atlas; Blender swatch bake; no wool",
+    "gameplay_acceptance": false
+  },
+  "cabin_fit": {
+    "passed": true,
+    "source_unchanged": true,
+    "source_sha256": "fe06e24ba5ed73fa23c97a1cbd8db4ccb607319496419bc19b03ac129dc6c28b",
+    "units": "metres",
+    "selectors": [
+      {
+        "index": 0,
+        "tunnel_top_z": 0.9985713958740234,
+        "plinth_z": [
+          0.9749999642372131,
+          1.0549999475479126
+        ],
+        "gate_z": [
+          1.0434999465942383,
+          1.06850004196167
+        ],
+        "boot_gap_m": 0.0014998912811279297
+      },
+      {
+        "index": 1,
+        "tunnel_top_z": 0.99314284324646,
+        "plinth_z": [
+          0.9749999642372131,
+          1.0549999475479126
+        ],
+        "gate_z": [
+          1.0434999465942383,
+          1.06850004196167
+        ],
+        "boot_gap_m": 0.0014998912811279297
+      }
+    ],
+    "switch_bank_centre": [
+      0.0,
+      -0.8100000023841858,
+      1.2079999446868896
+    ],
+    "windshield_triangle_intersections": 0,
+    "scope": "Geometry fit only; native image and human reach acceptance are separate"
+  },
+  "beam": {
+    "passed": true,
+    "checks": 7,
+    "front": 11.9143,
+    "native_gameplay": false
+  },
+  "dedicated_warm": {
+    "state": "exited",
+    "report": {
+      "cold": false,
+      "owner_world_used": false,
+      "phase": 3,
+      "motion": "[1.0, 1.0, 1.0, 1.0, 1.0, 1.0]",
+      "actual_same": true,
+      "removed": false,
+      "body_present": true,
+      "blocked": 0,
+      "controller_ticks": 178,
+      "all_six_opened": true,
+      "all_six_closed": true,
+      "passed": true
+    },
+    "dh_loaded": true,
+    "errors": [],
+    "production_changed": false
+  },
+  "dedicated_cold": {
+    "state": "exited",
+    "report": {
+      "cold": true,
+      "owner_world_used": false,
+      "passed": true,
+      "cold_fuel_owner_hinges": true
+    },
+    "dh_loaded": true,
+    "errors": [],
+    "production_changed": false
+  },
+  "dedicated_equivalence": {
+    "server_jar_sha256": "3f54cb8a2e9a505dc56c1cbc1a3471e4433f75bda0e3c1c2225dac8f309dce8a",
+    "current_jar_sha256": "2b01d441aef30497d331dd585eca22b3755219e03c79b821537e9bca4b291884",
+    "all_java_identical": true,
+    "all_collision_boxes_and_server_metadata_identical": true,
+    "client_pose_change": "Hinge signs derived from source, 17-pose matrix validation",
+    "changed_assets": [
+      "assets/interstice/models/block/hummer_vehicle/bone4_0.json",
+      "assets/interstice/models/block/hummer_vehicle/bone4_1.json",
+      "assets/interstice/models/block/hummer_vehicle/c21_0.json",
+      "assets/interstice/models/block/hummer_vehicle/c21_1.json",
+      "assets/interstice/models/block/hummer_vehicle/c24_0.json",
+      "assets/interstice/models/block/hummer_vehicle/c24_1.json",
+      "assets/interstice/models/block/hummer_vehicle/c35_0.json",
+      "assets/interstice/models/block/hummer_vehicle/c35_1.json",
+      "assets/interstice/models/block/hummer_vehicle/c38_0.json",
+      "assets/interstice/models/block/hummer_vehicle/c38_1.json",
+      "assets/interstice/models/block/hummer_vehicle/c39_0.json",
+      "assets/interstice/models/block/hummer_vehicle/c39_1.json",
+      "assets/interstice/provenance/hummer_vehicle.json",
+      "data/interstice/hummer/vehicle.json"
+    ]
+  },
+  "native_profile": ".verification\\hummer-native-r8",
+  "native_accepted": true,
+  "shader_accepted": false,
+  "capacity_tested": false,
+  "owner_game_closed": false,
+  "native": {
+    "dh_loaded": true,
+    "cameras_created": false,
+    "phase": 17,
+    "wheels": 4,
+    "seats": 4,
+    "driver_eye_y": 101.72069522288314,
+    "forward_m": 18.664548697298436,
+    "speed_kmh": 29.07359390258789,
+    "forward_turn_deg": 86.56787109375,
+    "motion_open": "[1.0, 1.0, 1.0, 1.0, 1.0, 1.0]",
+    "motion_server_actual": true,
+    "open_server_ticks": 46,
+    "motion_closed": "[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]",
+    "close_server_ticks": 25,
+    "all_four_seats_mounted": true,
+    "saved": true,
+    "headlight_front_luminance": 11.679238118973633,
+    "headlight_rear_luminance": 0.0,
+    "engine_loops": 2,
+    "brake_lights": true,
+    "panel_engine_button": true,
+    "passed": true,
+    "error": "",
+    "shutdown": {
+      "purpose": "h01-shutdown",
+      "server_tick": 1218,
+      "elapsed_actual_server_ticks": 301,
+      "stable_actual_server_ticks": 0,
+      "holders_checked": 1850,
+      "generation_ref_count": 0,
+      "save_futures_pending": 0,
+      "holders_not_ready_for_saving": 1,
+      "pending_generation_tasks": 0,
+      "save_futures_failed": 0,
+      "timed_out": true,
+      "non_quiet_examples": [
+        {
+          "dimension": "minecraft:overworld",
+          "chunk": "[1280064, 1280064]",
+          "generation_refs": 0,
+          "save_done": true
+        }
+      ]
+    }
+  },
+  "native_process_exit": 0,
+  "inherited_settings": {
+    "owner_options_sha256": "f97d8a2866d6394b77dcef18864769396774c6e6163ec6847a734df9c76a599a",
+    "seeded_options_sha256": "8aeed841b5b48ef5461df995ce903e5d8ea3e9804ad14ca81180cf87a44c5a59",
+    "sound_keys_inherited": 11,
+    "overridden_keys": [
+      "enableVsync",
+      "fullscreen",
+      "guiScale",
+      "maxFps",
+      "renderDistance",
+      "simulationDistance",
+      "tutorialStep"
+    ],
+    "all_other_option_lines_inherited": true,
+    "owner_options_written": false,
+    "worlds_or_credentials_copied": false
+  },
+  "images": [
+    {
+      "path": ".verification/hummer-native-r8/screenshots/hummer-console.png",
+      "sha256": "40602da4104f1f175ed3094184f1d7fedc7b79ee83ec1bc2de66e9e822054cc2"
+    },
+    {
+      "path": ".verification/hummer-native-r8/screenshots/hummer-driver.png",
+      "sha256": "dc37872da6c3ea901cdf7e4f07ff9501688f37f955d11fee02ffc23697077488"
+    },
+    {
+      "path": ".verification/hummer-native-r8/screenshots/hummer-driving.png",
+      "sha256": "68d4f1dc3e7d42d3e51c0fe310ff9d1ebaa2f9ec1bc3950cb52f857e32de607c"
+    },
+    {
+      "path": ".verification/hummer-native-r8/screenshots/hummer-exterior.png",
+      "sha256": "cdfaf1f6ecdb291fe43d3db77be2580720f6461746c13cde45606eb476a6476f"
+    },
+    {
+      "path": ".verification/hummer-native-r8/screenshots/hummer-night-off.png",
+      "sha256": "4d2c546d2685270746570d2403fbc5a6079f465ff943192b343450f4c1a0df59"
+    },
+    {
+      "path": ".verification/hummer-native-r8/screenshots/hummer-night-on.png",
+      "sha256": "ee1bae1cd4820740c2fc22fafa93894eebf76fb4b2fdc4f7e723dc4715340bbc"
+    },
+    {
+      "path": ".verification/hummer-native-r8/screenshots/hummer-panel.png",
+      "sha256": "f8d0a0a33d9bea6ef57d18130d01a844696b8d96a3b71e25db7efa86e73c6d16"
+    },
+    {
+      "path": ".verification/hummer-native-r8/screenshots/hummer-service.png",
+      "sha256": "09f9ab60ee879db3ef631e9a17ee7966b66bd38f469e3811f56e934d3077dd6a"
+    },
+    {
+      "path": ".verification/hummer-native-r8/screenshots/hummer-stop-lights.png",
+      "sha256": "ea6842caa149201666d31415186e31b5fa584457241fe0185fa5ce374940f5f1"
+    }
+  ],
+  "night_road_mean_rgb_0_255": {
+    "roi": [
+      500,
+      470,
+      1150,
+      550
+    ],
+    "off": 51.220852564102564,
+    "on": 74.12198076923077
+  },
+  "native_shutdown_note": "Chunk-settler timed out on one Sable virtual holder despite zero pending/failed save futures. Process exited normally. Separate real dedicated cold reload passed; no claim that the vanilla holder diagnostic was quiet.",
+  "limits": [
+    "Complementary not checked in this H01 revision",
+    "Server capacity and natural Survival not measured",
+    "No production deployment"
+  ],
+  "owner_options_unchanged_since_seed": true,
+  "dedicated_probe_jars_including_check": 68,
+  "dedicated_probe_stopped": true,
+  "production_health_at_finish": "healthy",
+  "release": {
+    "sequence": 42,
+    "receipt": "HUMMER_RELEASE.json",
+    "production_deployed": true
+  }
+}

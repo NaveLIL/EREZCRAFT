@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Apache-2.0"
+
+[[mods]]
+modId="erez_vanish"
+version="0.1.0"
+displayName="EREZ Vanish"
+displayTest="IGNORE_SERVER_VERSION"
+description="Server-side visibility controls for EREZCRAFT operators."
+
+[[mixins]]
+config="erez_vanish.mixins.json"
+
+[[dependencies.erez_vanish]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="SERVER"

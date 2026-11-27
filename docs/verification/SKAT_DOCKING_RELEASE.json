@@ -1,0 +1,174 @@
+{
+  "date": "2026-11-22",
+  "sequence": 57,
+  "releaseId": "techmagic-0-1-0-alpha-57-skat",
+  "candidateSha256": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+  "server": {
+    "installed": true,
+    "healthy": true,
+    "unchanged_jars": 97,
+    "jars": 98,
+    "sha256": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+    "online": 0,
+    "commands": [
+      "dock",
+      "ladder",
+      "rescue"
+    ],
+    "bridge_running": true,
+    "graceful_stop": true,
+    "announced_restart": true,
+    "initial_online": 2,
+    "online_before_stop": 2,
+    "world_and_settings_preserved": true
+  },
+  "serverAfterPublication": {
+    "installed": true,
+    "healthy": true,
+    "unchanged_jars": 97,
+    "jars": 98,
+    "sha256": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+    "online": 0,
+    "commands": [
+      "dock",
+      "ladder",
+      "rescue"
+    ],
+    "bridge_running": true
+  },
+  "endpoints": {
+    "lan": {
+      "valid": true,
+      "version": "1.21.1"
+    },
+    "public_game": {
+      "valid": true,
+      "version": "1.21.1"
+    }
+  },
+  "dedicated": {
+    "passed": true,
+    "sha256": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+    "scope": "Three exact-production-mod-stack dedicated boots over a new local sandbox with 97 verified unchanged production JARs plus exact tested Skat core. Real loopback RCON help listed /erezvehicle dock and executing the command returned its intended player-only response. The subsequent block and cold-restart checks were outside this receipt.",
+    "sourceServerJars": 98,
+    "unchangedJars": 97,
+    "successfulWarmStarts": [
+      {
+        "log": ".verification/skat-release57/dedicated-01/warm.log",
+        "ready": true
+      },
+      {
+        "log": ".verification/skat-release57/dedicated-02/warm.log",
+        "ready": true
+      },
+      {
+        "log": ".verification/skat-release57/dedicated-03/warm.log",
+        "ready": true
+      }
+    ],
+    "dedicatedRegistration": {
+      "console": "loopback RCON",
+      "helpRootContains": "/erezvehicle dock",
+      "invoked": "erezvehicle dock",
+      "response": "A player is required to run this command here"
+    },
+    "additionalNativeGameplayProof": "docs/verification/SKAT_DOCKING.json",
+    "productionChanged": false,
+    "ownerWorldUsed": false
+  },
+  "dedicatedExtended": {
+    "passed": true,
+    "artifactSha256": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+    "sourceServerJars": 98,
+    "unchangedJars": 97,
+    "testScope": "Exact production mod hashes with fresh localhost settings and a disposable world",
+    "warm": {
+      "ready": true,
+      "dock": "A player is required to run this command here\n",
+      "ladder": "A player is required to run this command here\n",
+      "rescue": "A player is required to run this command here\n",
+      "block": "Changed the block at 0, 64, 0\n",
+      "registry": "Test passed\n",
+      "gracefulExit": 0
+    },
+    "cold": {},
+    "sha256": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+    "coldScheduled": false,
+    "commands": [
+      "erezvehicle dock",
+      "erezvehicle ladder",
+      "erezvehicle rescue"
+    ],
+    "worldStateSaved": true,
+    "warmLog": ".verification\\skat-release57\\dedicated-04\\warm.log"
+  },
+  "distribution": {
+    "sourceSequence": 56,
+    "sequence": 57,
+    "releaseId": "techmagic-0-1-0-alpha-57-skat",
+    "oldCatalogSha256": "55b2d3fa50f7162031830df80248146ecb3fa4ffe7ccdbbbcb967b1433891dbe",
+    "newCatalogSha256": "8fae143ef5c709398573f92c319328f279b98bebaa30328b3cd6e79a94b3941b",
+    "manifestSha256": "01ab090d567d4cc6fdbec5357f0ca14e412667328f9c883cbd79389750101b7a",
+    "manifestRelative": "releases/archipelago/techmagic-0-1-0-alpha-57-skat/manifest.json",
+    "files": 149,
+    "clientJars": 111,
+    "unchangedBaseFiles": 147,
+    "changed": [
+      {
+        "path": "config/erezcraft-pack.json",
+        "size": 189,
+        "sha256": "9458057ad8e7405a3b891678b12471a794f7beedb0fe1eb2c9480e90c72033a9",
+        "url": "https://files.erezcraft.com/blobs/9458057ad8e7405a3b891678b12471a794f7beedb0fe1eb2c9480e90c72033a9",
+        "policy": "managed"
+      },
+      {
+        "path": "mods/interstice-0.7.0-preview.159-skat-docking-r10.jar",
+        "size": 40474977,
+        "sha256": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+        "url": "https://files.erezcraft.com/blobs/97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+        "policy": "managed"
+      }
+    ],
+    "removed": [
+      {
+        "path": "mods/interstice-0.7.0-preview.157-shader-startup.jar",
+        "size": 40216017,
+        "sha256": "1928c740859238a632817e7644c62d66d97dd0d18e7cb23f2e442edb3b158e2e",
+        "url": "https://files.erezcraft.com/blobs/1928c740859238a632817e7644c62d66d97dd0d18e7cb23f2e442edb3b158e2e",
+        "policy": "managed"
+      }
+    ],
+    "source_offers": [],
+    "public_catalog_changed": false
+  },
+  "published": {
+    "promoted": true,
+    "sequence": 57,
+    "already_active": false,
+    "passed": true,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 149,
+    "client_jars": 111,
+    "unchanged_files": 147
+  },
+  "installer": {
+    "checked": 149,
+    "installed_skat_sha256": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+    "live_catalog_verified": true,
+    "manifest_sha256": "01ab090d567d4cc6fdbec5357f0ca14e412667328f9c883cbd79389750101b7a",
+    "old_sequence": 56,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "preview_157_jar_removed": true,
+    "quarantined_on_update": 1,
+    "real_https_addons_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_mod": 1,
+    "repaired_on_update": 2,
+    "repeat_repaired": 0,
+    "sequence": 57
+  },
+  "nativeEvidence": "docs/verification/SKAT_DOCKING.json"
+}

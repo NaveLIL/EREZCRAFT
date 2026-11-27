@@ -1,0 +1,23 @@
+{
+  "static_references": "pass",
+  "anchors": "pass",
+  "http": 200,
+  "javascript_syntax": "pass",
+  "desktop_browser": "pass",
+  "mobile_width": 390,
+  "mobile_dialog_overflow": "fixed and verified:322/322px",
+  "guide_search": "pass: уголь",
+  "guide_pagination": "pass:4/6 Skat",
+  "vehicle_tabs": "pass:Hummer",
+  "copy_address": "pass:confirmation shown",
+  "guide_sections": 13,
+  "guide_pages": 48,
+  "announcement_banners_used": false,
+  "live_map_connected": false,
+  "public_deployment": false,
+  "production_modified": false,
+  "screenshots": [
+    "review/desktop-home.png",
+    "review/mobile-guide.png"
+  ]
+}

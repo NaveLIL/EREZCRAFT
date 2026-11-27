@@ -36,6 +36,7 @@ public final class SkatPropellerEntity extends AndesitePropellerBlockEntity {
         if(container==null||!container.inBounds(worldPosition))return 0;
         var plot=container.getPlot(new ChunkPos(worldPosition));
         if(plot==null||!(plot.getSubLevel() instanceof ServerSubLevel ship))return 0;
+        if(SkatEmergency.mustNeutral(ship))return 0;
         var handle=RigidBodyHandle.of(ship);if(!handle.isValid())return 0;
         var facing=getBlockDirection().getNormal();
         var axis=ship.logicalPose().transformNormal(new Vector3d(facing.getX(),facing.getY(),facing.getZ()));
@@ -44,6 +45,7 @@ public final class SkatPropellerEntity extends AndesitePropellerBlockEntity {
         return force*SkatPropulsion.governor(along,getSpeed()<0);
     }
     @Override public void applyForces(ServerSubLevel ship,Vec3 direction,double dt){
+        if(SkatEmergency.mustNeutral(ship)){lastAppliedImpulse=0;throttleRamp=0;return;}
         double force=getScaledThrust();if(!Double.isFinite(force)||!(dt>0))return;
         int sign=(int)Math.signum(getSpeed());
         long now=level.getGameTime();

@@ -1,0 +1,288 @@
+{
+  "levels": [
+    {
+      "name": "Припасы для порта",
+      "requirements": [
+        {
+          "item": "farm_and_charm:barley",
+          "count": 32,
+          "hint": "Найди дикий ячмень Farm & Charm и вырасти урожай на грядке."
+        },
+        {
+          "item": "farmersdelight:straw_bale",
+          "count": 4,
+          "hint": "Собери солому ножом Farmer’s Delight и спрессуй её в тюки на верстаке."
+        },
+        {
+          "item": "brewery:dried_barley",
+          "count": 4,
+          "hint": "Высуши ячмень в сушилке Farm & Charm. В JEI открывается рецепт мешка сухого ячменя."
+        },
+        {
+          "item": "supplementaries:rope",
+          "count": 12,
+          "hint": "Выращивай лён и делай из него верёвку Supplementaries. Три единицы льна дают три верёвки."
+        },
+        {
+          "item": "interstice:palestone_bricks",
+          "count": 32,
+          "hint": "Собери бледный камень в Междуморье и сложи его в кирпичи на верстаке."
+        }
+      ],
+      "reward": [
+        { "item": "interstice:bioluminescent_lantern", "count": 4 },
+        { "item": "farmersdelight:dumplings", "count": 6 },
+        { "item": "supplementaries:soap", "count": 4 }
+      ]
+    },
+    {
+      "name": "Причал и железная дорога",
+      "requirements": [
+        {
+          "item": "create:andesite_alloy",
+          "count": 24,
+          "hint": "Начни с рецепта на верстаке. Для больших партий подойдёт механический смеситель Create."
+        },
+        {
+          "item": "create:brass_ingot",
+          "count": 12,
+          "hint": "Смешай медь и цинк в нагретой чаше Create."
+        },
+        {
+          "item": "railways:track_oak",
+          "count": 16,
+          "hint": "Открой последовательную сборку дубовых рельсов Railways. Заготовка начинается с дубовой плиты."
+        },
+        {
+          "item": "interstice:skat_bollard",
+          "count": 4,
+          "hint": "Собери кнехты из железных слитков и гладкого камня. Такие стоят на причале «Ската»."
+        },
+        {
+          "item": "exposure:black_and_white_film",
+          "count": 2,
+          "hint": "Скрафти два чёрно-белых рулона Exposure. Для поставки оставь их без снимков."
+        }
+      ],
+      "reward": [
+        { "item": "interstice:road_bridge_module", "count": 16 },
+        { "item": "exposure:camera", "count": 1 },
+        { "item": "exposure:color_film", "count": 2 }
+      ]
+    },
+    {
+      "name": "Промышленные мастерские",
+      "requirements": [
+        {
+          "item": "modern_industrialization:steel_plate",
+          "count": 16,
+          "hint": "Используй ковочный молот или компрессор Modern Industrialization для стальных пластин."
+        },
+        {
+          "item": "mekanism:basic_control_circuit",
+          "count": 8,
+          "hint": "Подготовь базовые схемы управления в металлургическом наполнителе Mekanism."
+        },
+        {
+          "item": "createaddition:capacitor",
+          "count": 4,
+          "hint": "Для конденсатора Create Crafts & Additions нужны медная и цинковая пластины и редстоуновый факел."
+        },
+        {
+          "item": "tfmg:steel_mechanism",
+          "count": 4,
+          "hint": "Прогони тяжёлую пластину по линии последовательной сборки TFMG. Порядок деталей указан в JEI."
+        },
+        {
+          "item": "hbm:circuit_basic",
+          "count": 4,
+          "hint": "Интегральная схема делается на паяльной станции NTM. Открой рецепт в JEI перед запуском партии."
+        }
+      ],
+      "reward": [
+        { "item": "create:rotation_speed_controller", "count": 1 },
+        { "item": "mekanism:advanced_control_circuit", "count": 4 }
+      ]
+    },
+    {
+      "name": "Склад и автоматизация",
+      "requirements": [
+        {
+          "item": "ae2:logic_processor",
+          "count": 8,
+          "hint": "Собери готовые логические процессоры в высекателе AE2 из отпечатанных деталей."
+        },
+        {
+          "item": "pneumaticcraft:printed_circuit_board",
+          "count": 4,
+          "hint": "Заверши заготовки печатных плат PneumaticCraft транзисторами и конденсаторами."
+        },
+        {
+          "item": "ars_nouveau:source_gem",
+          "count": 16,
+          "hint": "Переработай аметист или лазурит в камере впитывания Ars Nouveau."
+        },
+        {
+          "item": "sfm:cable",
+          "count": 16,
+          "hint": "Нужен базовый кабель Super Factory Manager. Смотри обычный рецепт на верстаке."
+        },
+        {
+          "item": "interstice:etched_circuit_board",
+          "count": 4,
+          "hint": "Изготовь травлёные платы Междуморья в реакционной реторте. Одна партия даёт две платы."
+        }
+      ],
+      "reward": [
+        { "item": "ae2:item_storage_cell_4k", "count": 2 },
+        { "item": "ae2:pattern_provider", "count": 2 },
+        { "item": "ars_nouveau:storage_lectern", "count": 1 }
+      ]
+    },
+    {
+      "name": "Снаряжение для Разломов",
+      "requirements": [
+        {
+          "item": "interstice:protective_coating",
+          "count": 8,
+          "hint": "Смешай очищенную витриолитовую подкладку, биопасту и сумрачный сорбент в нагретой чаше Create."
+        },
+        {
+          "item": "interstice:chemotrophic_fabric",
+          "count": 12,
+          "hint": "Смешай растительное волокно с фосфоритовой биопастой в нагретой чаше. Партия даёт две ткани."
+        },
+        {
+          "item": "interstice:tether_spool",
+          "count": 4,
+          "hint": "Собери новые страховочные катушки из растительного волокна, разломосеребряной проволоки и мировой палочки."
+        },
+        {
+          "item": "interstice:rift_lens",
+          "count": 2,
+          "hint": "Скрафти линзы из аметиста, разломосеребряного слитка и компаса."
+        },
+        {
+          "item": "interstice:pressure_coupler",
+          "count": 2,
+          "hint": "Первую приливную мембрану ищи в развалинах дозорного поста Междуморья. Сделай ещё одну в реторте по рецепту удвоения."
+        }
+      ],
+      "reward": [
+        { "item": "interstice:expedition_backpack", "count": 1 },
+        { "item": "pneumaticcraft:scuba_upgrade", "count": 1 },
+        { "item": "supplementaries:globe", "count": 1 }
+      ]
+    },
+    {
+      "name": "Заказы для завода",
+      "requirements": [
+        {
+          "item": "hbm:plate_titanium",
+          "count": 16,
+          "hint": "Отпрессуй титановые пластины из NTM. В JEI у них есть и другие способы изготовления."
+        },
+        {
+          "item": "mekanism:hdpe_pellet",
+          "count": 12,
+          "hint": "Выбери в реакционной камере под давлением рецепт гранул ПЭВП из Mekanism."
+        },
+        {
+          "item": "modern_industrialization:heat_exchanger",
+          "count": 1,
+          "hint": "Собери большой узел в сборщике Modern Industrialization из малых теплообменников и турбированного корпуса."
+        },
+        {
+          "item": "extended_industrialization:electric_brewery",
+          "count": 1,
+          "hint": "Ищи электрическую пивоварню Extended Industrialization. Рецепт использует корпус, роторы, насосы и схемы Modern Industrialization."
+        },
+        {
+          "item": "interstice:abyssal_plate",
+          "count": 4,
+          "hint": "Обработай абиссальный композит и собери бронепластины на верстаке с алмазом в центре."
+        }
+      ],
+      "reward": [
+        { "item": "pneumaticcraft:assembly_controller", "count": 1 },
+        { "item": "pneumaticcraft:assembly_drill", "count": 1 },
+        { "item": "mekanism:elite_control_circuit", "count": 4 }
+      ]
+    },
+    {
+      "name": "Дальняя связь и энергия",
+      "requirements": [
+        {
+          "item": "modern_industrialization:superconductor_coil",
+          "count": 4,
+          "hint": "Понадобятся сверхпроводящие кабели Modern Industrialization. Восемь складываются в катушку."
+        },
+        {
+          "item": "hbm:circuit_quantum",
+          "count": 2,
+          "hint": "Найди устройство квантовой обработки NTM в JEI и проверь требования действующего рецепта паяльной станции."
+        },
+        {
+          "item": "draconicevolution:wyvern_energy_core",
+          "count": 2,
+          "hint": "Собери энергетические контроллеры Виверны из дракониевых слитков, редстоуна и дракониевого ядра."
+        },
+        {
+          "item": "ae2:quantum_ring",
+          "count": 2,
+          "hint": "МЭ-кольца требуют логических и инженерных процессоров, энергоячейки и плотного умного кабеля."
+        },
+        {
+          "item": "interstice:resonant_processor",
+          "count": 2,
+          "hint": "Собери резерв травлёных плат для резонансных процессоров. В центре каждого рецепта лежит осколок эха."
+        }
+      ],
+      "reward": [
+        { "item": "draconicevolution:wyvern_capacitor", "count": 1 },
+        { "item": "ae2:portable_item_cell_16k", "count": 1 }
+      ]
+    }
+  ],
+  "grandPrize": [
+    { "item": "interstice:rift_backpack", "count": 1 },
+    { "item": "ae2:item_storage_cell_64k", "count": 1 },
+    { "item": "draconicevolution:wyvern_wireless_crystal", "count": 1 }
+  ],
+  "expert": {
+    "name": "Закрытый контракт NTM",
+    "requirements": [
+      {
+        "item": "interstice:riftsteel_pickaxe",
+        "count": 4,
+        "hint": "Собери четыре новые кирки из разломной стали. Рецепт кирки и цепочку получения слитков можно открыть в JEI."
+      },
+      {
+        "item": "ae2:item_storage_cell_256k",
+        "count": 2,
+        "hint": "Собери две предметные ячейки на 256К. Проверь в JEI цепочку компонентов хранения и сдай ячейки без содержимого."
+      },
+      {
+        "item": "mekanism:pellet_antimatter",
+        "count": 4,
+        "hint": "Нужны готовые гранулы антиматерии Mekanism. Открой рецепты гранулы и её входов в JEI, чтобы проверить всю цепочку."
+      },
+      {
+        "item": "draconicevolution:chaotic_core",
+        "count": 2,
+        "hint": "Изготовь два ядра Хаоса в линии синтеза Draconic Evolution. В JEI проверь требуемый уровень инжекторов и запас энергии."
+      },
+      {
+        "item": "hbm:circuit_controller_quantum",
+        "count": 4,
+        "hint": "Нужны готовые квантовые компьютеры NTM. В JEI выбирай рецепт компьютера. Квантовые процессоры из обычных поставок здесь не засчитываются."
+      }
+    ],
+    "reward": [
+      { "item": "hbm:solinium_kit", "count": 1 },
+      { "item": "hbm:detonator", "count": 1 },
+      { "item": "hbm:hazmat_grey_kit", "count": 1 },
+      { "item": "hbm:geiger_counter", "count": 1 }
+    ]
+  }
+}

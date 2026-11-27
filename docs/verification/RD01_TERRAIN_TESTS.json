@@ -1,0 +1,273 @@
+{
+  "date": "2026-11-01",
+  "status": "Terrain scenarios passed; full RD01 project acceptance remains open",
+  "candidate_sha256": "a82efe8eeec37ee1ce2f324415120005c9b8bb8f8a870209d16004fdf552cc76",
+  "base_sha256": "1e2d540f2e5a57f8b282f3b824837f5c46de20079a109939a84fe9370275a6cf",
+  "production_modified_by_this_work": false,
+  "owner_world_used": false,
+  "settings": {
+    "owner_options_sha256": "f97d8a2866d6394b77dcef18864769396774c6e6163ec6847a734df9c76a599a",
+    "seeded_options_sha256": "d48e0a96425dc366684d8ec6538cd4373f04169d3d017323a2907a5f8fc7e7ad",
+    "sound_keys_inherited": 11,
+    "overridden_keys": [
+      "enableVsync",
+      "fullscreen",
+      "guiScale",
+      "maxFps",
+      "renderDistance",
+      "simulationDistance",
+      "tutorialStep"
+    ],
+    "all_other_option_lines_inherited": true,
+    "owner_options_written": false,
+    "worlds_or_credentials_copied": false
+  },
+  "native": {
+    "dh_loaded": true,
+    "passed": true,
+    "earthwork_collected_dirt": 165,
+    "earthwork_fill_spent": 20,
+    "asphalt_blocks": 80,
+    "mixture_spent": 80,
+    "slope_asphalt_rows": 32,
+    "slope_rise_m": 1.5,
+    "hummer_climbed_m": 1.7939758250664966,
+    "eitan_climbed_m": 1.4917626946848088,
+    "bridge_finished": 32,
+    "bridge_modules_spent": 280,
+    "hummer_bridge_crossed": true,
+    "eitan_bridge_crossed": true,
+    "descent_finished": 32,
+    "descent_drop_m": 1.5035260251339366
+  },
+  "bridge_saved_world": {
+    "profile": "rd01-native-r17",
+    "read_only": true,
+    "world": "owned native fixture",
+    "bridge_length_m": 20,
+    "beam_cells": 100,
+    "pier_columns": 10,
+    "pier_cells": 80,
+    "all_piers_reach_bed": true,
+    "all_beam_rows_complete": true,
+    "liquid": "minecraft:water",
+    "liquid_cells_below_deck": 90,
+    "passed": true,
+    "trench_fill_cells": 20,
+    "cut_ridge_clear": true
+  },
+  "v6_warm": {
+    "cold": false,
+    "dimension": "interstice:islands_v6",
+    "lower_sea_top": 34,
+    "dh_loaded": true,
+    "owner_world_used": false,
+    "driver_kind": "server entity with packet sink; not a networked player load test",
+    "phase": 5,
+    "toxin_fixture": "Actual lower sea Y, 20 m pond, explicit finite stock, fresh disposable V6 terrain",
+    "v6_20m_unsupported_gap_refused": true,
+    "v6_low_deck_refused_for_wave_crest": true,
+    "status": "working",
+    "prepared": 44,
+    "finished": 30,
+    "position": "(512.6355869023503, 36.02769510159081, -30.36725132202587)",
+    "v6_bridge_finished": 32,
+    "v6_beam_cells": 100,
+    "v6_pier_cells": 50,
+    "bridge_modules_spent": 250,
+    "passed": true
+  },
+  "v6_cold": {
+    "cold": true,
+    "dimension": "interstice:islands_v6",
+    "lower_sea_top": 34,
+    "dh_loaded": true,
+    "owner_world_used": false,
+    "driver_kind": "server entity with packet sink; not a networked player load test",
+    "cold_v6_bridge_owner_inventory_paused": true,
+    "passed": true
+  },
+  "v6_saved_world": {
+    "profile": "rd01-native-r16",
+    "read_only": true,
+    "world": "owned native V6 fixture",
+    "bridge_length_m": 20,
+    "beam_cells": 100,
+    "pier_columns": 10,
+    "pier_cells": 50,
+    "all_piers_reach_bed": true,
+    "all_beam_rows_complete": true,
+    "liquid": "interstice:heavy_toxin",
+    "liquid_cells_below_deck": 90,
+    "passed": true
+  },
+  "actual_braking": {
+    "scenario": "real client driver, dynamic braking before a removed 3 m roadway section",
+    "owner_world_used": false,
+    "dh_loaded": true,
+    "phase": 10,
+    "speed_at_removal_kmh": 14.44035758972168,
+    "hole_row": 23,
+    "distance_at_removal": 11.609820935355803,
+    "coast_after_removal_m": 3.483619880935528,
+    "origin_to_hole_row_centre_m": 7.906559183708669,
+    "front_collider_to_hole_edge_m": 2.5792802369035286,
+    "actual_braking_before_hole": true,
+    "blocked_inventory_stable_100_ticks": true,
+    "passed": true,
+    "error": ""
+  },
+  "braking_observation_clock": "100 client tick events after stop; not a server tick benchmark",
+  "dedicated": {
+    "run": "r5",
+    "cpu_limit": 2,
+    "heap_gb": 3,
+    "container_limit_gb": 4,
+    "other_jars": 66,
+    "warm": {
+      "cold": false,
+      "owner_world_used": false,
+      "dh_loaded": true,
+      "phase": 9,
+      "driver_kind": "server entity with packet sink; not a networked player load test",
+      "fuel_bucket_conserved": true,
+      "container_survey_unchanged": true,
+      "unsupported_gap_no_road_no_charge": true,
+      "supported_water_estimated_bridge": 78,
+      "survey_inventory_preserved": true,
+      "work_status": "working",
+      "prepared": 28,
+      "finished": 13,
+      "position": "(192.26505963915582, 200.0298214647836, -11.55893117554553)",
+      "real_autopilot_80_asphalt": true,
+      "destroyed_prepared_runway_stops_without_charge": true,
+      "existing_sable_body_blocks_survey": true,
+      "clean_pending_reservation_saved": true,
+      "passed": true,
+      "all_ticks": {
+        "p50_ms": 14.566404,
+        "p95_ms": 59.972924,
+        "max_ms": 150.248848,
+        "samples": 601
+      },
+      "parked_baseline": {
+        "p50_ms": 11.07821,
+        "p95_ms": 59.29822,
+        "max_ms": 70.212013,
+        "samples": 119
+      },
+      "road_work": {
+        "p50_ms": 13.662548,
+        "p95_ms": 25.235157,
+        "max_ms": 64.571192,
+        "samples": 93
+      },
+      "capacity_10_players_measured": false
+    },
+    "cold": {
+      "cold": true,
+      "owner_world_used": false,
+      "dh_loaded": true,
+      "cold_reservation_inventory_owner_fuel": true,
+      "driver_kind": "server entity with packet sink; not a networked player load test",
+      "cold_cancel_exact_refund_soil_world": true,
+      "passed": true,
+      "capacity_10_players_measured": false
+    },
+    "probe_state": "exited"
+  },
+  "assets": {
+    "cells": 231,
+    "bones": 32,
+    "mechanisms": 5,
+    "source_unchanged": true,
+    "road_states": 2520,
+    "road_faces_checked": 8328,
+    "passed": true,
+    "scope": "Static asset checks only; native and dedicated results are separate receipts"
+  },
+  "shared_brake_adapter": {
+    "passed": true,
+    "changed_method": "private int interstice$pedalBrake(net.minecraft.world.level.Level, net.minecraft.core.BlockPos, net.minecraft.core.Direction);",
+    "other_methods_preserved": 9,
+    "base_sha256": "1e2d540f2e5a57f8b282f3b824837f5c46de20079a109939a84fe9370275a6cf"
+  },
+  "native_shutdown": {
+    "native": {
+      "timed_out": true,
+      "holders_not_ready_for_saving": 5,
+      "save_futures_pending": 0,
+      "save_futures_failed": 0,
+      "pending_generation_tasks": 0
+    },
+    "v6_cold": {
+      "timed_out": true,
+      "holders_not_ready_for_saving": 1,
+      "save_futures_pending": 0,
+      "save_futures_failed": 0,
+      "pending_generation_tasks": 0
+    },
+    "braking": {
+      "timed_out": true,
+      "holders_not_ready_for_saving": 1,
+      "save_futures_pending": 0,
+      "save_futures_failed": 0,
+      "pending_generation_tasks": 0
+    }
+  },
+  "evidence": {
+    "native": {
+      "path": ".verification/rd01-native-r17/rd01-validation.json",
+      "sha256": "26f4a89376a1ca0512f29c6a2248d149ba72fe35870fff8934fb27989d871bc0"
+    },
+    "bridge_world": {
+      "path": ".verification/rd01-native-r17/rd01-saved-bridge-check.json",
+      "sha256": "fc06230f3ae71e0cff6b70fd5fc7cfcad716e58700d4e022ff4001cff37b1d6d"
+    },
+    "v6_warm": {
+      "path": ".verification/rd01-native-r16/rd01-warm-validation.json",
+      "sha256": "f70e05275f70910977ef2e935a30efd418b8e9bc6d7767b998df374a84dc48e7"
+    },
+    "v6_cold": {
+      "path": ".verification/rd01-native-r16/rd01-validation.json",
+      "sha256": "3ffdaa8e6a7ac0cd5347f972d7933ee3c7a48b0b4106d83d1f92bc3b01ef5cad"
+    },
+    "v6_world": {
+      "path": ".verification/rd01-native-r16/rd01-saved-bridge-check.json",
+      "sha256": "977e3cd78c85f293382d55a47966e8066c9985c1f81787aa0d4e7f9c7cf82cac"
+    },
+    "braking": {
+      "path": ".verification/rd01-native-r19/rd01-validation.json",
+      "sha256": "ec234bcbecb5cb69cb3478e64e3f29c4f2ef245663561e59daed7874b37a124b"
+    },
+    "dedicated": {
+      "path": ".verification/rd01-r1/r5-warm-cold-receipt.json",
+      "sha256": "c5ea0c9594c4534dac2b2b0ba1c0d2e71a46b41d6fda7925ca334da61a039dd7"
+    },
+    "assets": {
+      "path": ".verification/rd01-r1/asset-check.json",
+      "sha256": "e55b7f90ab17b3844ab3bf762abcbb9d3a05d8ff1b2fcc1284e31d9caa9be52c"
+    },
+    "shared_brake_adapter": {
+      "path": ".verification/rd01-r1/fleet-brake-check.json",
+      "sha256": "2b42aee99731f98d1cee62c0c3c8d78a53883f4876d2443e6aa8a7d3c736e896"
+    }
+  },
+  "scope_limits": [
+    "Controlled disposable fixtures, finite stocks; not a Survival campaign",
+    "Bridge drive lanes are copies of the actual paid bridge, not additional paid construction",
+    "V6 integrated server used a ServerPlayer with a packet sink, not a network load player",
+    "Dedicated V6 probe was not launched because of the host memory guard",
+    "Dedicated sample is short; capacity for 10 players was not measured",
+    "Native shutdown quietness timed out on Sable storage holders; final normal save and process exit succeeded",
+    "Bridge support demolition beneath intact pavement is not a structural simulation",
+    "V6 screenshots preserve darkness and do not constitute night-light visual acceptance"
+  ],
+  "open": [
+    "Marker turns, shoulders and guardrails",
+    "Multiple builders and intersecting projects",
+    "Minimum-width UI, night-light visual acceptance and shader coverage",
+    "Long-running server load, multi-client networking and Survival",
+    "Sable storage-holder shutdown quietness"
+  ]
+}

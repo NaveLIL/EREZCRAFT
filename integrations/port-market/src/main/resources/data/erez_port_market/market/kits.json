@@ -1,0 +1,61 @@
+{
+  "freeDaily": [
+    { "item": "farmersdelight:cabbage_rolls", "count": 3 },
+    { "item": "supplementaries:soap", "count": 1 },
+    { "item": "minecraft:torch", "count": 4 }
+  ],
+  "tiers": [
+    {
+      "id": "haver",
+      "name": "Хавер",
+      "price": 320,
+      "minLevel": 1,
+      "days": 28,
+      "daily": [
+        { "item": "farmersdelight:chicken_sandwich", "count": 4 },
+        { "item": "supplementaries:soap", "count": 2 },
+        { "item": "exposure:black_and_white_film", "count": 1 }
+      ],
+      "weekly": [
+        { "item": "supplementaries:sack", "count": 1 },
+        { "item": "exposure:color_film", "count": 3 },
+        { "item": "brewery:beer_mug", "count": 2 }
+      ]
+    },
+    {
+      "id": "sayar",
+      "name": "Саяр",
+      "price": 900,
+      "minLevel": 3,
+      "days": 28,
+      "daily": [
+        { "item": "farmersdelight:hamburger", "count": 6 },
+        { "item": "exposure:high_sensitivity_color_film", "count": 1 },
+        { "item": "interstice:bioluminescent_lantern", "count": 2 }
+      ],
+      "weekly": [
+        { "item": "interstice:road_bridge_module", "count": 8 },
+        { "item": "ars_nouveau:stable_warp_scroll", "count": 1 },
+        { "item": "pneumaticcraft:scuba_upgrade", "count": 1 }
+      ]
+    },
+    {
+      "id": "bone",
+      "name": "Бонэ",
+      "price": 2100,
+      "minLevel": 5,
+      "days": 28,
+      "daily": [
+        { "item": "farmersdelight:steak_and_potatoes", "count": 8 },
+        { "item": "create:framed_glass", "count": 4 },
+        { "item": "create:attribute_filter", "count": 1 }
+      ],
+      "weekly": [
+        { "item": "create:display_board", "count": 2 },
+        { "item": "ae2:color_applicator", "count": 1 },
+        { "item": "interstice:road_bridge_module", "count": 16 },
+        { "item": "pneumaticcraft:memory_stick", "count": 1 }
+      ]
+    }
+  ]
+}

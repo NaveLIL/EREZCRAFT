@@ -22,6 +22,16 @@ public final class ModSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> TIDE_SURGE = SOUNDS.register("tide.surge",
             () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath(Interstice.ID, "tide.surge")));
 
+    public static final DeferredHolder<SoundEvent, SoundEvent> SKAT_START = skat("start", 36);
+    public static final DeferredHolder<SoundEvent, SoundEvent> SKAT_WAVE = skat("wave", 40);
+    public static final DeferredHolder<SoundEvent, SoundEvent> SKAT_LATCH = skat("latch", 20);
+    public static final DeferredHolder<SoundEvent, SoundEvent> SKAT_HORN = skat("horn", 64);
+
+    private static DeferredHolder<SoundEvent, SoundEvent> skat(String key, int range) {
+        String id = "skat." + key;
+        return SOUNDS.register(id, () -> SoundEvent.createFixedRangeEvent(ResourceLocation.fromNamespaceAndPath(Interstice.ID, id), range));
+    }
+
     private ModSounds() {}
 
     public static void register(IEventBus bus) {

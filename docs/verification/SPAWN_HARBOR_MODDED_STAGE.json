@@ -1,0 +1,572 @@
+{
+  "passed": true,
+  "productionChanged": false,
+  "nativeClientTestedForThisRevision": false,
+  "filesSha256": {
+    "spawn-harbor-modded.schem": "d41b8270351e9a255b6d218cabfb22a4bf2bd1add15ef63da7ef2fb75b45790f",
+    "spawn-harbor-modded.png": "e779ed3afdb37999389873e5baceb95667a5563c880662bc7d639dc7e1974d4a"
+  },
+  "layout": {
+    "anchor": [
+      497,
+      66,
+      -56
+    ],
+    "size": [
+      120,
+      41,
+      87
+    ],
+    "offset": [
+      -71,
+      -24,
+      -68
+    ],
+    "exactSchematicBlocks": 9816,
+    "namespaceCounts": {
+      "create": 2146,
+      "interstice": 7543,
+      "minecraft": 127
+    },
+    "palette": [
+      "minecraft:air",
+      "create:brass_block",
+      "create:brass_casing",
+      "create:copper_casing",
+      "create:cuckoo_clock[facing=south]",
+      "create:cut_asurine_bricks",
+      "create:cut_ochrum_bricks",
+      "create:industrial_iron_block",
+      "create:ornate_iron_window",
+      "create:polished_cut_limestone",
+      "create:railway_casing",
+      "create:waxed_oxidized_copper_shingles",
+      "create:waxed_weathered_copper_shingles",
+      "interstice:paleheart_planks",
+      "interstice:paleheart_slab[type=bottom,waterlogged=false]",
+      "interstice:palestone",
+      "interstice:palestone_bricks",
+      "interstice:polished_vaultstone",
+      "interstice:stripped_paleheart_log[axis=x]",
+      "interstice:stripped_paleheart_log[axis=y]",
+      "interstice:stripped_paleheart_log[axis=z]",
+      "interstice:vaultstone_bricks",
+      "interstice:weathered_vaultstone",
+      "minecraft:polished_andesite_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]",
+      "minecraft:sea_lantern",
+      "minecraft:waxed_copper_bulb[lit=true,powered=false]",
+      "minecraft:waxed_oxidized_cut_copper"
+    ]
+  },
+  "dedicated": {
+    "carvedBlocks": 0,
+    "verifiedSchematicBlocks": 9816,
+    "copiedBlockNamespaces": {
+      "create": 2146,
+      "interstice": 7543,
+      "minecraft": 127
+    },
+    "clearRouteCells": 1995,
+    "navigableWaterCells": 22920,
+    "walkableRouteFloorCells": 229,
+    "passed": true,
+    "checks": [
+      "Sponge schematic origin preserved by WorldEdit",
+      "all 9816 harbour schematic blocks match server states",
+      "actual block namespace counts match the intended palette",
+      "block at 495, 73, -56 matches interstice:palestone",
+      "block at 494, 72, -70 matches minecraft:polished_andesite_stairs",
+      "stair at 494, 72, -70 faces east",
+      "block at 491, 71, -70 matches minecraft:polished_andesite_stairs",
+      "stair at 491, 71, -70 faces east",
+      "block at 488, 70, -70 matches minecraft:polished_andesite_stairs",
+      "stair at 488, 70, -70 faces east",
+      "block at 485, 69, -70 matches minecraft:polished_andesite_stairs",
+      "stair at 485, 69, -70 faces east",
+      "block at 482, 68, -70 matches minecraft:polished_andesite_stairs",
+      "stair at 482, 68, -70 faces east",
+      "block at 479, 67, -70 matches minecraft:polished_andesite_stairs",
+      "stair at 479, 67, -70 faces east",
+      "block at 510, 78, -66 matches create:cuckoo_clock",
+      "block at 510, 74, -72 matches create:ornate_iron_window",
+      "block at 439, 67, -105 matches create:copper_casing",
+      "sightline lookoutToWater has expected visibility true",
+      "sightline lookoutToBerth has expected visibility true",
+      "original east gate and passage preserved after harbour paste"
+    ],
+    "commands": [
+      "//schem load spawn-harbor",
+      "//paste -a",
+      "spawn-harbor loaded. Paste it with //paste",
+      "The clipboard has been pasted at (497, 66, -56)",
+      "9816 blocks affected",
+      "0 biomes affected",
+      "0 entities affected"
+    ],
+    "views": {
+      "lookoutToWater": {
+        "clear": true,
+        "horizontalBlocks": 51.0
+      },
+      "lookoutToBerth": {
+        "clear": true,
+        "horizontalBlocks": 82.09750300709517
+      }
+    },
+    "exitCode": 0,
+    "gracefulStop": true
+  },
+  "persistedRegion": {
+    "passed": true,
+    "matchedSavedHarbourBlocks": 9816,
+    "eastGatePassageRetested": true
+  },
+  "marketSiteSurvey": {
+    "claimChunks": [],
+    "anchorChunks": [],
+    "surveySource": "saved full Minecraft overworld chunks",
+    "regions": [
+      [
+        1,
+        -1
+      ]
+    ],
+    "chunks": 12,
+    "site": {
+      "bounds": [
+        516,
+        562,
+        -37,
+        -4
+      ],
+      "columns": 1598,
+      "surfaceY": [
+        62,
+        64
+      ],
+      "wetColumns": 1532,
+      "dryColumns": 66,
+      "waterSurfaceY": [
+        62,
+        62
+      ],
+      "wetBedY": [
+        16,
+        61
+      ],
+      "wetDepth": [
+        1,
+        46
+      ],
+      "drySurfaceY": [
+        62,
+        64
+      ],
+      "allOceanFloorY": [
+        16,
+        62
+      ],
+      "deepColumnsBelowY38": 16,
+      "deepExamples": [
+        [
+          556,
+          -9,
+          37
+        ],
+        [
+          552,
+          -8,
+          16
+        ],
+        [
+          553,
+          -8,
+          35
+        ],
+        [
+          554,
+          -8,
+          36
+        ],
+        [
+          555,
+          -8,
+          37
+        ],
+        [
+          525,
+          -4,
+          32
+        ],
+        [
+          526,
+          -4,
+          31
+        ],
+        [
+          527,
+          -4,
+          31
+        ],
+        [
+          528,
+          -4,
+          31
+        ],
+        [
+          529,
+          -4,
+          30
+        ],
+        [
+          530,
+          -4,
+          30
+        ],
+        [
+          531,
+          -4,
+          29
+        ]
+      ],
+      "surfaceMaterials": {
+        "minecraft:grass_block": 39,
+        "minecraft:sand": 7,
+        "minecraft:short_grass": 17,
+        "minecraft:tall_grass": 3,
+        "minecraft:water": 1532
+      },
+      "structureReferencesInTouchedChunks": {},
+      "blockEntities": []
+    },
+    "shell": {
+      "bounds": [
+        516,
+        562,
+        -34,
+        -4
+      ],
+      "columns": 1457,
+      "surfaceY": [
+        62,
+        64
+      ],
+      "wetColumns": 1422,
+      "dryColumns": 35,
+      "waterSurfaceY": [
+        62,
+        62
+      ],
+      "wetBedY": [
+        16,
+        61
+      ],
+      "wetDepth": [
+        1,
+        46
+      ],
+      "drySurfaceY": [
+        62,
+        64
+      ],
+      "allOceanFloorY": [
+        16,
+        62
+      ],
+      "deepColumnsBelowY38": 16,
+      "deepExamples": [
+        [
+          556,
+          -9,
+          37
+        ],
+        [
+          552,
+          -8,
+          16
+        ],
+        [
+          553,
+          -8,
+          35
+        ],
+        [
+          554,
+          -8,
+          36
+        ],
+        [
+          555,
+          -8,
+          37
+        ],
+        [
+          525,
+          -4,
+          32
+        ],
+        [
+          526,
+          -4,
+          31
+        ],
+        [
+          527,
+          -4,
+          31
+        ],
+        [
+          528,
+          -4,
+          31
+        ],
+        [
+          529,
+          -4,
+          30
+        ],
+        [
+          530,
+          -4,
+          30
+        ],
+        [
+          531,
+          -4,
+          29
+        ]
+      ],
+      "surfaceMaterials": {
+        "minecraft:grass_block": 18,
+        "minecraft:sand": 4,
+        "minecraft:short_grass": 10,
+        "minecraft:tall_grass": 3,
+        "minecraft:water": 1422
+      },
+      "structureReferencesInTouchedChunks": {},
+      "blockEntities": []
+    },
+    "core": {
+      "bounds": [
+        525,
+        553,
+        -32,
+        -10
+      ],
+      "columns": 667,
+      "surfaceY": [
+        62,
+        62
+      ],
+      "wetColumns": 667,
+      "dryColumns": 0,
+      "waterSurfaceY": [
+        62,
+        62
+      ],
+      "wetBedY": [
+        50,
+        61
+      ],
+      "wetDepth": [
+        1,
+        12
+      ],
+      "drySurfaceY": null,
+      "allOceanFloorY": [
+        50,
+        61
+      ],
+      "deepColumnsBelowY38": 0,
+      "deepExamples": [],
+      "surfaceMaterials": {
+        "minecraft:water": 667
+      },
+      "structureReferencesInTouchedChunks": {},
+      "blockEntities": []
+    },
+    "previouslyMissingCore": {
+      "bounds": [
+        525,
+        553,
+        -15,
+        -10
+      ],
+      "columns": 174,
+      "surfaceY": [
+        62,
+        62
+      ],
+      "wetColumns": 174,
+      "dryColumns": 0,
+      "waterSurfaceY": [
+        62,
+        62
+      ],
+      "wetBedY": [
+        50,
+        60
+      ],
+      "wetDepth": [
+        2,
+        12
+      ],
+      "drySurfaceY": null,
+      "allOceanFloorY": [
+        50,
+        60
+      ],
+      "deepColumnsBelowY38": 0,
+      "deepExamples": [],
+      "surfaceMaterials": {
+        "minecraft:water": 174
+      },
+      "structureReferencesInTouchedChunks": {},
+      "blockEntities": []
+    },
+    "southernShell": {
+      "bounds": [
+        516,
+        562,
+        -15,
+        -4
+      ],
+      "columns": 564,
+      "surfaceY": [
+        62,
+        62
+      ],
+      "wetColumns": 564,
+      "dryColumns": 0,
+      "waterSurfaceY": [
+        62,
+        62
+      ],
+      "wetBedY": [
+        16,
+        60
+      ],
+      "wetDepth": [
+        2,
+        46
+      ],
+      "drySurfaceY": null,
+      "allOceanFloorY": [
+        16,
+        60
+      ],
+      "deepColumnsBelowY38": 16,
+      "deepExamples": [
+        [
+          556,
+          -9,
+          37
+        ],
+        [
+          552,
+          -8,
+          16
+        ],
+        [
+          553,
+          -8,
+          35
+        ],
+        [
+          554,
+          -8,
+          36
+        ],
+        [
+          555,
+          -8,
+          37
+        ],
+        [
+          525,
+          -4,
+          32
+        ],
+        [
+          526,
+          -4,
+          31
+        ],
+        [
+          527,
+          -4,
+          31
+        ],
+        [
+          528,
+          -4,
+          31
+        ],
+        [
+          529,
+          -4,
+          30
+        ],
+        [
+          530,
+          -4,
+          30
+        ],
+        [
+          531,
+          -4,
+          29
+        ]
+      ],
+      "surfaceMaterials": {
+        "minecraft:water": 564
+      },
+      "structureReferencesInTouchedChunks": {},
+      "blockEntities": []
+    },
+    "connector": {
+      "bounds": [
+        520,
+        524,
+        -37,
+        -34
+      ],
+      "columns": 20,
+      "surfaceY": [
+        62,
+        62
+      ],
+      "wetColumns": 20,
+      "dryColumns": 0,
+      "waterSurfaceY": [
+        62,
+        62
+      ],
+      "wetBedY": [
+        50,
+        54
+      ],
+      "wetDepth": [
+        8,
+        12
+      ],
+      "drySurfaceY": null,
+      "allOceanFloorY": [
+        50,
+        54
+      ],
+      "deepColumnsBelowY38": 0,
+      "deepExamples": [],
+      "surfaceMaterials": {
+        "minecraft:water": 20
+      },
+      "structureReferencesInTouchedChunks": {},
+      "blockEntities": []
+    },
+    "claimFilesRead": 12,
+    "readOnly": true,
+    "coordinateOrder": "Bounds [minX, maxX, minZ, maxZ] inclusive. Depth is water top Y minus OCEAN_FLOOR Y.",
+    "constructionScreening": "Observed Y38+ block IDs were air, water, surface vegetation, natural terrain or generated ores. Saved block entities and generated structure starts and references checked. Does not rule out buried construction of natural blocks.",
+    "wetBedMethod": "Highest OCEAN_FLOOR height in each wet column from a full saved chunk. Sparse deep south readings use that heightmap's occlusion rules."
+  }
+}

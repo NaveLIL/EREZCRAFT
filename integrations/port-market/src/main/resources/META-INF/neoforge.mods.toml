@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Apache-2.0"
+
+[[mods]]
+modId="erez_port_market"
+version="0.1.0"
+displayName="EREZ Port Market"
+authors="EREZ Dev"
+description="The EREZCRAFT market, public destinations and port contracts."
+
+[[dependencies.erez_port_market]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.erez_port_market]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.252,21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.erez_port_market]]
+modId="erez_social"
+type="required"
+versionRange="[0.1.1,0.2)"
+ordering="AFTER"
+side="BOTH"

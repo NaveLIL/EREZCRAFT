@@ -1,0 +1,35 @@
+{
+  "parent": "interstice:trials/industrial_materials",
+  "display": {
+    "icon": {
+      "id": "interstice:field_backpack"
+    },
+    "title": {
+      "translate": "advancements.interstice.industrial_supply.title"
+    },
+    "description": {
+      "translate": "advancements.interstice.industrial_supply.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "material_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "interstice:field_backpack"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "material_0"
+    ]
+  ]
+}

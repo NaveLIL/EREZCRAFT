@@ -1,0 +1,125 @@
+{
+  "publication": {
+    "promoted": true,
+    "sequence": 42,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 91,
+    "client_jars": 81,
+    "unchanged_files": 89,
+    "core_sha256": "2b01d441aef30497d331dd585eca22b3755219e03c79b821537e9bca4b291884"
+  },
+  "server": {
+    "passed": true,
+    "health": "healthy",
+    "running": true,
+    "errors": [],
+    "started_at": "2026-10-31T18:10:22.253182303Z",
+    "mod_version": "0.7.0-preview.146-hummer-r1",
+    "jar_sha256": "2b01d441aef30497d331dd585eca22b3755219e03c79b821537e9bca4b291884",
+    "server_jars": 69,
+    "other_server_jars_unchanged": 68,
+    "dh_loaded": true,
+    "old_vehicles_preserved": 0,
+    "settings_auth_ops_preserved": true,
+    "players": "There are 0 of a max of 10 players online:",
+    "tps": "Overworld: 20.000 TPS (0.481 ms/tick)\nThe End: 20.000 TPS (0.144 ms/tick)\ninterstice:islands: 20.000 TPS (0.110 ms/tick)\ninterstice:islands_tall: 20.000 TPS (0.102 ms/tick)\ninterstice:islands_v6: 20.000 TPS (0.105 ms/tick)\ninterstice:islands_v2: 20.000 TPS (0.101 ms/tick)\ninterstice:chaotic_lab: 20.000 TPS (0.103 ms/tick)\ninterstice:fluid_lab: 20.000 TPS (0.109 ms/tick)\ninterstice:islands_v5: 20.000 TPS (0.103 ms/tick)\ninterstice:relief_lab: 20.000 TPS (0.111 ms/tick)\nThe Nether: 20.000 TPS (0.109 ms/tick)\ninterstice:islands_v4: 20.000 TPS (0.104 ms/tick)\ninterstice:islands_v3: 20.000 TPS (0.094 ms/tick)\nSpatial Storage: 20.000 TPS (0.095 ms/tick)\nOverall: 20.000 TPS (1.923 ms/tick)",
+    "worlds_replaced": false,
+    "backups_created": false
+  },
+  "delivery": {
+    "checked": 91,
+    "old_core_quarantined": 1,
+    "old_sequence": 41,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "real_https_core_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_core": 1,
+    "repaired_on_update": 2,
+    "repeat_repaired": 0,
+    "sequence": 42
+  },
+  "https_stage": {
+    "staged": true,
+    "uploaded_bytes": 35922658,
+    "disk_before": 2180075520,
+    "disk_after": 2144141312,
+    "reserve_floor_bytes": 2140000000,
+    "catalog_changed": false,
+    "public_https_verified": true
+  },
+  "native": {
+    "dh_loaded": true,
+    "cameras_created": false,
+    "phase": 17,
+    "wheels": 4,
+    "seats": 4,
+    "driver_eye_y": 101.72069522288314,
+    "forward_m": 18.664548697298436,
+    "speed_kmh": 29.07359390258789,
+    "forward_turn_deg": 86.56787109375,
+    "motion_open": "[1.0, 1.0, 1.0, 1.0, 1.0, 1.0]",
+    "motion_server_actual": true,
+    "open_server_ticks": 46,
+    "motion_closed": "[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]",
+    "close_server_ticks": 25,
+    "all_four_seats_mounted": true,
+    "saved": true,
+    "headlight_front_luminance": 11.679238118973633,
+    "headlight_rear_luminance": 0.0,
+    "engine_loops": 2,
+    "brake_lights": true,
+    "panel_engine_button": true,
+    "passed": true,
+    "error": "",
+    "shutdown": {
+      "purpose": "h01-shutdown",
+      "server_tick": 1218,
+      "elapsed_actual_server_ticks": 301,
+      "stable_actual_server_ticks": 0,
+      "holders_checked": 1850,
+      "generation_ref_count": 0,
+      "save_futures_pending": 0,
+      "holders_not_ready_for_saving": 1,
+      "pending_generation_tasks": 0,
+      "save_futures_failed": 0,
+      "timed_out": true,
+      "non_quiet_examples": [
+        {
+          "dimension": "minecraft:overworld",
+          "chunk": "[1280064, 1280064]",
+          "generation_refs": 0,
+          "save_done": true
+        }
+      ]
+    }
+  },
+  "public_game_status": {
+    "host": "mc.erezcraft.com",
+    "port": 25565,
+    "version": {
+      "name": "1.21.1",
+      "protocol": 767
+    },
+    "online": 0,
+    "max": 10,
+    "roundtrip_ms": 171.0
+  },
+  "passed": true,
+  "date": "2026-10-31",
+  "sequence": 42,
+  "client_jars": 81,
+  "managed_files": 91,
+  "unchanged_client_files": 89,
+  "server_jars": 69,
+  "unchanged_server_jars": 68,
+  "owner_profile_modified": false,
+  "backups_created": false,
+  "limits": [
+    "H01 Complementary not tested",
+    "Idle TPS is not server capacity evidence",
+    "Survival recipes deferred"
+  ]
+}

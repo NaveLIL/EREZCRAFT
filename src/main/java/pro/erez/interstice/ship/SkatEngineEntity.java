@@ -9,6 +9,8 @@ import net.minecraft.world.level.block.state.BlockState;
 
 /** Saved finite fuel; neutral/disconnected pilots cannot leave a powered runaway ship. */
 public final class SkatEngineEntity extends GeneratingKineticBlockEntity {
+    private static final int START_COOLDOWN_TICKS = 20;
+    private int idleTicks = START_COOLDOWN_TICKS;
     private int fuelTicks,remaining;private float command,loadedKineticSpeed;private boolean initialized;
     public float loadedKineticSpeed(){return loadedKineticSpeed;}
     public SkatEngineEntity(BlockPos p,BlockState s){super(SkatShips.ENGINE_ENTITY.get(),p,s);}
@@ -25,9 +27,13 @@ public final class SkatEngineEntity extends GeneratingKineticBlockEntity {
         if(level!=null&&!level.isClientSide){boolean empty=fuelTicks==0;fuelTicks+=burn*count;if(!creative)stack.shrink(count);if(empty&&command!=0)updateGeneratedRotation();setChanged();sendData();}return true;
     }
     public void throttle(float rpm){rpm=Math.clamp(rpm,-128,128);if(command!=rpm){command=rpm;updateGeneratedRotation();setChanged();sendData();}}
-    @Override public void tick(){super.tick();if(level==null||level.isClientSide)return;
+    @Override public void tick(){super.tick();if(!(level instanceof net.minecraft.server.level.ServerLevel server))return;
         if(!initialized){initialized=true;updateGeneratedRotation();}
-        if(command!=0&&fuelTicks>0){fuelTicks--;remaining++;if(fuelTicks==0)updateGeneratedRotation();if(remaining%20==0)setChanged();}
+        if(getGeneratedSpeed()!=0){
+            if(idleTicks==START_COOLDOWN_TICKS)SkatSoundEffects.engineStart(server,worldPosition,getBlockState().getValue(SkatPropellerBlock.PORT));
+            idleTicks=0;
+        }else if(idleTicks<START_COOLDOWN_TICKS)idleTicks++;
+        if(command!=0&&fuelTicks>0){fuelTicks--;remaining++;if(fuelTicks==0){updateGeneratedRotation();setChanged();sendData();}if(remaining%20==0)setChanged();}
     }
     @Override protected void write(CompoundTag tag,HolderLookup.Provider lookup,boolean packet){super.write(tag,lookup,packet);tag.putInt("FuelTicks",fuelTicks);if(packet)tag.putFloat("Command",command);}
     @Override protected void read(CompoundTag tag,HolderLookup.Provider lookup,boolean packet){super.read(tag,lookup,packet);fuelTicks=Math.clamp(tag.getInt("FuelTicks"),0,64000);command=packet?Math.clamp(tag.getFloat("Command"),-128,128):0;

@@ -1,0 +1,40 @@
+{
+  "display": {
+    "title": "{\"text\": \"Обработка металла\"}",
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:mechanical_press"
+      }
+    },
+    "description": [
+      "Механический пресс работает над депо или лентой. Подайте вращение и проверьте рецепт нужной пластины.",
+      "Для новых электрических машин изучайте напряжение, расход энергии и вывод продукции. Не соединяйте устройства разных систем только из-за похожего внешнего вида."
+    ],
+    "groups": {
+      "Производство": {
+        "position": [
+          58,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "repeatable": false,
+    "unlockNotification": false
+  },
+  "dependencies": [
+    "erez_millstone"
+  ],
+  "tasks": {
+    "obtain": {
+      "type": "heracles:item",
+      "item": "create:mechanical_press",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {}
+}

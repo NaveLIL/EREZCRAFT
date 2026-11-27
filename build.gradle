@@ -11,6 +11,114 @@ sourceSets {
         compileClasspath += sourceSets.main.compileClasspath + files('D:/repos/Blender/catalog/custom_player_models/CustomPlayerModels-1.21-0.6.27a.jar')
     }
     avatarProbe {}
+    pairedSocial {
+        java.srcDir 'integrations/paired-social/src/main/java'
+        resources.srcDir 'integrations/paired-social/src/main/resources'
+        compileClasspath += sourceSets.main.compileClasspath
+    }
+    familyPlanning {
+        java.srcDir 'integrations/family-planning/src/main/java'
+        resources.srcDir 'integrations/family-planning/src/main/resources'
+        def packMods = providers.gradleProperty('familyPlanningApiMods').getOrElse('.verification/poses55/client/mods')
+        def transportMods = providers.gradleProperty('familyTransportApiMods').getOrElse('.verification/family-ae2-release58/source/mods')
+        compileClasspath += sourceSets.main.compileClasspath + files(fileTree(packMods) {
+            include 'couplesmod-1.0.3.jar', 'CustomPlayerModels-1.21-0.6.27a.jar',
+                    'open-parties-and-claims-neoforge-1.21.1-0.33.0.jar', 'sable-neoforge-1.21.1-2.0.6.jar'
+        }, fileTree(transportMods) {
+            include 'create-1.21.1-6.0.10.jar', 'interstice-0.7.0-preview.159-skat-docking-r10.jar'
+        })
+    }
+    familyPlanningTest {
+        java.srcDir 'integrations/family-planning/src/test/java'
+        compileClasspath += sourceSets.familyPlanning.output
+        runtimeClasspath += sourceSets.familyPlanning.output + sourceSets.main.compileClasspath
+    }
+    portMarket {
+        java.srcDir 'integrations/port-market/src/main/java'
+        resources.srcDir 'integrations/port-market/src/main/resources'
+        def packMods = providers.gradleProperty('portMarketApiMods').getOrElse('.verification/family-release59/source/mods')
+        def socialJar = providers.gradleProperty('portMarketSocialJar').getOrElse('.verification/port-market/social/erez-social-0.1.1.jar')
+        compileClasspath += sourceSets.main.compileClasspath + files(socialJar, fileTree(packMods) {
+            include 'lightmanscurrency-1.21-2.3.0.6.jar', 'open-parties-and-claims-neoforge-1.21.1-0.33.0.jar',
+                    'interstice-0.7.0-preview.159-skat-docking-r10.jar', 'sable-neoforge-1.21.1-2.0.6.jar',
+                    'create-1.21.1-6.0.10.jar', 'xaerominimap-neoforge-1.21.1-26.6.0.jar', 'xaeroworldmap-neoforge-1.21.1-1.47.0.jar'
+        })
+    }
+    ntmCourse {
+        java.srcDir 'integrations/ntm-course/src/main/java'
+        resources.srcDirs 'integrations/ntm-course/src/main/resources', '.verification/ntm-course/generated/resources'
+        def mods = providers.gradleProperty('ntmCourseApiMods').getOrElse('.verification/port-market/launcher-trial-4/source/mods')
+        compileClasspath += sourceSets.main.compileClasspath + files(fileTree(mods) {
+            include 'ntm-decentralized-neoforge-1.21.1-1.0.0-beta.14.jar', 'jei-1.21.1-neoforge-19.51.0.418.jar',
+                    'heracles-neoforge-1.21.1-2.0.3.jar', 'resourcefullib-neoforge-1.21-3.0.12.jar'
+        })
+    }
+    seaRelay {
+        compileClasspath += sourceSets.main.compileClasspath
+    }
+    spawnMine {
+        compileClasspath += sourceSets.main.compileClasspath
+    }
+    quantumOwnerArmor {
+        java.srcDir 'integrations/quantum-owner-armor/src/main/java'
+        resources.srcDir 'integrations/quantum-owner-armor/src/main/resources'
+        def ntmJar = providers.gradleProperty('quantumOwnerArmorNtmJar')
+            .getOrElse('.verification/port-market/launcher-trial-4/source/mods/ntm-decentralized-neoforge-1.21.1-1.0.0-beta.14.jar')
+        compileClasspath += sourceSets.main.compileClasspath + files(ntmJar)
+    }
+    worldeditCompat {
+        def worldeditApi = providers.gradleProperty('worldeditApiJar')
+            .getOrElse('.verification/admin-builder/worldedit-mod-7.3.8.jar')
+        compileClasspath += sourceSets.main.compileClasspath + files(worldeditApi)
+    }
+    vanish {
+        def packMods = providers.gradleProperty('vanishApiMods').getOrElse('.verification/today-release63/source/mods')
+        compileClasspath += sourceSets.main.compileClasspath + files(fileTree(packMods) {
+            include 'voicechat-neoforge-1.21.1-2.6.22.jar', 'open-parties-and-claims-neoforge-1.21.1-0.33.0.jar'
+        })
+    }
+    freight {
+        // Compile against the released pack, independently of other development versions of the core.
+        def packMods = providers.gradleProperty('freightApiMods').getOrElse('.verification/poses55/client/mods')
+        compileClasspath += sourceSets.main.compileClasspath + files(fileTree(packMods) {
+            include 'create-1.21.1-6.0.10.jar', 'appliedenergistics2-19.2.18.jar',
+                    'sable-neoforge-1.21.1-2.0.6.jar', 'interstice-0.7.0-preview.15*-*.jar'
+        })
+    }
+    expeditionPort {
+        java.srcDirs = ['src/expedition/java']
+        resources.srcDirs = ['src/expedition/resources']
+        def packMods = providers.gradleProperty('freightApiMods').getOrElse('.verification/poses55/client/mods')
+        compileClasspath += sourceSets.main.compileClasspath + files(fileTree(packMods) {
+            include 'appliedenergistics2-19.2.18.jar', 'sable-neoforge-1.21.1-2.0.6.jar',
+                    'interstice-0.7.0-preview.15*-*.jar'
+        })
+    }
+    metro {
+        def packMods = providers.gradleProperty('freightApiMods').getOrElse('.verification/poses55/client/mods')
+        compileClasspath += sourceSets.main.compileClasspath + files(fileTree(packMods) {
+            include 'create-1.21.1-6.0.10.jar'
+        })
+    }
+    homeDefense {
+        def packMods = providers.gradleProperty('homeDefenseApiMods').getOrElse('.verification/today-release63/source/mods')
+        compileClasspath += sourceSets.main.compileClasspath + files(fileTree(packMods) {
+            include 'ntm-decentralized-neoforge-1.21.1-1.0.0-beta.14.jar', 'appliedenergistics2-19.2.18.jar'
+        })
+    }
+    familyPerimeter {
+        def packMods = providers.gradleProperty('familyPerimeterApiMods').getOrElse('.verification/today-release63/source/mods')
+        compileClasspath += sourceSets.main.compileClasspath + files(fileTree(packMods) {
+            include 'ntm-decentralized-neoforge-1.21.1-1.0.0-beta.14.jar', 'open-parties-and-claims-neoforge-1.21.1-0.33.0.jar',
+                    'sable-neoforge-1.21.1-2.0.6.jar'
+        })
+    }
+    siloOperations {
+        def packMods = providers.gradleProperty('siloOperationsApiMods').getOrElse('.verification/today-release63/source/mods')
+        compileClasspath += sourceSets.main.compileClasspath + files(fileTree(packMods) {
+            include 'appliedenergistics2-19.2.18.jar', 'ntm-decentralized-neoforge-1.21.1-1.0.0-beta.14.jar'
+        })
+    }
     clientUi {
         // A separate, optional client artifact: never bundled into the realm/server mod.
         compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output.classesDirs
@@ -42,12 +150,182 @@ tasks.register('clientUiJar', Jar) {
     archiveBaseName = 'erezcraft-client-ui'
     archiveVersion = '0.5.0'
     from sourceSets.clientUi.output
+    from('distribution/resourcepacks/erezcraft-ru') {
+        include 'assets/openpartiesandclaims/lang/ru_ru.json'
+        include 'assets/couplesmod/lang/ru_ru.json'
+        include 'assets/wildfire_gender/lang/ru_ru.json'
+        include 'assets/heracles*/lang/ru_ru.json'
+        include 'assets/chat_heads/lang/ru_ru.json'
+        include 'assets/shulkerboxtooltip/lang/ru_ru.json'
+        include 'LICENSE-RTC-OPAC.txt'
+        include 'LICENSE-HERACLES.txt'
+    }
     from(configurations.vehicleMp3) { into 'META-INF/jarjar' }
 }
 tasks.register('avatarSupportJar',Jar){
     dependsOn tasks.named('avatarSupportClasses')
     archiveBaseName='erez-avatars';archiveVersion='0.3.0'
     from sourceSets.avatarSupport.output
+}
+tasks.register('pairedSocialJar', Jar) {
+    dependsOn tasks.named('pairedSocialClasses')
+    archiveBaseName = 'erez-paired-social'
+    archiveVersion = '0.1.0'
+    from sourceSets.pairedSocial.output
+}
+tasks.register('familyPlanningJar', Jar) {
+    dependsOn tasks.named('familyPlanningClasses')
+    archiveBaseName = 'erez-family-planning'
+    archiveVersion = '0.8.0'
+    from sourceSets.familyPlanning.output
+}
+tasks.register('portMarketJar', Jar) {
+    dependsOn tasks.named('portMarketClasses')
+    archiveBaseName = 'erez-port-market'
+    archiveVersion = '0.1.0'
+    from sourceSets.portMarket.output
+}
+tasks.register('ntmCourseJar', Jar) {
+    dependsOn tasks.named('ntmCourseClasses')
+    archiveBaseName = 'erez-ntm-course'
+    archiveVersion = '0.1.0'
+    from sourceSets.ntmCourse.output
+    doFirst {
+        if (!file('.verification/ntm-course/generated/resources/assets/erez_ntm/course/guide.json.gz').isFile()) {
+            throw new GradleException('Build the NTM course resources with tools/ntm-course/BuildCourse.py first.')
+        }
+    }
+}
+def ntmHermesJar = 'hermes-neoforge-1.21.1-2.0.5.jar'
+def ntmCourseApiDirectory = layout.buildDirectory.dir('ntm-course-api')
+tasks.register('extractNtmCourseImageApi', Sync) {
+    def mods = providers.gradleProperty('ntmCourseApiMods').getOrElse('.verification/port-market/launcher-trial-4/source/mods')
+    from({ zipTree(file("${mods}/heracles-neoforge-1.21.1-2.0.3.jar")) }) {
+        include "META-INF/jars/${ntmHermesJar}"
+        eachFile { path = name }
+        includeEmptyDirs = false
+    }
+    into ntmCourseApiDirectory
+}
+sourceSets.ntmCourse.compileClasspath += files(ntmCourseApiDirectory.map { it.file(ntmHermesJar) }).builtBy('extractNtmCourseImageApi')
+def mapApiJarName = 'xaerolib-neoforge-1.21.1-1.7.3.jar'
+def marketMapApiDirectory = layout.buildDirectory.dir('port-market-api')
+tasks.register('extractPortMarketMapApi', Sync) {
+    def mods = providers.gradleProperty('portMarketApiMods').getOrElse('.verification/family-release59/source/mods')
+    from({ zipTree(file("${mods}/xaeroworldmap-neoforge-1.21.1-1.47.0.jar")) }) {
+        include "META-INF/jarjar/${mapApiJarName}"
+        eachFile { path = name }
+        includeEmptyDirs = false
+    }
+    into marketMapApiDirectory
+}
+sourceSets.portMarket.compileClasspath += files(marketMapApiDirectory.map { it.file(mapApiJarName) }).builtBy('extractPortMarketMapApi')
+tasks.register('checkFamilyTimeline', JavaExec) {
+    dependsOn tasks.named('familyPlanningTestClasses')
+    classpath = sourceSets.familyPlanningTest.runtimeClasspath
+    mainClass = 'pro.erez.familyplanning.FamilyTimelineTest'
+}
+tasks.register('checkFamilyOffers', JavaExec) {
+    dependsOn tasks.named('familyPlanningTestClasses')
+    classpath = sourceSets.familyPlanningTest.runtimeClasspath
+    mainClass = 'pro.erez.familyplanning.FamilyOffersTest'
+}
+tasks.register('checkPregnancy', JavaExec) {
+    dependsOn tasks.named('familyPlanningTestClasses')
+    classpath = sourceSets.familyPlanningTest.runtimeClasspath
+    mainClass = 'pro.erez.familyplanning.PregnancyTest'
+}
+tasks.register('checkFamilyLedger', JavaExec) {
+    dependsOn tasks.named('familyPlanningTestClasses')
+    classpath = sourceSets.familyPlanningTest.runtimeClasspath
+    mainClass = 'pro.erez.familyplanning.FamilyLedgerTest'
+}
+tasks.register('seaRelayJar', Jar) {
+    dependsOn tasks.named('seaRelayClasses')
+    archiveBaseName = 'erez-sea-relay'
+    archiveVersion = '0.1.0'
+    from sourceSets.seaRelay.output
+    from 'LICENSE'
+}
+tasks.register('freightJar', Jar) {
+    dependsOn tasks.named('freightClasses')
+    archiveBaseName = 'erez-freight'
+    archiveVersion = '0.1.0'
+    from sourceSets.freight.output
+    from 'LICENSE'
+}
+tasks.register('expeditionPortJar', Jar) {
+    dependsOn tasks.named('expeditionPortClasses')
+    archiveBaseName = 'erez-expedition-port'
+    archiveVersion = '0.1.0'
+    from sourceSets.expeditionPort.output
+    from 'LICENSE'
+}
+tasks.register('worldeditCompatJar', Jar) {
+    dependsOn tasks.named('worldeditCompatClasses')
+    archiveBaseName = 'erez-worldedit-compat'
+    archiveVersion = '0.2.0'
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    from sourceSets.worldeditCompat.output
+    from 'LICENSE'
+}
+tasks.register('spawnMineJar', Jar) {
+    dependsOn tasks.named('spawnMineClasses')
+    archiveBaseName = 'erez-spawn-mine'
+    archiveVersion = '0.1.0'
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    from sourceSets.spawnMine.output
+    from 'LICENSE'
+}
+tasks.register('quantumOwnerArmorJar', Jar) {
+    dependsOn tasks.named('quantumOwnerArmorClasses')
+    archiveBaseName = 'erez-quantum-owner-armor'
+    archiveVersion = '0.1.0'
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    from sourceSets.quantumOwnerArmor.output
+    from 'LICENSE'
+}
+tasks.register('vanishJar', Jar) {
+    dependsOn tasks.named('vanishClasses')
+    archiveBaseName = 'erez-vanish'
+    archiveVersion = '0.1.0'
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    from sourceSets.vanish.output
+    from 'LICENSE'
+}
+tasks.register('metroJar', Jar) {
+    dependsOn tasks.named('metroClasses')
+    archiveBaseName = 'erez-metro'
+    archiveVersion = '0.1.2'
+    from sourceSets.metro.output
+    from 'LICENSE'
+}
+tasks.register('homeDefenseJar', Jar) {
+    dependsOn tasks.named('homeDefenseClasses')
+    archiveBaseName = 'erez-home-defense'
+    archiveVersion = '0.1.2'
+    from sourceSets.homeDefense.output
+    from 'LICENSE'
+}
+tasks.register('familyPerimeterJar', Jar) {
+    dependsOn tasks.named('familyPerimeterClasses')
+    archiveBaseName = 'erez-family-perimeter'
+    archiveVersion = '0.1.3'
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    from sourceSets.familyPerimeter.output
+    from 'LICENSE'
+}
+tasks.register('siloOperationsJar', Jar) {
+    dependsOn tasks.named('siloOperationsClasses')
+    archiveBaseName = 'erez-silo-operations'
+    archiveVersion = '0.1.0'
+    from sourceSets.siloOperations.output
+    from 'LICENSE'
 }
 tasks.register('avatarProbeJar',Jar){
     dependsOn tasks.named('avatarProbeClasses'),tasks.named('smokeClasses')
@@ -91,8 +369,12 @@ repositories {
 dependencies {
     compileOnly files('.verification/vehicle-ui-release/client/mods/voicechat-neoforge-1.21.1-2.6.22.jar')
     clientUiCompileOnly files('.verification/vehicle-ui-release/client/mods/voicechat-neoforge-1.21.1-2.6.22.jar')
+    clientUiCompileOnly files('D:/repos/Blender/catalog/custom_player_models/CustomPlayerModels-1.21-0.6.27a.jar')
+    clientUiCompileOnly files('.verification/comfort53/heracles-neoforge-1.21.1-2.0.3.jar')
     implementation 'javazoom:jlayer:1.0.1'
     clientUiImplementation 'javazoom:jlayer:1.0.1'
+    pairedSocialCompileOnly('maven.modrinth:patpat:VKC3j9lS') { transitive = false }
+    pairedSocialCompileOnly('maven.modrinth:embrace:pT8FADX2') { transitive = false }
     vehicleMp3 'javazoom:jlayer:1.0.1'
 }
 def sporeArtifact = file(providers.gradleProperty('sporeJar').getOrElse('research/spore/spore_1.21.1_2.2.0j_neo-original.jar'))

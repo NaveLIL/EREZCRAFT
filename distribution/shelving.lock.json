@@ -1,0 +1,31 @@
+{
+  "minecraft": "1.21.1",
+  "loader": "neoforge",
+  "client_release": "alpha.64",
+  "mods": [
+    {
+      "id": "bibliocraft",
+      "name": "Bibliocraft Legacy",
+      "version": "1.21.1-1.6.5",
+      "source": "https://modrinth.com/mod/bibliocraft-legacy/version/1.21.1-1.6.5",
+      "download": "https://cdn.modrinth.com/data/eiXYWB7J/versions/3dbo5f7U/bibliocraft-1.21.1-1.6.5.jar",
+      "sha256": "7ed99fa5f0524e9e5ccfe82909eb75ba413d3c230d96863dc45c35d32938d43d"
+    },
+    {
+      "id": "aestheticshelving",
+      "name": "Aesthetic Shelving",
+      "version": "1.21.1_neoforge_v2.0.0",
+      "source": "https://modrinth.com/mod/aesthetic-shelving/version/cxTCBTaZ",
+      "download": "https://cdn.modrinth.com/data/7syTk5Tj/versions/cxTCBTaZ/aestheticshelving-1.21.1_neoforge_v2.0.0.jar",
+      "sha256": "d06a48c36981e0e948c217847fb76fcb7dc25ec641c329d129937b489ba3a488",
+      "installed_sha256": "529bc02768273469937cde7e4efcf2b88b4f5c0b659ef22f4a41a1fad8b188c0",
+      "conditional_optional_wood_recipes": 336,
+      "patch_script": "tools/shelving/EnableOptionalRecipes.py"
+    }
+  ],
+  "bibliocraft_translation": {
+    "entries": 2021,
+    "file": "src/clientUi/resources/assets/bibliocraft/lang/ru_ru.json",
+    "generator": "tools/localization/bibliocraft.py"
+  }
+}

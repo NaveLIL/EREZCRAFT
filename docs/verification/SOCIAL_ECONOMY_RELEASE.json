@@ -1,0 +1,141 @@
+{
+  "published": true,
+  "game_release_passed": true,
+  "whole_task_complete": true,
+  "sequence": 46,
+  "version": "0.1.0-alpha.46",
+  "manifest_url": "https://files.erezcraft.com/releases/archipelago/techmagic-0-1-0-alpha-46-social-economy/manifest.json",
+  "core": {
+    "version": "0.7.0-preview.155-compact-vehicle-models",
+    "sha256": "618a6e678051a4c48129b52899ff641c7342d3f17730a137233632506e3f896a",
+    "base_sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de"
+  },
+  "social": {
+    "version": "0.1.0",
+    "sha256": "41c8f06ead7a80cd9918754cf3c9149bc2af1e412aa4e62282e02c8d77d210e0"
+  },
+  "client_jars": 95,
+  "managed_files": 111,
+  "unchanged_client_files": 97,
+  "server": {
+    "passed": true,
+    "health": "healthy",
+    "errors": [],
+    "server_jars": 83,
+    "unchanged_previous_jars": 76,
+    "core_sha256": "618a6e678051a4c48129b52899ff641c7342d3f17730a137233632506e3f896a",
+    "social_sha256": "41c8f06ead7a80cd9918754cf3c9149bc2af1e412aa4e62282e02c8d77d210e0",
+    "settings_auth_ops_preserved": true,
+    "old_vehicles_preserved": 0,
+    "players": "There are 0 of a max of 10 players online:",
+    "tps": "Overworld: 20.000 TPS (0.282 ms/tick)\ninterstice:chaotic_lab: 20.000 TPS (0.096 ms/tick)\ninterstice:islands: 20.000 TPS (0.057 ms/tick)\ninterstice:islands_v2: 20.000 TPS (0.042 ms/tick)\ninterstice:islands_v5: 20.000 TPS (0.043 ms/tick)\ninterstice:islands_v6: 20.000 TPS (0.047 ms/tick)\ninterstice:islands_tall: 20.000 TPS (0.044 ms/tick)\ninterstice:islands_v3: 20.000 TPS (0.040 ms/tick)\ninterstice:fluid_lab: 20.000 TPS (0.041 ms/tick)\nThe End: 20.000 TPS (0.043 ms/tick)\ninterstice:islands_v4: 20.000 TPS (0.044 ms/tick)\nThe Nether: 20.000 TPS (0.041 ms/tick)\ninterstice:relief_lab: 20.000 TPS (0.041 ms/tick)\nSpatial Storage: 20.000 TPS (0.041 ms/tick)\nOverall: 20.000 TPS (0.934 ms/tick)",
+    "worlds_replaced": false,
+    "backups_created": false,
+    "protocol": {
+      "core": "0.7.0-preview.155-compact-vehicle-models",
+      "version": 1,
+      "maxPlayers": 10,
+      "players": [],
+      "minecraft": "1.21.1",
+      "pack": "0.1.0-alpha.46"
+    },
+    "dh_loaded": true,
+    "managed_config_values_verified": true,
+    "normalized_config_files": [
+      "lightmanscurrency-common.txt",
+      "lightmanscurrency-server.txt"
+    ]
+  },
+  "installer": {
+    "checked": 111,
+    "live_catalog_verified": true,
+    "live_repeat_repaired": 0,
+    "old_core_quarantined": 1,
+    "old_sequence": 45,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "real_https_addons_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_addon": 1,
+    "repaired_on_update": 14,
+    "repeat_repaired": 0,
+    "sequence": 46
+  },
+  "bot": {
+    "health": "healthy",
+    "image": "sha256:4f2368bde74f4ed591cc6868e7a736e56da572646afefb1fd67957939a144819",
+    "source_revision": "df3004a7f3fa1f883090da945c7aa78112f8e331",
+    "other_services_unchanged": true,
+    "schema_migrations": false,
+    "protected_files": 13,
+    "unchanged_runtime_files": 383
+  },
+  "discord_bridge_ready": true,
+  "blocker": {
+    "resolved": true,
+    "configured_guild": "1389991640151621643",
+    "bot_is_member": true,
+    "channels_http_status": 200,
+    "owner_question_pending": false,
+    "no_guild_wallet_or_channel_migration": true
+  },
+  "acceptance": "SOCIAL_ECONOMY_ACCEPTANCE.json",
+  "worlds_replaced": false,
+  "backups_created": false,
+  "limitations": [
+    "Capacity10 not measured",
+    "Natural long-term Survival not measured",
+    "E2E guild membership was stubbed; identity used real EREZ ID HTTPS",
+    "Native CPM loaded with armor/emote; custom Kyza model not separately revalidated",
+    "No production player transfers used during acceptance"
+  ],
+  "discord_live": {
+    "passed": true,
+    "guild": "1389991640151621643",
+    "identity_member_bank_status": {
+      "passed": true,
+      "pack": "0.1.0-alpha.46",
+      "core": "0.7.0-preview.155-compact-vehicle-models",
+      "players": 1,
+      "privateBankProtocol": true,
+      "actualErezIdMemberRead": true,
+      "statusExistingMessageRefreshed": true,
+      "statusAddressCorrect": true,
+      "discordChatConfigured": true,
+      "discordSyntheticPosts": 0,
+      "productionWalletsChangedByProbe": false
+    },
+    "chat_permissions": {
+      "passed": true,
+      "guild": "1389991640151621643",
+      "chatChannel": "1530284750462386297",
+      "statusChannel": "1530284121622843472",
+      "statusMessage": "1544909231432400977",
+      "viewChannel": true,
+      "sendMessages": true,
+      "readHistory": true,
+      "existingMessagesReadable": 10,
+      "syntheticMessagesSent": 0,
+      "roleOrChannelPermissionsChanged": false,
+      "balancesChanged": false
+    },
+    "previous_guild_channels_and_status_message_preserved": true,
+    "minecraft_restarted": false,
+    "bot_restarted": false,
+    "wallet_or_history_migration": false,
+    "production_wallets_changed_by_probe": false,
+    "synthetic_public_messages": 0,
+    "manual_live_money_transfer_performed": false,
+    "manual_live_chat_roundtrip_performed": false
+  },
+  "bot_post_release_rcon_fix": {
+    "source_revision": "7e26728ea9dda1027e1788a412f6b5ae83b2c05f",
+    "image": "sha256:8f63ebcb4d24d90cd80438115514b2247a87775d094bf360215f1d34e1f3ea6e",
+    "healthy": true,
+    "observed_uptime_seconds": 342,
+    "restarts": 0,
+    "report": "BUBLIK_RCON_RECOVERY.json",
+    "game_node_currently_online": false
+  }
+}

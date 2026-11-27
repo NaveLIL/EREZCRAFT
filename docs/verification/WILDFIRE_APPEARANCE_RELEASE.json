@@ -1,0 +1,55 @@
+{
+  "publication": {
+    "promoted": true,
+    "sequence": 50,
+    "passed": true,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 118,
+    "client_jars": 99,
+    "unchanged_files": 115,
+    "ui_sha256": "d178f631d90ff07d538b9bcc9a74832d2527db12edfc36d02057dc380225dded",
+    "native_gui_verified": false
+  },
+  "delivery": {
+    "checked": 118,
+    "live_catalog_verified": true,
+    "old_sequence": 49,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "quarantined": 0,
+    "real_https_addons_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_ui": 1,
+    "repaired_on_update": 3,
+    "repeat_repaired": 0,
+    "sequence": 50
+  },
+  "localization_keys": 59,
+  "isolated_dedicated_start": true,
+  "production_server_updated": true,
+  "server_jar_staged": true,
+  "players_at_staging": 3,
+  "networked_cosmetic_verified": false,
+  "server_install": {
+    "players_before_restart": 3,
+    "operator_authorized_restart_with_players": true,
+    "installed": true,
+    "starting": true,
+    "server_jars": 86,
+    "previous_jars_unchanged": 84,
+    "world_unchanged_during_swap": true
+  },
+  "server_verified": {
+    "passed": true,
+    "healthy": true,
+    "wildfire_loaded": true,
+    "server_jars": 86,
+    "unchanged_previous_jars": 84,
+    "kizya_choice_unlocked": true,
+    "players_online": 3,
+    "startup_verified": true,
+    "rcon": true
+  }
+}

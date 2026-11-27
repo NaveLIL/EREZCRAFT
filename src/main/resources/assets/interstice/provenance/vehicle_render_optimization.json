@@ -1,0 +1,19 @@
+{
+  "algorithm": "Coplanar convex surface joins; affine UV continuity; no new vertex positions; original glass order",
+  "source_sha256": "263fc4e2c0a7993728276d39cd6226e9538bfc9062726eabf12949b09c7d34b9",
+  "optimizer_sha256": "9ab11dccdaefb71577b9985cfa0da01d299595f6558544d68376650f23136dc6",
+  "vehicles": [
+    {
+      "vehicle": "hummer",
+      "animated_quads_before": 52365,
+      "animated_quads_after": 31157
+    },
+    {
+      "vehicle": "rd01",
+      "animated_quads_before": 61663,
+      "animated_quads_after": 35833
+    }
+  ],
+  "physics_and_animations_unchanged": true,
+  "authored_blender_assemblies_untouched": true
+}

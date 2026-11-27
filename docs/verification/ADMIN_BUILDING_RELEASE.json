@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-24",
+  "installed": true,
+  "clientRelease": "alpha.63",
+  "worldEdit": "7.3.8",
+  "serverCompanion": "erez-worldedit-compat-0.1.0.jar",
+  "artifactLock": "../../distribution/admin-building.lock.json",
+  "functional": {
+    "warmChecks": [
+      "operator has edit permission",
+      "survival resident has no edit permission",
+      "test volumes initially empty",
+      "operator obtains selection wand",
+      "operator selection set all 12 blocks",
+      "clipboard pasted 12 blocks at translated origin",
+      "undo removed only paste",
+      "undo kept source",
+      "redo restored paste",
+      "schematic written under config/worldedit",
+      "loaded schematic pasted all 12 blocks",
+      "survival non-op commands did not change world",
+      "creative without OP has no edit permission",
+      "creative resident did not receive operator wand",
+      "creative resident did not change world"
+    ],
+    "coldChecks": [
+      "previous unsupported chain detached in saved world",
+      "redo saved across cold restart",
+      "schematic paste saved across cold restart",
+      "large-family transition exercised",
+      "large-family edit changes property",
+      "same and inverse state transitions are canonical",
+      "invalid property value returns same state",
+      "unrelated property returns same state",
+      "all 12 stone blocks replaced with Create andesite casing",
+      "modded generic facing parsed and placed in world",
+      "clockwise 90-degree clipboard rotation changed stair facing from north to east"
+    ],
+    "blockStates": 682177,
+    "forwardMismatches": 0,
+    "reverseMismatches": 0,
+    "unmodifiedClientJoined": true
+  },
+  "production": {
+    "healthy": true,
+    "startedUtc": "2026-11-24T12:59:32.046171+00:00",
+    "serverMods": 102,
+    "unchangedServerMods": 100,
+    "unchangedHeraclesQuestFiles": 136,
+    "operatorsAndAllowlistPreserved": true,
+    "worldAndSettingsPreserved": true,
+    "playersBeforeRestart": 0,
+    "permissions": {
+      "cheat-mode": "false",
+      "use-in-creative": "false"
+    },
+    "publicPings": 3
+  },
+  "evidence": {
+    "functional": "../../.verification/admin-builder/run-x91gjbjw/proof.json",
+    "stockLogin": "../../.verification/admin-builder/run-g0asffnd/stock-login.json",
+    "client": "../../.verification/worldedit-client-check/test1/join-proof.json",
+    "production": "../../.verification/worldedit-release/deploy.json",
+    "access": "../../.verification/worldedit-release/access-preserved.json",
+    "public": "../../.verification/worldedit-release/public.json"
+  }
+}

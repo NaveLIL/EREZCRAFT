@@ -18,11 +18,20 @@ public class SkatBlock extends Block {
     @Override protected VoxelShape getShape(BlockState state,BlockGetter w,BlockPos pos,CollisionContext context){return SkatData.shape(state.getValue(SkatData.CELL));}
     @Override protected InteractionResult useWithoutItem(BlockState s,Level w,BlockPos p,Player player,BlockHitResult hit){
         var target=SkatInteractions.target(w,s,p,hit);if(target!=null)return SkatInteractions.use(w,player,target);
+        var sternCell = SkatData.cell(s.getValue(SkatData.CELL)).pos();
+        if (sternCell.getZ() == 12 && sternCell.getY() == 3 && Math.abs(sternCell.getX()) <= 1
+            && w.getBlockEntity(p.subtract(sternCell).offset(0,4,-6)) instanceof SkatHelmEntity sternHelm) {
+            if (player instanceof ServerPlayer server) SkatDock.sternClick(server, sternHelm);
+            return InteractionResult.sidedSuccess(w.isClientSide);
+        }
         if(player.isShiftKeyDown())return InteractionResult.PASS;
         var localCell=SkatData.cell(s.getValue(SkatData.CELL));var localOrigin=p.subtract(localCell.pos());var localHit=hit.getLocation().subtract(localOrigin.getX(),localOrigin.getY(),localOrigin.getZ());
         var drawer=SkatData.cargoAt(localHit.x,localHit.y,localHit.z);
         if(player instanceof ServerPlayer server){
-            if(SkatLighting.panelHit(localHit.x,localHit.y,localHit.z)&&w.getBlockEntity(localOrigin.offset(0,4,-6)) instanceof SkatHelmEntity h){h.openLighting(server);return InteractionResult.CONSUME;}
+            if(SkatLighting.panelHit(localHit.x,localHit.y,localHit.z)&&w.getBlockEntity(localOrigin.offset(0,4,-6)) instanceof SkatHelmEntity h){
+                if (localHit.x < 1 || !SkatNavigation.open(server, h)) h.openLighting(server);
+                return InteractionResult.CONSUME;
+            }
             if(w.getBlockEntity(p) instanceof SkatHelmEntity h){h.interact(server);return InteractionResult.CONSUME;}
             var cell=SkatData.cell(s.getValue(SkatData.CELL));var origin=p.subtract(cell.pos());
             // All visible faces of a drawer lead to its single authoritative inventory.

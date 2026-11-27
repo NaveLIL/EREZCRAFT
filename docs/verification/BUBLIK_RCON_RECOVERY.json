@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "scope": "Restore Bublik and prevent early RCON socket errors from terminating the process",
+  "source_revision": "7e26728ea9dda1027e1788a412f6b5ae83b2c05f",
+  "image": "sha256:8f63ebcb4d24d90cd80438115514b2247a87775d094bf360215f1d34e1f3ea6e",
+  "tag": "bublik-n-bot:rcon-reset-fb47c568a8fa",
+  "initial_restart_count": 169,
+  "cause": "rcon-client error event emitted before authentication completed; listener was installed only after connect resolved",
+  "trigger": "Private home RCON service absent while Minecraft host was unavailable",
+  "fix": "Attach error/end handlers before connect and close failed candidates; global exception handling and financial protocol unchanged",
+  "typecheck_passed": true,
+  "unit_and_tcp_checks": {
+    "passed": true,
+    "files": [
+      "rcon-reset.test.ts",
+      "rcon-security.test.ts",
+      "shekel-bridge.test.ts"
+    ],
+    "tests": 14,
+    "real_tcp_resets": true,
+    "cases": [
+      "before_authentication",
+      "during_command",
+      "idle_after_authentication",
+      "bounded_backoff_and_reconnect"
+    ],
+    "global_uncaught_exception_handler_added": false,
+    "production_db_or_wallets_used": false,
+    "source_sha256": "1fe40c393af829bb76fbf091bb2ec73b52fb936064ace26ceb9f539d38e652ec"
+  },
+  "protected_linux": {
+    "passed": true,
+    "image": "sha256:8f63ebcb4d24d90cd80438115514b2247a87775d094bf360215f1d34e1f3ea6e",
+    "protected_runtime": true,
+    "old_image_reset_crash_reproduced": true,
+    "linux_cases": [
+      {
+        "scenario": "before-auth",
+        "passed": true
+      },
+      {
+        "scenario": "during-command",
+        "passed": true
+      },
+      {
+        "scenario": "idle",
+        "passed": true
+      }
+    ],
+    "changed_runtime_files": [
+      "dist/modules/minecraft/services/rcon-service.js"
+    ],
+    "unchanged_runtime_files": 395,
+    "discord_login": false,
+    "production_db_writes": false,
+    "source_revision": "7e26728ea9dda1027e1788a412f6b5ae83b2c05f"
+  },
+  "deployment": {
+    "activated": true,
+    "image": "sha256:8f63ebcb4d24d90cd80438115514b2247a87775d094bf360215f1d34e1f3ea6e",
+    "started": "2026-11-02T14:27:00.086069018Z",
+    "guild_restored": true,
+    "other_services_unchanged": true,
+    "minecraft_server_restarted": false,
+    "schema_changes": false
+  },
+  "observation": {
+    "passed": true,
+    "health": "healthy",
+    "restart_count": 0,
+    "started": "2026-11-02T14:27:00.086069018Z",
+    "checked_at": "2026-11-02T14:32:42.867901+00:00",
+    "uptime_seconds": 342,
+    "image": "sha256:8f63ebcb4d24d90cd80438115514b2247a87775d094bf360215f1d34e1f3ea6e",
+    "fatal_errors": [],
+    "expected_rcon_failures": 4,
+    "live_health_marker": {
+      "valid": true,
+      "checks": {
+        "discord": true,
+        "database": true,
+        "redis": true
+      }
+    },
+    "guild_enabled": true,
+    "source_revision": "7e26728ea9dda1027e1788a412f6b5ae83b2c05f"
+  },
+  "minecraft_public_probe": {
+    "online": false,
+    "playersOnline": 0,
+    "playersMax": 64,
+    "playerList": [],
+    "utc": "2026-11-02T14:32:49.595801+00:00"
+  },
+  "minecraft_server_modified_or_restarted": false,
+  "modpack_version_unchanged": "alpha.46",
+  "schema_changes": false,
+  "production_wallet_test_or_migration": false,
+  "backups_created": false,
+  "limitation": "Home Minecraft node remains unavailable; its status/chat/transfer connection is waiting and retries with bounded backoff. This does not prevent Discord/database/Redis readiness."
+}

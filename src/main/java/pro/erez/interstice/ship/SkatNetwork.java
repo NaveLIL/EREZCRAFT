@@ -57,6 +57,7 @@ public final class SkatNetwork {
         event.registrar("skat-deck-v1")
             .playToClient(CargoPanel.TYPE,CargoPanel.STREAM,(packet,context)->context.enqueueWork(()->pro.erez.interstice.client.SkatClient.cargoPanel(packet)))
             .playToServer(CargoSelect.TYPE,CargoSelect.STREAM,(packet,context)->context.enqueueWork(()->{if(context.player() instanceof ServerPlayer p)SkatInteractions.select(p,packet.origin(),packet.accessId(),packet.button());}));
+        SkatNavigationNetwork.register(event);
     }
     private SkatNetwork(){}
 }

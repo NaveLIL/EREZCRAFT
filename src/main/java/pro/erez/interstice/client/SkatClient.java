@@ -19,6 +19,7 @@ public final class SkatClient {
     public static void status(SkatNetwork.Status packet){if(state==null||!packet.active()||!packet.helm().equals(state.helm()))groundSpeed=Float.NaN;state=packet;var w=Minecraft.getInstance().level;seen=w==null?0:w.getGameTime();}
     public static void speed(SkatNetwork.Speed packet){var w=Minecraft.getInstance().level;if(w==null||state==null||!state.active()||!state.helm().equals(packet.helm())||!Float.isFinite(packet.metersPerSecond())||packet.metersPerSecond()<0||packet.metersPerSecond()>64)return;groundSpeed=packet.metersPerSecond();speedSeen=w.getGameTime();}
     public static void register(IEventBus bus){
+        SkatNavigationClient.register(bus);
         bus.addListener((RegisterMenuScreensEvent event)->{event.register(SkatShips.CARGO_MENU.get(),SkatCargoScreen::new);event.register(SkatShips.WORKBENCH_MENU.get(),SkatWorkshopScreens.Crafting::new);event.register(SkatShips.GRINDSTONE_MENU.get(),SkatWorkshopScreens.Grind::new);event.register(SkatShips.STONECUTTER_MENU.get(),SkatWorkshopScreens.Stone::new);});
         bus.addListener(SkatModels::geometry);bus.addListener(SkatModels::additional);
         bus.addListener((EntityRenderersEvent.RegisterRenderers e)->{
@@ -27,6 +28,7 @@ public final class SkatClient {
             e.registerBlockEntityRenderer(SkatShips.HELM_ENTITY.get(),Bridge::new);
         });
         NeoForge.EVENT_BUS.addListener(SkatClient::tick);NeoForge.EVENT_BUS.addListener(SkatClient::hud);
+        NeoForge.EVENT_BUS.addListener(SkatAudio::tick);
         NeoForge.EVENT_BUS.addListener(SkatInteractionHints::render);
         if(net.neoforged.fml.ModList.get().isLoaded("lambdynlights")||net.neoforged.fml.ModList.get().isLoaded("lambdynlights_runtime"))NeoForge.EVENT_BUS.addListener(SkatLightsClient::tick);
         NeoForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingOut e)->{state=null;groundSpeed=Float.NaN;});

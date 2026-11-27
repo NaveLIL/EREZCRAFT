@@ -145,5 +145,75 @@
         "name": "interstice:vault_hunter/death"
       }
     ]
+  },
+  "skat.engine": {
+    "subtitle": "subtitles.interstice.skat.engine",
+    "sounds": [
+      {
+        "name": "interstice:skat/engine",
+        "attenuation_distance": 60
+      }
+    ]
+  },
+  "skat.wash": {
+    "subtitle": "subtitles.interstice.skat.wash",
+    "sounds": [
+      {
+        "name": "interstice:skat/wash",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "skat.start": {
+    "subtitle": "subtitles.interstice.skat.start",
+    "sounds": [{ "name": "interstice:skat/start", "attenuation_distance": 36 }]
+  },
+  "skat.wave": {
+    "subtitle": "subtitles.interstice.skat.wave",
+    "sounds": [{ "name": "interstice:skat/wave", "attenuation_distance": 40 }]
+  },
+  "skat.latch": {
+    "subtitle": "subtitles.interstice.skat.latch",
+    "sounds": [{ "name": "interstice:skat/latch", "attenuation_distance": 20 }]
+  },
+  "skat.horn": {
+    "subtitle": "subtitles.interstice.skat.horn",
+    "sounds": [{ "name": "interstice:skat/horn", "attenuation_distance": 64 }]
+  },
+  "rd01.idle": {
+    "sounds": [
+      {
+        "name": "interstice:rd01/idle",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "rd01.load": {
+    "sounds": [
+      {
+        "name": "interstice:rd01/load",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "rd01.latch": {
+    "sounds": [
+      {
+        "name": "interstice:rd01/latch",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "rd01.hinge": {
+    "sounds": [
+      {
+        "name": "interstice:rd01/hinge",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
   }
 }

@@ -1,0 +1,40 @@
+{
+  "display": {
+    "title": "{\"text\":\"Доставь груз с «Якоря»\"}",
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:copper_block"
+      }
+    },
+    "description": [
+      "Когда причалу понадобится медь, загрузи партию на «Якоре» и привези её на том же «Скате» к НС‑01."
+    ],
+    "groups": {
+      "Порт и рынок": {
+        "position": [
+          180,
+          44
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "repeatable": false,
+    "unlockNotification": false
+  },
+  "dependencies": [
+    "erez_project_contribute"
+  ],
+  "tasks": {
+    "port": {
+      "type": "heracles:advancement",
+      "title": "Доставь груз с «Якоря»",
+      "advancements": [
+        "erez_port_market:project_freight"
+      ]
+    }
+  },
+  "rewards": {}
+}

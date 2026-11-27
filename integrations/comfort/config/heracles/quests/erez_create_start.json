@@ -1,0 +1,36 @@
+{
+  "display": {
+    "title": "{\"text\": \"Первые механизмы\"}",
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:cogwheel"
+      }
+    },
+    "description": [
+      "Create передаёт вращение валами и шестернями. Начните с источника вращения и проследите весь путь до рабочей машины.",
+      "Этот раздел показывает ориентиры развития. Точные рецепты смотрите в JEI: сборка может объединять несколько технических модов."
+    ],
+    "groups": {
+      "Производство": {
+        "position": [
+          -116,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "repeatable": false,
+    "unlockNotification": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "read": {
+      "type": "heracles:check",
+      "title": "Прочитал и разобрался"
+    }
+  },
+  "rewards": {}
+}

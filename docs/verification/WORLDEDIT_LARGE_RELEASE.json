@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-24",
+  "installed": true,
+  "release": "EREZ WorldEdit Compatibility 0.2.0",
+  "worldedit": "7.3.8",
+  "client": "alpha.63",
+  "jarSha256": "c2c1de93bc240c08b8a8e91367700967760b17dfa2d74afde63ee83a1e7c0da1",
+  "production": {
+    "healthy": true,
+    "startedUtc": "2026-11-24T13:38:18.037565+00:00",
+    "mods": 102,
+    "protectedWorldAndSettings": true,
+    "commandStatus": "Очередь WorldEdit свободна.",
+    "publicPings": 3
+  },
+  "schematics": {
+    "total": 73,
+    "originals": 26,
+    "readyAliases": 11,
+    "romanCityParts": 36,
+    "romanCityCellsCompared": 130200000
+  },
+  "dedicated": {
+    "matchedCells": 1048576,
+    "maxTickIntervalMs": {
+      "pasteBefore": 7837.7459,
+      "pasteQueued": 115.2753,
+      "clearBefore": 5645.5744,
+      "clearQueued": 139.0253,
+      "queuedClearStockUndo": 4825.6807,
+      "oilBaseUnloadedArea": 4176.5261
+    },
+    "oilBaseChanged": 129055,
+    "oilBaseChecks": 402
+  },
+  "evidence": {
+    "test": "../../.verification/admin-builder/worldedit-large-proof.json",
+    "production": "../../.verification/worldedit-large-release/deploy.json",
+    "public": "../../.verification/worldedit-large-release/public.json",
+    "originals": "../../.verification/worldedit-large-release/originals.json",
+    "romanCity": "../../.verification/worldedit-large-release/roman-city-tiles/proof.json"
+  }
+}

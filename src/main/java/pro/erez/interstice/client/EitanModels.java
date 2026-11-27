@@ -25,18 +25,20 @@ import pro.erez.interstice.vehicle.EitanPreviewData;
 public final class EitanModels {
     public static void geometry(ModelEvent.RegisterGeometryLoaders event){event.register(ResourceLocation.fromNamespaceAndPath(Interstice.ID,"eitan_preview"),(IGeometryLoader<Mesh>)(json,context)->new Mesh(json));}
     static List<BakedQuad> quads(JsonArray faces,IGeometryBakingContext context,Function<Material,TextureAtlasSprite> sprites){
+        return quads(VehicleMeshData.read(faces),context,sprites);
+    }
+    static List<BakedQuad> quads(VehicleMeshData.Face[] faces,IGeometryBakingContext context,Function<Material,TextureAtlasSprite> sprites){
         var out=new ArrayList<BakedQuad>();
-        for(var value:faces){
-            var f=value.getAsJsonObject();var points=new ArrayList<Vector3f>();
-            for(var p:f.getAsJsonArray("vertices")){var a=p.getAsJsonArray();points.add(new Vector3f(a.get(0).getAsFloat(),a.get(1).getAsFloat(),a.get(2).getAsFloat()));}
+        for(var f:faces){
+            var points=Arrays.asList(f.points());
             var n=new Vector3f(points.get(1)).sub(points.get(0)).cross(new Vector3f(points.get(2)).sub(points.get(0))).normalize();
             if(!n.isFinite())throw new JsonParseException("Degenerate E01 quad");
-            String material=f.get("material").getAsString();var sprite=sprites.apply(context.getMaterial(material));boolean emits=material.equals("ramp_lamp")||material.equals("lamp")||material.equals("lens")||material.equals("screen");
+            String material=f.material();var sprite=sprites.apply(context.getMaterial(material));boolean emits=material.equals("ramp_lamp")||material.equals("lamp")||material.equals("lens")||material.equals("screen");
             var q=new QuadBakingVertexConsumer();q.setSprite(sprite);q.setTintIndex(-1);q.setShade(!emits);q.setHasAmbientOcclusion(false);q.setDirection(Direction.getNearest(n.x,n.y,n.z));
-            var uv=f.getAsJsonArray("uv");
+            var uv=f.uv();
             for(int i=0;i<points.size();i++){
                 var p=points.get(i);float u=.5f,t=.5f;
-                if(uv!=null){var a=uv.get(i).getAsJsonArray();u=a.get(0).getAsFloat();t=a.get(1).getAsFloat();if(!Float.isFinite(u+t)||u<0||u>1||t<0||t>1)throw new JsonParseException("E01 UV outside its atlas tile");}
+                if(uv!=null){u=uv[i*2];t=uv[i*2+1];if(!Float.isFinite(u+t)||u<0||u>1||t<0||t>1)throw new JsonParseException("E01 UV outside its atlas tile");}
                 q.addVertex(p.x,p.y,p.z).setColor(255,255,255,255).setUv(sprite.getU(u),sprite.getV(t)).setUv2(emits?240:0,emits?240:0).setNormal(n.x,n.y,n.z);
             }
             out.add(q.bakeQuad());

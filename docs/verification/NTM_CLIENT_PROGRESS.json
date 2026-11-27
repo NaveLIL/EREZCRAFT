@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "status": "native warm+cold PASS; server stress tuning still open; NOT published",
+  "warm": {
+    "cases": [
+      {
+        "name": "Owned isolated profile",
+        "passed": true
+      },
+      {
+        "name": "Fresh disposable world",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded hbm",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded chipped",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded create",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded sable",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded distanthorizons",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded jei",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded iris",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded sodium",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded colorwheel",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded erez_social",
+        "passed": true
+      },
+      {
+        "name": "Block registered hbm:reactor_zirnox",
+        "passed": true
+      },
+      {
+        "name": "Block registered hbm:machine_shredder",
+        "passed": true
+      },
+      {
+        "name": "Block registered hbm:launchpad_soyuz",
+        "passed": true
+      },
+      {
+        "name": "Measured actual frames machines_sodium",
+        "passed": true
+      },
+      {
+        "name": "NTM reactor GUI across real client packet",
+        "passed": true
+      },
+      {
+        "name": "Actual Iris state true",
+        "passed": true
+      },
+      {
+        "name": "Measured actual frames machines_complementary",
+        "passed": true
+      },
+      {
+        "name": "Actual Iris state false",
+        "passed": true
+      }
+    ],
+    "machines_sodium": {
+      "frames": 1864,
+      "p50_ms": 3.8021,
+      "p95_ms": 8.3735
+    },
+    "reactor_screen": "com.hbm.client.gui.ScreenReactorZirnox",
+    "machines_complementary": {
+      "frames": 1730,
+      "p50_ms": 4.1502,
+      "p95_ms": 7.9366
+    },
+    "passed": true,
+    "owner_settings_written": false,
+    "heap_max": 10737418240
+  },
+  "cold": {
+    "cold": true,
+    "cases": [
+      {
+        "name": "Owned isolated profile",
+        "passed": true
+      },
+      {
+        "name": "Saved owned world exists",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded hbm",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded erez_ntm_compat",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded chipped",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded create",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded sable",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded distanthorizons",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded jei",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded iris",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded sodium",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded colorwheel",
+        "passed": true
+      },
+      {
+        "name": "Full native loaded erez_social",
+        "passed": true
+      },
+      {
+        "name": "Cold actual reactor retained",
+        "passed": true
+      },
+      {
+        "name": "Cold actual shredder retained",
+        "passed": true
+      },
+      {
+        "name": "Measured actual frames machines_sodium",
+        "passed": true
+      },
+      {
+        "name": "NTM reactor GUI across real client packet",
+        "passed": true
+      },
+      {
+        "name": "Actual Iris state true",
+        "passed": true
+      },
+      {
+        "name": "Measured actual frames machines_complementary",
+        "passed": true
+      },
+      {
+        "name": "Actual Iris state false",
+        "passed": true
+      }
+    ],
+    "machines_sodium": {
+      "frames": 2121,
+      "p50_ms": 3.3546,
+      "p95_ms": 7.1703
+    },
+    "reactor_screen": "com.hbm.client.gui.ScreenReactorZirnox",
+    "machines_complementary": {
+      "frames": 1848,
+      "p50_ms": 3.9769,
+      "p95_ms": 7.3599
+    },
+    "passed": true,
+    "owner_settings_written": false,
+    "heap_max": 10737418240
+  },
+  "fixture": {
+    "candidate_sha256": "7d898a246bc596ecee42955682b12161071f4c0b1b0d3e7613cb3a7d511235b9",
+    "ntm_sha256": "13ca8d280c492993ab7b8918d5758312e019bbb4fadfb0b8028ab0c640da1891",
+    "compat_sha256": "6fcb62fa275c888a2cf1eca999094e1b655d474938a8162c7d0694a809efcb48",
+    "fixture_sha256": "5873e1f2bcf52a7ac85b4d64dfa2ffb65982bdb4b01acecf6ed3582bb5a5e095",
+    "cold_fixture_sha256": "7cd92d3e0dce29d40325c90e851da00497aa4c0298dbe0f828c2d7dd8e157ef4"
+  },
+  "owner_settings_unchanged": true,
+  "screenshots": {
+    "ntm-machines-complementary.png": "2742ac51268c2366a6c773a495e9fabad086fe8e409f77e271dccf3494de27de",
+    "ntm-machines-reload.png": "2626dede6a31a21113d94f09c0a78f1fcfefa5cd16b65fb4d49387401d671fc6",
+    "ntm-machines-sodium.png": "a21704f83e39f15a76ca97f1d85f5b5ea1dd1d7861ae333d3a68ea3dce1a378c",
+    "ntm-reactor-menu.png": "cb9303be954403f7612c714571ad485c2c33184cb5e8e2276295e4f20444d0e6"
+  }
+}

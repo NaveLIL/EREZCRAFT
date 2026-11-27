@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "pro.erez.ntmcourse.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ShredderMilestone", "ZirnoxMilestone"],
+  "client": ["client.CourseImages", "client.CourseQuestTitle", "client.CourseQuestInfo", "client.HermesScrollAccess",
+    "client.CourseDocumentLayout", "client.CourseDocumentLinks", "client.CourseLinkTooltip", "client.CourseTaskList"],
+  "injectors": {"defaultRequire": 1}
+}

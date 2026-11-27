@@ -1,0 +1,13 @@
+"""Compile the same V6 fixture for base and candidate dedicated processes."""
+from pathlib import Path
+import hashlib,json,subprocess,zipfile
+ROOT=Path(__file__).resolve().parents[2];OUT=ROOT/'.verification/ntm-r1'
+cp=(ROOT/'.verification/create-expansion-r1/compile-classpath.txt').read_text(encoding='utf-8').strip()
+classes=OUT/'v6-classes';classes.mkdir(exist_ok=True)
+args=OUT/'v6.args';args.write_text('-proc:none\n-encoding UTF-8\n-cp "'+cp+'"\n-d "'+classes.as_posix()+'"\n"'+(ROOT/'tools/ntm/V6Check.java').as_posix()+'"\n',encoding='utf-8')
+subprocess.run([str(ROOT/'.verification/toolchain/jdk-21.0.12.1+1/bin/javac.exe'),'@'+str(args)],check=True)
+jar=OUT/'erez-ntm-v6.jar'
+with zipfile.ZipFile(jar,'w',zipfile.ZIP_DEFLATED) as z:
+    for f in sorted(classes.rglob('*.class')):z.write(f,f.relative_to(classes).as_posix())
+    z.writestr('META-INF/neoforge.mods.toml','modLoader="javafml"\nloaderVersion="[4,)"\nlicense="Apache-2.0"\n[[mods]]\nmodId="erez_ntm_v6"\nversion="1"\ndisplayName="Disposable NTM V6 comparison"\n')
+print(json.dumps({'jar':str(jar),'sha256':hashlib.sha256(jar.read_bytes()).hexdigest()}))

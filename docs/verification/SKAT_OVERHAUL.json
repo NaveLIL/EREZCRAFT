@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-22",
+  "artifact": {
+    "base_sha256": "1928c740859238a632817e7644c62d66d97dd0d18e7cb23f2e442edb3b158e2e",
+    "sha256": "738fdc60bd0ab234d3258f9259340ff4be63b03d760a2f2b4865622e138c94ce",
+    "updated_entries": [
+      "META-INF/neoforge.mods.toml",
+      "assets/interstice/lang/en_us.json",
+      "assets/interstice/lang/ru_ru.json",
+      "assets/interstice/models/block/skat/c470.json",
+      "assets/interstice/models/block/skat/c471.json",
+      "assets/interstice/models/block/skat/c493.json",
+      "assets/interstice/models/block/skat/c494.json",
+      "assets/interstice/models/block/skat/c518.json",
+      "assets/interstice/models/block/skat/c519.json",
+      "assets/interstice/models/block/skat/c539.json",
+      "assets/interstice/models/block/skat/c540.json",
+      "assets/interstice/models/block/skat/c910.json",
+      "assets/interstice/models/block/skat/c911.json",
+      "assets/interstice/models/block/skat/c933.json",
+      "assets/interstice/models/block/skat/c934.json",
+      "assets/interstice/models/block/skat/c958.json",
+      "assets/interstice/models/block/skat/c959.json",
+      "assets/interstice/models/block/skat/c979.json",
+      "assets/interstice/models/block/skat/c980.json",
+      "assets/interstice/provenance/skat_audio.json",
+      "assets/interstice/sounds.json",
+      "assets/interstice/sounds/skat/engine.ogg",
+      "assets/interstice/sounds/skat/wash.ogg",
+      "interstice.mixins.json",
+      "pro/erez/interstice/client/SkatAudio$Candidate.class",
+      "pro/erez/interstice/client/SkatAudio$HullAudio.class",
+      "pro/erez/interstice/client/SkatAudio$Layer.class",
+      "pro/erez/interstice/client/SkatAudio$Loop.class",
+      "pro/erez/interstice/client/SkatAudio.class",
+      "pro/erez/interstice/client/SkatClient$Bridge.class",
+      "pro/erez/interstice/client/SkatClient$Propeller.class",
+      "pro/erez/interstice/client/SkatClient.class",
+      "pro/erez/interstice/client/SkatMesh.class",
+      "pro/erez/interstice/client/SkatModels$Mesh.class",
+      "pro/erez/interstice/client/SkatModels$Switchable.class",
+      "pro/erez/interstice/client/SkatModels.class",
+      "pro/erez/interstice/client/SkatPassengerPose$PlotCheck.class",
+      "pro/erez/interstice/client/SkatPassengerPose.class",
+      "pro/erez/interstice/mixin/SkatPassengerPoseMixin.class",
+      "pro/erez/interstice/ship/SkatContainerBlock.class",
+      "pro/erez/interstice/ship/SkatEngineEntity.class",
+      "pro/erez/interstice/ship/SkatEscape.class",
+      "pro/erez/interstice/ship/SkatSeatEntity.class",
+      "pro/erez/interstice/ship/SkatShips.class"
+    ],
+    "unchanged_entries": 6739
+  },
+  "model": {
+    "passed": true,
+    "models": 1525,
+    "modelsWithJoinedFaces": 1475,
+    "quadsBefore": 80069,
+    "quadsAfter": 42952,
+    "exactTriangleVerticesAndUvsChecked": 222702,
+    "glassQuadsUntouched": 1122,
+    "emissiveQuadsUntouched": 1220,
+    "packedNormalsAndFacingUnchanged": true,
+    "occluded_bow_quads_removed": 53,
+    "released_quad_count": 80122
+  },
+  "audio_fixture": {
+    "passed": true,
+    "clips": {
+      "engine": {
+        "samples": 220500,
+        "rms": 0.2743968069553375,
+        "peak": 0.6326208114624023,
+        "loop_seam_jump": 0.013548389077186584,
+        "normal_jump_p99": 0.02027091011404991
+      },
+      "wash": {
+        "samples": 220500,
+        "rms": 0.2235066145658493,
+        "peak": 0.840477466583252,
+        "loop_seam_jump": 0.03867484629154205,
+        "normal_jump_p99": 0.054262105375528336
+      }
+    }
+  },
+  "verification": {
+    "active_positional_engine_sources_for_nonpilot": 2,
+    "normal_cabin_dismount": "(-1,500E+0  4,125E+0 -3,200E+0)",
+    "automatic_capsize_seat_exit": {
+      "seated": false,
+      "bounds": "dev.ryanhcode.sable.companion.math.BoundingBox3d@6a95b095",
+      "external_and_upper_body_clear": true,
+      "position": "(14.238746671708775, 75.75661690487986, 10.500000346451998)",
+      "server_ticks_after_rolling": 25
+    },
+    "horizontal_distance_from_actual_walk_input_after_exit": 2.763928387314081,
+    "untracked_capsized_hold_escape": "(12.641146165278661, 76.46744764249931, 9.800000347197056)",
+    "remote_player_renderer_tracked_hull_up_dot": -0.9563048,
+    "passed": true,
+    "phase": 7
+  },
+  "scope": {
+    "client_pack": "alpha.56 with Distant Horizons",
+    "owned_profile": "skat-overhaul-native-05",
+    "separate_generated_world": true,
+    "shaders": false,
+    "second_player_rendered_from_synthetic_fixture": true,
+    "actual_second_client": false,
+    "capsize_degrees": 163,
+    "engine_outputs_playing_in_game": 2,
+    "speed_and_steering_component_checks": 30,
+    "fps_measured": false,
+    "production_changed": false
+  }
+}

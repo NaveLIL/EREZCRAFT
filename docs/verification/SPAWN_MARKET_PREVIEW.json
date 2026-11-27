@@ -1,0 +1,171 @@
+{
+  "passed": true,
+  "scope": "Exact dedicated closed market mode, independent Anvil and packet protocol checks",
+  "runtimeCandidate": {
+    "candidate": "erez-port-market-preview.candidate.jar",
+    "candidateSha256": "4a80f8a21cf6755ce9bcb706d52814e7903f3d4eb7d88104bfdb3668da2fc165",
+    "baselineSha256": "37bb8de760552334f2e398fdbf582988458fd12cf32c1a3a4432bc93de0cd943",
+    "changedEntries": [
+      "pro/erez/portmarket/PortMarket.class",
+      "pro/erez/portmarket/PortMarketCatalog.class",
+      "pro/erez/portmarket/PortMarketCatalogMerchants.class",
+      "pro/erez/portmarket/PortMarketMerchants.class",
+      "pro/erez/portmarket/PortSites$Destination.class",
+      "pro/erez/portmarket/PortSites$Pending.class",
+      "pro/erez/portmarket/PortSites$Runtime.class",
+      "pro/erez/portmarket/PortSites$Work.class",
+      "pro/erez/portmarket/PortSites.class",
+      "pro/erez/portmarket/PortSitesSavedData$Shop.class",
+      "pro/erez/portmarket/PortSitesSavedData.class"
+    ],
+    "addedEntries": []
+  },
+  "publishedServerRuntimeSha256": "f111e5bba2adb8b8485690ec82d636f46a800a7d91ce32de894a3fdfa4e86b2b",
+  "pinnedFixture": "market-preview-ks94x437",
+  "warm": {
+    "passed": true,
+    "checkCount": 19,
+    "gracefulStop": true,
+    "savedPrivateTags": [
+      "PreviewOrigin",
+      "PreviewBuilt"
+    ],
+    "publicFieldsAbsent": true
+  },
+  "cold": {
+    "passed": true,
+    "checkCount": 20,
+    "gracefulStop": true,
+    "sameMerchantIds": true,
+    "publicMarketStayedClosedUntilExplicitOperatorAction": true,
+    "isolatedOnlyTestTransaction": {
+      "item": "minecraft:torch",
+      "quantity": 32,
+      "priceShekels": 14
+    }
+  },
+  "nativeMerchants": [
+    {
+      "name": "\"Ноа · Припасы и ферма\"",
+      "position": [
+        526,
+        73,
+        -31
+      ],
+      "uuid": "e9553b90-e92d-30db-b8b6-aaf9fae08f47"
+    },
+    {
+      "name": "\"Яэль · Камень и отделка\"",
+      "position": [
+        526,
+        73,
+        -23
+      ],
+      "uuid": "95f4987a-27a8-3405-98de-f098fdb090ad"
+    },
+    {
+      "name": "\"Итай · Шестерни и пути\"",
+      "position": [
+        526,
+        73,
+        -20
+      ],
+      "uuid": "4e73426d-18dc-320d-99a0-72ef65ee223d"
+    },
+    {
+      "name": "\"Эйтан · МЭ и склады\"",
+      "position": [
+        526,
+        73,
+        -13
+      ],
+      "uuid": "5c3769df-e10a-346e-9c55-c8c2736e92a1"
+    },
+    {
+      "name": "\"Лиор · Завод и энергия\"",
+      "position": [
+        552,
+        73,
+        -31
+      ],
+      "uuid": "ade76327-92bf-331c-a7fe-ba6dceb4be8e"
+    },
+    {
+      "name": "\"Амир · Сталь и пневматика\"",
+      "position": [
+        552,
+        73,
+        -23
+      ],
+      "uuid": "19b2c351-ee88-3658-9ec4-a2b03b4d89c6"
+    },
+    {
+      "name": "\"Тамар · Аркана и кристаллы\"",
+      "position": [
+        552,
+        73,
+        -20
+      ],
+      "uuid": "2cecdf60-5cab-3a3b-a034-e47a36117b96"
+    },
+    {
+      "name": "\"Михаль · Снаряжение Междуморья\"",
+      "position": [
+        552,
+        73,
+        -13
+      ],
+      "uuid": "40ffd833-ca6d-3b49-a71e-7cc0a21284c0"
+    },
+    {
+      "name": "\"Провизия · Шира\"",
+      "position": [
+        530,
+        73,
+        -27
+      ],
+      "uuid": "b2df1097-d88d-3fe7-8269-223e03daade2"
+    },
+    {
+      "name": "\"Снабжение · Даниэль\"",
+      "position": [
+        548,
+        73,
+        -27
+      ],
+      "uuid": "740fb9bc-3fc8-3d97-8623-c1e8b8bd8513"
+    }
+  ],
+  "networkAndRequiredModMetadataByteIdenticalToPublished": [
+    "pro/erez/portmarket/PortMarketView.class",
+    "pro/erez/portmarket/PortMarketNetwork.class",
+    "pro/erez/portmarket/PortMarketView$Row.class",
+    "pro/erez/portmarket/PortMarketView$Section.class",
+    "pro/erez/portmarket/PortMarketView$Action.class",
+    "META-INF/neoforge.mods.toml"
+  ],
+  "productionReadOnlyPreflight": {
+    "passed": true,
+    "worldSpawn": [
+      -208,
+      69,
+      464
+    ],
+    "status": "У рынка ещё нет площадки.",
+    "candidateInstalled": false,
+    "footprintCells": 667,
+    "headroomCells": 3335,
+    "health": "healthy"
+  },
+  "productionRuntimePublished": false,
+  "mainMarketActivated": false,
+  "decorativeFinish": {
+    "planSha256": "b8c1abc3ff44a55cf240825e6807adaa072e22118d5423a7688423c483507a95",
+    "stage": "market_preview_finish",
+    "cells": 874,
+    "templates": 6,
+    "protectedTradePosts": 8,
+    "protectedArrivalCells": 81,
+    "sourceFixture": "market-preview-ks94x437"
+  }
+}

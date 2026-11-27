@@ -1,0 +1,41 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Apache-2.0"
+[[mods]]
+modId="erez_social"
+version="0.1.1"
+displayName="EREZ Social"
+authors="EREZ Dev"
+description="Voluntary player households, shekel banking integration and EREZ ID community services."
+[[dependencies.erez_social]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.erez_social]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.252,21.2)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.erez_social]]
+modId="couplesmod"
+type="required"
+versionRange="[1.0.3,1.1)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.erez_social]]
+modId="lightmanscurrency"
+type="required"
+versionRange="[1.21-2.3.0.6]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.erez_social]]
+modId="interstice"
+type="required"
+versionRange="[0.7,)"
+ordering="AFTER"
+side="BOTH"
+[[mixins]]
+config="erez-social.mixins.json"

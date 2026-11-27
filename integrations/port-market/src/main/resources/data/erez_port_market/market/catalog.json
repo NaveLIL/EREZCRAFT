@@ -1,0 +1,1420 @@
+{
+  "vendors": [
+    {
+      "id": "provisions",
+      "name": "Припасы и ферма",
+      "offers": [
+        {
+          "item": "farm_and_charm:oat",
+          "count": 16,
+          "price": 16,
+          "tier": 0,
+          "stock": 28,
+          "buyback": 3,
+          "buybackLimit": 3,
+          "portBuybackLimit": 24
+        },
+        {
+          "item": "farm_and_charm:corn",
+          "count": 16,
+          "price": 18,
+          "tier": 0,
+          "stock": 28,
+          "buyback": 3,
+          "buybackLimit": 3,
+          "portBuybackLimit": 24
+        },
+        {
+          "item": "farm_and_charm:tomato",
+          "count": 16,
+          "price": 18,
+          "tier": 0,
+          "stock": 28,
+          "buyback": 3,
+          "buybackLimit": 3,
+          "portBuybackLimit": 24
+        },
+        {
+          "item": "farm_and_charm:flour",
+          "count": 16,
+          "price": 25,
+          "tier": 0,
+          "stock": 28,
+          "buyback": 5,
+          "buybackLimit": 3,
+          "portBuybackLimit": 24
+        },
+        {
+          "item": "farm_and_charm:yeast",
+          "count": 8,
+          "price": 25,
+          "tier": 0,
+          "stock": 28,
+          "buyback": 4,
+          "buybackLimit": 3,
+          "portBuybackLimit": 24
+        },
+        {
+          "item": "farm_and_charm:farmers_bread",
+          "count": 8,
+          "price": 21,
+          "tier": 0,
+          "stock": 28
+        },
+        {
+          "item": "farmersdelight:rice",
+          "count": 16,
+          "price": 18,
+          "tier": 0,
+          "stock": 28,
+          "buyback": 3,
+          "buybackLimit": 3,
+          "portBuybackLimit": 24
+        },
+        {
+          "item": "farmersdelight:iron_knife",
+          "count": 1,
+          "price": 26,
+          "tier": 0,
+          "stock": 14
+        },
+        {
+          "item": "farmersdelight:cutting_board",
+          "count": 1,
+          "price": 29,
+          "tier": 0,
+          "stock": 14
+        },
+        {
+          "item": "farmersdelight:cooking_pot",
+          "count": 1,
+          "price": 44,
+          "tier": 0,
+          "stock": 14
+        },
+        {
+          "item": "farmersdelight:cabbage_rolls",
+          "count": 4,
+          "price": 25,
+          "tier": 0,
+          "stock": 28
+        },
+        {
+          "item": "brewery:beer_mug",
+          "count": 1,
+          "price": 18,
+          "tier": 0,
+          "stock": 14
+        },
+        {
+          "item": "farm_and_charm:barley",
+          "count": 16,
+          "price": 18,
+          "tier": 1,
+          "stock": 20,
+          "buyback": 3,
+          "buybackLimit": 3,
+          "portBuybackLimit": 18
+        },
+        {
+          "item": "farm_and_charm:fertilizer",
+          "count": 8,
+          "price": 31,
+          "tier": 1,
+          "stock": 20
+        },
+        {
+          "item": "farmersdelight:organic_compost",
+          "count": 8,
+          "price": 40,
+          "tier": 1,
+          "stock": 20
+        },
+        {
+          "item": "brewery:hops",
+          "count": 8,
+          "price": 22,
+          "tier": 1,
+          "stock": 20,
+          "buyback": 3,
+          "buybackLimit": 3,
+          "portBuybackLimit": 18
+        },
+        {
+          "item": "brewery:dried_barley",
+          "count": 8,
+          "price": 23,
+          "tier": 1,
+          "stock": 20
+        },
+        {
+          "item": "create_winery:red_grapes",
+          "count": 8,
+          "price": 25,
+          "tier": 1,
+          "stock": 20,
+          "buyback": 4,
+          "buybackLimit": 3,
+          "portBuybackLimit": 18
+        },
+        {
+          "item": "farmersdelight:straw_bale",
+          "count": 8,
+          "price": 29,
+          "tier": 1,
+          "stock": 20
+        },
+        {
+          "item": "farm_and_charm:water_sprinkler",
+          "count": 1,
+          "price": 110,
+          "tier": 2,
+          "stock": 8
+        },
+        {
+          "item": "brewery:wooden_brewingstation",
+          "count": 1,
+          "price": 135,
+          "tier": 2,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "name": "Камень и отделка",
+      "offers": [
+        {
+          "item": "interstice:palestone",
+          "count": 32,
+          "price": 28,
+          "tier": 0,
+          "stock": 56
+        },
+        {
+          "item": "interstice:vaultstone",
+          "count": 32,
+          "price": 34,
+          "tier": 0,
+          "stock": 56
+        },
+        {
+          "item": "interstice:vaultstone_bricks",
+          "count": 16,
+          "price": 22,
+          "tier": 0,
+          "stock": 56
+        },
+        {
+          "item": "interstice:weathered_vaultstone",
+          "count": 16,
+          "price": 23,
+          "tier": 0,
+          "stock": 56
+        },
+        {
+          "item": "interstice:polished_vaultstone",
+          "count": 16,
+          "price": 23,
+          "tier": 0,
+          "stock": 56
+        },
+        {
+          "item": "interstice:aerolite",
+          "count": 16,
+          "price": 21,
+          "tier": 0,
+          "stock": 56,
+          "buyback": 3,
+          "buybackLimit": 3,
+          "portBuybackLimit": 24
+        },
+        {
+          "item": "interstice:paleheart_planks",
+          "count": 32,
+          "price": 32,
+          "tier": 0,
+          "stock": 56
+        },
+        {
+          "item": "interstice:crown_planks",
+          "count": 16,
+          "price": 18,
+          "tier": 0,
+          "stock": 56
+        },
+        {
+          "item": "create:cut_asurine_bricks",
+          "count": 16,
+          "price": 23,
+          "tier": 0,
+          "stock": 56
+        },
+        {
+          "item": "create:cut_ochrum_bricks",
+          "count": 16,
+          "price": 23,
+          "tier": 0,
+          "stock": 56
+        },
+        {
+          "item": "create:cut_limestone_bricks",
+          "count": 32,
+          "price": 41,
+          "tier": 0,
+          "stock": 56
+        },
+        {
+          "item": "create:framed_glass",
+          "count": 16,
+          "price": 30,
+          "tier": 0,
+          "stock": 56
+        },
+        {
+          "item": "framedblocks:framed_cube",
+          "count": 16,
+          "price": 28,
+          "tier": 0,
+          "stock": 56
+        },
+        {
+          "item": "handcrafted:oak_bench",
+          "count": 1,
+          "price": 15,
+          "tier": 0,
+          "stock": 14
+        },
+        {
+          "item": "mcwroofs:spruce_roof",
+          "count": 16,
+          "price": 29,
+          "tier": 0,
+          "stock": 56
+        },
+        {
+          "item": "supplementaries:notice_board",
+          "count": 1,
+          "price": 30,
+          "tier": 0,
+          "stock": 14
+        },
+        {
+          "item": "interstice:palestone_bricks",
+          "count": 16,
+          "price": 19,
+          "tier": 1,
+          "stock": 40
+        },
+        {
+          "item": "interstice:gloomcrown_planks",
+          "count": 16,
+          "price": 25,
+          "tier": 1,
+          "stock": 40
+        },
+        {
+          "item": "create:waxed_oxidized_copper_shingles",
+          "count": 16,
+          "price": 38,
+          "tier": 1,
+          "stock": 40
+        },
+        {
+          "item": "create:ornate_iron_window",
+          "count": 16,
+          "price": 40,
+          "tier": 1,
+          "stock": 40
+        },
+        {
+          "item": "chipped:mason_table",
+          "count": 1,
+          "price": 65,
+          "tier": 1,
+          "stock": 12
+        },
+        {
+          "item": "supplementaries:rope",
+          "count": 16,
+          "price": 34,
+          "tier": 1,
+          "stock": 40
+        }
+      ]
+    },
+    {
+      "id": "mechanisms",
+      "name": "Шестерни и пути",
+      "offers": [
+        {
+          "item": "create:zinc_ingot",
+          "count": 8,
+          "price": 29,
+          "tier": 0,
+          "stock": 28,
+          "buyback": 5,
+          "buybackLimit": 3,
+          "portBuybackLimit": 24
+        },
+        {
+          "item": "create:shaft",
+          "count": 16,
+          "price": 39,
+          "tier": 0,
+          "stock": 28
+        },
+        {
+          "item": "create:cogwheel",
+          "count": 8,
+          "price": 39,
+          "tier": 0,
+          "stock": 28
+        },
+        {
+          "item": "create:belt_connector",
+          "count": 4,
+          "price": 38,
+          "tier": 0,
+          "stock": 28
+        },
+        {
+          "item": "create:andesite_casing",
+          "count": 8,
+          "price": 37,
+          "tier": 0,
+          "stock": 28
+        },
+        {
+          "item": "create:water_wheel",
+          "count": 1,
+          "price": 50,
+          "tier": 0,
+          "stock": 14
+        },
+        {
+          "item": "create:brass_casing",
+          "count": 8,
+          "price": 80,
+          "tier": 1,
+          "stock": 20
+        },
+        {
+          "item": "create:mechanical_press",
+          "count": 1,
+          "price": 125,
+          "tier": 1,
+          "stock": 12
+        },
+        {
+          "item": "create:fluid_pipe",
+          "count": 16,
+          "price": 47,
+          "tier": 1,
+          "stock": 20
+        },
+        {
+          "item": "create:track",
+          "count": 16,
+          "price": 50,
+          "tier": 1,
+          "stock": 20
+        },
+        {
+          "item": "create:andesite_alloy",
+          "count": 8,
+          "price": 31,
+          "tier": 2,
+          "stock": 14,
+          "buyback": 2,
+          "buybackLimit": 2,
+          "portBuybackLimit": 12
+        },
+        {
+          "item": "create:brass_ingot",
+          "count": 8,
+          "price": 47,
+          "tier": 2,
+          "stock": 14,
+          "buyback": 9,
+          "buybackLimit": 2,
+          "portBuybackLimit": 12
+        },
+        {
+          "item": "create:mechanical_mixer",
+          "count": 1,
+          "price": 170,
+          "tier": 2,
+          "stock": 8
+        },
+        {
+          "item": "create:deployer",
+          "count": 1,
+          "price": 200,
+          "tier": 2,
+          "stock": 8
+        },
+        {
+          "item": "create:precision_mechanism",
+          "count": 1,
+          "price": 75,
+          "tier": 2,
+          "stock": 8
+        },
+        {
+          "item": "create:portable_storage_interface",
+          "count": 1,
+          "price": 165,
+          "tier": 2,
+          "stock": 8
+        },
+        {
+          "item": "railways:track_oak",
+          "count": 16,
+          "price": 60,
+          "tier": 2,
+          "stock": 14
+        },
+        {
+          "item": "create:track_signal",
+          "count": 1,
+          "price": 120,
+          "tier": 2,
+          "stock": 8
+        },
+        {
+          "item": "create:track_station",
+          "count": 1,
+          "price": 125,
+          "tier": 2,
+          "stock": 8
+        },
+        {
+          "item": "railways:semaphore",
+          "count": 1,
+          "price": 85,
+          "tier": 2,
+          "stock": 8
+        },
+        {
+          "item": "create_connected:parallel_gearbox",
+          "count": 1,
+          "price": 125,
+          "tier": 2,
+          "stock": 8
+        },
+        {
+          "item": "create:rotation_speed_controller",
+          "count": 1,
+          "price": 260,
+          "tier": 3,
+          "stock": 6
+        },
+        {
+          "item": "createaddition:electric_motor",
+          "count": 1,
+          "price": 260,
+          "tier": 3,
+          "stock": 6
+        },
+        {
+          "item": "createaddition:capacitor",
+          "count": 1,
+          "price": 160,
+          "tier": 3,
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "name": "МЭ и склады",
+      "offers": [
+        {
+          "item": "ae2:certus_quartz_crystal",
+          "count": 8,
+          "price": 31,
+          "tier": 0,
+          "stock": 28,
+          "buyback": 6,
+          "buybackLimit": 2,
+          "portBuybackLimit": 24
+        },
+        {
+          "item": "storagedrawers:oak_full_drawers_4",
+          "count": 4,
+          "price": 55,
+          "tier": 0,
+          "stock": 28
+        },
+        {
+          "item": "ae2:fluix_crystal",
+          "count": 8,
+          "price": 55,
+          "tier": 1,
+          "stock": 20,
+          "buyback": 8,
+          "buybackLimit": 2,
+          "portBuybackLimit": 18
+        },
+        {
+          "item": "ae2:silicon",
+          "count": 8,
+          "price": 32,
+          "tier": 1,
+          "stock": 20,
+          "buyback": 5,
+          "buybackLimit": 3,
+          "portBuybackLimit": 18
+        },
+        {
+          "item": "ae2:fluix_glass_cable",
+          "count": 8,
+          "price": 75,
+          "tier": 1,
+          "stock": 20
+        },
+        {
+          "item": "ae2:fluix_smart_cable",
+          "count": 8,
+          "price": 120,
+          "tier": 2,
+          "stock": 14
+        },
+        {
+          "item": "ae2:calculation_processor",
+          "count": 4,
+          "price": 150,
+          "tier": 3,
+          "stock": 10
+        },
+        {
+          "item": "ae2:inscriber",
+          "count": 1,
+          "price": 275,
+          "tier": 3,
+          "stock": 6
+        },
+        {
+          "item": "ae2:energy_acceptor",
+          "count": 1,
+          "price": 205,
+          "tier": 3,
+          "stock": 6
+        },
+        {
+          "item": "ae2:item_storage_cell_1k",
+          "count": 1,
+          "price": 255,
+          "tier": 3,
+          "stock": 6
+        },
+        {
+          "item": "ae2:logic_processor",
+          "count": 4,
+          "price": 140,
+          "tier": 4,
+          "stock": 6
+        },
+        {
+          "item": "ae2:engineering_processor",
+          "count": 4,
+          "price": 240,
+          "tier": 4,
+          "stock": 6
+        },
+        {
+          "item": "ae2:drive",
+          "count": 1,
+          "price": 450,
+          "tier": 4,
+          "stock": 4
+        },
+        {
+          "item": "ae2:terminal",
+          "count": 1,
+          "price": 430,
+          "tier": 4,
+          "stock": 4
+        },
+        {
+          "item": "ae2:blank_pattern",
+          "count": 4,
+          "price": 210,
+          "tier": 4,
+          "stock": 6
+        },
+        {
+          "item": "sfm:cable",
+          "count": 16,
+          "price": 145,
+          "tier": 4,
+          "stock": 6
+        },
+        {
+          "item": "packagedauto:package_component",
+          "count": 4,
+          "price": 195,
+          "tier": 4,
+          "stock": 6
+        },
+        {
+          "item": "ae2:pattern_provider",
+          "count": 1,
+          "price": 560,
+          "tier": 5,
+          "stock": 3
+        },
+        {
+          "item": "ae2:item_storage_cell_16k",
+          "count": 1,
+          "price": 1250,
+          "tier": 5,
+          "stock": 3
+        },
+        {
+          "item": "sfm:manager",
+          "count": 1,
+          "price": 540,
+          "tier": 5,
+          "stock": 3
+        },
+        {
+          "item": "ae2:item_storage_cell_64k",
+          "count": 1,
+          "price": 3960,
+          "tier": 6,
+          "stock": 2
+        },
+        {
+          "item": "ae2:quantum_ring",
+          "count": 1,
+          "price": 2600,
+          "tier": 7,
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "id": "factory",
+      "name": "Завод и энергия",
+      "offers": [
+        {
+          "item": "modern_industrialization:tin_ingot",
+          "count": 8,
+          "price": 28,
+          "tier": 0,
+          "stock": 28,
+          "buyback": 5,
+          "buybackLimit": 3,
+          "portBuybackLimit": 24
+        },
+        {
+          "item": "mekanism:ingot_osmium",
+          "count": 8,
+          "price": 40,
+          "tier": 1,
+          "stock": 20,
+          "buyback": 7,
+          "buybackLimit": 2,
+          "portBuybackLimit": 18
+        },
+        {
+          "item": "mekanism:ingot_steel",
+          "count": 8,
+          "price": 55,
+          "tier": 1,
+          "stock": 20,
+          "buyback": 7,
+          "buybackLimit": 2,
+          "portBuybackLimit": 18
+        },
+        {
+          "item": "modern_industrialization:bronze_ingot",
+          "count": 8,
+          "price": 43,
+          "tier": 1,
+          "stock": 20,
+          "buyback": 7,
+          "buybackLimit": 2,
+          "portBuybackLimit": 18
+        },
+        {
+          "item": "mekanism:alloy_infused",
+          "count": 4,
+          "price": 55,
+          "tier": 2,
+          "stock": 14,
+          "buyback": 8,
+          "buybackLimit": 2,
+          "portBuybackLimit": 12
+        },
+        {
+          "item": "mekanism:basic_universal_cable",
+          "count": 8,
+          "price": 70,
+          "tier": 2,
+          "stock": 14
+        },
+        {
+          "item": "mekanism:basic_logistical_transporter",
+          "count": 8,
+          "price": 85,
+          "tier": 2,
+          "stock": 14
+        },
+        {
+          "item": "mekanism:metallurgic_infuser",
+          "count": 1,
+          "price": 255,
+          "tier": 2,
+          "stock": 8
+        },
+        {
+          "item": "mekanismgenerators:heat_generator",
+          "count": 1,
+          "price": 205,
+          "tier": 2,
+          "stock": 8
+        },
+        {
+          "item": "mekanism:enrichment_chamber",
+          "count": 1,
+          "price": 370,
+          "tier": 3,
+          "stock": 6
+        },
+        {
+          "item": "mekanism:crusher",
+          "count": 1,
+          "price": 390,
+          "tier": 3,
+          "stock": 6
+        },
+        {
+          "item": "modern_industrialization:steel_plate",
+          "count": 8,
+          "price": 85,
+          "tier": 3,
+          "stock": 10,
+          "buyback": 11,
+          "buybackLimit": 1,
+          "portBuybackLimit": 8
+        },
+        {
+          "item": "extended_industrialization:steam_farmer",
+          "count": 1,
+          "price": 205,
+          "tier": 3,
+          "stock": 6
+        },
+        {
+          "item": "mekanism:basic_control_circuit",
+          "count": 4,
+          "price": 115,
+          "tier": 3,
+          "stock": 10
+        },
+        {
+          "item": "mekanism:alloy_reinforced",
+          "count": 4,
+          "price": 195,
+          "tier": 4,
+          "stock": 6
+        },
+        {
+          "item": "mekanismgenerators:wind_generator",
+          "count": 1,
+          "price": 600,
+          "tier": 4,
+          "stock": 4
+        },
+        {
+          "item": "modern_industrialization:electronic_circuit",
+          "count": 2,
+          "price": 255,
+          "tier": 4,
+          "stock": 6
+        },
+        {
+          "item": "mekanism:alloy_atomic",
+          "count": 4,
+          "price": 660,
+          "tier": 6,
+          "stock": 3
+        },
+        {
+          "item": "modern_industrialization:heat_exchanger",
+          "count": 1,
+          "price": 1310,
+          "tier": 6,
+          "stock": 2
+        },
+        {
+          "item": "mekanism:hdpe_pellet",
+          "count": 4,
+          "price": 580,
+          "tier": 6,
+          "stock": 3
+        },
+        {
+          "item": "modern_industrialization:advanced_motor",
+          "count": 1,
+          "price": 880,
+          "tier": 6,
+          "stock": 2
+        },
+        {
+          "item": "extended_industrialization:electric_brewery",
+          "count": 1,
+          "price": 1370,
+          "tier": 6,
+          "stock": 2
+        },
+        {
+          "item": "modern_industrialization:superconductor_coil",
+          "count": 1,
+          "price": 1450,
+          "tier": 7,
+          "stock": 2
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "name": "Сталь и пневматика",
+      "offers": [
+        {
+          "item": "hbm:brick_concrete",
+          "count": 32,
+          "price": 65,
+          "tier": 0,
+          "stock": 28
+        },
+        {
+          "item": "pneumaticcraft:ingot_iron_compressed",
+          "count": 8,
+          "price": 60,
+          "tier": 2,
+          "stock": 14,
+          "buyback": 10,
+          "buybackLimit": 2,
+          "portBuybackLimit": 12
+        },
+        {
+          "item": "pneumaticcraft:compressed_iron_gear",
+          "count": 4,
+          "price": 85,
+          "tier": 2,
+          "stock": 14
+        },
+        {
+          "item": "pneumaticcraft:pressure_tube",
+          "count": 8,
+          "price": 75,
+          "tier": 2,
+          "stock": 14
+        },
+        {
+          "item": "tfmg:cast_iron_ingot",
+          "count": 8,
+          "price": 70,
+          "tier": 2,
+          "stock": 14,
+          "buyback": 10,
+          "buybackLimit": 2,
+          "portBuybackLimit": 12
+        },
+        {
+          "item": "tfmg:steel_ingot",
+          "count": 8,
+          "price": 75,
+          "tier": 2,
+          "stock": 14,
+          "buyback": 11,
+          "buybackLimit": 2,
+          "portBuybackLimit": 12
+        },
+        {
+          "item": "pneumaticcraft:air_compressor",
+          "count": 1,
+          "price": 320,
+          "tier": 3,
+          "stock": 6
+        },
+        {
+          "item": "pneumaticcraft:pressure_chamber_valve",
+          "count": 1,
+          "price": 275,
+          "tier": 3,
+          "stock": 6
+        },
+        {
+          "item": "pneumaticcraft:pressure_chamber_glass",
+          "count": 8,
+          "price": 180,
+          "tier": 3,
+          "stock": 10
+        },
+        {
+          "item": "pneumaticcraft:plastic",
+          "count": 8,
+          "price": 155,
+          "tier": 3,
+          "stock": 10,
+          "buyback": 19,
+          "buybackLimit": 1,
+          "portBuybackLimit": 8
+        },
+        {
+          "item": "tfmg:aluminum_sheet",
+          "count": 8,
+          "price": 105,
+          "tier": 3,
+          "stock": 10,
+          "buyback": 16,
+          "buybackLimit": 1,
+          "portBuybackLimit": 8
+        },
+        {
+          "item": "tfmg:rubber_sheet",
+          "count": 8,
+          "price": 105,
+          "tier": 3,
+          "stock": 10,
+          "buyback": 15,
+          "buybackLimit": 1,
+          "portBuybackLimit": 8
+        },
+        {
+          "item": "hbm:ingot_titanium",
+          "count": 8,
+          "price": 125,
+          "tier": 3,
+          "stock": 10,
+          "buyback": 17,
+          "buybackLimit": 1,
+          "portBuybackLimit": 8
+        },
+        {
+          "item": "hbm:circuit_basic",
+          "count": 4,
+          "price": 140,
+          "tier": 3,
+          "stock": 10
+        },
+        {
+          "item": "hbm:machine_press",
+          "count": 1,
+          "price": 410,
+          "tier": 3,
+          "stock": 6
+        },
+        {
+          "item": "tfmg:steel_mechanism",
+          "count": 2,
+          "price": 215,
+          "tier": 3,
+          "stock": 10
+        },
+        {
+          "item": "pneumaticcraft:advanced_pressure_tube",
+          "count": 8,
+          "price": 215,
+          "tier": 4,
+          "stock": 6
+        },
+        {
+          "item": "hbm:machine_shredder",
+          "count": 1,
+          "price": 710,
+          "tier": 4,
+          "stock": 4
+        },
+        {
+          "item": "pneumaticcraft:printed_circuit_board",
+          "count": 2,
+          "price": 350,
+          "tier": 5,
+          "stock": 4
+        },
+        {
+          "item": "hbm:circuit_advanced",
+          "count": 2,
+          "price": 510,
+          "tier": 5,
+          "stock": 4
+        },
+        {
+          "item": "hbm:plate_titanium",
+          "count": 8,
+          "price": 225,
+          "tier": 6,
+          "stock": 3
+        },
+        {
+          "item": "hbm:circuit_quantum",
+          "count": 1,
+          "price": 1980,
+          "tier": 7,
+          "stock": 2
+        }
+      ]
+    },
+    {
+      "id": "arcana",
+      "name": "Аркана и кристаллы",
+      "offers": [
+        {
+          "item": "ars_nouveau:sourcestone",
+          "count": 32,
+          "price": 70,
+          "tier": 0,
+          "stock": 28
+        },
+        {
+          "item": "ars_nouveau:archwood_planks",
+          "count": 32,
+          "price": 60,
+          "tier": 0,
+          "stock": 28
+        },
+        {
+          "item": "ars_nouveau:source_jar",
+          "count": 1,
+          "price": 90,
+          "tier": 1,
+          "stock": 12
+        },
+        {
+          "item": "ars_nouveau:spell_parchment",
+          "count": 4,
+          "price": 60,
+          "tier": 1,
+          "stock": 20
+        },
+        {
+          "item": "ars_nouveau:novice_spell_book",
+          "count": 1,
+          "price": 115,
+          "tier": 1,
+          "stock": 12
+        },
+        {
+          "item": "ars_nouveau:imbuement_chamber",
+          "count": 1,
+          "price": 170,
+          "tier": 2,
+          "stock": 8
+        },
+        {
+          "item": "ars_nouveau:arcane_pedestal",
+          "count": 2,
+          "price": 105,
+          "tier": 2,
+          "stock": 14
+        },
+        {
+          "item": "ars_nouveau:arcane_core",
+          "count": 1,
+          "price": 320,
+          "tier": 3,
+          "stock": 6
+        },
+        {
+          "item": "ars_nouveau:enchanting_apparatus",
+          "count": 1,
+          "price": 360,
+          "tier": 3,
+          "stock": 6
+        },
+        {
+          "item": "ars_nouveau:agronomic_sourcelink",
+          "count": 1,
+          "price": 255,
+          "tier": 3,
+          "stock": 6
+        },
+        {
+          "item": "ars_nouveau:source_gem",
+          "count": 8,
+          "price": 60,
+          "tier": 4,
+          "stock": 6,
+          "buyback": 8,
+          "buybackLimit": 1,
+          "portBuybackLimit": 6
+        },
+        {
+          "item": "ars_nouveau:apprentice_spell_book",
+          "count": 1,
+          "price": 660,
+          "tier": 4,
+          "stock": 4
+        },
+        {
+          "item": "draconicevolution:draconium_ingot",
+          "count": 8,
+          "price": 310,
+          "tier": 4,
+          "stock": 6,
+          "buyback": 32,
+          "buybackLimit": 1,
+          "portBuybackLimit": 6
+        },
+        {
+          "item": "draconicevolution:draconium_core",
+          "count": 1,
+          "price": 480,
+          "tier": 5,
+          "stock": 3
+        },
+        {
+          "item": "draconicevolution:basic_crafting_injector",
+          "count": 1,
+          "price": 560,
+          "tier": 5,
+          "stock": 3
+        },
+        {
+          "item": "ars_nouveau:archmage_spell_book",
+          "count": 1,
+          "price": 3700,
+          "tier": 7,
+          "stock": 1
+        },
+        {
+          "item": "draconicevolution:wyvern_energy_core",
+          "count": 1,
+          "price": 2960,
+          "tier": 7,
+          "stock": 1
+        },
+        {
+          "item": "draconicevolution:wyvern_crafting_injector",
+          "count": 1,
+          "price": 2720,
+          "tier": 7,
+          "stock": 1
+        },
+        {
+          "item": "draconicevolution:awakened_draconium_ingot",
+          "count": 1,
+          "price": 1900,
+          "tier": 7,
+          "stock": 2
+        }
+      ]
+    },
+    {
+      "id": "expedition",
+      "name": "Снаряжение Междуморья",
+      "offers": [
+        {
+          "item": "interstice:plant_fiber",
+          "count": 16,
+          "price": 18,
+          "tier": 0,
+          "stock": 28,
+          "buyback": 3,
+          "buybackLimit": 3,
+          "portBuybackLimit": 24
+        },
+        {
+          "item": "interstice:phosphorite_crystal",
+          "count": 8,
+          "price": 39,
+          "tier": 0,
+          "stock": 28,
+          "buyback": 6,
+          "buybackLimit": 2,
+          "portBuybackLimit": 24
+        },
+        {
+          "item": "interstice:purified_root",
+          "count": 8,
+          "price": 22,
+          "tier": 0,
+          "stock": 28,
+          "buyback": 4,
+          "buybackLimit": 3,
+          "portBuybackLimit": 24
+        },
+        {
+          "item": "interstice:field_journal",
+          "count": 1,
+          "price": 37,
+          "tier": 0,
+          "stock": 14
+        },
+        {
+          "item": "minecraft:torch",
+          "count": 32,
+          "price": 14,
+          "tier": 0,
+          "stock": 28
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 8,
+          "price": 29,
+          "tier": 0,
+          "stock": 28,
+          "buyback": 5,
+          "buybackLimit": 3,
+          "portBuybackLimit": 24
+        },
+        {
+          "item": "interstice:bioluminescent_lantern",
+          "count": 4,
+          "price": 50,
+          "tier": 1,
+          "stock": 20
+        },
+        {
+          "item": "interstice:field_backpack",
+          "count": 1,
+          "price": 110,
+          "tier": 1,
+          "stock": 12
+        },
+        {
+          "item": "exposure:camera",
+          "count": 1,
+          "price": 145,
+          "tier": 1,
+          "stock": 12
+        },
+        {
+          "item": "interstice:field_anchor",
+          "count": 1,
+          "price": 155,
+          "tier": 2,
+          "stock": 8
+        },
+        {
+          "item": "interstice:riftsilver_ingot",
+          "count": 4,
+          "price": 100,
+          "tier": 2,
+          "stock": 14,
+          "buyback": 13,
+          "buybackLimit": 1,
+          "portBuybackLimit": 12
+        },
+        {
+          "item": "interstice:skat_bollard",
+          "count": 2,
+          "price": 150,
+          "tier": 2,
+          "stock": 14
+        },
+        {
+          "item": "interstice:road_bridge_module",
+          "count": 2,
+          "price": 145,
+          "tier": 2,
+          "stock": 14
+        },
+        {
+          "item": "exposure:black_and_white_film",
+          "count": 1,
+          "price": 26,
+          "tier": 2,
+          "stock": 8
+        },
+        {
+          "item": "interstice:abyssal_alloy",
+          "count": 4,
+          "price": 285,
+          "tier": 4,
+          "stock": 6
+        },
+        {
+          "item": "interstice:expedition_backpack",
+          "count": 1,
+          "price": 720,
+          "tier": 5,
+          "stock": 3
+        },
+        {
+          "item": "interstice:tether_spool",
+          "count": 1,
+          "price": 120,
+          "tier": 5,
+          "stock": 3
+        },
+        {
+          "item": "interstice:rift_lens",
+          "count": 1,
+          "price": 215,
+          "tier": 5,
+          "stock": 3
+        },
+        {
+          "item": "interstice:protective_coating",
+          "count": 4,
+          "price": 240,
+          "tier": 5,
+          "stock": 4
+        },
+        {
+          "item": "interstice:etched_circuit_board",
+          "count": 2,
+          "price": 295,
+          "tier": 5,
+          "stock": 4
+        },
+        {
+          "item": "interstice:engineer_power_cell",
+          "count": 1,
+          "price": 690,
+          "tier": 5,
+          "stock": 3
+        },
+        {
+          "item": "interstice:pressure_coupler",
+          "count": 2,
+          "price": 450,
+          "tier": 5,
+          "stock": 4
+        },
+        {
+          "item": "interstice:chemotrophic_fabric",
+          "count": 4,
+          "price": 380,
+          "tier": 5,
+          "stock": 4
+        },
+        {
+          "item": "interstice:abyssal_plate",
+          "count": 4,
+          "price": 760,
+          "tier": 6,
+          "stock": 3
+        },
+        {
+          "item": "interstice:riftsteel_pickaxe",
+          "count": 1,
+          "price": 4960,
+          "tier": 7,
+          "stock": 1
+        },
+        {
+          "item": "interstice:resonant_processor",
+          "count": 1,
+          "price": 920,
+          "tier": 7,
+          "stock": 1
+        },
+        {
+          "item": "interstice:riftsteel_ingot",
+          "count": 1,
+          "price": 680,
+          "tier": 7,
+          "stock": 2
+        }
+      ]
+    }
+  ]
+}

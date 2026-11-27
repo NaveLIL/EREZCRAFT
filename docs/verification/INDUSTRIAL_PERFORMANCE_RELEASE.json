@@ -1,0 +1,163 @@
+{
+  "date": "2026-11-02",
+  "passed": true,
+  "sequence": 44,
+  "core": {
+    "path": "mods/interstice-0.7.0-preview.154-industrial-performance.jar",
+    "size": 40220935,
+    "sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de",
+    "url": "https://files.erezcraft.com/blobs/381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de",
+    "policy": "managed"
+  },
+  "proof": {
+    "published": {
+      "promoted": true,
+      "sequence": 44,
+      "public_https_verified": true,
+      "signatures_verified": true,
+      "files": 91,
+      "client_jars": 81,
+      "unchanged_files": 89,
+      "core_sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de"
+    },
+    "publication": {
+      "sourceSequence": 43,
+      "sequence": 44,
+      "releaseId": "techmagic-0-1-0-alpha-44-industrial-performance",
+      "oldCatalogSha256": "8c7ac077609a315adc3a41990f23df41a5ad5a135442a0fa6721f78d1105e1cd",
+      "newCatalogSha256": "ac85f88e1ade5a36f5a948206303db60a618c3fdd8c05e2ae16bce7ccf11620e",
+      "files": 91,
+      "clientJars": 81,
+      "unchangedBaseFiles": 89,
+      "removed": [
+        "mods/interstice-0.7.0-preview.149-vehicle-contacts.jar"
+      ],
+      "changed": [
+        {
+          "path": "config/erezcraft-pack.json",
+          "size": 189,
+          "sha256": "b07d0ec05bda273bf2fdef7d5a6938d432c4018a45b77ab176bc572728596423",
+          "url": "https://files.erezcraft.com/blobs/b07d0ec05bda273bf2fdef7d5a6938d432c4018a45b77ab176bc572728596423",
+          "policy": "managed"
+        },
+        {
+          "path": "mods/interstice-0.7.0-preview.154-industrial-performance.jar",
+          "size": 40220935,
+          "sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de",
+          "url": "https://files.erezcraft.com/blobs/381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de",
+          "policy": "managed"
+        }
+      ],
+      "core": {
+        "version": "0.7.0-preview.154-industrial-performance",
+        "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\renderbench-r1\\interstice-0.7.0-preview.154-industrial-performance-3814537270.jar",
+        "sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de",
+        "base_sha256": "e95102ae3e1ac92c0116940c97c0ed0594c703d69eb10e13a6ac73027478b08c",
+        "changed_existing": [
+          "META-INF/neoforge.mods.toml",
+          "assets/interstice/lang/en_us.json",
+          "assets/interstice/lang/ru_ru.json"
+        ],
+        "preserved": 6765,
+        "all_classes_models_textures_recipes_preserved": true,
+        "production_changed": false
+      },
+      "stage": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\industrial-performance-release"
+    },
+    "server-installed": {
+      "installed": true,
+      "starting": true,
+      "sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de",
+      "other_server_jars_unchanged": 68,
+      "server_jars": 69,
+      "world_unchanged_during_swap": true,
+      "worlds_copied": false,
+      "backups_created": false,
+      "players_before_restart": "There are 0 of a max of 10 players online:",
+      "empty_server_atomic_stop": true
+    },
+    "server-deployed": {
+      "passed": true,
+      "health": "healthy",
+      "running": true,
+      "errors": [],
+      "started_at": "2026-11-02T00:51:23.281685866Z",
+      "mod_version": "0.7.0-preview.154-industrial-performance",
+      "jar_sha256": "381453727046c8af86d4dcc2eb14156ff05143376012c8d378408ed23d9dc6de",
+      "server_jars": 69,
+      "other_server_jars_unchanged": 68,
+      "dh_loaded": true,
+      "old_vehicles_preserved": 0,
+      "settings_auth_ops_preserved": true,
+      "players": "There are 0 of a max of 10 players online:",
+      "tps": "Overworld: 20.000 TPS (0.703 ms/tick)\ninterstice:islands_tall: 20.000 TPS (0.185 ms/tick)\ninterstice:relief_lab: 20.000 TPS (0.141 ms/tick)\ninterstice:islands_v3: 20.000 TPS (0.129 ms/tick)\ninterstice:islands_v6: 20.000 TPS (0.142 ms/tick)\ninterstice:chaotic_lab: 20.000 TPS (0.129 ms/tick)\ninterstice:fluid_lab: 20.000 TPS (0.122 ms/tick)\nThe End: 20.000 TPS (0.148 ms/tick)\ninterstice:islands: 20.000 TPS (0.137 ms/tick)\ninterstice:islands_v2: 20.000 TPS (0.126 ms/tick)\ninterstice:islands_v4: 20.000 TPS (0.129 ms/tick)\ninterstice:islands_v5: 20.000 TPS (0.123 ms/tick)\nThe Nether: 20.000 TPS (0.123 ms/tick)\nSpatial Storage: 20.000 TPS (0.138 ms/tick)\nOverall: 20.000 TPS (2.580 ms/tick)",
+      "worlds_replaced": false,
+      "backups_created": false
+    },
+    "delivery": {
+      "checked": 91,
+      "old_core_quarantined": 1,
+      "old_sequence": 43,
+      "owner_profile_used": false,
+      "passed": true,
+      "personal_options_world_serverlist_ui_config_preserved": true,
+      "real_https_core_downloaded": true,
+      "repair_same_size_same_mtime": true,
+      "repaired_corrupt_core": 1,
+      "repaired_on_update": 2,
+      "repeat_repaired": 0,
+      "sequence": 44
+    },
+    "https-staged": {
+      "staged": true,
+      "uploaded_bytes": 40253705,
+      "disk_before": 2202796032,
+      "disk_after": 2162532352,
+      "reserve_floor_bytes": 2147483648,
+      "catalog_changed": false,
+      "public_https_verified": true
+    },
+    "files-disk-housekeeping": {
+      "disk_before": 2049372160,
+      "disk_after": 2202796032,
+      "apt_generated_indexes_removed": [
+        {
+          "path": "/var/cache/apt/pkgcache.bin",
+          "bytes": 58796719
+        },
+        {
+          "path": "/var/cache/apt/srcpkgcache.bin",
+          "bytes": 58734382
+        }
+      ],
+      "journal_archive_limit_bytes": 16777216,
+      "journal_vacuum": "Vacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\nDeleted archived journal /var/log/journal/84b0caacb807aad08a867571052c6936/user-1001@a6f44cc8ad6d4302b5f048016dfeb314-0000000000452991-00065e7bddb7300d.journal (1.7M).\nDeleted archived journal /var/log/journal/84b0caacb807aad08a867571052c6936/system@a6f44cc8ad6d4302b5f048016dfeb314-000000000045c9e1-00065ec78062371d.journal (8.3M).\nDeleted archived journal /var/log/journal/84b0caacb807aad08a867571052c6936/system@a6f44cc8ad6d4302b5f048016dfeb314-000000000045fc26-00065edeb99759d7.journal (13.6M).\nDeleted archived journal /var/log/journal/84b0caacb807aad08a867571052c6936/system@a6f44cc8ad6d4302b5f048016dfeb314-000000000046544b-00065f170b1618c9.journal (10.4M).\nVacuuming done, freed 34.2M of archived journals from /var/log/journal/84b0caacb807aad08a867571052c6936.",
+      "public_file_metadata_unchanged": true,
+      "release_files_removed": false,
+      "worlds_or_photos_touched": false
+    }
+  },
+  "acceptance_sha256": "d17b0beca11f12606d9acb5a1cf7b1f7439311af835ead65d04f9df93ad4b7dd",
+  "public_status": {
+    "version": {
+      "name": "1.21.1",
+      "protocol": 767
+    },
+    "online": 0,
+    "roundtrip_ms": 141.0
+  },
+  "client_jars": 81,
+  "managed_files": 91,
+  "unchanged_client_files": 89,
+  "server_jars": 69,
+  "unchanged_server_jars": 68,
+  "owner_profile_modified": false,
+  "worlds_copied": false,
+  "backups_created": false,
+  "limitations": [
+    "Measured on RX6800XT/i7-10700 with three vehicles; not a universal FPS guarantee.",
+    "No ten-player production capacity or natural Survival acceptance.",
+    "I0 broad Eitan/Skat terrain and long-term capacity remain follow-up work.",
+    "Historical unused eitan_preview model-loader errors remain identical to core149; active Eitan vehicle renderer was loaded and measured."
+  ]
+}

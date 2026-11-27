@@ -1,0 +1,554 @@
+{
+  "passed": true,
+  "productionChanged": false,
+  "nativeClientTested": false,
+  "spawnCommandTested": false,
+  "intent": "Market building, native booths, port job and Lightman checkout in an isolated world",
+  "layout": {
+    "anchor": [
+      539,
+      73,
+      -22
+    ],
+    "core": [
+      525,
+      553,
+      -32,
+      -10
+    ],
+    "shell": [
+      516,
+      562,
+      -34,
+      -4
+    ],
+    "pads": [
+      [
+        530,
+        -21
+      ],
+      [
+        548,
+        -21
+      ],
+      [
+        539,
+        -15
+      ]
+    ],
+    "piles": [
+      {
+        "center": [
+          518,
+          -33
+        ],
+        "baseMinimumY": 51
+      },
+      {
+        "center": [
+          518,
+          -27
+        ],
+        "baseMinimumY": 53
+      },
+      {
+        "center": [
+          518,
+          -21
+        ],
+        "baseMinimumY": 53
+      },
+      {
+        "center": [
+          518,
+          -15
+        ],
+        "baseMinimumY": 52
+      },
+      {
+        "center": [
+          518,
+          -9
+        ],
+        "baseMinimumY": 51
+      },
+      {
+        "center": [
+          518,
+          -5
+        ],
+        "baseMinimumY": 49
+      },
+      {
+        "center": [
+          524,
+          -33
+        ],
+        "baseMinimumY": 53
+      },
+      {
+        "center": [
+          524,
+          -27
+        ],
+        "baseMinimumY": 51
+      },
+      {
+        "center": [
+          524,
+          -21
+        ],
+        "baseMinimumY": 52
+      },
+      {
+        "center": [
+          524,
+          -15
+        ],
+        "baseMinimumY": 52
+      },
+      {
+        "center": [
+          524,
+          -9
+        ],
+        "baseMinimumY": 51
+      },
+      {
+        "center": [
+          524,
+          -5
+        ],
+        "baseMinimumY": 48
+      },
+      {
+        "center": [
+          530,
+          -33
+        ],
+        "baseMinimumY": 53
+      },
+      {
+        "center": [
+          530,
+          -27
+        ],
+        "baseMinimumY": 50
+      },
+      {
+        "center": [
+          530,
+          -21
+        ],
+        "baseMinimumY": 51
+      },
+      {
+        "center": [
+          530,
+          -15
+        ],
+        "baseMinimumY": 51
+      },
+      {
+        "center": [
+          530,
+          -9
+        ],
+        "baseMinimumY": 50
+      },
+      {
+        "center": [
+          530,
+          -5
+        ],
+        "baseMinimumY": 48
+      },
+      {
+        "center": [
+          536,
+          -33
+        ],
+        "baseMinimumY": 54
+      },
+      {
+        "center": [
+          536,
+          -27
+        ],
+        "baseMinimumY": 53
+      },
+      {
+        "center": [
+          536,
+          -21
+        ],
+        "baseMinimumY": 54
+      },
+      {
+        "center": [
+          536,
+          -15
+        ],
+        "baseMinimumY": 54
+      },
+      {
+        "center": [
+          536,
+          -9
+        ],
+        "baseMinimumY": 54
+      },
+      {
+        "center": [
+          536,
+          -5
+        ],
+        "baseMinimumY": 51
+      },
+      {
+        "center": [
+          542,
+          -33
+        ],
+        "baseMinimumY": 60
+      },
+      {
+        "center": [
+          542,
+          -27
+        ],
+        "baseMinimumY": 59
+      },
+      {
+        "center": [
+          542,
+          -21
+        ],
+        "baseMinimumY": 59
+      },
+      {
+        "center": [
+          542,
+          -15
+        ],
+        "baseMinimumY": 59
+      },
+      {
+        "center": [
+          542,
+          -9
+        ],
+        "baseMinimumY": 58
+      },
+      {
+        "center": [
+          542,
+          -5
+        ],
+        "baseMinimumY": 58
+      },
+      {
+        "center": [
+          548,
+          -33
+        ],
+        "baseMinimumY": 61
+      },
+      {
+        "center": [
+          548,
+          -27
+        ],
+        "baseMinimumY": 61
+      },
+      {
+        "center": [
+          548,
+          -21
+        ],
+        "baseMinimumY": 60
+      },
+      {
+        "center": [
+          548,
+          -15
+        ],
+        "baseMinimumY": 59
+      },
+      {
+        "center": [
+          548,
+          -9
+        ],
+        "baseMinimumY": 57
+      },
+      {
+        "center": [
+          548,
+          -5
+        ],
+        "baseMinimumY": 57
+      },
+      {
+        "center": [
+          554,
+          -33
+        ],
+        "baseMinimumY": 61
+      },
+      {
+        "center": [
+          554,
+          -27
+        ],
+        "baseMinimumY": 61
+      },
+      {
+        "center": [
+          554,
+          -21
+        ],
+        "baseMinimumY": 61
+      },
+      {
+        "center": [
+          554,
+          -15
+        ],
+        "baseMinimumY": 59
+      },
+      {
+        "center": [
+          554,
+          -9
+        ],
+        "baseMinimumY": 48
+      },
+      {
+        "center": [
+          554,
+          -5
+        ],
+        "baseMinimumY": 50
+      },
+      {
+        "center": [
+          560,
+          -33
+        ],
+        "baseMinimumY": 62
+      },
+      {
+        "center": [
+          560,
+          -27
+        ],
+        "baseMinimumY": 61
+      },
+      {
+        "center": [
+          560,
+          -21
+        ],
+        "baseMinimumY": 61
+      },
+      {
+        "center": [
+          560,
+          -15
+        ],
+        "baseMinimumY": 57
+      },
+      {
+        "center": [
+          560,
+          -9
+        ],
+        "baseMinimumY": 48
+      },
+      {
+        "center": [
+          560,
+          -5
+        ],
+        "baseMinimumY": 48
+      }
+    ],
+    "layers": [
+      {
+        "file": "spawn-market-shell.schem",
+        "size": [
+          47,
+          34,
+          34
+        ],
+        "offset": [
+          -23,
+          -24,
+          -15
+        ],
+        "exactBlocks": 5981,
+        "namespaceCounts": {
+          "create": 1454,
+          "interstice": 3832,
+          "minecraft": 695
+        }
+      },
+      {
+        "file": "spawn-market-finish.schem",
+        "size": [
+          29,
+          6,
+          23
+        ],
+        "offset": [
+          -14,
+          -1,
+          -10
+        ],
+        "exactBlocks": 754,
+        "namespaceCounts": {
+          "create": 233,
+          "interstice": 521
+        }
+      }
+    ]
+  },
+  "artifacts": {
+    "spawn-market-shell.schem": "a951d79aa223697dec689efe3eeff48d90f14b02a6f4c118af8e2775bb6e7d8c",
+    "spawn-market-finish.schem": "2164fe5fec7169a79e1e93b51a2f9eddf93f44f2ae688a83eef7b3e8f22134d6",
+    "terrainSha256": "02ef79c4133030fb3eed23725206edf6b0ea05bf9dbb964467464a55bb64ff2e",
+    "offlinePreviewSha256": "862f939467d84bbe70ac2c0d306ba7e947f95b5ee4bf3a787f82dce7a55a7dfe"
+  },
+  "neoForgeVersion": "21.1.252",
+  "mods": {
+    "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+    "worldedit-mod-7.3.8.jar": "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca",
+    "erez-worldedit-compat-0.2.0.jar": "c2c1de93bc240c08b8a8e91367700967760b17dfa2d74afde63ee83a1e7c0da1",
+    "azurecortex-neoforge-1.21.1-0.1.7.jar": "fee651757aeb4aee52941d1b0d0d4d4c6aadf73418cd5ebf64a78f910442332b",
+    "create-aeronautics-bundled-1.21.1-1.3.2.jar": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e",
+    "interstice-0.7.0-preview.159-skat-docking-r10.jar": "97a351c4b3914c64689ffe51495ed5de518f2bfd3470ddf031a64c4999158125",
+    "sable-neoforge-1.21.1-2.0.6.jar": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+    "SmartBrainLib-neoforge-1.21.1-1.16.11.jar": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b",
+    "erez-port-market-0.1.0.jar": "f111e5bba2adb8b8485690ec82d636f46a800a7d91ce32de894a3fdfa4e86b2b",
+    "erez-social-0.1.1.jar": "836dd8ff9ababe9252a8247b7a1b0dd6b2a22ef56f15dbb2757be6af4e2efd62",
+    "lightmanscurrency-1.21-2.3.0.6.jar": "eab499cef7a837020e16ce61493ff07d15fd5b43e54e18a77bfa6c4ffcea05f4",
+    "couplesmod-1.0.3.jar": "d6b7c0eb646145052d02300702546d4b4da8795aca87aee0ef86472425467945"
+  },
+  "warm": {
+    "shellBlocksVerified": 5981,
+    "finishBlocksVerified": 754,
+    "guestPortProceeds": 7,
+    "guestCheckoutCost": 5,
+    "guestBread": 3,
+    "guestBankBalance": 2,
+    "phase": "warm",
+    "passed": true,
+    "checks": [
+      "Only the 564 surveyed columns south of the prior fixture were reconstructed",
+      "Fresh market state",
+      "Schematic boundary fits owned market fixture: (516, 49, -37)",
+      "Schematic boundary fits owned market fixture: (562, 82, -4)",
+      "WorldEdit paste verified 5981 non-air cells for spawn-market-shell.schem",
+      "All 667 core floor cells and five free layers checked",
+      "portmarketadmin plaza check",
+      "portmarketadmin plaza build",
+      "Schematic boundary fits owned market fixture: (525, 72, -32)",
+      "Schematic boundary fits owned market fixture: (553, 77, -10)",
+      "WorldEdit paste verified 754 non-air cells for spawn-market-finish.schem",
+      "Room for the ATM",
+      "Real two-block Lightman ATM with clear access",
+      "Market plaza ready at the planned landing",
+      "Both booth coordinates match design",
+      "Orders board is the native waxed sign",
+      "Real two-block Lightman ATM with clear access",
+      "South arcade reaches the market bridge",
+      "All three native arrival pads retain 3x3 valid paving and two free layers",
+      "The market did not change the default world spawn",
+      "Original eastern gate passage retained",
+      "MarketLeftQA is a survival non-operator",
+      "MarketRightQA is a survival non-operator",
+      "MarketGuestQA is a survival non-operator",
+      "portmarketadmin booth 1 MarketLeftQA",
+      "portmarketadmin booth 2 MarketRightQA",
+      "Correct offhand shelf consumed for booth 1",
+      "Correct offhand shelf consumed for booth 2",
+      "Two ordinary merchants own their real shelves",
+      "Second booth stocked",
+      "First booth stocked",
+      "Create andesite alloy registered",
+      "Empty synthetic purse at entry",
+      "A non-OP guest sells 8 Create alloy for 7 units in the port order",
+      "Real Lightman withdrawal delivers 5 earned units",
+      "Guest pays actual coins through the native trader",
+      "Purchased bread, remaining stock and account reconciled",
+      "Five paid units credited to actual booth till",
+      "Native market purchase advancement triggered",
+      "Market plaza ready at the planned landing",
+      "Both booth coordinates match design",
+      "Orders board is the native waxed sign",
+      "Real two-block Lightman ATM with clear access",
+      "South arcade reaches the market bridge",
+      "All three native arrival pads retain 3x3 valid paving and two free layers",
+      "The market did not change the default world spawn",
+      "Original eastern gate passage retained"
+    ],
+    "messages": [
+      "Welcome! Find jobs and shops in the Server",
+      "Welcome! Find jobs and shops in the Server",
+      "Welcome! Find jobs and shops in the Server",
+      "MarketRightQA joined the game",
+      "MarketGuestQA joined the game",
+      "Вам выделена лавка №1. Для публикации встаньте у входа 530, 73, -21 и введите /portwarp publish <код> <название>",
+      "MarketGuestQA joined the game",
+      "Вам выделена лавка №2. Для публикации встаньте у входа 548, 73, -21 и введите /portwarp publish <код> <название>"
+    ],
+    "exitCode": 0,
+    "gracefulStop": true
+  },
+  "cold": {
+    "phase": "cold",
+    "passed": true,
+    "checks": [
+      "Market plaza ready at the planned landing",
+      "Both booth coordinates match design",
+      "Orders board is the native waxed sign",
+      "Real two-block Lightman ATM with clear access",
+      "South arcade reaches the market bridge",
+      "All three native arrival pads retain 3x3 valid paving and two free layers",
+      "The market did not change the default world spawn",
+      "Original eastern gate passage retained",
+      "Both shelves persisted",
+      "MarketGuestQA is a survival non-operator",
+      "MarketLeftQA is a survival non-operator",
+      "MarketRightQA is a survival non-operator",
+      "Both owners persisted",
+      "Both real stocks persisted",
+      "Booth till persisted",
+      "Customer order, coins and items persisted",
+      "Native market purchase advancement triggered"
+    ],
+    "messages": [
+      "Welcome! Find jobs and shops in the Server",
+      "Welcome! Find jobs and shops in the Server",
+      "Welcome! Find jobs and shops in the Server"
+    ],
+    "exitCode": 0,
+    "gracefulStop": true
+  },
+  "persistedRegion": {
+    "passed": true,
+    "shellAndFinishMatched": 6068,
+    "shellMatchedAfterCoreAndFinish": 5314,
+    "finishMatched": 754,
+    "coreCellsOwnedByNativeMarket": 667,
+    "nativePhysicalCells": 5,
+    "oldEastGateUntouched": true,
+    "minimumWalkBlocksFromSouthArcade": {
+      "orders": 28,
+      "atm": 34,
+      "bread": 22,
+      "torches": 40
+    }
+  }
+}

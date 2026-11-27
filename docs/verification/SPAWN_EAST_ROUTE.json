@@ -1,0 +1,172 @@
+{
+  "passed": true,
+  "scope": "Isolated existing synthetic spawn, ordinary Survival collision and server block light",
+  "stage": "route-run-l0xo9a0l",
+  "source": "advanced-market-jk8cjczw",
+  "neoForgeVersion": "21.1.252",
+  "modsExcludingProbe": 95,
+  "probeSha256": "795cb7c67ab541cd7397e692266070817b40c9bd35bbee3e9fd6bee09dc428d6",
+  "route": {
+    "anchor": [
+      0,
+      0,
+      0
+    ],
+    "offset": [
+      429,
+      64,
+      -123
+    ],
+    "size": [
+      240,
+      16,
+      81
+    ],
+    "schematicSha256": "8addaa32843d63b368d6058a2770e5dea3f858026e87479755528ff44506599e",
+    "exactBlocks": 1747,
+    "namespaceCounts": {
+      "interstice": 977,
+      "create": 694,
+      "minecraft": 76
+    },
+    "signs": 10,
+    "lights": 64,
+    "routes": 4,
+    "bollard": [
+      429,
+      67,
+      -119
+    ]
+  },
+  "eastSeams": {
+    "blocks": 8738,
+    "schematic": "spawn-ring-east-seams.schem",
+    "minimum": [
+      635,
+      70,
+      -97
+    ],
+    "maximum": [
+      653,
+      105,
+      -15
+    ],
+    "size": [
+      19,
+      36,
+      83
+    ],
+    "offset": [
+      115,
+      -2,
+      -41
+    ],
+    "sha256": "6dba85fa5290533f497d8dbcc32036717cffa76a421111e0ae0886dd652107f7",
+    "solidJoinColumnsAtY90": {
+      "-80/-81": 11,
+      "-32/-31": 10
+    }
+  },
+  "wholeRing": {
+    "geometrySha256": "2dadfeeaabfa1805263a36c82e13f87f61a3932505c3c65e9cc646657b3f5a10",
+    "blocks": 191434,
+    "bastions": 4,
+    "seatedOnFullTerrain": false,
+    "outsideSurveyColumns": 9755
+  },
+  "preview": "Offline isometric preview using pinned Minecraft, Interstice and Create block textures",
+  "nativeClientDayNightScreenshots": false,
+  "liveSpawnSwitched": false,
+  "warm": {
+    "sha256": "2e456e0ff883820e22b4b9d026244fa6f594630022c419412a90bd8cc75bdb00",
+    "checksPassed": 118,
+    "gracefulStop": true,
+    "placedBlocks": {
+      "spawn-route.schem": 1747,
+      "spawn-ring-east-seams.schem": 8738
+    },
+    "samplesPerDirection": {
+      "Eastern gate to the plaza and west overlook": [
+        1530,
+        1530
+      ],
+      "Plaza to Lightman arrivals": [
+        522,
+        522
+      ],
+      "Plaza to the Skat gangway": [
+        1449,
+        1449
+      ],
+      "Overlook off the promenade": [
+        90,
+        90
+      ]
+    },
+    "minimumRouteBlockLight": {
+      "Eastern gate to the plaza and west overlook": 5,
+      "Plaza to Lightman arrivals": 3,
+      "Plaza to the Skat gangway": 4,
+      "Overlook off the promenade": 8
+    },
+    "sharedSpawn": "0, 46, 0",
+    "retainedStates": {
+      "530, 73, -26": "Block{lightmanscurrency:shelf_spruce}[facing=south,variant=false]",
+      "535, 73, -19": "Block{lightmanscurrency:atm}[bottom=true,facing=south,variant=false]",
+      "644, 76, -63": "Block{minecraft:tuff_bricks}",
+      "520, 72, -56": "Block{create:brass_block}",
+      "649, 74, -56": "Block{minecraft:polished_andesite}",
+      "538, 73, -28": "Block{minecraft:spruce_sign}[rotation=0,waterlogged=false]",
+      "428, 66, -119": "Block{interstice:palestone_bricks}",
+      "548, 73, -26": "Block{lightmanscurrency:shelf_dark_oak}[facing=south,variant=false]",
+      "497, 72, -56": "Block{create:polished_cut_limestone}",
+      "444, 66, -89": "Block{interstice:paleheart_planks}"
+    }
+  },
+  "cold": {
+    "sha256": "e7da3bd3144c13db4e2cacf94bddf3baf84f9e75ab66443ae032b5bfc0a707a5",
+    "checksPassed": 120,
+    "gracefulStop": true,
+    "placedBlocks": {
+      "spawn-route.schem": 1747,
+      "spawn-ring-east-seams.schem": 8738
+    },
+    "samplesPerDirection": {
+      "Eastern gate to the plaza and west overlook": [
+        1530,
+        1530
+      ],
+      "Plaza to Lightman arrivals": [
+        522,
+        522
+      ],
+      "Plaza to the Skat gangway": [
+        1449,
+        1449
+      ],
+      "Overlook off the promenade": [
+        90,
+        90
+      ]
+    },
+    "minimumRouteBlockLight": {
+      "Eastern gate to the plaza and west overlook": 5,
+      "Plaza to Lightman arrivals": 3,
+      "Plaza to the Skat gangway": 4,
+      "Overlook off the promenade": 8
+    },
+    "sharedSpawn": "0, 46, 0",
+    "retainedStates": {
+      "530, 73, -26": "Block{lightmanscurrency:shelf_spruce}[facing=south,variant=false]",
+      "535, 73, -19": "Block{lightmanscurrency:atm}[bottom=true,facing=south,variant=false]",
+      "644, 76, -63": "Block{minecraft:tuff_bricks}",
+      "520, 72, -56": "Block{create:brass_block}",
+      "649, 74, -56": "Block{minecraft:polished_andesite}",
+      "538, 73, -28": "Block{minecraft:spruce_sign}[rotation=0,waterlogged=false]",
+      "428, 66, -119": "Block{interstice:palestone_bricks}",
+      "548, 73, -26": "Block{lightmanscurrency:shelf_dark_oak}[facing=south,variant=false]",
+      "497, 72, -56": "Block{create:polished_cut_limestone}",
+      "444, 66, -89": "Block{interstice:paleheart_planks}"
+    }
+  }
+}

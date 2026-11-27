@@ -1,0 +1,58 @@
+{
+  "sequence": 58,
+  "catalog": {
+    "promoted": true,
+    "sequence": 58,
+    "already_active": false,
+    "passed": true,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 149,
+    "client_jars": 111,
+    "unchanged_files": 146,
+    "native_ae2_visual_verified": false
+  },
+  "delivery": {
+    "checked": 149,
+    "family_0_6_0_jar_removed": true,
+    "installed_family_sha256": "5185a811fc902d3400b36412ed4e8b528c62d10396550637d214d82e0f6f2d95",
+    "installed_theme_sha256": "35ca2264d4ec251f5cca74e595f533e2735b3bfb140910209ed4e0169a39fa84",
+    "live_catalog_verified": true,
+    "manifest_sha256": "c4bd9f966a1c307b36aaea13b7d3028370c654ce5d84f8935f6fde3696828090",
+    "old_sequence": 57,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "quarantined_on_update": 1,
+    "real_https_addons_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_mod": 1,
+    "repaired_on_update": 3,
+    "repeat_repaired": 0,
+    "sequence": 58
+  },
+  "server": {
+    "installed": true,
+    "healthy": true,
+    "unchanged_jars": 97,
+    "jars": 98,
+    "sha256": "5185a811fc902d3400b36412ed4e8b528c62d10396550637d214d82e0f6f2d95",
+    "online": 0,
+    "commands": [
+      "dock",
+      "ladder",
+      "rescue"
+    ],
+    "bridge_running": true,
+    "graceful_stop": true,
+    "announced_restart": true,
+    "initial_online": 2,
+    "online_before_stop": 2,
+    "world_and_settings_preserved": true
+  },
+  "family_dedicated_restarted_pregnancy": true,
+  "ae2_assets_verified": true,
+  "ae2_native_visual_verified": false,
+  "published_at_owner_request_before_ae2_visual_check": true,
+  "public_game_tcp_verified": true
+}

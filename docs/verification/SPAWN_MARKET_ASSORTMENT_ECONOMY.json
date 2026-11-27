@@ -1,0 +1,104 @@
+{
+  "passed": true,
+  "readOnly": true,
+  "productionWritesPerformed": false,
+  "walletDebitPerformed": false,
+  "productionPurchasesPerformed": false,
+  "observation": {
+    "observedUtc": "2026-11-26T15:05:18.356994+00:00",
+    "serverHealthy": true,
+    "serverStartedUtc": "2026-11-26T13:30:20.480832987Z",
+    "deployedJarSha256": "d05fa778edb0661cf60e77bff453a9b29c0f92a632a3ed2fae319d4ed8153837",
+    "sameHostJar": true,
+    "jarPresentBeforeProcessStart": true,
+    "catalogueSha256": "ced60506ecdf1c19aee097ec4c5dfe56e2682f98456f773de8d690418190ffdb",
+    "worldSpawn": [
+      -208,
+      69,
+      464
+    ],
+    "marketClosedPreview": true,
+    "savedBank": {
+      "present": true,
+      "marketLedgerPresent": false,
+      "catalogueLedgerPresent": false,
+      "treasuryShekels": 0,
+      "pendingRaffle": false,
+      "buybackCounterCount": 0,
+      "purchaseCounterCount": 0
+    }
+  },
+  "catalogue": {
+    "vendors": 8,
+    "offers": 180,
+    "moddedOffers": 178,
+    "nonVanillaNamespaces": 28,
+    "purchaseOffersByTier": {
+      "0": 46,
+      "1": 29,
+      "2": 31,
+      "3": 25,
+      "4": 16,
+      "5": 15,
+      "6": 8,
+      "7": 10
+    },
+    "serverBuybackOffers": 36,
+    "lowestBuybackShekels": 2,
+    "highestBuybackShekels": 32,
+    "buybackOffersAffordableAtSavedTreasury": 0,
+    "reserveCostsShekels": {
+      "oneLotOfEach": 283,
+      "allPerPlayerDailyCaps": 496,
+      "allGlobalDailyCaps": 3804
+    }
+  },
+  "presentationCheck": {
+    "candidateSha256": "446ae2628fa28df8e68fb4a5582809510871b5c88fa108f4af2532ab407f6691",
+    "candidateDeployed": false,
+    "changedJarEntries": [
+      "pro/erez/portmarket/PortMarketCatalog.class"
+    ],
+    "bytecodeTreasuryDivisionAndSellGuard": true,
+    "exampleOffer": "farm_and_charm:oat",
+    "priceShekels": 3,
+    "modeledCases": [
+      {
+        "case": "empty",
+        "balanceShekels": 0,
+        "dailyLots": 3,
+        "payableLots": 0,
+        "sellActionWhenNearby": false
+      },
+      {
+        "case": "shortByOne",
+        "balanceShekels": 2,
+        "dailyLots": 3,
+        "payableLots": 0,
+        "sellActionWhenNearby": false
+      },
+      {
+        "case": "oneLot",
+        "balanceShekels": 3,
+        "dailyLots": 3,
+        "payableLots": 1,
+        "sellActionWhenNearby": true
+      },
+      {
+        "case": "dailyCap",
+        "balanceShekels": 12,
+        "dailyLots": 2,
+        "payableLots": 2,
+        "sellActionWhenNearby": true
+      },
+      {
+        "case": "exhaustedDailyCap",
+        "balanceShekels": 12,
+        "dailyLots": 0,
+        "payableLots": 0,
+        "sellActionWhenNearby": false
+      }
+    ],
+    "nativeClientReplay": false
+  }
+}

@@ -1,0 +1,16 @@
+EREZCRAFT convenience and quest integration — EREZ Dev
+
+Original mod archives are unmodified and downloaded from their authors' Modrinth CDN.
+Polymorph 1.1.0+1.21.1 — Illusive Soulworks — LGPL-3.0-or-later
+https://github.com/illusivesoulworks/polymorph
+ShulkerBoxTooltip 5.1.9+1.21.1 — MisterPeModder — MIT
+https://github.com/MisterPeModder/ShulkerBoxTooltip
+Chat Heads 0.15.7 — dzwdz, Fourmisain — MPL-2.0
+https://github.com/dzwdz/chat_heads
+Heracles / Odyssey Quests 2.0.3 — ThatGravyBoat / Terrarium — MIT
+https://github.com/terrarium-earth/Heracles/tree/1.21.1
+
+Russian Heracles translation and EREZCRAFT starter quests: EREZ Dev.
+Heracles' MIT license is preserved in the EREZ Client UI archive under LICENSES/Heracles-MIT.txt.
+Our client integration initializes Heracles' existing client registry supplier and assigns F10 as its default quest key.
+FTB Quests is not included. The owner selected Heracles for this custom-launcher distribution.

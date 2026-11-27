@@ -1,0 +1,38 @@
+{
+  "display": {
+    "title": "{\"text\": \"Рецепты под рукой\"}",
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:crafting_table"
+      }
+    },
+    "description": [
+      "Наведите курсор на предмет: **R** показывает его рецепт, **U** — способы применения. Эти клавиши относятся к JEI; собственные назначения видны в настройках управления.",
+      "Если одинаковые ингредиенты дают разные предметы, Polymorph добавляет кнопку выбора у выходного слота. Выберите нужный результат перед изготовлением."
+    ],
+    "groups": {
+      "Начало в EREZCRAFT": {
+        "position": [
+          -58,
+          0
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "repeatable": false,
+    "unlockNotification": false
+  },
+  "dependencies": [
+    "erez_welcome"
+  ],
+  "tasks": {
+    "read": {
+      "type": "heracles:check",
+      "title": "Прочитал и разобрался"
+    }
+  },
+  "rewards": {}
+}

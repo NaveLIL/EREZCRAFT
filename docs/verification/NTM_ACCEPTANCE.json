@@ -1,0 +1,2175 @@
+{
+  "schema": 3,
+  "updated_utc": "2026-11-06T03:42:06.875600+00:00",
+  "release_ready": true,
+  "published": true,
+  "production_sequence": 47,
+  "target_sequence": 47,
+  "current_compat": {
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\ntm-r1\\erez-ntm-compat-0.1.0-candidate.jar",
+    "sha256": "a747dbf69e57ed3c72d00bce99ec996e0863c60732362c14617f0379c8bc8691",
+    "fma_check": {
+      "passed": true,
+      "bit_identical_cases": 12203375,
+      "hardware_fma": true
+    },
+    "software_bench": {
+      "hardware_fma": false,
+      "operations": 98304,
+      "software_ms": 4.521901,
+      "jdk_ms": 290.8379,
+      "speedup": 64.31761774528013
+    },
+    "status": "published alpha47"
+  },
+  "current_core": {
+    "version": "0.7.0-preview.156-vehicle-snapshots",
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\ntm-r1\\interstice-0.7.0-preview.156-vehicle-snapshots-ed040b8829.jar",
+    "sha256": "ed040b8829bf22e868eb6f2d12d8412b55803dabe5599ef421e81dc8d5a2b8be",
+    "base_sha256": "618a6e678051a4c48129b52899ff641c7342d3f17730a137233632506e3f896a",
+    "changed_existing": [
+      "META-INF/neoforge.mods.toml",
+      "pro/erez/interstice/vehicle/EitanController.class",
+      "pro/erez/interstice/vehicle/HummerController.class"
+    ],
+    "preserved_entries": 6767,
+    "assets_data_models_worldgen_packets_unchanged": true,
+    "runtime_verified": true,
+    "production_changed": true
+  },
+  "checks": {
+    "current_bytes": true,
+    "pack_closure": true,
+    "native_warm": true,
+    "native_cold": true,
+    "native_actual_bomb": true,
+    "native_repeated_bombs_profile": true,
+    "fleet_snapshot_regression": true,
+    "dedicated_warm": true,
+    "dedicated_cold": true,
+    "sable_world_claims": true,
+    "native_dedicated_tcp": true,
+    "paired_blasts": true,
+    "radius500_full": true,
+    "exact_math": true,
+    "v6_preserved": true,
+    "launcher_memory_policy": true,
+    "owner_options_preserved": true
+  },
+  "evidence": {
+    "current_bytes": true,
+    "pack_closure": {
+      "files": 117,
+      "client_jars": 98,
+      "unchanged": 108
+    },
+    "native_warm": {
+      "profile": "ntm-native-r15",
+      "cold": false,
+      "checks": 33,
+      "guard": {
+        "owned_pid": 38120,
+        "minimum_available_bytes": {
+          "physical": 5043134464,
+          "commit": 2762674176
+        },
+        "killed_owned_fixture": false,
+        "owner_applications_closed": false,
+        "explicit_owned_fixture_stop": false
+      }
+    },
+    "native_cold": {
+      "profile": "ntm-native-r15",
+      "cold": true,
+      "checks": 31,
+      "guard": {
+        "owned_pid": 35988,
+        "minimum_available_bytes": {
+          "physical": 5060493312,
+          "commit": 2822909952
+        },
+        "killed_owned_fixture": false,
+        "owner_applications_closed": false,
+        "explicit_owned_fixture_stop": false
+      }
+    },
+    "native_actual_bomb": {
+      "report": {
+        "baseline_complementary": {
+          "frames": 1579,
+          "p50_ms": 3.265,
+          "p95_ms": 7.8147,
+          "p99_ms": 9.516,
+          "max_ms": 15.0462
+        },
+        "explosion_complementary": {
+          "frames": 313,
+          "p50_ms": 8.3612,
+          "p95_ms": 23.148,
+          "p99_ms": 135.873,
+          "max_ms": 3020.6469
+        },
+        "explosion_sodium": {
+          "frames": 2121,
+          "p50_ms": 3.6541,
+          "p95_ms": 9.2405,
+          "p99_ms": 12.2202,
+          "max_ms": 334.1174
+        },
+        "passed": true,
+        "actual_bomb_radius": 120,
+        "full_fallout_completed": true,
+        "heap_max": 7516192768,
+        "dh_loaded": true,
+        "cases": [
+          {
+            "name": "Owned synthetic blast profile",
+            "passed": true
+          },
+          {
+            "name": "Real normal Little Boy block entity",
+            "passed": true
+          },
+          {
+            "name": "Unloaded bomb refuses detonation",
+            "passed": true
+          },
+          {
+            "name": "All original bomb components give default radius120",
+            "passed": true
+          },
+          {
+            "name": "Actual shader state true",
+            "passed": true
+          },
+          {
+            "name": "Measured real frames baseline_complementary",
+            "passed": true
+          },
+          {
+            "name": "Original armed bomb detonation pathway",
+            "passed": true
+          },
+          {
+            "name": "Original block spawns actual MK5 computation",
+            "passed": true
+          },
+          {
+            "name": "Measured real frames explosion_complementary",
+            "passed": true
+          },
+          {
+            "name": "Actual cloud and particles tracked with Complementary",
+            "passed": true
+          },
+          {
+            "name": "Actual shader state false",
+            "passed": true
+          },
+          {
+            "name": "Measured real frames explosion_sodium",
+            "passed": true
+          },
+          {
+            "name": "Actual cloud and particles tracked without shaders",
+            "passed": true
+          },
+          {
+            "name": "One original fallout job observed",
+            "passed": true
+          },
+          {
+            "name": "All fallout chunks finish without asynchronous failure",
+            "passed": true
+          },
+          {
+            "name": "All nuclear worker references released",
+            "passed": true
+          },
+          {
+            "name": "No swallowed block rendering error",
+            "passed": true
+          }
+        ]
+      },
+      "guard": {
+        "owned_pid": 20456,
+        "minimum_available_bytes": {
+          "physical": 5823332352,
+          "commit": 2975272960
+        },
+        "killed_owned_fixture": false,
+        "owner_applications_closed": false,
+        "explicit_owned_fixture_stop": false
+      },
+      "profile": "ntm-native-r16"
+    },
+    "native_repeated_bombs_profile": {
+      "profile": "ntm-native-r18",
+      "report": {
+        "first_baseline_complementary": {
+          "frames": 1332,
+          "p50_ms": 3.7462,
+          "p95_ms": 9.7197,
+          "p99_ms": 13.4967,
+          "max_ms": 95.9296
+        },
+        "first_explosion_complementary": {
+          "frames": 535,
+          "p50_ms": 10.6415,
+          "p95_ms": 24.1968,
+          "p99_ms": 53.2332,
+          "max_ms": 625.3312
+        },
+        "first_explosion_sodium": {
+          "frames": 1652,
+          "p50_ms": 4.3059,
+          "p95_ms": 13.5575,
+          "p99_ms": 23.2219,
+          "max_ms": 227.7036
+        },
+        "cases": [
+          {
+            "name": "Owned synthetic blast profile",
+            "passed": true
+          },
+          {
+            "name": "Real normal Little Boy block entity",
+            "passed": true
+          },
+          {
+            "name": "Unloaded bomb refuses detonation",
+            "passed": true
+          },
+          {
+            "name": "All original bomb components give default radius120",
+            "passed": true
+          },
+          {
+            "name": "Actual shader state true",
+            "passed": true
+          },
+          {
+            "name": "Measured real frames baseline_complementary",
+            "passed": true
+          },
+          {
+            "name": "Original armed bomb detonation pathway",
+            "passed": true
+          },
+          {
+            "name": "Original block spawns actual MK5 computation",
+            "passed": true
+          },
+          {
+            "name": "Measured real frames explosion_complementary",
+            "passed": true
+          },
+          {
+            "name": "Actual cloud and particles tracked with Complementary",
+            "passed": true
+          },
+          {
+            "name": "Actual shader state false",
+            "passed": true
+          },
+          {
+            "name": "Measured real frames explosion_sodium",
+            "passed": true
+          },
+          {
+            "name": "Actual cloud and particles tracked without shaders",
+            "passed": true
+          },
+          {
+            "name": "One original fallout job observed",
+            "passed": true
+          },
+          {
+            "name": "All fallout chunks finish without asynchronous failure",
+            "passed": true
+          },
+          {
+            "name": "All nuclear worker references released",
+            "passed": true
+          },
+          {
+            "name": "No swallowed block rendering error",
+            "passed": true
+          },
+          {
+            "name": "Real normal Little Boy block entity",
+            "passed": true
+          },
+          {
+            "name": "Unloaded bomb refuses detonation",
+            "passed": true
+          },
+          {
+            "name": "All original bomb components give default radius120",
+            "passed": true
+          },
+          {
+            "name": "Actual shader state true",
+            "passed": true
+          },
+          {
+            "name": "Measured real frames baseline_complementary",
+            "passed": true
+          },
+          {
+            "name": "Original armed bomb detonation pathway",
+            "passed": true
+          },
+          {
+            "name": "Original block spawns actual MK5 computation",
+            "passed": true
+          },
+          {
+            "name": "Measured real frames explosion_complementary",
+            "passed": true
+          },
+          {
+            "name": "Actual cloud and particles tracked with Complementary",
+            "passed": true
+          },
+          {
+            "name": "Actual shader state false",
+            "passed": true
+          },
+          {
+            "name": "Measured real frames explosion_sodium",
+            "passed": true
+          },
+          {
+            "name": "Actual cloud and particles tracked without shaders",
+            "passed": true
+          },
+          {
+            "name": "One original fallout job observed",
+            "passed": true
+          },
+          {
+            "name": "All fallout chunks finish without asynchronous failure",
+            "passed": true
+          },
+          {
+            "name": "All nuclear worker references released",
+            "passed": true
+          },
+          {
+            "name": "No swallowed block rendering error",
+            "passed": true
+          }
+        ],
+        "repeat_baseline_complementary": {
+          "frames": 1987,
+          "p50_ms": 2.3559,
+          "p95_ms": 6.664,
+          "p99_ms": 11.752,
+          "max_ms": 19.4053
+        },
+        "repeat_explosion_complementary": {
+          "frames": 580,
+          "p50_ms": 13.505,
+          "p95_ms": 23.8577,
+          "p99_ms": 28.2847,
+          "max_ms": 219.7701
+        },
+        "repeat_explosion_sodium": {
+          "frames": 3852,
+          "p50_ms": 2.0398,
+          "p95_ms": 6.497,
+          "p99_ms": 7.7538,
+          "max_ms": 231.7969
+        },
+        "passed": true,
+        "actual_bomb_radius": 120,
+        "actual_bombs": 2,
+        "full_fallout_completed": true,
+        "heap_max": 7516192768,
+        "dh_loaded": true
+      },
+      "guard": {
+        "owned_pid": 44228,
+        "minimum_available_bytes": {
+          "physical": 5601157120,
+          "commit": 2282778624
+        },
+        "killed_owned_fixture": false,
+        "owner_applications_closed": false,
+        "explicit_owned_fixture_stop": false
+      },
+      "peak_frame_profile": {
+        "events": 1628925,
+        "execution_samples": 218,
+        "allocation_stalls": 0,
+        "allocation_stall_thread_seconds": 0.0,
+        "first_event_time": "2026-11-05T22:43:51.943379342Z",
+        "from": "2026-11-05T22:43:57.867721673Z",
+        "until": "2026-11-05T22:43:58.493896646Z",
+        "recording_sha256": "e22619fbefc90fae0c74b01f5335ecc612c9bda8ed88fed78ee4ee8cbac7ddca",
+        "top_execution": [
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized.traceSingle",
+            "samples": 54
+          },
+          {
+            "method": "FileSystemWatchService | sun.nio.fs.WindowsNativeDispatcher.GetQueuedCompletionStatus0",
+            "samples": 25
+          },
+          {
+            "method": "Netty Server IO #3 | sun.nio.ch.WEPoll.wait",
+            "samples": 13
+          },
+          {
+            "method": "Netty Server IO #1 | sun.nio.ch.WEPoll.wait",
+            "samples": 13
+          },
+          {
+            "method": "Netty Server IO #2 | sun.nio.ch.WEPoll.wait",
+            "samples": 13
+          },
+          {
+            "method": "Netty Server IO #0 | sun.nio.ch.WEPoll.wait",
+            "samples": 13
+          },
+          {
+            "method": "VoiceChatServerThread | sun.nio.ch.DatagramChannelImpl.receive0",
+            "samples": 13
+          },
+          {
+            "method": "VoiceChatConnectionThread | sun.nio.ch.DatagramChannelImpl.receive0",
+            "samples": 12
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized$DecodedSection.resistanceAt",
+            "samples": 11
+          },
+          {
+            "method": "Render thread | org.lwjgl.opengl.GL20C.nglGetShaderiv",
+            "samples": 5
+          },
+          {
+            "method": "Render thread | java.lang.String.charAt",
+            "samples": 5
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.lib.maps.NonBlockingHashMapLong$CHM.get_impl",
+            "samples": 4
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized$IntDoubleAccumulator.add",
+            "samples": 3
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized.getEnergyLossFactor",
+            "samples": 3
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | java.lang.ThreadLocal.get",
+            "samples": 2
+          },
+          {
+            "method": "Render thread | org.antlr.v4.runtime.BufferedTokenStream.sync",
+            "samples": 2
+          },
+          {
+            "method": "Render thread | java.lang.String.checkIndex",
+            "samples": 2
+          },
+          {
+            "method": "DH-Render Loader Thread[0] | com.seibel.distanthorizons.core.dataObjects.render.bufferBuilding.ColumnBox.makeAdjVerticalQuad",
+            "samples": 2
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized$RayTracerTask.computeBlast",
+            "samples": 2
+          },
+          {
+            "method": "Render thread | java.util.regex.Pattern$Slice.match",
+            "samples": 2
+          },
+          {
+            "method": "Render thread | java.util.regex.Pattern$CharPropertyGreedy.match",
+            "samples": 2
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | java.lang.Math.min",
+            "samples": 1
+          },
+          {
+            "method": "Render thread | org.antlr.v4.runtime.atn.LexerATNSimulator.execATN",
+            "samples": 1
+          },
+          {
+            "method": "DH-DataSource Request Ticker [interstice:islands_v6] Thread[0] | jdk.jfr.internal.event.EventWriterFactory.getEventWriter",
+            "samples": 1
+          },
+          {
+            "method": "Render thread | net.minecraft.resources.ResourceLocation.tryBySeparator",
+            "samples": 1
+          }
+        ],
+        "server_inclusive": [
+          {
+            "method": "java.lang.Thread.run",
+            "samples": 1
+          },
+          {
+            "method": "java.lang.Thread.runWith",
+            "samples": 1
+          },
+          {
+            "method": "net.minecraft.client.server.IntegratedServer.tickServer",
+            "samples": 1
+          },
+          {
+            "method": "java.lang.invoke.LambdaForm$DMH+0x000000080014c000.1617550160.invokeStatic",
+            "samples": 1
+          },
+          {
+            "method": "net.neoforged.neoforge.event.EventHooks.fireServerTickPre",
+            "samples": 1
+          },
+          {
+            "method": "net.minecraft.server.MinecraftServer.lambda$spin$2",
+            "samples": 1
+          },
+          {
+            "method": "net.minecraft.server.MinecraftServer.runServer",
+            "samples": 1
+          },
+          {
+            "method": "io.github.lightman314.lightmanscurrency.common.data.CustomSaveData.onServerTick",
+            "samples": 1
+          },
+          {
+            "method": "net.neoforged.bus.EventBus.post",
+            "samples": 1
+          },
+          {
+            "method": "net.neoforged.bus.EventListenerFactory$onServerTick+0x0000000802445000.965471750.invoke",
+            "samples": 1
+          },
+          {
+            "method": "net.minecraft.server.MinecraftServer$$Lambda+0x0000000805864898.137334944.run",
+            "samples": 1
+          },
+          {
+            "method": "java.lang.invoke.LambdaForm$MH+0x0000000800581000.917331754.invokeExact_MT",
+            "samples": 1
+          },
+          {
+            "method": "java.lang.invoke.LambdaForm$MH+0x000000080608ec00.41253517.invoke",
+            "samples": 1
+          },
+          {
+            "method": "net.minecraft.server.MinecraftServer.tickServer",
+            "samples": 1
+          }
+        ],
+        "render_inclusive": [
+          {
+            "method": "net.minecraft.client.Minecraft.run",
+            "samples": 21
+          },
+          {
+            "method": "net.minecraft.client.Minecraft.runTick",
+            "samples": 21
+          },
+          {
+            "method": "net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget",
+            "samples": 20
+          },
+          {
+            "method": "java.lang.invoke.LambdaForm$MH+0x0000000800580800.268620178.invoke",
+            "samples": 20
+          },
+          {
+            "method": "java.lang.invoke.Invokers$Holder.invokeExact_MT",
+            "samples": 20
+          },
+          {
+            "method": "cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch",
+            "samples": 20
+          },
+          {
+            "method": "java.util.HashMap.computeIfAbsent",
+            "samples": 20
+          },
+          {
+            "method": "java.lang.reflect.Method.invoke",
+            "samples": 20
+          },
+          {
+            "method": "net.neoforged.fml.loading.targets.CommonLaunchHandler$$Lambda+0x00000008006bc8f0.2084118695.run",
+            "samples": 20
+          },
+          {
+            "method": "net.neoforged.fml.loading.targets.CommonLaunchHandler.clientService",
+            "samples": 20
+          },
+          {
+            "method": "cpw.mods.modlauncher.LaunchServiceHandler.launch",
+            "samples": 20
+          },
+          {
+            "method": "net.minecraft.client.main.Main.main",
+            "samples": 20
+          },
+          {
+            "method": "java.lang.invoke.LambdaForm$DMH+0x000000080014c000.1617550160.invokeStatic",
+            "samples": 20
+          },
+          {
+            "method": "jdk.internal.reflect.DirectMethodHandleAccessor.invoke",
+            "samples": 20
+          },
+          {
+            "method": "net.neoforged.fml.loading.targets.CommonClientLaunchHandler.runService",
+            "samples": 20
+          },
+          {
+            "method": "jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl",
+            "samples": 20
+          },
+          {
+            "method": "net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4",
+            "samples": 20
+          },
+          {
+            "method": "dev.djefrey.colorwheel.compile.core.ClrwlCompile$ShaderCompiler.compile",
+            "samples": 19
+          },
+          {
+            "method": "dev.engine_room.flywheel.impl.visualization.VisualizationManagerImpl$RenderDispatcherImpl.afterEntities",
+            "samples": 19
+          },
+          {
+            "method": "dev.djefrey.colorwheel.engine.ClrwlEngine.render",
+            "samples": 19
+          },
+          {
+            "method": "dev.djefrey.colorwheel.indirect.ClrwlIndirectDrawManager.renderTranslucent",
+            "samples": 19
+          },
+          {
+            "method": "dev.engine_room.flywheel.impl.visualization.VisualizationManagerImpl.render",
+            "samples": 19
+          },
+          {
+            "method": "net.minecraft.client.renderer.GameRenderer.renderLevel",
+            "samples": 18
+          },
+          {
+            "method": "dev.djefrey.colorwheel.indirect.ClrwlIndirectCullingGroup.submitOit",
+            "samples": 18
+          },
+          {
+            "method": "dev.djefrey.colorwheel.compile.ClrwlIndirectPrograms$PipelinePrograms.get",
+            "samples": 18
+          },
+          {
+            "method": "dev.djefrey.colorwheel.compile.core.ClrwlCompilationHarness$$Lambda+0x000000080621b500.1859895701.apply",
+            "samples": 18
+          },
+          {
+            "method": "dev.djefrey.colorwheel.compile.ClrwlPrograms.get",
+            "samples": 18
+          },
+          {
+            "method": "net.minecraft.client.renderer.LevelRenderer.renderLevel",
+            "samples": 18
+          },
+          {
+            "method": "dev.djefrey.colorwheel.compile.core.ClrwlCompilationHarness.get",
+            "samples": 18
+          },
+          {
+            "method": "dev.djefrey.colorwheel.compile.core.ClrwlCompilationHarness.compile",
+            "samples": 18
+          },
+          {
+            "method": "dev.djefrey.colorwheel.compile.core.ClrwlCompile$ProgramStitcher.compile",
+            "samples": 18
+          },
+          {
+            "method": "net.minecraft.client.renderer.GameRenderer.render",
+            "samples": 18
+          },
+          {
+            "method": "io.github.douira.glsl_transformer.ast.transform.ParameterizedTransformer$$Lambda+0x0000000806180218.704419797.get",
+            "samples": 16
+          },
+          {
+            "method": "dev.djefrey.colorwheel.compile.transform.ClrwlTransformPatcher$3.parseTranslationUnit",
+            "samples": 16
+          },
+          {
+            "method": "io.github.douira.glsl_transformer.ast.transform.ASTTransformer.transform",
+            "samples": 16
+          },
+          {
+            "method": "dev.djefrey.colorwheel.compile.ClrwlProgramSources.patchGbuffersSources",
+            "samples": 16
+          },
+          {
+            "method": "dev.djefrey.colorwheel.compile.transform.ClrwlASTTransformer.transform",
+            "samples": 16
+          },
+          {
+            "method": "io.github.douira.glsl_transformer.ast.transform.ParameterizedTransformer.lambda$transform$0",
+            "samples": 16
+          },
+          {
+            "method": "io.github.douira.glsl_transformer.ast.transform.ASTParser.parseTranslationUnit",
+            "samples": 16
+          },
+          {
+            "method": "dev.djefrey.colorwheel.compile.ClrwlProgramSources$$Lambda+0x000000080621e738.2146743554.apply",
+            "samples": 16
+          },
+          {
+            "method": "io.github.douira.glsl_transformer.ast.transform.ParameterizedTransformer.transform",
+            "samples": 16
+          },
+          {
+            "method": "io.github.douira.glsl_transformer.ast.transform.ParameterHolder.withJobParameters",
+            "samples": 16
+          },
+          {
+            "method": "dev.djefrey.colorwheel.compile.ClrwlProgramSources.getGbuffersSources",
+            "samples": 15
+          },
+          {
+            "method": "dev.djefrey.colorwheel.compile.ClrwlPrograms.getIrisShaderSource",
+            "samples": 15
+          },
+          {
+            "method": "dev.djefrey.colorwheel.compile.ClrwlPrograms.lambda$createPipeline$6",
+            "samples": 15
+          }
+        ],
+        "hbm_inclusive": [
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized.lambda$submitWorker$6",
+            "samples": 84
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized$$Lambda+0x000000080620d898.172777174.run",
+            "samples": 84
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized$BlastTask.compute",
+            "samples": 84
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized$$Lambda+0x000000080620dcd0.211797058.run",
+            "samples": 84
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized.lambda$initializeAndStartWorkers$5",
+            "samples": 84
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized$RayTracerTask.computeBlast",
+            "samples": 84
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized.traceSingle",
+            "samples": 82
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized$DecodedSection.resistanceAt",
+            "samples": 11
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.util.ChunkUtil.getLoadedChunk",
+            "samples": 5
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.util.ChunkUtil.getLoadedSections",
+            "samples": 5
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized$LocalAgg.recordHit",
+            "samples": 5
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.lib.maps.NonBlockingHashMapLong$CHM.get_impl",
+            "samples": 4
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized$IntDoubleAccumulator.add",
+            "samples": 4
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.lib.maps.NonBlockingHashMapLong.get",
+            "samples": 4
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized.getEnergyLossFactor",
+            "samples": 3
+          },
+          {
+            "method": "ForkJoinPool-5-worker-1 | com.hbm.explosion.ExplosionNukeRayParallelized$IntDoubleAccumulator.rehash",
+            "samples": 1
+          }
+        ],
+        "largest_gc_events": [],
+        "server_and_render_waits": [],
+        "largest_io_events": []
+      },
+      "limitation": "First-use Colorwheel OIT shader compilation can pause a frame. R16 reached3020ms; R18 first625ms/repeat220ms. No claim of stall-free nuclear effects."
+    },
+    "fleet_snapshot_regression": {
+      "core": "ed040b8829bf22e868eb6f2d12d8412b55803dabe5599ef421e81dc8d5a2b8be",
+      "snapshot_reads": 2000000,
+      "warm_and_cold": true,
+      "geometry_preserved": true,
+      "addon_parity": {
+        "passed": true,
+        "base_sha256": "e2beccfd95b0e2194b7652e50fbcfaed3f3bd09178cd79c70965c10e44ad2db7",
+        "current_sha256": "a747dbf69e57ed3c72d00bce99ec996e0863c60732362c14617f0379c8bc8691",
+        "changed_existing": [
+          "erez-ntm-compat.mixins.json"
+        ],
+        "added": [
+          "pro/erez/ntmcompat/mixin/FalloutPriorityChunksMixin.class"
+        ],
+        "preserved_entries": 22
+      }
+    },
+    "dedicated_warm": {
+      "run": "runtime14",
+      "cold": false,
+      "checks": 40,
+      "report": {
+        "cold": false,
+        "reactor_cooling_fixture": "Tanks supplied externally and output drained each tick; not a complete Survival plant",
+        "reactor_peak_heat": 57240,
+        "steam_produced": 9840,
+        "shredder_sugar": 5,
+        "foreign_claim_marker_survived": true,
+        "foreign_claim_pig_survived": true,
+        "large_blast": {
+          "radius": 120,
+          "ticks": 981,
+          "elapsed_seconds": 48.564342661,
+          "tick_event_p50_ms": 17.676917,
+          "tick_event_p95_ms": 91.186627,
+          "tick_event_max_ms": 190.737019
+        },
+        "fallout_changed_control_cells": 9,
+        "passed": true,
+        "error": "",
+        "cases": [
+          {
+            "name": "Owned disposable root",
+            "passed": true
+          },
+          {
+            "name": "Original Mekanism digital miner recipe retained",
+            "passed": true
+          },
+          {
+            "name": "Real assembled NTM machines",
+            "passed": true
+          },
+          {
+            "name": "Fuel consumption under actual reactor ticks",
+            "passed": true
+          },
+          {
+            "name": "Reactor heats and produces steam without meltdown",
+            "passed": true
+          },
+          {
+            "name": "Shredder consumes input and power",
+            "passed": true
+          },
+          {
+            "name": "Real shredder recipe output",
+            "passed": true
+          },
+          {
+            "name": "Radiation simulation remains enabled",
+            "passed": true
+          },
+          {
+            "name": "Stopped reactor no longer burns fuel and cools",
+            "passed": true
+          },
+          {
+            "name": "Real foreign OPAC claim at blast centre",
+            "passed": true
+          },
+          {
+            "name": "Effective OPAC explosion protection enabled",
+            "passed": true
+          },
+          {
+            "name": "Controlled blast spawned for budget 50",
+            "passed": true
+          },
+          {
+            "name": "Blast actually changes terrain",
+            "passed": true
+          },
+          {
+            "name": "Protected terrain survives actual threaded blast",
+            "passed": true
+          },
+          {
+            "name": "Protected chest and inventory survive actual blast",
+            "passed": true
+          },
+          {
+            "name": "Protected creature survives nuclear damage and ignition",
+            "passed": true
+          },
+          {
+            "name": "Unprotected creature still takes nuclear damage through open air",
+            "passed": true
+          },
+          {
+            "name": "Controlled blast spawned for budget 8",
+            "passed": true
+          },
+          {
+            "name": "Blast actually changes terrain",
+            "passed": true
+          },
+          {
+            "name": "Protected terrain survives actual threaded blast",
+            "passed": true
+          },
+          {
+            "name": "Protected chest and inventory survive actual blast",
+            "passed": true
+          },
+          {
+            "name": "Protected creature survives nuclear damage and ignition",
+            "passed": true
+          },
+          {
+            "name": "Unprotected creature still takes nuclear damage through open air",
+            "passed": true
+          },
+          {
+            "name": "Disposable claim removed for unclaimed terrain control",
+            "passed": true
+          },
+          {
+            "name": "Unclaimed terrain retains nuclear destruction",
+            "passed": true
+          },
+          {
+            "name": "Disposable claim restored for cold persistence",
+            "passed": true
+          },
+          {
+            "name": "Default Little Boy radius-120 computation spawned",
+            "passed": true
+          },
+          {
+            "name": "Radius-120 job actually carves unclaimed terrain",
+            "passed": true
+          },
+          {
+            "name": "Actual fallout job spawned",
+            "passed": true
+          },
+          {
+            "name": "All nuclear/fallout worker references released",
+            "passed": true
+          },
+          {
+            "name": "Fallout preserves protected grass -1,-1",
+            "passed": true
+          },
+          {
+            "name": "Fallout preserves protected grass -1,0",
+            "passed": true
+          },
+          {
+            "name": "Fallout preserves protected grass -1,1",
+            "passed": true
+          },
+          {
+            "name": "Fallout preserves protected grass 0,-1",
+            "passed": true
+          },
+          {
+            "name": "Fallout preserves protected grass 0,0",
+            "passed": true
+          },
+          {
+            "name": "Fallout preserves protected grass 0,1",
+            "passed": true
+          },
+          {
+            "name": "Fallout preserves protected grass 1,-1",
+            "passed": true
+          },
+          {
+            "name": "Fallout preserves protected grass 1,0",
+            "passed": true
+          },
+          {
+            "name": "Fallout preserves protected grass 1,1",
+            "passed": true
+          },
+          {
+            "name": "Fallout still changes unclaimed terrain",
+            "passed": true
+          }
+        ],
+        "blast_samples": [
+          {
+            "budget_ms": 50,
+            "ticks": 22,
+            "removed_stone": 2842,
+            "tick_event_p50_ms": 59.948278,
+            "tick_event_p95_ms": 85.348683,
+            "tick_event_max_ms": 459.585348,
+            "tick_event_ms": [
+              459.585348,
+              39.352851,
+              85.348683,
+              72.007768,
+              23.84582,
+              23.548067,
+              68.055302,
+              40.207233,
+              81.704776,
+              69.005397,
+              27.71788,
+              24.535496,
+              61.077504,
+              23.659301,
+              23.13204,
+              61.17984,
+              27.069399,
+              77.045066,
+              65.668695,
+              27.668803,
+              39.40694,
+              59.948278
+            ]
+          },
+          {
+            "budget_ms": 8,
+            "ticks": 19,
+            "removed_stone": 2889,
+            "tick_event_p50_ms": 21.817188,
+            "tick_event_p95_ms": 60.596553,
+            "tick_event_max_ms": 60.596553,
+            "tick_event_ms": [
+              43.300064,
+              13.674053,
+              11.174967,
+              11.483147,
+              11.429324,
+              59.637828,
+              13.190647,
+              14.781896,
+              59.703295,
+              23.552491,
+              28.387692,
+              44.968796,
+              25.287147,
+              21.817188,
+              57.000911,
+              21.531043,
+              18.757676,
+              60.596553,
+              17.150608
+            ]
+          }
+        ]
+      },
+      "artifact_provenance": "warm report validated before cold start; exact same-container artifacts verified after cold stop"
+    },
+    "dedicated_cold": {
+      "run": "runtime14",
+      "cold": true,
+      "checks": 6,
+      "report": {
+        "cold": true,
+        "passed": true,
+        "error": "",
+        "cases": [
+          {
+            "name": "Owned disposable root",
+            "passed": true
+          },
+          {
+            "name": "Original Mekanism digital miner recipe retained",
+            "passed": true
+          },
+          {
+            "name": "Cold machine block entities",
+            "passed": true
+          },
+          {
+            "name": "Cold fuel wear and stopped reactor",
+            "passed": true
+          },
+          {
+            "name": "Cold radiation field retained",
+            "passed": true
+          },
+          {
+            "name": "Cold disposable claim retained",
+            "passed": true
+          }
+        ],
+        "blast_samples": []
+      },
+      "artifact_provenance": "exact runtime receipt"
+    },
+    "sable_world_claims": {
+      "run": "sable4",
+      "cold": false,
+      "checks": 18,
+      "report": {
+        "protected_crater_inventory": true,
+        "exposed_crater_inventory": false,
+        "protected_fallout_grass": true,
+        "exposed_fallout_grass": false,
+        "protected_horizontal_velocity": 0.0,
+        "exposed_horizontal_velocity": -32.29487991333008,
+        "passed": true,
+        "cases": [
+          {
+            "name": "Owned disposable root",
+            "passed": true
+          },
+          {
+            "name": "Protected physical chunk outside Sable storage plots",
+            "passed": true
+          },
+          {
+            "name": "Actual Sable build assembled 130,4",
+            "passed": true
+          },
+          {
+            "name": "Actual Sable build assembled 114,4",
+            "passed": true
+          },
+          {
+            "name": "Both relocated inventories exist before nuclear pass",
+            "passed": true
+          },
+          {
+            "name": "Unclaimed Sable build retains nuclear destruction",
+            "passed": true
+          },
+          {
+            "name": "Claimed Sable inventory survives nuclear pass",
+            "passed": true
+          },
+          {
+            "name": "Actual Sable build assembled 130,12",
+            "passed": true
+          },
+          {
+            "name": "Actual Sable build assembled 114,12",
+            "passed": true
+          },
+          {
+            "name": "Fresh Sable fallout grass controls",
+            "passed": true
+          },
+          {
+            "name": "Unclaimed Sable fallout control transforms",
+            "passed": true
+          },
+          {
+            "name": "Claimed Sable grass survives fallout",
+            "passed": true
+          },
+          {
+            "name": "Claimed Sable inventory retained after fallout",
+            "passed": true
+          },
+          {
+            "name": "Actual Sable build assembled 130,8",
+            "passed": true
+          },
+          {
+            "name": "Actual Sable build assembled 114,8",
+            "passed": true
+          },
+          {
+            "name": "Both real rigid body handles ready",
+            "passed": true
+          },
+          {
+            "name": "Claimed Sable build does not receive nuclear impulse",
+            "passed": true
+          },
+          {
+            "name": "Unclaimed Sable build receives real nuclear impulse",
+            "passed": true
+          }
+        ]
+      },
+      "artifact_provenance": "exact runtime receipt"
+    },
+    "native_dedicated_tcp": {
+      "dedicated": {
+        "run": "network5",
+        "cold": false,
+        "checks": 6,
+        "report": {
+          "cases": [
+            {
+              "name": "Owned dedicated world",
+              "passed": true
+            },
+            {
+              "name": "One synthetic player login",
+              "passed": true
+            },
+            {
+              "name": "Actual dedicated NTM block entities",
+              "passed": true
+            },
+            {
+              "name": "Two actual NTM menus opened through dedicated TCP connection",
+              "passed": true
+            },
+            {
+              "name": "Network inventory clicks returned original fuel",
+              "passed": true
+            },
+            {
+              "name": "Dedicated shredder really processed input and energy",
+              "passed": true
+            }
+          ],
+          "real_network_menu_types": "[com.hbm.inventory.container.MenuReactorZirnox, com.hbm.inventory.container.MenuMachineShredder]",
+          "sugar": 6,
+          "passed": true,
+          "synthetic_name": "NtmProbe"
+        },
+        "artifact_provenance": "exact runtime receipt"
+      },
+      "native": {
+        "connection_type": "NEOFORGE",
+        "reactor_screen": "com.hbm.client.gui.ScreenReactorZirnox",
+        "shredder_screen": "com.hbm.client.gui.ScreenMachineShredder",
+        "passed": true,
+        "dedicated_tcp": true,
+        "heap_max": 7516192768,
+        "dh_loaded": true,
+        "cases": [
+          {
+            "name": "Owned native network profile",
+            "passed": true
+          },
+          {
+            "name": "Only owned loopback SSH tunnel",
+            "passed": true
+          },
+          {
+            "name": "Actual remote dedicated TCP connection",
+            "passed": true
+          },
+          {
+            "name": "Actual NeoForge configuration handshake",
+            "passed": true
+          },
+          {
+            "name": "Dedicated NTM chunk and block entity decoded",
+            "passed": true
+          },
+          {
+            "name": "Dedicated reactor menu decoded and rendered",
+            "passed": true
+          },
+          {
+            "name": "Server fuel inventory synced to client",
+            "passed": true
+          },
+          {
+            "name": "Fuel pickup acknowledged over TCP",
+            "passed": true
+          },
+          {
+            "name": "Fuel return acknowledged over TCP",
+            "passed": true
+          },
+          {
+            "name": "Dedicated shredder menu decoded and rendered",
+            "passed": true
+          },
+          {
+            "name": "Real dedicated recipe output synced to menu",
+            "passed": true
+          }
+        ]
+      },
+      "guard": {
+        "owned_pid": 3384,
+        "minimum_available_bytes": {
+          "physical": 9091567616,
+          "commit": 15687041024
+        },
+        "killed_owned_fixture": false,
+        "owner_applications_closed": false,
+        "explicit_owned_fixture_stop": false
+      },
+      "tunnel": {
+        "local": "127.0.0.1:26749",
+        "remote": "container-loopback:25565",
+        "container": "erezcraft-ntm-20261105-network5",
+        "tcp_and_udp": true,
+        "namespace_relay": true,
+        "public_port_opened": false,
+        "tcp_connections": 2,
+        "udp_sent": 10,
+        "udp_received": 9,
+        "owned_ssh_pids": [
+          21160,
+          20240,
+          27484
+        ],
+        "errors": []
+      },
+      "common_test_fixture_sha256": "37f5a080f37a722174c8330c731e1f6d2615e13f858aecb624c6862b99bbedd4",
+      "owner_credentials_used": false
+    },
+    "paired_blasts": {
+      "run": "stress9",
+      "cold": false,
+      "checks": 16,
+      "report": {
+        "chunks_in_flight": 8,
+        "started_at": "2026-11-06T03:14:44.085506448Z",
+        "heap_max": 8589934592,
+        "available_processors": 3,
+        "garbage_collectors": "[ZGC Minor Cycles, ZGC Minor Pauses, ZGC Major Cycles, ZGC Major Pauses]",
+        "radiation_and_fallout_enabled": true,
+        "cases": [
+          {
+            "name": "Owned disposable root",
+            "passed": true
+          },
+          {
+            "name": "Explicit stress case",
+            "passed": true
+          },
+          {
+            "name": "Candidate explosion configuration loaded from TOML",
+            "passed": true
+          },
+          {
+            "name": "Foreign protected chunk at first epicentre",
+            "passed": true
+          },
+          {
+            "name": "Real living dosimeter with no seeded radiation",
+            "passed": true
+          },
+          {
+            "name": "Actual nuclear computation spawned 0 radius 120",
+            "passed": true
+          },
+          {
+            "name": "Actual nuclear computation spawned 1 radius 120",
+            "passed": true
+          },
+          {
+            "name": "Fallout starts publishing before mass chunk retention",
+            "passed": true
+          },
+          {
+            "name": "One actual fallout job observed per completed nuclear computation",
+            "passed": true
+          },
+          {
+            "name": "Every observed fallout job completes all pending chunks without worker failure",
+            "passed": true
+          },
+          {
+            "name": "Every observed fallout job completes all pending chunks without worker failure",
+            "passed": true
+          },
+          {
+            "name": "First unclaimed terrain marker destroyed",
+            "passed": true
+          },
+          {
+            "name": "Second unclaimed terrain marker destroyed",
+            "passed": true
+          },
+          {
+            "name": "Protected inventory survives complete workload",
+            "passed": true
+          },
+          {
+            "name": "Original MK5 radiation produces actual living dose; ambient radiation and contamination remain enabled",
+            "passed": true
+          },
+          {
+            "name": "All worker references released after quiet interval",
+            "passed": true
+          }
+        ],
+        "slow_ticks": [
+          {
+            "ended_at": "2026-11-06T03:14:49.102524253Z",
+            "duration_ms": 1374.436832,
+            "elapsed_seconds": 1.432926849,
+            "heap_used": 3600809984
+          },
+          {
+            "ended_at": "2026-11-06T03:14:50.439196405Z",
+            "duration_ms": 1331.337388,
+            "elapsed_seconds": 2.769626942,
+            "heap_used": 1900019712
+          },
+          {
+            "ended_at": "2026-11-06T03:14:51.089529684Z",
+            "duration_ms": 494.009791,
+            "elapsed_seconds": 3.419936596,
+            "heap_used": 1818230784
+          },
+          {
+            "ended_at": "2026-11-06T03:14:51.419627103Z",
+            "duration_ms": 329.142774,
+            "elapsed_seconds": 3.750032736,
+            "heap_used": 1858076672
+          },
+          {
+            "ended_at": "2026-11-06T03:16:18.356875213Z",
+            "duration_ms": 1062.824881,
+            "elapsed_seconds": 83.521704899,
+            "heap_used": 3569352704
+          },
+          {
+            "ended_at": "2026-11-06T03:16:32.016721760Z",
+            "duration_ms": 523.123733,
+            "elapsed_seconds": 97.181440731,
+            "heap_used": 4857004032
+          }
+        ],
+        "mode": "paired",
+        "elapsed_seconds": 266.613127974,
+        "peak_heap_bytes": 7270825984,
+        "nukes_alive": 0,
+        "fallout_alive": 0,
+        "worker_refs": 0,
+        "origin_radiation": 0.20521304762080583,
+        "peak_origin_radiation": 0.20521304762080583,
+        "radiation_half_life_seconds": 120.0,
+        "radiation_enabled_from_data": true,
+        "peak_observed_nuclear_dose": 2500.0,
+        "contamination_enabled_from_data": true,
+        "fallout_progress": [],
+        "tick_samples": 5333,
+        "tick_event_p50_ms": 15.118585,
+        "tick_event_p95_ms": 73.222648,
+        "tick_event_max_ms": 1374.436832,
+        "first_fallout_publication_tickets": 16,
+        "completed_fallout_jobs": 2,
+        "completed_fallout_chunks": 2348,
+        "passed": true
+      },
+      "artifact_provenance": "exact runtime receipt",
+      "guard": {
+        "owned_fixture": "erezcraft-ntm-20261105-stress9",
+        "checks": 23,
+        "minimum_available_bytes": 7450890240,
+        "stopped_owned_fixture": false,
+        "reason": null,
+        "production_stopped": false
+      }
+    },
+    "radius500_full": {
+      "run": "tsarfull5",
+      "cold": false,
+      "checks": 13,
+      "report": {
+        "chunks_in_flight": 8,
+        "started_at": "2026-11-05T22:46:48.435276124Z",
+        "heap_max": 8589934592,
+        "available_processors": 3,
+        "garbage_collectors": "[ZGC Minor Cycles, ZGC Minor Pauses, ZGC Major Cycles, ZGC Major Pauses]",
+        "radiation_and_fallout_enabled": true,
+        "cases": [
+          {
+            "name": "Owned disposable root",
+            "passed": true
+          },
+          {
+            "name": "Explicit stress case",
+            "passed": true
+          },
+          {
+            "name": "Candidate explosion configuration loaded from TOML",
+            "passed": true
+          },
+          {
+            "name": "Foreign protected chunk at first epicentre",
+            "passed": true
+          },
+          {
+            "name": "Real living dosimeter with no seeded radiation",
+            "passed": true
+          },
+          {
+            "name": "Actual nuclear computation spawned 0 radius 500",
+            "passed": true
+          },
+          {
+            "name": "Fallout starts publishing before mass chunk retention",
+            "passed": true
+          },
+          {
+            "name": "One actual fallout job observed per completed nuclear computation",
+            "passed": true
+          },
+          {
+            "name": "Every observed fallout job completes all pending chunks without worker failure",
+            "passed": true
+          },
+          {
+            "name": "First unclaimed terrain marker destroyed",
+            "passed": true
+          },
+          {
+            "name": "Protected inventory survives complete workload",
+            "passed": true
+          },
+          {
+            "name": "Original MK5 radiation produces actual living dose; ambient radiation and contamination remain enabled",
+            "passed": true
+          },
+          {
+            "name": "All worker references released after quiet interval",
+            "passed": true
+          }
+        ],
+        "slow_ticks": [
+          {
+            "ended_at": "2026-11-05T22:46:48.753367653Z",
+            "duration_ms": 287.282462,
+            "elapsed_seconds": 0.319522364,
+            "heap_used": 5450498048
+          },
+          {
+            "ended_at": "2026-11-05T22:47:01.382831223Z",
+            "duration_ms": 405.813327,
+            "elapsed_seconds": 12.947683786,
+            "heap_used": 2573205504
+          },
+          {
+            "ended_at": "2026-11-05T22:55:01.190802936Z",
+            "duration_ms": 413.758044,
+            "elapsed_seconds": 442.575819452,
+            "heap_used": 4896849920
+          },
+          {
+            "ended_at": "2026-11-05T22:55:03.400470297Z",
+            "duration_ms": 1905.739284,
+            "elapsed_seconds": 444.785361535,
+            "heap_used": 6660554752
+          },
+          {
+            "ended_at": "2026-11-05T22:55:03.693248138Z",
+            "duration_ms": 282.998971,
+            "elapsed_seconds": 445.078153191,
+            "heap_used": 6899630080
+          },
+          {
+            "ended_at": "2026-11-05T22:55:04.601400750Z",
+            "duration_ms": 304.50418,
+            "elapsed_seconds": 445.986301787,
+            "heap_used": 7742685184
+          },
+          {
+            "ended_at": "2026-11-05T22:55:05.014912802Z",
+            "duration_ms": 412.912345,
+            "elapsed_seconds": 446.399807152,
+            "heap_used": 6717177856
+          },
+          {
+            "ended_at": "2026-11-05T22:55:05.455951627Z",
+            "duration_ms": 434.84459,
+            "elapsed_seconds": 446.840927963,
+            "heap_used": 3988783104
+          },
+          {
+            "ended_at": "2026-11-05T22:55:05.803333603Z",
+            "duration_ms": 346.706194,
+            "elapsed_seconds": 447.188241992,
+            "heap_used": 4154458112
+          },
+          {
+            "ended_at": "2026-11-05T22:55:06.116878579Z",
+            "duration_ms": 313.27369,
+            "elapsed_seconds": 447.501796562,
+            "heap_used": 4399824896
+          },
+          {
+            "ended_at": "2026-11-05T22:55:06.522506607Z",
+            "duration_ms": 405.335965,
+            "elapsed_seconds": 447.90740471,
+            "heap_used": 4661968896
+          },
+          {
+            "ended_at": "2026-11-05T23:08:58.810040776Z",
+            "duration_ms": 775.289912,
+            "elapsed_seconds": 1197.756217937,
+            "heap_used": 5848956928
+          },
+          {
+            "ended_at": "2026-11-05T23:10:44.997832780Z",
+            "duration_ms": 511.170288,
+            "elapsed_seconds": 1293.191229704,
+            "heap_used": 7526678528
+          },
+          {
+            "ended_at": "2026-11-05T23:11:13.474457958Z",
+            "duration_ms": 491.693005,
+            "elapsed_seconds": 1318.082344094,
+            "heap_used": 6666846208
+          },
+          {
+            "ended_at": "2026-11-05T23:11:53.027872265Z",
+            "duration_ms": 263.959058,
+            "elapsed_seconds": 1354.052360811,
+            "heap_used": 4999610368
+          },
+          {
+            "ended_at": "2026-11-05T23:11:55.014181352Z",
+            "duration_ms": 548.284774,
+            "elapsed_seconds": 1356.038621862,
+            "heap_used": 6203375616
+          },
+          {
+            "ended_at": "2026-11-05T23:12:00.884843405Z",
+            "duration_ms": 588.87568,
+            "elapsed_seconds": 1361.909334847,
+            "heap_used": 6272581632
+          },
+          {
+            "ended_at": "2026-11-05T23:13:08.133180684Z",
+            "duration_ms": 301.877956,
+            "elapsed_seconds": 1421.989990972,
+            "heap_used": 7065305088
+          },
+          {
+            "ended_at": "2026-11-05T23:13:48.122324892Z",
+            "duration_ms": 811.956312,
+            "elapsed_seconds": 1458.392054488,
+            "heap_used": 6274678784
+          },
+          {
+            "ended_at": "2026-11-05T23:14:31.276612199Z",
+            "duration_ms": 980.454436,
+            "elapsed_seconds": 1497.960515092,
+            "heap_used": 5549064192
+          },
+          {
+            "ended_at": "2026-11-05T23:15:14.601559387Z",
+            "duration_ms": 1094.661104,
+            "elapsed_seconds": 1537.70467018,
+            "heap_used": 5291114496
+          },
+          {
+            "ended_at": "2026-11-05T23:15:56.047059345Z",
+            "duration_ms": 333.950968,
+            "elapsed_seconds": 1571.980609071,
+            "heap_used": 7136608256
+          },
+          {
+            "ended_at": "2026-11-05T23:15:58.891595318Z",
+            "duration_ms": 645.142866,
+            "elapsed_seconds": 1574.825195207,
+            "heap_used": 5723127808
+          },
+          {
+            "ended_at": "2026-11-05T23:15:59.751477510Z",
+            "duration_ms": 683.631047,
+            "elapsed_seconds": 1575.685010534,
+            "heap_used": 6310330368
+          },
+          {
+            "ended_at": "2026-11-05T23:16:17.353888891Z",
+            "duration_ms": 706.260931,
+            "elapsed_seconds": 1593.287457817,
+            "heap_used": 6463422464
+          },
+          {
+            "ended_at": "2026-11-05T23:16:48.956338122Z",
+            "duration_ms": 262.402425,
+            "elapsed_seconds": 1621.303972168,
+            "heap_used": 6220152832
+          },
+          {
+            "ended_at": "2026-11-05T23:16:57.876294957Z",
+            "duration_ms": 906.457821,
+            "elapsed_seconds": 1630.223941865,
+            "heap_used": 4825546752
+          },
+          {
+            "ended_at": "2026-11-05T23:16:58.620363730Z",
+            "duration_ms": 550.348397,
+            "elapsed_seconds": 1630.96795631,
+            "heap_used": 5419040768
+          },
+          {
+            "ended_at": "2026-11-05T23:17:00.650977362Z",
+            "duration_ms": 664.44416,
+            "elapsed_seconds": 1632.998573265,
+            "heap_used": 6851395584
+          },
+          {
+            "ended_at": "2026-11-05T23:17:15.077628171Z",
+            "duration_ms": 710.882138,
+            "elapsed_seconds": 1643.843281192,
+            "heap_used": 6501171200
+          },
+          {
+            "ended_at": "2026-11-05T23:18:26.986081642Z",
+            "duration_ms": 350.294789,
+            "elapsed_seconds": 1708.582607941,
+            "heap_used": 4370464768
+          },
+          {
+            "ended_at": "2026-11-05T23:19:37.911027408Z",
+            "duration_ms": 510.179943,
+            "elapsed_seconds": 1772.340249235,
+            "heap_used": 6295650304
+          },
+          {
+            "ended_at": "2026-11-05T23:19:42.346175108Z",
+            "duration_ms": 395.336533,
+            "elapsed_seconds": 1776.775406674,
+            "heap_used": 5425332224
+          },
+          {
+            "ended_at": "2026-11-05T23:20:07.073217645Z",
+            "duration_ms": 936.811232,
+            "elapsed_seconds": 1797.918114947,
+            "heap_used": 5129633792
+          },
+          {
+            "ended_at": "2026-11-05T23:20:46.322820332Z",
+            "duration_ms": 491.101705,
+            "elapsed_seconds": 1833.584082806,
+            "heap_used": 5622464512
+          },
+          {
+            "ended_at": "2026-11-05T23:21:07.120480231Z",
+            "duration_ms": 742.214621,
+            "elapsed_seconds": 1854.381704936,
+            "heap_used": 7186939904
+          },
+          {
+            "ended_at": "2026-11-05T23:21:29.015608595Z",
+            "duration_ms": 591.138093,
+            "elapsed_seconds": 1872.690624685,
+            "heap_used": 6945767424
+          },
+          {
+            "ended_at": "2026-11-05T23:21:35.618153015Z",
+            "duration_ms": 313.126714,
+            "elapsed_seconds": 1879.294474293,
+            "heap_used": 6494879744
+          },
+          {
+            "ended_at": "2026-11-05T23:23:22.072928182Z",
+            "duration_ms": 370.158659,
+            "elapsed_seconds": 1974.997012212,
+            "heap_used": 6775898112
+          },
+          {
+            "ended_at": "2026-11-05T23:25:39.152195882Z",
+            "duration_ms": 757.780916,
+            "elapsed_seconds": 2097.737892634,
+            "heap_used": 5171576832
+          },
+          {
+            "ended_at": "2026-11-05T23:25:43.423873602Z",
+            "duration_ms": 600.771142,
+            "elapsed_seconds": 2102.009495722,
+            "heap_used": 7637827584
+          },
+          {
+            "ended_at": "2026-11-05T23:26:26.208553345Z",
+            "duration_ms": 580.782162,
+            "elapsed_seconds": 2141.210813546,
+            "heap_used": 7375683584
+          },
+          {
+            "ended_at": "2026-11-05T23:27:09.338523781Z",
+            "duration_ms": 326.939716,
+            "elapsed_seconds": 2180.756996943,
+            "heap_used": 7216300032
+          },
+          {
+            "ended_at": "2026-11-05T23:28:33.964238304Z",
+            "duration_ms": 682.53079,
+            "elapsed_seconds": 2254.628196578,
+            "heap_used": 5760876544
+          },
+          {
+            "ended_at": "2026-11-05T23:28:50.345307546Z",
+            "duration_ms": 298.410711,
+            "elapsed_seconds": 2271.00918836,
+            "heap_used": 6358564864
+          },
+          {
+            "ended_at": "2026-11-05T23:29:06.588380587Z",
+            "duration_ms": 486.97448,
+            "elapsed_seconds": 2283.668592155,
+            "heap_used": 6102712320
+          },
+          {
+            "ended_at": "2026-11-05T23:29:15.532744628Z",
+            "duration_ms": 396.023326,
+            "elapsed_seconds": 2292.612953813,
+            "heap_used": 4334813184
+          },
+          {
+            "ended_at": "2026-11-05T23:29:33.717548208Z",
+            "duration_ms": 716.027014,
+            "elapsed_seconds": 2310.79775616,
+            "heap_used": 6857687040
+          },
+          {
+            "ended_at": "2026-11-05T23:29:40.304118111Z",
+            "duration_ms": 620.942864,
+            "elapsed_seconds": 2313.800975647,
+            "heap_used": 5140119552
+          },
+          {
+            "ended_at": "2026-11-05T23:29:52.928607135Z",
+            "duration_ms": 595.227085,
+            "elapsed_seconds": 2326.425455852,
+            "heap_used": 6769606656
+          },
+          {
+            "ended_at": "2026-11-05T23:29:54.905456390Z",
+            "duration_ms": 772.20572,
+            "elapsed_seconds": 2328.402314503,
+            "heap_used": 4657774592
+          },
+          {
+            "ended_at": "2026-11-05T23:30:01.255624678Z",
+            "duration_ms": 522.460599,
+            "elapsed_seconds": 2334.752484245,
+            "heap_used": 5909774336
+          },
+          {
+            "ended_at": "2026-11-05T23:30:18.435370339Z",
+            "duration_ms": 558.803197,
+            "elapsed_seconds": 2348.347403003,
+            "heap_used": 6031409152
+          },
+          {
+            "ended_at": "2026-11-05T23:30:25.675292512Z",
+            "duration_ms": 257.254246,
+            "elapsed_seconds": 2355.587302713,
+            "heap_used": 7486832640
+          },
+          {
+            "ended_at": "2026-11-05T23:30:26.725190864Z",
+            "duration_ms": 357.155792,
+            "elapsed_seconds": 2356.637243941,
+            "heap_used": 5144313856
+          },
+          {
+            "ended_at": "2026-11-05T23:30:29.392964626Z",
+            "duration_ms": 574.945796,
+            "elapsed_seconds": 2359.304984556,
+            "heap_used": 7184842752
+          },
+          {
+            "ended_at": "2026-11-05T23:31:11.224933399Z",
+            "duration_ms": 619.469625,
+            "elapsed_seconds": 2397.551780643,
+            "heap_used": 7241465856
+          },
+          {
+            "ended_at": "2026-11-05T23:31:12.031919696Z",
+            "duration_ms": 802.625649,
+            "elapsed_seconds": 2398.35877098,
+            "heap_used": 7367294976
+          },
+          {
+            "ended_at": "2026-11-05T23:31:16.900156432Z",
+            "duration_ms": 724.713165,
+            "elapsed_seconds": 2403.226989357,
+            "heap_used": 7191134208
+          },
+          {
+            "ended_at": "2026-11-05T23:31:22.354842490Z",
+            "duration_ms": 401.59768,
+            "elapsed_seconds": 2408.681686439,
+            "heap_used": 7161774080
+          },
+          {
+            "ended_at": "2026-11-05T23:31:36.447705373Z",
+            "duration_ms": 611.304776,
+            "elapsed_seconds": 2419.191329047,
+            "heap_used": 7218397184
+          },
+          {
+            "ended_at": "2026-11-05T23:32:31.382644971Z",
+            "duration_ms": 811.907968,
+            "elapsed_seconds": 2470.5419759,
+            "heap_used": 5897191424
+          },
+          {
+            "ended_at": "2026-11-05T23:32:44.136360303Z",
+            "duration_ms": 580.361076,
+            "elapsed_seconds": 2479.710459933,
+            "heap_used": 5263851520
+          },
+          {
+            "ended_at": "2026-11-05T23:33:30.279788285Z",
+            "duration_ms": 639.748974,
+            "elapsed_seconds": 2522.269834014,
+            "heap_used": 4909432832
+          },
+          {
+            "ended_at": "2026-11-05T23:34:00.852131397Z",
+            "duration_ms": 320.602809,
+            "elapsed_seconds": 2549.258615075,
+            "heap_used": 5314183168
+          },
+          {
+            "ended_at": "2026-11-05T23:34:37.192224103Z",
+            "duration_ms": 418.738174,
+            "elapsed_seconds": 2582.013890409,
+            "heap_used": 4454350848
+          },
+          {
+            "ended_at": "2026-11-05T23:34:45.552411325Z",
+            "duration_ms": 593.983266,
+            "elapsed_seconds": 2590.374071362,
+            "heap_used": 6102712320
+          },
+          {
+            "ended_at": "2026-11-05T23:34:49.247930530Z",
+            "duration_ms": 489.508841,
+            "elapsed_seconds": 2594.069584823,
+            "heap_used": 4972347392
+          },
+          {
+            "ended_at": "2026-11-05T23:35:03.959736638Z",
+            "duration_ms": 714.982776,
+            "elapsed_seconds": 2605.195064499,
+            "heap_used": 5339348992
+          },
+          {
+            "ended_at": "2026-11-05T23:35:33.754716036Z",
+            "duration_ms": 495.393497,
+            "elapsed_seconds": 2634.990038072,
+            "heap_used": 5750390784
+          },
+          {
+            "ended_at": "2026-11-05T23:35:40.744589751Z",
+            "duration_ms": 513.981539,
+            "elapsed_seconds": 2638.395309041,
+            "heap_used": 7841251328
+          },
+          {
+            "ended_at": "2026-11-05T23:36:18.119206795Z",
+            "duration_ms": 1155.3959,
+            "elapsed_seconds": 2672.186659811,
+            "heap_used": 4246732800
+          },
+          {
+            "ended_at": "2026-11-05T23:36:30.977285691Z",
+            "duration_ms": 663.463638,
+            "elapsed_seconds": 2685.043570816,
+            "heap_used": 5383389184
+          },
+          {
+            "ended_at": "2026-11-05T23:36:44.131299301Z",
+            "duration_ms": 1207.543712,
+            "elapsed_seconds": 2698.197573015,
+            "heap_used": 5742002176
+          },
+          {
+            "ended_at": "2026-11-05T23:37:35.055736310Z",
+            "duration_ms": 376.261468,
+            "elapsed_seconds": 2741.956358044,
+            "heap_used": 5226102784
+          },
+          {
+            "ended_at": "2026-11-05T23:38:15.619332262Z",
+            "duration_ms": 842.131671,
+            "elapsed_seconds": 2778.935594592,
+            "heap_used": 7197425664
+          },
+          {
+            "ended_at": "2026-11-05T23:38:18.312014870Z",
+            "duration_ms": 848.032771,
+            "elapsed_seconds": 2781.6282499,
+            "heap_used": 5712642048
+          },
+          {
+            "ended_at": "2026-11-05T23:38:25.814272659Z",
+            "duration_ms": 800.45581,
+            "elapsed_seconds": 2789.130453737,
+            "heap_used": 7463763968
+          },
+          {
+            "ended_at": "2026-11-05T23:39:13.148214441Z",
+            "duration_ms": 514.924013,
+            "elapsed_seconds": 2829.296108812,
+            "heap_used": 5039456256
+          },
+          {
+            "ended_at": "2026-11-05T23:39:16.061411468Z",
+            "duration_ms": 1119.400267,
+            "elapsed_seconds": 2832.209290522,
+            "heap_used": 5031067648
+          }
+        ],
+        "mode": "tsarfull",
+        "elapsed_seconds": 3237.984037229,
+        "peak_heap_bytes": 8180989952,
+        "nukes_alive": 0,
+        "fallout_alive": 0,
+        "worker_refs": 0,
+        "origin_radiation": 0.0,
+        "peak_origin_radiation": 0.0,
+        "radiation_half_life_seconds": 120.0,
+        "radiation_enabled_from_data": true,
+        "peak_observed_nuclear_dose": 2500.0,
+        "contamination_enabled_from_data": true,
+        "fallout_progress": [],
+        "tick_samples": 64720,
+        "tick_event_p50_ms": 17.501761,
+        "tick_event_p95_ms": 68.423348,
+        "tick_event_max_ms": 1905.739284,
+        "first_fallout_publication_tickets": 30,
+        "completed_fallout_jobs": 1,
+        "completed_fallout_chunks": 19476,
+        "passed": true
+      },
+      "artifact_provenance": "exact runtime receipt",
+      "progress_trace": {
+        "not_reconstructed": true,
+        "reason": "Windows observer session interrupted; final runtime asserts each actual rain removed with pending0 and failureNull",
+        "completed_chunks_directly_asserted": 19476
+      },
+      "recovered_final_evidence": {
+        "passed": true,
+        "source": "Read-only final container state, immutable artifacts and production log coverage",
+        "fixture_state": {
+          "Status": "exited",
+          "ExitCode": 0,
+          "OOMKilled": false,
+          "StartedAt": "2026-11-05T22:45:06.413880833Z",
+          "FinishedAt": "2026-11-05T23:46:54.513339514Z"
+        },
+        "completed_fallout_chunks": 19476,
+        "completed_fallout_jobs": 1,
+        "worker_refs": 0,
+        "peak_observed_nuclear_dose": 2500.0,
+        "report_sha256": "6c6f80b45d3ab5ca17f3cb1c4ec3e78bae38287d7cd0382c6a030c0dc17b76d2",
+        "fixture_sha256": "11f1ab4e218b140dd7ca3f37be9ea9e4e7b457d78017631393bedd9ffc3521db",
+        "production_jars_unchanged": true,
+        "production_running_since": "2026-11-02T16:09:19.047859691Z",
+        "production_not_restarted_during_fixture": true,
+        "missing_observer_receipts": true,
+        "continuous_minimum_host_memory_not_recovered": true,
+        "progress_trace_not_reconstructed": true
+      },
+      "corrected_production_log_coverage": {
+        "passed": true,
+        "timezone": "+05 +0500",
+        "interval_start_utc": "2026-11-05T22:45:06.413880+00:00",
+        "interval_finish_utc": "2026-11-05T23:46:54.513339+00:00",
+        "production_log_lines_in_interval": 631,
+        "production_player_joins_during_interval": 0,
+        "logs": {
+          "2026-11-06-1.log.gz": {
+            "sha256": "80bf3f2cf5c76320a3d158015d5784cab375578339fdbd246c09d440f56d5959",
+            "covered_lines": 631
+          }
+        },
+        "supersedes_prior_utc_log_interpretation": true,
+        "other_original_recovered_facts_unchanged": true
+      }
+    },
+    "exact_math": {
+      "fma_pc": {
+        "passed": true,
+        "bit_identical_cases": 12203375,
+        "hardware_fma": true
+      },
+      "fma_host": {
+        "passed": true,
+        "bit_identical_cases": 64375,
+        "hardware_fma": false
+      },
+      "decay_pc": {
+        "passed": true,
+        "arrays": 100000,
+        "bit_identical_elements": 3642800,
+        "mask_comparisons": 400000
+      },
+      "decay_host": {
+        "passed": true,
+        "arrays": 100000,
+        "bit_identical_elements": 3642800,
+        "mask_comparisons": 400000
+      }
+    },
+    "v6_preserved": true,
+    "launcher_memory_policy": {
+      "core_tests": 71,
+      "core_failed": 0,
+      "svelte_errors": 0,
+      "svelte_warnings": 0,
+      "lock_changes": [
+        [
+          "erezcraft-core",
+          "0.4.11",
+          "0.4.12"
+        ],
+        [
+          "erezcraft-launcher",
+          "0.4.11",
+          "0.4.12"
+        ]
+      ],
+      "passed": true,
+      "fleet_warm_passed": true,
+      "fleet_cold_passed": true,
+      "production_config": "config/launcher.downloads.json",
+      "version": "0.4.12",
+      "sequence": 13,
+      "sha256": "1e5865e7faf3b922979401d74b9818de3f5097fbece945ed518d5f0ecb2fdb33",
+      "bytes": 24362496
+    },
+    "owner_options_preserved": {
+      "options_sha256": "028cf9cde46953ea14db59a907c5b1a185bf8cbc171dc268d009bd83416db8bd",
+      "sound_keys": 11,
+      "unchanged": true,
+      "read_only": true
+    }
+  },
+  "open": [
+    "Capacity with 10 real players is not measured",
+    "Natural Survival and complete NTM production chains, every specialty weapon and reactor meltdown are not exhaustively tested",
+    "Large explosions remain expensive; measured tick percentiles and maximums are reported without a 20 TPS guarantee",
+    "Native macOS has not been tested for this release",
+    "First-use Colorwheel OIT shader compilation can stall a frame: R16 maximum3020ms; profiled R18 first625ms and repeat220ms. Nuclear effects are not guaranteed stall-free.",
+    "Claims do not grant radiation immunity: the protected living dosimeter received2500RAD from MK5. Controlled entity blast/fire tests used statFacNoRad; do not describe OPAC coverage as universal protection against all NTM hazards.",
+    "Windows observer interruption lost the full5 continuous memory minimum and fine progress trace. Final PASS is from actual completed-job assertions, clean Docker exit/noOOM and production log coverage; missing telemetry was not reconstructed."
+  ]
+}

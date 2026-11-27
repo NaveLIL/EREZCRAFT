@@ -1,0 +1,2080 @@
+{
+  "release": "erez-expedition-port-0.1.0",
+  "date": "2026-11-22",
+  "artifact_sha256": "6c7dbc538cb514c2a0050a540790260b1b78e461a4e7c5582dd25f5339a33a29",
+  "dedicated": {
+    "warm": {
+      "unloaded_site_refused_without_loading": true,
+      "fixture_forced_chunks": 28,
+      "build_admin_and_survey_guard": true,
+      "occupied_chest_preserved": true,
+      "actual_platform_and_terminal_built": true,
+      "same_active_me_grid_iron_visible": 19,
+      "ordinary_status_and_signal": true,
+      "single_survival_repairs_and_no_boat_refusal": true,
+      "unauthorized_ship_refused": true,
+      "moored_real_skat_fuel_debit": 1,
+      "skat_uuid": "86da1d60-92a6-409e-9f5f-dda085e6f547",
+      "checkpoint_remaining": 100,
+      "batch_initial_ticks": 200,
+      "passed": true,
+      "ticks": 176
+    },
+    "cold": {
+      "resumed_exact_remaining": 100,
+      "original_skat_uuid": "86da1d60-92a6-409e-9f5f-dda085e6f547",
+      "vanilla_copper_taken": 24,
+      "named_vanilla_assays_taken": 8,
+      "deposits_duplicate_and_unread_stock_refused": true,
+      "active_north_me_terminal_after_cold": true,
+      "guarded_fixture_only_reset_for_exact_native_jar": true,
+      "passed": true,
+      "ticks": 101
+    }
+  },
+  "client_alpha55": {
+    "server_module_absent_from_client": true,
+    "distant_horizons_loaded": true,
+    "dedicated_tcp": true,
+    "passed": true,
+    "steps": [
+      {
+        "id": "offshore-wide",
+        "kind": "view",
+        "file": "expedition-01-offshore-wide.png",
+        "at": [
+          253,
+          65,
+          1321
+        ]
+      },
+      {
+        "id": "offshore-east-gangway",
+        "kind": "view",
+        "file": "expedition-02-offshore-berth.png",
+        "at": [
+          235,
+          52,
+          1300
+        ]
+      },
+      {
+        "id": "walkway-to-console",
+        "kind": "view",
+        "file": "expedition-03-offshore-console.png",
+        "at": [
+          206.5,
+          40,
+          1289.5
+        ]
+      },
+      {
+        "id": "initial-redstone_block",
+        "kind": "expect",
+        "inventory": [
+          {
+            "item": "minecraft:redstone_block",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "id": "initial-copper_block",
+        "kind": "expect",
+        "inventory": [
+          {
+            "item": "minecraft:copper_block",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "id": "initial-coal",
+        "kind": "expect",
+        "inventory": [
+          {
+            "item": "minecraft:coal",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "id": "use-redstone_block",
+        "kind": "click",
+        "at": [
+          205,
+          40,
+          1289
+        ]
+      },
+      {
+        "id": "one-used-redstone_block",
+        "kind": "expect",
+        "inventory": [
+          {
+            "item": "minecraft:redstone_block",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "use-copper_block",
+        "kind": "click",
+        "at": [
+          205,
+          40,
+          1289
+        ]
+      },
+      {
+        "id": "one-used-copper_block",
+        "kind": "expect",
+        "inventory": [
+          {
+            "item": "minecraft:copper_block",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "use-coal",
+        "kind": "click",
+        "at": [
+          205,
+          40,
+          1289
+        ]
+      },
+      {
+        "id": "one-used-coal",
+        "kind": "expect",
+        "inventory": [
+          {
+            "item": "minecraft:coal",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "capture-active-flow",
+        "kind": "shot",
+        "file": "expedition-04-offshore-running.png"
+      },
+      {
+        "id": "await-extraction",
+        "kind": "expect",
+        "blocks": [
+          {
+            "at": [
+              207,
+              47,
+              1272
+            ],
+            "block": "minecraft:redstone_lamp"
+          },
+          {
+            "at": [
+              210,
+              56,
+              1269
+            ],
+            "block": "minecraft:redstone_lamp"
+          },
+          {
+            "at": [
+              213,
+              41,
+              1269
+            ],
+            "block": "minecraft:redstone_lamp"
+          },
+          {
+            "at": [
+              203,
+              41,
+              1288
+            ],
+            "block": "minecraft:redstone_lamp"
+          }
+        ]
+      },
+      {
+        "id": "walkway-to-collection",
+        "kind": "view",
+        "at": [
+          206.5,
+          40,
+          1284.5
+        ]
+      },
+      {
+        "id": "open-production-batch",
+        "kind": "click",
+        "at": [
+          205,
+          40,
+          1284
+        ]
+      },
+      {
+        "id": "read-production-batch",
+        "kind": "shot",
+        "file": "expedition-05-real-batch.png",
+        "slots": [
+          {
+            "slot": 0,
+            "item": "minecraft:raw_copper",
+            "count": 24
+          },
+          {
+            "slot": 1,
+            "item": "minecraft:raw_gold",
+            "count": 8,
+            "name": "Проба рудного пласта"
+          }
+        ]
+      },
+      {
+        "id": "take-raw_copper",
+        "kind": "take"
+      },
+      {
+        "id": "take-raw_gold",
+        "kind": "take"
+      },
+      {
+        "id": "inventory-after-real-take",
+        "kind": "expect",
+        "inventory": [
+          {
+            "item": "minecraft:raw_copper",
+            "count": 24
+          },
+          {
+            "item": "minecraft:raw_gold",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "id": "close-production-menu",
+        "kind": "close"
+      },
+      {
+        "id": "upper-terminal-wide",
+        "kind": "view",
+        "file": "expedition-06-upper-terminal.png",
+        "at": [
+          59,
+          173,
+          -18
+        ]
+      },
+      {
+        "id": "upper-terminal-vault",
+        "kind": "view",
+        "file": "expedition-07-upper-vault.png",
+        "at": [
+          14.5,
+          152,
+          31.5
+        ]
+      },
+      {
+        "id": "upper-metro-landing",
+        "kind": "view",
+        "file": "expedition-08-upper-metro.png",
+        "at": [
+          22.5,
+          147.3,
+          46.5
+        ]
+      },
+      {
+        "id": "walkway-to-ae",
+        "kind": "view",
+        "at": [
+          8.5,
+          146,
+          31.5
+        ]
+      },
+      {
+        "id": "open-public-ae",
+        "kind": "click",
+        "at": [
+          8,
+          146,
+          33
+        ]
+      },
+      {
+        "id": "verify-ae-screen",
+        "kind": "shot",
+        "file": "expedition-09-ae-terminal.png",
+        "screen": "appeng.client.gui.me.common.MEStorageScreen"
+      }
+    ],
+    "tcp_sessions": 2,
+    "resume_reason": "Test tunnel socket inherited a five-second idle timeout",
+    "same_inventory_after_reconnect": {
+      "id": "same-stock-after-reconnect",
+      "kind": "expect",
+      "inventory": [
+        {
+          "item": "minecraft:raw_copper",
+          "count": 24
+        },
+        {
+          "item": "minecraft:raw_gold",
+          "count": 8
+        }
+      ]
+    }
+  },
+  "create_and_freight": {
+    "original_skat_uuid": "0ebc70c9-dfa6-4e88-badf-bf1852c5a524",
+    "original_train_uuid": "1dbdc599-4e9a-4fee-a475-600cb9035292",
+    "previous_freight_fixture_passed": true,
+    "historical_fixture_upper_lever_restored_at_canonical_position": true,
+    "historical_fixture_lava_moved_to_sealed_north_cell": true,
+    "fixture_natural_cells_cleared": 0,
+    "real_heat_generator_energy_per_tick": 5,
+    "isolated_me_test_demand": 0.0,
+    "old_and_new_terminal_share_active_grid": true,
+    "original_me_active_with_restored_upper_control": true,
+    "ordinary_cargo_menu_copper_inserted": 24,
+    "ordinary_cargo_menu_named_gold_inserted": 8,
+    "new_north_me_read_and_extracted_raw_copper": 24,
+    "new_north_me_read_and_extracted_named_gold": 8,
+    "new_north_me_inserted_named_return_coal": 16,
+    "real_upper_freight_lever_clicked": true,
+    "same_original_skat_hold_received_named_coal": 16,
+    "real_create_train_moved_both_directions": true,
+    "original_freight_controls_tracks_and_me_preserved": true,
+    "no_sailing_or_mining_claimed_by_bridge_probe": true,
+    "passed": true,
+    "ticks": 1472
+  },
+  "production": {
+    "healthy": true,
+    "bridge_running": true,
+    "server_jars": 96,
+    "kept_server_jars": 95,
+    "sha256": "6c7dbc538cb514c2a0050a540790260b1b78e461a4e7c5582dd25f5339a33a29",
+    "build_status": "platform=complete terminal=complete me=waiting\n",
+    "gameplay_status": "«Якорь» · Питание отключено. Нужен редстоуновый блок.\n",
+    "saved": true,
+    "placed": {
+      "dimension": "interstice:islands_v6",
+      "anchors": {
+        "platform": [
+          192,
+          35,
+          1280
+        ],
+        "terminal": [
+          -4,
+          146,
+          26
+        ]
+      },
+      "sites": {
+        "platform": {
+          "saved_chunks": [
+            [
+              10,
+              78
+            ],
+            [
+              10,
+              79
+            ],
+            [
+              10,
+              80
+            ],
+            [
+              10,
+              81
+            ],
+            [
+              11,
+              76
+            ],
+            [
+              11,
+              77
+            ],
+            [
+              11,
+              78
+            ],
+            [
+              11,
+              79
+            ],
+            [
+              11,
+              80
+            ],
+            [
+              11,
+              81
+            ],
+            [
+              12,
+              76
+            ],
+            [
+              12,
+              77
+            ],
+            [
+              12,
+              78
+            ],
+            [
+              12,
+              79
+            ],
+            [
+              12,
+              80
+            ],
+            [
+              12,
+              81
+            ],
+            [
+              13,
+              76
+            ],
+            [
+              13,
+              77
+            ],
+            [
+              13,
+              78
+            ],
+            [
+              13,
+              79
+            ],
+            [
+              13,
+              80
+            ],
+            [
+              13,
+              81
+            ],
+            [
+              13,
+              82
+            ],
+            [
+              14,
+              76
+            ],
+            [
+              14,
+              77
+            ],
+            [
+              14,
+              78
+            ],
+            [
+              14,
+              79
+            ],
+            [
+              14,
+              80
+            ],
+            [
+              14,
+              81
+            ],
+            [
+              14,
+              82
+            ],
+            [
+              15,
+              77
+            ],
+            [
+              15,
+              78
+            ],
+            [
+              15,
+              79
+            ],
+            [
+              15,
+              80
+            ],
+            [
+              15,
+              81
+            ],
+            [
+              15,
+              82
+            ]
+          ],
+          "checked_blocks": 102455,
+          "claimed_chunks": [],
+          "live_markers": {
+            "restore": [
+              205,
+              40,
+              1289,
+              "minecraft:lever"
+            ],
+            "collection": [
+              205,
+              40,
+              1284,
+              "minecraft:lever"
+            ],
+            "tower_lamp": [
+              207,
+              47,
+              1272,
+              "minecraft:redstone_lamp"
+            ],
+            "berth_sign": [
+              212,
+              40,
+              1294,
+              "minecraft:spruce_sign"
+            ]
+          },
+          "persisted": true,
+          "report": "platform=complete terminal=none me=waiting\n"
+        },
+        "terminal": {
+          "saved_chunks": [
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              2
+            ],
+            [
+              -1,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "checked_blocks": 26328,
+          "claimed_chunks": [],
+          "restored_return_control": {
+            "lever": [
+              11,
+              146,
+              19
+            ],
+            "sealed_heat_source": [
+              10,
+              146,
+              17
+            ],
+            "prior_source_sealed": true
+          },
+          "live_markers": {
+            "new_cable_terminal": [
+              8,
+              146,
+              33,
+              "ae2:cable_bus"
+            ],
+            "return_lever": [
+              11,
+              146,
+              19,
+              "minecraft:lever[face=floor]"
+            ],
+            "sealed_heat_source": [
+              10,
+              146,
+              17,
+              "minecraft:lava[level=0]"
+            ],
+            "active_me": "platform=complete terminal=complete me=online\n"
+          },
+          "persisted": true,
+          "report": "platform=complete terminal=complete me=online\n"
+        }
+      },
+      "commands": {
+        "platform": "Expedition build queued: platform\n",
+        "terminal": "Expedition build queued: terminal\n"
+      },
+      "build_status": "platform=complete terminal=complete me=waiting\n",
+      "temporary_tickets_released": true,
+      "saved": true,
+      "healthy": true,
+      "bridge_running": true
+    },
+    "status_endpoints": {
+      "lan": {
+        "valid": true,
+        "version": "1.21.1"
+      },
+      "public_game": {
+        "valid": true,
+        "version": "1.21.1"
+      }
+    }
+  },
+  "exact_production_placement_survey": {
+    "lower": {
+      "cells": 5033,
+      "volume": [
+        [
+          168,
+          35,
+          1262
+        ],
+        [
+          215,
+          61,
+          1299
+        ]
+      ],
+      "obstacles": {},
+      "first": [],
+      "claimed_chunks": [],
+      "missing_chunks": []
+    },
+    "upper": {
+      "cells": 5290,
+      "volume": [
+        [
+          -4,
+          137,
+          24
+        ],
+        [
+          31,
+          171,
+          51
+        ]
+      ],
+      "obstacles": {},
+      "first": [],
+      "claimed_chunks": [],
+      "missing_chunks": []
+    },
+    "cable": {
+      "cells": 21,
+      "volume": [
+        [
+          8,
+          146,
+          18
+        ],
+        [
+          8,
+          149,
+          33
+        ]
+      ],
+      "obstacles": {},
+      "first": [],
+      "claimed_chunks": [],
+      "missing_chunks": []
+    },
+    "shipping_sha": "6c7dbc538cb514c2a0050a540790260b1b78e461a4e7c5582dd25f5339a33a29"
+  },
+  "prior_freight_return_control": {
+    "before": {
+      "dock_lever": "minecraft:lever",
+      "dock_lever_support": "minecraft:polished_deepslate",
+      "factory_lever": "minecraft:polished_deepslate",
+      "factory_lever_support": "minecraft:polished_deepslate",
+      "crane_floor": "minecraft:waxed_cut_copper",
+      "existing_me": "ae2:cable_bus",
+      "heat_generator": "mekanismgenerators:heat_generator",
+      "original_lava": "minecraft:lava",
+      "north_source": "minecraft:air",
+      "north_floor": "minecraft:polished_deepslate",
+      "north_seal": "minecraft:air",
+      "west_seal": "minecraft:air",
+      "east_seal": "minecraft:polished_deepslate",
+      "lid": "minecraft:air"
+    },
+    "after": {
+      "dock_lever": "minecraft:lever",
+      "dock_lever_support": "minecraft:polished_deepslate",
+      "factory_lever": "minecraft:lever",
+      "factory_lever_support": "minecraft:polished_deepslate",
+      "crane_floor": "minecraft:waxed_cut_copper",
+      "existing_me": "ae2:cable_bus",
+      "heat_generator": "mekanismgenerators:heat_generator",
+      "original_lava": "minecraft:polished_deepslate",
+      "north_source": "minecraft:lava",
+      "north_floor": "minecraft:polished_deepslate",
+      "north_seal": "minecraft:polished_deepslate",
+      "west_seal": "minecraft:polished_deepslate",
+      "east_seal": "minecraft:polished_deepslate",
+      "lid": "minecraft:polished_deepslate"
+    }
+  },
+  "course_survey": {
+    "routed": true,
+    "options": [
+      {
+        "cruise_x": 192,
+        "waypoints": [
+          [
+            22,
+            5
+          ],
+          [
+            22,
+            -28
+          ],
+          [
+            52,
+            -28
+          ],
+          [
+            52,
+            48
+          ],
+          [
+            192,
+            48
+          ],
+          [
+            192,
+            1192
+          ],
+          [
+            223,
+            1192
+          ],
+          [
+            223,
+            1281
+          ]
+        ],
+        "segment_width": 15,
+        "min_air_y": 35,
+        "max_air_y": 44,
+        "near_turn_radius": 25,
+        "far_turn_radius": 25,
+        "legs": [
+          {
+            "rect": [
+              15,
+              -28,
+              29,
+              5
+            ],
+            "columns": 510,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 6,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              22,
+              -35,
+              52,
+              -21
+            ],
+            "columns": 465,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 6,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              45,
+              -28,
+              59,
+              48
+            ],
+            "columns": 1155,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 12,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              52,
+              41,
+              192,
+              55
+            ],
+            "columns": 2115,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 20,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              185,
+              48,
+              199,
+              1192
+            ],
+            "columns": 17175,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 144,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              192,
+              1185,
+              223,
+              1199
+            ],
+            "columns": 480,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 2,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              216,
+              1192,
+              230,
+              1281
+            ],
+            "columns": 1350,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 14,
+            "opac_overlap": []
+          }
+        ],
+        "near_turns": [
+          {
+            "rect": [
+              -3,
+              -53,
+              47,
+              -3
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 16,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              27,
+              -53,
+              77,
+              -3
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 16,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              27,
+              23,
+              77,
+              73
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 16,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              167,
+              23,
+              217,
+              73
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 16,
+            "opac_overlap": []
+          }
+        ],
+        "far_turns": [
+          {
+            "rect": [
+              167,
+              1167,
+              217,
+              1217
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 20,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              198,
+              1167,
+              248,
+              1217
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 20,
+            "opac_overlap": []
+          }
+        ]
+      },
+      {
+        "cruise_x": 200,
+        "waypoints": [
+          [
+            22,
+            5
+          ],
+          [
+            22,
+            -28
+          ],
+          [
+            52,
+            -28
+          ],
+          [
+            52,
+            48
+          ],
+          [
+            200,
+            48
+          ],
+          [
+            200,
+            1192
+          ],
+          [
+            223,
+            1192
+          ],
+          [
+            223,
+            1281
+          ]
+        ],
+        "segment_width": 15,
+        "min_air_y": 35,
+        "max_air_y": 44,
+        "near_turn_radius": 25,
+        "far_turn_radius": 25,
+        "legs": [
+          {
+            "rect": [
+              15,
+              -28,
+              29,
+              5
+            ],
+            "columns": 510,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 6,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              22,
+              -35,
+              52,
+              -21
+            ],
+            "columns": 465,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 6,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              45,
+              -28,
+              59,
+              48
+            ],
+            "columns": 1155,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 12,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              52,
+              41,
+              200,
+              55
+            ],
+            "columns": 2235,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 20,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              193,
+              48,
+              207,
+              1192
+            ],
+            "columns": 17175,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 72,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              200,
+              1185,
+              223,
+              1199
+            ],
+            "columns": 360,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 2,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              216,
+              1192,
+              230,
+              1281
+            ],
+            "columns": 1350,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 14,
+            "opac_overlap": []
+          }
+        ],
+        "near_turns": [
+          {
+            "rect": [
+              -3,
+              -53,
+              47,
+              -3
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 16,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              27,
+              -53,
+              77,
+              -3
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 16,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              27,
+              23,
+              77,
+              73
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 16,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              175,
+              23,
+              225,
+              73
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 20,
+            "opac_overlap": []
+          }
+        ],
+        "far_turns": [
+          {
+            "rect": [
+              175,
+              1167,
+              225,
+              1217
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 25,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              198,
+              1167,
+              248,
+              1217
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 20,
+            "opac_overlap": []
+          }
+        ]
+      },
+      {
+        "cruise_x": 208,
+        "waypoints": [
+          [
+            22,
+            5
+          ],
+          [
+            22,
+            -28
+          ],
+          [
+            52,
+            -28
+          ],
+          [
+            52,
+            48
+          ],
+          [
+            208,
+            48
+          ],
+          [
+            208,
+            1192
+          ],
+          [
+            223,
+            1192
+          ],
+          [
+            223,
+            1281
+          ]
+        ],
+        "segment_width": 15,
+        "min_air_y": 35,
+        "max_air_y": 44,
+        "near_turn_radius": 25,
+        "far_turn_radius": 25,
+        "legs": [
+          {
+            "rect": [
+              15,
+              -28,
+              29,
+              5
+            ],
+            "columns": 510,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 6,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              22,
+              -35,
+              52,
+              -21
+            ],
+            "columns": 465,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 6,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              45,
+              -28,
+              59,
+              48
+            ],
+            "columns": 1155,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 12,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              52,
+              41,
+              208,
+              55
+            ],
+            "columns": 2355,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 22,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              201,
+              48,
+              215,
+              1192
+            ],
+            "columns": 17175,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 144,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              208,
+              1185,
+              223,
+              1199
+            ],
+            "columns": 240,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 1,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              216,
+              1192,
+              230,
+              1281
+            ],
+            "columns": 1350,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 14,
+            "opac_overlap": []
+          }
+        ],
+        "near_turns": [
+          {
+            "rect": [
+              -3,
+              -53,
+              47,
+              -3
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 16,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              27,
+              -53,
+              77,
+              -3
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 16,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              27,
+              23,
+              77,
+              73
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 16,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              183,
+              23,
+              233,
+              73
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 16,
+            "opac_overlap": []
+          }
+        ],
+        "far_turns": [
+          {
+            "rect": [
+              183,
+              1167,
+              233,
+              1217
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 20,
+            "opac_overlap": []
+          },
+          {
+            "rect": [
+              198,
+              1167,
+              248,
+              1217
+            ],
+            "columns": 2601,
+            "blocked": 0,
+            "first": [],
+            "missing_full_chunks": [],
+            "full_chunk_count": 20,
+            "opac_overlap": []
+          }
+        ]
+      }
+    ],
+    "cruise": [
+      {
+        "x": 192,
+        "proof": {
+          "rect": [
+            185,
+            96,
+            199,
+            1192
+          ],
+          "columns": 16455,
+          "blocked": 0,
+          "first": [],
+          "missing_full_chunks": [],
+          "full_chunk_count": 138,
+          "opac_overlap": []
+        }
+      },
+      {
+        "x": 200,
+        "proof": {
+          "rect": [
+            193,
+            96,
+            207,
+            1192
+          ],
+          "columns": 16455,
+          "blocked": 0,
+          "first": [],
+          "missing_full_chunks": [],
+          "full_chunk_count": 69,
+          "opac_overlap": []
+        }
+      },
+      {
+        "x": 208,
+        "proof": {
+          "rect": [
+            201,
+            96,
+            215,
+            1192
+          ],
+          "columns": 16455,
+          "blocked": 0,
+          "first": [],
+          "missing_full_chunks": [],
+          "full_chunk_count": 138,
+          "opac_overlap": []
+        }
+      },
+      {
+        "x": 184,
+        "proof": {
+          "rect": [
+            177,
+            96,
+            191,
+            1192
+          ],
+          "columns": 16455,
+          "blocked": 3,
+          "first": [
+            [
+              182,
+              964,
+              [
+                [
+                  34,
+                  "interstice:toxic_sand"
+                ]
+              ]
+            ],
+            [
+              183,
+              964,
+              [
+                [
+                  34,
+                  "interstice:toxic_sand"
+                ]
+              ]
+            ],
+            [
+              184,
+              964,
+              [
+                [
+                  34,
+                  "interstice:toxic_sand"
+                ]
+              ]
+            ]
+          ],
+          "missing_full_chunks": [],
+          "full_chunk_count": 69,
+          "opac_overlap": []
+        }
+      },
+      {
+        "x": 216,
+        "proof": {
+          "rect": [
+            209,
+            96,
+            223,
+            1192
+          ],
+          "columns": 16455,
+          "blocked": 0,
+          "first": [],
+          "missing_full_chunks": [],
+          "full_chunk_count": 69,
+          "opac_overlap": []
+        }
+      },
+      {
+        "x": 176,
+        "proof": {
+          "rect": [
+            169,
+            96,
+            183,
+            1192
+          ],
+          "columns": 16455,
+          "blocked": 15,
+          "first": [
+            [
+              169,
+              963,
+              [
+                [
+                  34,
+                  "interstice:toxic_sand"
+                ]
+              ]
+            ],
+            [
+              169,
+              964,
+              [
+                [
+                  34,
+                  "interstice:toxic_sand"
+                ]
+              ]
+            ],
+            [
+              182,
+              964,
+              [
+                [
+                  34,
+                  "interstice:toxic_sand"
+                ]
+              ]
+            ],
+            [
+              183,
+              964,
+              [
+                [
+                  34,
+                  "interstice:toxic_sand"
+                ]
+              ]
+            ],
+            [
+              169,
+              965,
+              [
+                [
+                  34,
+                  "interstice:toxic_sand"
+                ]
+              ]
+            ],
+            [
+              169,
+              966,
+              [
+                [
+                  34,
+                  "interstice:toxic_sand"
+                ]
+              ]
+            ],
+            [
+              170,
+              966,
+              [
+                [
+                  34,
+                  "interstice:toxic_sand"
+                ]
+              ]
+            ],
+            [
+              169,
+              967,
+              [
+                [
+                  34,
+                  "interstice:toxic_sand"
+                ]
+              ]
+            ]
+          ],
+          "missing_full_chunks": [],
+          "full_chunk_count": 138,
+          "opac_overlap": []
+        }
+      },
+      {
+        "x": 96,
+        "proof": {
+          "rect": [
+            89,
+            96,
+            103,
+            1192
+          ],
+          "columns": 16455,
+          "blocked": 0,
+          "first": [],
+          "missing_full_chunks": [],
+          "full_chunk_count": 138,
+          "opac_overlap": []
+        }
+      }
+    ],
+    "departure_lane": [
+      {
+        "z": -92,
+        "blocked": 0
+      },
+      {
+        "z": -88,
+        "blocked": 0
+      },
+      {
+        "z": -84,
+        "blocked": 0
+      },
+      {
+        "z": -80,
+        "blocked": 0
+      },
+      {
+        "z": -76,
+        "blocked": 0
+      },
+      {
+        "z": -72,
+        "blocked": 0
+      },
+      {
+        "z": -68,
+        "blocked": 0
+      },
+      {
+        "z": -64,
+        "blocked": 0
+      },
+      {
+        "z": -60,
+        "blocked": 0
+      },
+      {
+        "z": -56,
+        "blocked": 0
+      },
+      {
+        "z": -52,
+        "blocked": 0
+      },
+      {
+        "z": -48,
+        "blocked": 0
+      },
+      {
+        "z": -44,
+        "blocked": 0
+      },
+      {
+        "z": -40,
+        "blocked": 0
+      },
+      {
+        "z": -36,
+        "blocked": 0
+      },
+      {
+        "z": -32,
+        "blocked": 0
+      },
+      {
+        "z": -28,
+        "blocked": 0
+      },
+      {
+        "z": -24,
+        "blocked": 0
+      },
+      {
+        "z": -20,
+        "blocked": 0
+      },
+      {
+        "z": -16,
+        "blocked": 0
+      }
+    ],
+    "departure_turn": [
+      {
+        "z": -92,
+        "clear_radius": 20
+      },
+      {
+        "z": -88,
+        "clear_radius": 24
+      },
+      {
+        "z": -84,
+        "clear_radius": 27
+      },
+      {
+        "z": -80,
+        "clear_radius": 27
+      },
+      {
+        "z": -76,
+        "clear_radius": 27
+      },
+      {
+        "z": -72,
+        "clear_radius": 27
+      },
+      {
+        "z": -68,
+        "clear_radius": 27
+      },
+      {
+        "z": -64,
+        "clear_radius": 27
+      },
+      {
+        "z": -60,
+        "clear_radius": 27
+      },
+      {
+        "z": -56,
+        "clear_radius": 27
+      },
+      {
+        "z": -52,
+        "clear_radius": 27
+      },
+      {
+        "z": -48,
+        "clear_radius": 27
+      },
+      {
+        "z": -44,
+        "clear_radius": 27
+      },
+      {
+        "z": -40,
+        "clear_radius": 27
+      },
+      {
+        "z": -36,
+        "clear_radius": 27
+      },
+      {
+        "z": -32,
+        "clear_radius": 27
+      },
+      {
+        "z": -28,
+        "clear_radius": 27
+      },
+      {
+        "z": -24,
+        "clear_radius": 23
+      },
+      {
+        "z": -20,
+        "clear_radius": 19
+      },
+      {
+        "z": -16,
+        "clear_radius": 15
+      }
+    ],
+    "near_options": 28169,
+    "far_options": 288,
+    "final_berth_14": {
+      "rect": [
+        216,
+        1240,
+        229,
+        1281
+      ],
+      "columns": 588,
+      "blocked": 0,
+      "first": [],
+      "missing_full_chunks": [],
+      "full_chunk_count": 8,
+      "opac_overlap": []
+    }
+  },
+  "offshore_collision": {
+    "restoration panel": {
+      "path_lower_bound_m": 8.5,
+      "stands_at": [
+        14.25,
+        5.0,
+        9.75
+      ]
+    },
+    "collection hatch": {
+      "path_lower_bound_m": 13.5,
+      "stands_at": [
+        14.25,
+        5.0,
+        4.75
+      ]
+    },
+    "accommodation": {
+      "path_lower_bound_m": 44.5,
+      "stands_at": [
+        -13.75,
+        5.0,
+        10.75
+      ]
+    },
+    "forward bridge": {
+      "path_lower_bound_m": 28.5,
+      "stands_at": [
+        14.75,
+        12.0,
+        -9.75
+      ]
+    },
+    "gantry ladder foot": {
+      "path_lower_bound_m": 75.5,
+      "stands_at": [
+        -13.75,
+        5.0,
+        4.75
+      ]
+    },
+    "dock-side lower aisle": {
+      "path_lower_bound_m": 1.5,
+      "stands_at": [
+        22.25,
+        4.0,
+        8.75
+      ]
+    },
+    "Skat embarkation": {
+      "clear_jump_length_m": 1.25,
+      "from": [
+        23.75,
+        4.5,
+        8.25
+      ],
+      "to": [
+        25.0,
+        3.96,
+        8.25
+      ],
+      "nominal_pose": true
+    },
+    "visited_standing_positions": 5560,
+    "artifact_sha256": "6c7dbc538cb514c2a0050a540790260b1b78e461a4e7c5582dd25f5339a33a29",
+    "neighbor_shapes_applied": true
+  },
+  "terminal_collision": {
+    "artifact_sha256": "6c7dbc538cb514c2a0050a540790260b1b78e461a4e7c5582dd25f5339a33a29",
+    "neighbor_shapes_applied": true,
+    "routes": {
+      "NS-01 factory to entrance": {
+        "reachable": true,
+        "from": [
+          11.25,
+          146,
+          22.25
+        ],
+        "expected_at": [
+          14.25,
+          146,
+          27.25
+        ],
+        "standing_position": [
+          13.75,
+          146.0,
+          27.25
+        ],
+        "path_lower_bound_m": 7.5
+      },
+      "north connector to entrance": {
+        "reachable": true,
+        "from": [
+          14.25,
+          146,
+          24.25
+        ],
+        "expected_at": [
+          14.25,
+          146,
+          27.25
+        ],
+        "standing_position": [
+          14.25,
+          146.0,
+          26.75
+        ],
+        "path_lower_bound_m": 2.5
+      },
+      "ME front on north side": {
+        "reachable": true,
+        "from": [
+          14.25,
+          146,
+          27.25
+        ],
+        "expected_at": [
+          8.25,
+          146,
+          32.25
+        ],
+        "standing_position": [
+          8.25,
+          146.0,
+          31.75
+        ],
+        "path_lower_bound_m": 10.5
+      },
+      "west stair to balcony": {
+        "reachable": true,
+        "from": [
+          14.25,
+          146,
+          27.25
+        ],
+        "expected_at": [
+          -0.75,
+          151,
+          36.25
+        ],
+        "standing_position": [
+          -0.75,
+          151.0,
+          35.75
+        ],
+        "path_lower_bound_m": 27.5
+      },
+      "east stair to balcony": {
+        "reachable": true,
+        "from": [
+          14.25,
+          146,
+          27.25
+        ],
+        "expected_at": [
+          28.25,
+          151,
+          36.25
+        ],
+        "standing_position": [
+          28.25,
+          151.0,
+          35.75
+        ],
+        "path_lower_bound_m": 31.5
+      },
+      "end balcony crossover": {
+        "reachable": true,
+        "from": [
+          14.25,
+          146,
+          27.25
+        ],
+        "expected_at": [
+          14.25,
+          151,
+          48.25
+        ],
+        "standing_position": [
+          13.75,
+          151.0,
+          48.25
+        ],
+        "path_lower_bound_m": 54.5
+      },
+      "lower metro landing": {
+        "reachable": true,
+        "from": [
+          14.25,
+          146,
+          27.25
+        ],
+        "expected_at": [
+          10.25,
+          138,
+          46.25
+        ],
+        "standing_position": [
+          10.75,
+          138.0,
+          46.25
+        ],
+        "path_lower_bound_m": 37.5
+      }
+    }
+  },
+  "native_screenshots": [
+    ".verification/expedition-port/expedition-port-client-r1/screenshots/expedition-01-offshore-wide.png",
+    ".verification/expedition-port/expedition-port-client-r1/screenshots/expedition-02-offshore-berth.png",
+    ".verification/expedition-port/expedition-port-client-r1/screenshots/expedition-03-offshore-console.png",
+    ".verification/expedition-port/expedition-port-client-r1/screenshots/expedition-04-offshore-running.png",
+    ".verification/expedition-port/expedition-port-client-r1/screenshots/expedition-05-real-batch.png",
+    ".verification/expedition-port/expedition-port-client-r1/screenshots/expedition-06-upper-terminal.png",
+    ".verification/expedition-port/expedition-port-client-r1/screenshots/expedition-07-upper-vault.png",
+    ".verification/expedition-port/expedition-port-client-r1/screenshots/expedition-08-upper-metro.png",
+    ".verification/expedition-port/expedition-port-client-r1/screenshots/expedition-09-ae-terminal.png"
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "passed": true,
+  "sequence": 47,
+  "launcher": {
+    "passed": true,
+    "version": "0.4.12",
+    "sequence": 13,
+    "sha256": "1e5865e7faf3b922979401d74b9818de3f5097fbece945ed518d5f0ecb2fdb33",
+    "size": 24362496,
+    "ed25519_verified": true,
+    "https_bytes_verified": true,
+    "site_assets_verified": true,
+    "private_key_transferred": false
+  },
+  "launcher_auto_update": {
+    "passed": true,
+    "from": "0.4.11",
+    "to": "0.4.12",
+    "actual_https_download": true,
+    "actual_native_replacement": true,
+    "actual_ui_button_clicked": false,
+    "automatic_without_click": true,
+    "unicode_installation_directory": true,
+    "new_webview_acknowledged": true,
+    "credentials_read": false,
+    "game_started": false,
+    "synthetic_user_data_preserved": true
+  },
+  "publication": {
+    "promoted": true,
+    "sequence": 47,
+    "passed": true,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 117,
+    "client_jars": 98,
+    "unchanged_files": 108,
+    "core_sha256": "ed040b8829bf22e868eb6f2d12d8412b55803dabe5599ef421e81dc8d5a2b8be",
+    "compat_sha256": "a747dbf69e57ed3c72d00bce99ec996e0863c60732362c14617f0379c8bc8691",
+    "ntm_sha256": "13ca8d280c492993ab7b8918d5758312e019bbb4fadfb0b8028ab0c640da1891"
+  },
+  "delivery": {
+    "checked": 117,
+    "live_catalog_verified": true,
+    "old_core_quarantined": 1,
+    "old_sequence": 46,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "real_https_addons_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_ntm": 1,
+    "repaired_on_update": 9,
+    "repeat_repaired": 0,
+    "sequence": 47
+  },
+  "server": {
+    "passed": true,
+    "health": "healthy",
+    "errors": [],
+    "server_jars": 85,
+    "unchanged_previous_jars": 82,
+    "settings_auth_ops_preserved": true,
+    "jvm_policy_unchanged": true,
+    "old_vehicles_preserved": 0,
+    "players": 0,
+    "tps": "Overworld: 20.000 TPS (0.397 ms/tick)\ninterstice:islands_v2: 20.000 TPS (0.117 ms/tick)\ninterstice:fluid_lab: 20.000 TPS (0.081 ms/tick)\ninterstice:relief_lab: 20.000 TPS (0.071 ms/tick)\ninterstice:islands_tall: 20.000 TPS (0.065 ms/tick)\ninterstice:islands_v3: 20.000 TPS (0.071 ms/tick)\nThe Nether: 20.000 TPS (0.065 ms/tick)\ninterstice:chaotic_lab: 20.000 TPS (0.065 ms/tick)\ninterstice:islands: 20.000 TPS (0.059 ms/tick)\ninterstice:islands_v4: 20.000 TPS (0.055 ms/tick)\ninterstice:islands_v6: 20.000 TPS (0.056 ms/tick)\nThe End: 20.000 TPS (0.055 ms/tick)\ninterstice:islands_v5: 20.000 TPS (0.055 ms/tick)\nSpatial Storage: 20.000 TPS (0.057 ms/tick)\nOverall: 20.000 TPS (1.359 ms/tick)",
+    "worlds_replaced": false,
+    "backups_created": false,
+    "core_sha256": "ed040b8829bf22e868eb6f2d12d8412b55803dabe5599ef421e81dc8d5a2b8be",
+    "compat_sha256": "a747dbf69e57ed3c72d00bce99ec996e0863c60732362c14617f0379c8bc8691",
+    "bridge": {
+      "maxPlayers": 10,
+      "version": 1,
+      "core": "0.7.0-preview.156-vehicle-snapshots",
+      "pack": "0.1.0-alpha.47",
+      "minecraft": "1.21.1",
+      "players": []
+    },
+    "dh_loaded": true
+  },
+  "server_properties_header_proof": {
+    "passed": true,
+    "original_sha256": "89a4afd4991813b94fa3f5516ca2fccbe053491fb6bfadee1524ab1277e23f1f",
+    "current_sha256": "322bb7241d50451aafa3c37c5e598b8f92779241b9e65356c0d91e46e3a74359",
+    "original_header": "#Mon Nov 02 21:10:08 YEKT 2026",
+    "current_header": "#Fri Nov 06 08:31:33 YEKT 2026",
+    "all_other_bytes_identical": true,
+    "actual_file_edited": false,
+    "verification": "Exact original SHA-256 recovered by replacing only the generated timestamp header"
+  },
+  "corrected_production_log_coverage": {
+    "passed": true,
+    "timezone": "+05 +0500",
+    "interval_start_utc": "2026-11-05T22:45:06.413880+00:00",
+    "interval_finish_utc": "2026-11-05T23:46:54.513339+00:00",
+    "production_log_lines_in_interval": 631,
+    "production_player_joins_during_interval": 0,
+    "logs": {
+      "2026-11-06-1.log.gz": {
+        "sha256": "80bf3f2cf5c76320a3d158015d5784cab375578339fdbd246c09d440f56d5959",
+        "covered_lines": 631
+      }
+    },
+    "supersedes_prior_utc_log_interpretation": true,
+    "other_original_recovered_facts_unchanged": true
+  },
+  "core": {
+    "version": "0.7.0-preview.156-vehicle-snapshots",
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\ntm-r1\\interstice-0.7.0-preview.156-vehicle-snapshots-ed040b8829.jar",
+    "sha256": "ed040b8829bf22e868eb6f2d12d8412b55803dabe5599ef421e81dc8d5a2b8be",
+    "base_sha256": "618a6e678051a4c48129b52899ff641c7342d3f17730a137233632506e3f896a",
+    "changed_existing": [
+      "META-INF/neoforge.mods.toml",
+      "pro/erez/interstice/vehicle/EitanController.class",
+      "pro/erez/interstice/vehicle/HummerController.class"
+    ],
+    "preserved_entries": 6767,
+    "assets_data_models_worldgen_packets_unchanged": true,
+    "runtime_verified": true,
+    "production_changed": true
+  },
+  "compat": {
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\ntm-r1\\erez-ntm-compat-0.1.0-candidate.jar",
+    "sha256": "a747dbf69e57ed3c72d00bce99ec996e0863c60732362c14617f0379c8bc8691",
+    "fma_check": {
+      "passed": true,
+      "bit_identical_cases": 12203375,
+      "hardware_fma": true
+    },
+    "software_bench": {
+      "hardware_fma": false,
+      "operations": 98304,
+      "software_ms": 4.521901,
+      "jdk_ms": 290.8379,
+      "speedup": 64.31761774528013
+    },
+    "status": "published alpha47"
+  },
+  "ntm": {
+    "name": "ntm-decentralized-neoforge-1.21.1-1.0.0-beta.14.jar",
+    "file_id": 9434569,
+    "bytes": 66610014,
+    "sha256": "13ca8d280c492993ab7b8918d5758312e019bbb4fadfb0b8028ab0c640da1891",
+    "sha512": "851c78cd80aac52ea9f4f543f1ef2abf178194bd7f6118ffa8a6c7f466a5986ad7d0be020df77661d4f24e56597fcde8d8b05854d795c27dbef85ea38a74b785",
+    "url": "https://mediafilez.forgecdn.net/files/9434/569/ntm-decentralized-neoforge-1.21.1-1.0.0-beta.14.jar",
+    "source_commit": "cb1f3d28c3bc11629a3bd96d128bde4ba639603f",
+    "status": "unmodified upstream release published in alpha47"
+  },
+  "source_offers": [
+    {
+      "path": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\ntm-r1\\source-offers-release47-r2\\erez-ntm-compat-0.1.0-source-6d92fb15509fea60ff7aa085231b3f255e2fff3c43b679acf225ab06264bbd97.zip",
+      "sha256": "6d92fb15509fea60ff7aa085231b3f255e2fff3c43b679acf225ab06264bbd97",
+      "bytes": 30083,
+      "url": "https://files.erezcraft.com/sources/erez-ntm-compat-0.1.0-source-6d92fb15509fea60ff7aa085231b3f255e2fff3c43b679acf225ab06264bbd97.zip"
+    },
+    {
+      "path": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\ntm-r1\\source-offers-release47-r2\\ntm-de-beta14-cb1f3d28c3bc11629a3bd96d128bde4ba639603f-c2cfd58af00dcb87cc54ca66eaa00be19eeffbb7b0591d93be7cdfca8844e73e.zip",
+      "sha256": "c2cfd58af00dcb87cc54ca66eaa00be19eeffbb7b0591d93be7cdfca8844e73e",
+      "bytes": 64520828,
+      "url": "https://files.erezcraft.com/sources/ntm-de-beta14-cb1f3d28c3bc11629a3bd96d128bde4ba639603f-c2cfd58af00dcb87cc54ca66eaa00be19eeffbb7b0591d93be7cdfca8844e73e.zip"
+    }
+  ],
+  "open": [
+    "Capacity with 10 real players is not measured",
+    "Natural Survival and complete NTM production chains, every specialty weapon and reactor meltdown are not exhaustively tested",
+    "Large explosions remain expensive; measured tick percentiles and maximums are reported without a 20 TPS guarantee",
+    "Native macOS has not been tested for this release",
+    "First-use Colorwheel OIT shader compilation can stall a frame: R16 maximum3020ms; profiled R18 first625ms and repeat220ms. Nuclear effects are not guaranteed stall-free.",
+    "Claims do not grant radiation immunity: the protected living dosimeter received2500RAD from MK5. Controlled entity blast/fire tests used statFacNoRad; do not describe OPAC coverage as universal protection against all NTM hazards.",
+    "Windows observer interruption lost the full5 continuous memory minimum and fine progress trace. Final PASS is from actual completed-job assertions, clean Docker exit/noOOM and production log coverage; missing telemetry was not reconstructed."
+  ]
+}

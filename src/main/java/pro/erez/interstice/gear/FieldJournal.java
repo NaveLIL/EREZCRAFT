@@ -25,7 +25,8 @@ public final class FieldJournal extends Item {
             "trials/first_tools", "trials/silver_suit", "trials/return_home", "trials/stable_portal", "trials/tide_indicator",
             "trials/survive_tide", "trials/retort", "trials/clean_lining", "trials/clean_food", "trials/field_pack",
             "trials/surveyor", "trials/first_spider", "trials/all_spiders", "trials/vault_hunter", "trials/upper_ghast",
-            "trials/tide_phantom", "trials/riftsteel", "trials/riftsteel_tools", "trials/riftsteel_suit", "trials/master");
+            "trials/tide_phantom", "trials/riftsteel", "trials/riftsteel_tools", "trials/riftsteel_suit", "trials/master",
+            "trials/industrial_materials", "trials/industrial_coating", "trials/industrial_supply");
     public FieldJournal() { super(new Item.Properties().stacksTo(1)); }
     public static void register(IEventBus bus) { ITEMS.register(bus); }
     public static ItemStack create(ServerPlayer player) { var stack = new ItemStack(JOURNAL.get()); refresh(stack, player); return stack; }
@@ -34,6 +35,8 @@ public final class FieldJournal extends Item {
         long done = MILESTONES.stream().filter(id -> ExpeditionTrials.completed(player, id)).count();
         pages.add(Filterable.passThrough(Component.translatable("journal.interstice.overview", done, MILESTONES.size())));
         for (String key : List.of("arrival", "shelter", "silver", "portal", "chemistry", "equipment", "hunting", "steel", "armour", "completion"))
+            pages.add(Filterable.passThrough(Component.translatable("journal.interstice." + key)));
+        for (String key : List.of("industrial_start", "industrial_workshop", "industrial_supply", "industrial_safety"))
             pages.add(Filterable.passThrough(Component.translatable("journal.interstice." + key)));
         for (int start = 0; start < MILESTONES.size(); start += 5) {
             var page = Component.translatable("journal.interstice.checklist").append("\n\n");

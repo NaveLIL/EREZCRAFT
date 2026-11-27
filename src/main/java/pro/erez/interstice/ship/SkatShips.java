@@ -24,6 +24,8 @@ public final class SkatShips {
     public static final DeferredHolder<net.minecraft.world.entity.EntityType<?>,net.minecraft.world.entity.EntityType<SkatSeatEntity>> SEAT_ACTOR=ACTORS.register("skat_seat",()->net.minecraft.world.entity.EntityType.Builder.<SkatSeatEntity>of(SkatSeatEntity::new,net.minecraft.world.entity.MobCategory.MISC).sized(.5F,.5F).clientTrackingRange(10).updateInterval(1).build("skat_seat"));
     public static final DeferredHolder<Block,SkatBlock> PART=BLOCKS.register("skat_part",SkatBlock::new);
     public static final DeferredHolder<Block,SkatLampBlock> BOARDING=BLOCKS.register("skat_boarding",SkatLampBlock::new);
+    public static final DeferredHolder<Block,SkatBollardBlock> BOLLARD=BLOCKS.register("skat_bollard",SkatBollardBlock::new);
+    public static final DeferredHolder<Item,BlockItem> BOLLARD_ITEM=ITEMS.register("skat_bollard",()->new BlockItem(BOLLARD.get(),new Item.Properties()));
     public static final DeferredHolder<Block,SkatLampBlock> LAMP=BLOCKS.register("skat_lamp",SkatLampBlock::new);
     public static final DeferredHolder<Block,SkatContainerBlock> CARGO=BLOCKS.register("skat_cargo",()->new SkatContainerBlock(false));
     public static final DeferredHolder<Block,SkatContainerBlock> HELM=BLOCKS.register("skat_helm",()->new SkatContainerBlock(true));
@@ -38,6 +40,13 @@ public final class SkatShips {
     public static final DeferredHolder<BlockEntityType<?>,BlockEntityType<SkatEngineEntity>> ENGINE_ENTITY=ENTITIES.register("skat_engine",()->BlockEntityType.Builder.of(SkatEngineEntity::new,ENGINE.get()).build(null));
     public static void register(IEventBus bus){
         BLOCKS.register(bus);ITEMS.register(bus);ENTITIES.register(bus);ACTORS.register(bus);MENUS.register(bus);bus.addListener(SkatNetwork::register);
+        NeoForge.EVENT_BUS.addListener(SkatEscape::tick);
+        NeoForge.EVENT_BUS.addListener(SkatEscape::commands);
+        NeoForge.EVENT_BUS.addListener(SkatDock::commands);
+        NeoForge.EVENT_BUS.addListener(SkatDock::playerTick);
+        NeoForge.EVENT_BUS.addListener(SkatDock::logout);
+        NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST, SkatEmergency::useWinch);
+        NeoForge.EVENT_BUS.addListener(SkatEmergency::tick);
         bus.addListener((net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent e)->e.registerBlockEntity(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK,CARGO_ENTITY.get(),(entity,side)->new net.neoforged.neoforge.items.wrapper.InvWrapper(entity)));
         if(net.neoforged.fml.loading.FMLEnvironment.dist.isClient())pro.erez.interstice.client.SkatClient.register(bus);
     }
@@ -48,5 +57,16 @@ public final class SkatShips {
         if(s.hasProperty(com.simibubi.create.content.kinetics.base.DirectionalKineticBlock.FACING))s=s.setValue(com.simibubi.create.content.kinetics.base.DirectionalKineticBlock.FACING,net.minecraft.core.Direction.SOUTH);
         return s;
     }
+
+    static SkatHelmEntity helm(dev.ryanhcode.sable.sublevel.SubLevel body) {
+        if (body.isRemoved()) return null;
+        for (var chunk : body.getPlot().getLoadedChunks()) {
+            for (var entity : chunk.getChunk().getBlockEntities().values()) {
+                if (entity instanceof SkatHelmEntity helm && !helm.isRemoved()) return helm;
+            }
+        }
+        return null;
+    }
+
     private SkatShips(){}
 }

@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-24",
+  "release": "EREZ Vanish 0.1.0",
+  "installed": true,
+  "sha256": "0644e23900590345fa7b205b7b4fe6918764c75e351136c065baf39682a94580",
+  "client": "alpha.63",
+  "neoForge": "21.1.252",
+  "dedicated": {
+    "warmChecks": 34,
+    "coldChecks": 8,
+    "publicTcpStatus": {
+      "max": 20,
+      "online": 2,
+      "sample": [
+        {
+          "id": "00000000-0000-0000-0000-000000001e16",
+          "name": "VanishStaffQA"
+        },
+        {
+          "id": "00000000-0000-0000-0000-000000001e17",
+          "name": "VanishGuestQA"
+        }
+      ]
+    },
+    "scope": {
+      "voiceChatAndOpacLoaded": true,
+      "nativeVoiceUdp": false,
+      "nativeMapRendering": false
+    }
+  },
+  "production": {
+    "healthy": true,
+    "modCount": 103,
+    "priorModsVerified": 102,
+    "schematicsVerified": 73,
+    "heraclesFilesVerified": 138,
+    "playersAtRestart": 0,
+    "startedUtc": "2026-11-24T14:10:28.158382+00:00",
+    "bridgeRunning": true,
+    "protectedFilesVerified": 15,
+    "publicPings": 3,
+    "vanishCommandsRegistered": true
+  },
+  "evidence": {
+    "functional": "../../.verification/vanish-qa/run-z5pzr2e8/proof-combined.json",
+    "warm": "../../.verification/vanish-qa/run-z5pzr2e8/proof-warm.json",
+    "cold": "../../.verification/vanish-qa/run-z5pzr2e8/proof-cold.json",
+    "deploy": "../../.verification/vanish-release/deploy.json",
+    "public": "../../.verification/vanish-release/public.json"
+  }
+}

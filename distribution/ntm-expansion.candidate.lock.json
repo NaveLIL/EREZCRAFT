@@ -1,0 +1,71 @@
+{
+  "schema": 2,
+  "status": "published alpha.47 / sequence47",
+  "base_sequence": 46,
+  "sequence": 47,
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.252",
+  "java_major": 21,
+  "ntm": {
+    "name": "ntm-decentralized-neoforge-1.21.1-1.0.0-beta.14.jar",
+    "file_id": 9434569,
+    "bytes": 66610014,
+    "sha256": "13ca8d280c492993ab7b8918d5758312e019bbb4fadfb0b8028ab0c640da1891",
+    "sha512": "851c78cd80aac52ea9f4f543f1ef2abf178194bd7f6118ffa8a6c7f466a5986ad7d0be020df77661d4f24e56597fcde8d8b05854d795c27dbef85ea38a74b785",
+    "url": "https://mediafilez.forgecdn.net/files/9434/569/ntm-decentralized-neoforge-1.21.1-1.0.0-beta.14.jar",
+    "source_commit": "cb1f3d28c3bc11629a3bd96d128bde4ba639603f",
+    "status": "unmodified upstream release published in alpha47"
+  },
+  "compatibility_addon": {
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\ntm-r1\\erez-ntm-compat-0.1.0-candidate.jar",
+    "sha256": "a747dbf69e57ed3c72d00bce99ec996e0863c60732362c14617f0379c8bc8691",
+    "fma_check": {
+      "passed": true,
+      "bit_identical_cases": 12203375,
+      "hardware_fma": true
+    },
+    "software_bench": {
+      "hardware_fma": false,
+      "operations": 98304,
+      "software_ms": 4.521901,
+      "jdk_ms": 290.8379,
+      "speedup": 64.31761774528013
+    },
+    "status": "published alpha47"
+  },
+  "core": {
+    "version": "0.7.0-preview.156-vehicle-snapshots",
+    "jar": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\ntm-r1\\interstice-0.7.0-preview.156-vehicle-snapshots-ed040b8829.jar",
+    "sha256": "ed040b8829bf22e868eb6f2d12d8412b55803dabe5599ef421e81dc8d5a2b8be",
+    "base_sha256": "618a6e678051a4c48129b52899ff641c7342d3f17730a137233632506e3f896a",
+    "changed_existing": [
+      "META-INF/neoforge.mods.toml",
+      "pro/erez/interstice/vehicle/EitanController.class",
+      "pro/erez/interstice/vehicle/HummerController.class"
+    ],
+    "preserved_entries": 6767,
+    "assets_data_models_worldgen_packets_unchanged": true,
+    "runtime_verified": true,
+    "production_changed": true
+  },
+  "client_jars": 98,
+  "server_jars": 85,
+  "managed_files": 117,
+  "source_offers": [
+    {
+      "path": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\ntm-r1\\source-offers-release47-r2\\erez-ntm-compat-0.1.0-source-6d92fb15509fea60ff7aa085231b3f255e2fff3c43b679acf225ab06264bbd97.zip",
+      "sha256": "6d92fb15509fea60ff7aa085231b3f255e2fff3c43b679acf225ab06264bbd97",
+      "bytes": 30083,
+      "url": "https://files.erezcraft.com/sources/erez-ntm-compat-0.1.0-source-6d92fb15509fea60ff7aa085231b3f255e2fff3c43b679acf225ab06264bbd97.zip"
+    },
+    {
+      "path": "D:\\repos\\Minecraft\\EREZCRAFT\\.verification\\ntm-r1\\source-offers-release47-r2\\ntm-de-beta14-cb1f3d28c3bc11629a3bd96d128bde4ba639603f-c2cfd58af00dcb87cc54ca66eaa00be19eeffbb7b0591d93be7cdfca8844e73e.zip",
+      "sha256": "c2cfd58af00dcb87cc54ca66eaa00be19eeffbb7b0591d93be7cdfca8844e73e",
+      "bytes": 64520828,
+      "url": "https://files.erezcraft.com/sources/ntm-de-beta14-cb1f3d28c3bc11629a3bd96d128bde4ba639603f-c2cfd58af00dcb87cc54ca66eaa00be19eeffbb7b0591d93be7cdfca8844e73e.zip"
+    }
+  ],
+  "publish_allowed": true,
+  "acceptance": "docs/verification/NTM_ACCEPTANCE.json",
+  "release": "docs/verification/NTM_RELEASE.json"
+}

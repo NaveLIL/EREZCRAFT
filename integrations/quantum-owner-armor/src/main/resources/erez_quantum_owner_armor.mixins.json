@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "pro.erez.armor.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "NtmContaminationMixin",
+    "NtmPersonalDoseMixin",
+    "MekanismRadiationEntityMixin"
+  ],
+  "injectors": {"defaultRequire": 1}
+}

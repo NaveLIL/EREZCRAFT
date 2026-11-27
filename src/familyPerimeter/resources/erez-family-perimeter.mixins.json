@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "pro.erez.familyperimeter.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FamilyTurretTargetingMixin",
+    "FamilyTurretFireMixin",
+    "FamilyMaxwellModesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,2589 @@
+{
+  "scope": "Saved KeyMapping entries plus separately verified Couples/Emotecraft defaults. Not every internal widget or private input configuration.",
+  "profile": "Isolated alpha.46 verification profile; inherited preferences, not factory defaults.",
+  "bindings": [
+    {
+      "id": "key.attack",
+      "name": "Атаковать / разрушить",
+      "category": "Minecraft",
+      "binding": "key.mouse.left",
+      "display": "ЛКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.use",
+      "name": "Использовать предмет / поставить блок",
+      "category": "Minecraft",
+      "binding": "key.mouse.right",
+      "display": "ПКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.forward",
+      "name": "Движение вперёд",
+      "category": "Minecraft",
+      "binding": "key.keyboard.w",
+      "display": "W",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.left",
+      "name": "Движение влево",
+      "category": "Minecraft",
+      "binding": "key.keyboard.a",
+      "display": "A",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.back",
+      "name": "Движение назад",
+      "category": "Minecraft",
+      "binding": "key.keyboard.s",
+      "display": "S",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.right",
+      "name": "Движение вправо",
+      "category": "Minecraft",
+      "binding": "key.keyboard.d",
+      "display": "D",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jump",
+      "name": "Прыжок",
+      "category": "Minecraft",
+      "binding": "key.keyboard.space",
+      "display": "Пробел",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.sneak",
+      "name": "Красться / выйти с места",
+      "category": "Minecraft",
+      "binding": "key.keyboard.left.shift",
+      "display": "Левый Shift",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.sprint",
+      "name": "Спринт",
+      "category": "Minecraft",
+      "binding": "key.keyboard.left.control",
+      "display": "Левый Ctrl",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.drop",
+      "name": "Выбросить предмет",
+      "category": "Minecraft",
+      "binding": "key.keyboard.q",
+      "display": "Q",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.inventory",
+      "name": "Инвентарь",
+      "category": "Minecraft",
+      "binding": "key.keyboard.e",
+      "display": "E",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.chat",
+      "name": "Чат",
+      "category": "Minecraft",
+      "binding": "key.keyboard.t",
+      "display": "T",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.playerlist",
+      "name": "Список игроков",
+      "category": "Minecraft",
+      "binding": "key.keyboard.tab",
+      "display": "TAB",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.pickItem",
+      "name": "Выбрать блок",
+      "category": "Minecraft",
+      "binding": "key.mouse.middle",
+      "display": "СКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.command",
+      "name": "Ввести команду",
+      "category": "Minecraft",
+      "binding": "key.keyboard.slash",
+      "display": "/",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.socialInteractions",
+      "name": "Социальные взаимодействия",
+      "category": "Minecraft",
+      "binding": "key.keyboard.p",
+      "display": "P",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.screenshot",
+      "name": "Скриншот",
+      "category": "Minecraft",
+      "binding": "key.keyboard.f2",
+      "display": "F2",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.togglePerspective",
+      "name": "Переключить вид",
+      "category": "Minecraft",
+      "binding": "key.keyboard.f5",
+      "display": "F5",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.smoothCamera",
+      "name": "Плавная камера",
+      "category": "Minecraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.fullscreen",
+      "name": "Полный экран",
+      "category": "Minecraft",
+      "binding": "key.keyboard.f11",
+      "display": "F11",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.spectatorOutlines",
+      "name": "Контуры в наблюдении",
+      "category": "Minecraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.swapOffhand",
+      "name": "Другая рука",
+      "category": "Minecraft",
+      "binding": "key.keyboard.f",
+      "display": "F",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.saveToolbarActivator",
+      "name": "Сохранение панели Creative",
+      "category": "Minecraft",
+      "binding": "key.keyboard.c",
+      "display": "C",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.loadToolbarActivator",
+      "name": "Загрузка панели Creative",
+      "category": "Minecraft",
+      "binding": "key.keyboard.x",
+      "display": "X",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.advancements",
+      "name": "Достижения",
+      "category": "Minecraft",
+      "binding": "key.keyboard.l",
+      "display": "L",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.hotbar.1",
+      "name": "Слот панели 1",
+      "category": "Minecraft",
+      "binding": "key.keyboard.1",
+      "display": "1",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.hotbar.2",
+      "name": "Слот панели 2",
+      "category": "Minecraft",
+      "binding": "key.keyboard.2",
+      "display": "2",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.hotbar.3",
+      "name": "Слот панели 3",
+      "category": "Minecraft",
+      "binding": "key.keyboard.3",
+      "display": "3",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.hotbar.4",
+      "name": "Слот панели 4",
+      "category": "Minecraft",
+      "binding": "key.keyboard.4",
+      "display": "4",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.hotbar.5",
+      "name": "Слот панели 5",
+      "category": "Minecraft",
+      "binding": "key.keyboard.5",
+      "display": "5",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.hotbar.6",
+      "name": "Слот панели 6",
+      "category": "Minecraft",
+      "binding": "key.keyboard.6",
+      "display": "6",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.hotbar.7",
+      "name": "Слот панели 7",
+      "category": "Minecraft",
+      "binding": "key.keyboard.7",
+      "display": "7",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.hotbar.8",
+      "name": "Слот панели 8",
+      "category": "Minecraft",
+      "binding": "key.keyboard.8",
+      "display": "8",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.hotbar.9",
+      "name": "Слот панели 9",
+      "category": "Minecraft",
+      "binding": "key.keyboard.9",
+      "display": "9",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "lambdynlights.key.toggle_fps_dynamic_lighting",
+      "name": "Переключить освещение от первого лица",
+      "category": "lambdynlights",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.craftingtweaks.rotate",
+      "name": "Повернуть сетку",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.craftingtweaks.rotate_counter_clockwise",
+      "name": "Повернуть сетку (Против ЧС)",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.craftingtweaks.balance",
+      "name": "Распределить по сетке",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.craftingtweaks.spread",
+      "name": "Разбросать по сетке",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.craftingtweaks.clear",
+      "name": "Очистить сетку",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.craftingtweaks.force_clear",
+      "name": "Принудительно очистить сетку",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.craftingtweaks.compress_one",
+      "name": "Совместить предмет",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.k:CONTROL",
+      "display": "Ctrl + K",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.craftingtweaks.compress_stack",
+      "name": "Совместить стак",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.k",
+      "display": "K",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.craftingtweaks.compress_all",
+      "name": "Совместить всё",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.k:SHIFT",
+      "display": "Shift + K",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.craftingtweaks.decompress_one",
+      "name": "Разложить предмет",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.craftingtweaks.decompress_stack",
+      "name": "Разложить стак",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.craftingtweaks.decompress_all",
+      "name": "Разложить всё",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.craftingtweaks.refill_last",
+      "name": "Пополнить последний",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.tab:CONTROL",
+      "display": "Ctrl + TAB",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.craftingtweaks.refill_last_stack",
+      "name": "Пополнить последний (Стак)",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.tab",
+      "display": "TAB",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.craftingtweaks.transfer_stack",
+      "name": "Переместить в сетку крафта",
+      "category": "craftingtweaks",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_open_map",
+      "name": "Открытая карта мира",
+      "category": "xaeroworldmap",
+      "binding": "key.keyboard.m",
+      "display": "M",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "gui.xaero_open_settings",
+      "name": "Открыть настройки",
+      "category": "xaeroworldmap",
+      "binding": "key.keyboard.right.bracket",
+      "display": "]",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_world_map_server_settings",
+      "name": "Открыть настройки сервера",
+      "category": "xaeroworldmap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_map_zoom_in",
+      "name": "Увеличить масштаб (альтернатива)",
+      "category": "xaeroworldmap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_map_zoom_out",
+      "name": "Уменьшить масштаб (альтернатива)",
+      "category": "xaeroworldmap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_quick_confirm",
+      "name": "Быстрое ручное подтверждение",
+      "category": "xaeroworldmap",
+      "binding": "key.keyboard.right.shift",
+      "display": "Правый Shift",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_toggle_dimension",
+      "name": "Переключить измерение",
+      "category": "xaeroworldmap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.modernfix.config",
+      "name": "Открыть экран настройки",
+      "category": "modernfix",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "iris.keybind.reload",
+      "name": "Перезагрузить шейдеры",
+      "category": "iris",
+      "binding": "key.keyboard.r",
+      "display": "R",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "iris.keybind.toggleShaders",
+      "name": "Переключить шейдеры",
+      "category": "iris",
+      "binding": "key.keyboard.k",
+      "display": "K",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "iris.keybind.shaderPackSelection",
+      "name": "Список наборов шейдеров",
+      "category": "iris",
+      "binding": "key.keyboard.o",
+      "display": "O",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "iris.keybind.wireframe",
+      "name": "Полигональная сетка (только в одиночной игре)",
+      "category": "iris",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "simulated.keyinfo.rotate_mode",
+      "name": "simulated.keyinfo.rotate_mode",
+      "category": "Прочее",
+      "binding": "key.keyboard.tab",
+      "display": "TAB",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "simulated.keyinfo.scroll_up",
+      "name": "simulated.keyinfo.scroll_up",
+      "category": "Прочее",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "simulated.keyinfo.scroll_down",
+      "name": "simulated.keyinfo.scroll_down",
+      "category": "Прочее",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "supplementaries.keybind.quiver",
+      "name": "Колчан",
+      "category": "supplementaries",
+      "binding": "key.keyboard.v",
+      "display": "V",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.curios.open.desc",
+      "name": "Открыть/Закрыть инвентарь Curios",
+      "category": "curios",
+      "binding": "key.keyboard.g",
+      "display": "G",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.sfm.more_info",
+      "name": "Удерживать для подробной информации",
+      "category": "sfm",
+      "binding": "key.keyboard.left.shift",
+      "display": "Левый Shift",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.sfm.container_inspector.activation_key",
+      "name": "Переключить инспектор контейнеров",
+      "category": "sfm",
+      "binding": "key.keyboard.i:CONTROL",
+      "display": "Ctrl + I",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.sfm.item_inspector.activation_key",
+      "name": "(WIP) Скопировать наведённый предмет в буфер обмена",
+      "category": "sfm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.sfm.toggle_label_view_key",
+      "name": "Переключить режим отображения меток",
+      "category": "sfm",
+      "binding": "key.keyboard.left.alt",
+      "display": "Левый Alt",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.sfm.label_gun.open_gui",
+      "name": "Открыть интерфейс маркировщика",
+      "category": "sfm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.sfm.label_gun.pick_block_modifier",
+      "name": "Модификатор выбора блока пистолетом для меток",
+      "category": "sfm",
+      "binding": "key.keyboard.left.alt",
+      "display": "Левый Alt",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.sfm.label_gun.contiguous_modifier",
+      "name": "Модификатор непрерывного действия пистолета для меток",
+      "category": "sfm",
+      "binding": "key.keyboard.left.control",
+      "display": "Левый Ctrl",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.sfm.label_gun.clear_modifier",
+      "name": "Модификатор очистки пистолета для меток",
+      "category": "sfm",
+      "binding": "key.keyboard.left.shift",
+      "display": "Левый Shift",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.sfm.label_gun.scroll_modifier",
+      "name": "Модификатор прокрутки пистолета для меток",
+      "category": "sfm",
+      "binding": "key.keyboard.left.shift",
+      "display": "Левый Shift",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.sfm.label_gun.next_label",
+      "name": "Следующая метка на пистолете",
+      "category": "sfm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.sfm.label_gun.previous_label",
+      "name": "Предыдущая метка на пистолете",
+      "category": "sfm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.sfm.label_gun.pull_modifier",
+      "name": "Модификатор получения меток пистолетом",
+      "category": "sfm",
+      "binding": "key.keyboard.left.shift",
+      "display": "Левый Shift",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.sfm.label_gun.target_manager_modifier",
+      "name": "Модификатор выбора управляющего пистолетом для меток",
+      "category": "sfm",
+      "binding": "key.keyboard.right.alt",
+      "display": "Правый Alt",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.sfm.text_editor.accept_intellisense",
+      "name": "Текстовый редактор — принять подсказку автодополнения",
+      "category": "sfm",
+      "binding": "key.keyboard.backslash",
+      "display": "\\",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.sfm.manager.text_editor",
+      "name": "Экран управляющего — открыть текстовый редактор",
+      "category": "sfm",
+      "binding": "key.keyboard.e:CONTROL",
+      "display": "Ctrl + E",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.sfm.title_screen.text_editor",
+      "name": "Главный экран — открыть текстовый редактор",
+      "category": "sfm",
+      "binding": "key.keyboard.e:CONTROL",
+      "display": "Ctrl + E",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.sfm.toggle_network_tool_overlay",
+      "name": "Переключить оверлей сетевого инструмента",
+      "category": "sfm",
+      "binding": "key.keyboard.left.alt",
+      "display": "Левый Alt",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.interstice.eitan_panel",
+      "name": "Панель Эйтана",
+      "category": "interstice",
+      "binding": "key.keyboard.v",
+      "display": "V",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.interstice.hummer_panel",
+      "name": "key.interstice.hummer_panel",
+      "category": "Прочее",
+      "binding": "key.keyboard.v",
+      "display": "V",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.interstice.rd01_panel",
+      "name": "Панель RD-01",
+      "category": "interstice",
+      "binding": "key.keyboard.v",
+      "display": "V",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.interstice.engineer",
+      "name": "Импульс визора / Shift: настройки",
+      "category": "interstice",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.interstice.open_backpack",
+      "name": "Открыть рюкзак",
+      "category": "interstice",
+      "binding": "key.keyboard.b",
+      "display": "B",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.toggleOverlay",
+      "name": "Отобразить/скрыть наложения JEI",
+      "category": "jei",
+      "binding": "key.keyboard.o:CONTROL",
+      "display": "Ctrl + O",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.focusSearch",
+      "name": "Выбрать поле поиска",
+      "category": "jei",
+      "binding": "key.keyboard.f:CONTROL",
+      "display": "Ctrl + F",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.previousPage",
+      "name": "Предыдущая страница",
+      "category": "jei",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.nextPage",
+      "name": "Следующая страница",
+      "category": "jei",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.toggleBookmarkOverlay",
+      "name": "Отобразить/скрыть ингредиенты отмеченные закладкой",
+      "category": "jei",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.bookmark",
+      "name": "Добавить/убрать закладку",
+      "category": "jei",
+      "binding": "key.keyboard.a",
+      "display": "A",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.showRecipe",
+      "name": "Отобразить рецепт",
+      "category": "jei",
+      "binding": "key.keyboard.r",
+      "display": "R",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.showRecipe2",
+      "name": "Отобразить рецепт",
+      "category": "jei",
+      "binding": "key.mouse.left",
+      "display": "ЛКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.showUses",
+      "name": "Отобразить применения",
+      "category": "jei",
+      "binding": "key.keyboard.u",
+      "display": "U",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.showUses2",
+      "name": "Отобразить применения",
+      "category": "jei",
+      "binding": "key.mouse.right",
+      "display": "ПКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.transferRecipeBookmark",
+      "name": "Создать рецепт в закладке (один раз)",
+      "category": "jei",
+      "binding": "key.mouse.left:SHIFT",
+      "display": "Shift + ЛКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.maxTransferRecipeBookmark",
+      "name": "Создать рецепт в закладке (макс. кол-во)",
+      "category": "jei",
+      "binding": "key.mouse.left:CONTROL",
+      "display": "Ctrl + ЛКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.showBookmarkTooltipFeatures",
+      "name": "Показать подробности закладки",
+      "category": "jei",
+      "binding": "key.keyboard.left.control",
+      "display": "Левый Ctrl",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.quickMove",
+      "name": "Быстро переместить образец предмета",
+      "category": "jei",
+      "binding": "key.mouse.left:SHIFT",
+      "display": "Shift + ЛКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.shareToChat",
+      "name": "Поделиться предметом в чате",
+      "category": "jei",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.clearSearchBar",
+      "name": "Очистить фильтр поиска",
+      "category": "jei",
+      "binding": "key.mouse.right",
+      "display": "ПКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.previousSearch",
+      "name": "Предыдущий поиск",
+      "category": "jei",
+      "binding": "key.keyboard.up",
+      "display": "UP",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.nextSearch",
+      "name": "Следующий поиск",
+      "category": "jei",
+      "binding": "key.keyboard.down",
+      "display": "DOWN",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.toggleCheatMode",
+      "name": "Вкл/выкл режим жульничества",
+      "category": "jei",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.cheatOneItem",
+      "name": "Сжульничать 1 предмет",
+      "category": "jei",
+      "binding": "key.mouse.left",
+      "display": "ЛКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.cheatOneItem2",
+      "name": "Сжульничать 1 предмет",
+      "category": "jei",
+      "binding": "key.mouse.right",
+      "display": "ПКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.cheatItemStack",
+      "name": "Сжульничать 1 стэк",
+      "category": "jei",
+      "binding": "key.mouse.left:SHIFT",
+      "display": "Shift + ЛКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.cheatItemStack2",
+      "name": "Сжульничать 1 стэк",
+      "category": "jei",
+      "binding": "key.mouse.middle",
+      "display": "СКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.toggleCheatModeConfigButton",
+      "name": "Вкл/выкл режим жульничества",
+      "category": "jei",
+      "binding": "key.mouse.left:CONTROL",
+      "display": "Ctrl + ЛКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.toggleEditMode",
+      "name": "Вкл/выкл режим скрытия ингредиента",
+      "category": "jei",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.toggleHideIngredient",
+      "name": "Скрыть ингредиент",
+      "category": "jei",
+      "binding": "key.mouse.left:CONTROL",
+      "display": "Ctrl + ЛКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.toggleWildcardHideIngredient",
+      "name": "Скрыть ингредиент (специальный символ)",
+      "category": "jei",
+      "binding": "key.mouse.right:CONTROL",
+      "display": "Ctrl + ПКМ",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.recipeBack",
+      "name": "Предыдущий рецепт",
+      "category": "jei",
+      "binding": "key.keyboard.backspace",
+      "display": "BACKSPACE",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.recipeForward",
+      "name": "Следующий рецепт",
+      "category": "jei",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.previousRecipePage",
+      "name": "Предыдущая страница рецепта",
+      "category": "jei",
+      "binding": "key.keyboard.page.up",
+      "display": "PAGE UP",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.nextRecipePage",
+      "name": "Следующая страница рецепта",
+      "category": "jei",
+      "binding": "key.keyboard.page.down",
+      "display": "PAGE DOWN",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.pauseRecipeCycling",
+      "name": "Приостановить перебор ингредиентов рецепта",
+      "category": "jei",
+      "binding": "key.keyboard.left.shift",
+      "display": "Левый Shift",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jei.previousCategory",
+      "name": "Предыдущая категория рецепта",
+      "category": "jei",
+      "binding": "key.keyboard.page.up:SHIFT",
+      "display": "Shift + PAGE UP",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.nextCategory",
+      "name": "Следующая категория рецепта",
+      "category": "jei",
+      "binding": "key.keyboard.page.down:SHIFT",
+      "display": "Shift + PAGE DOWN",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.closeRecipeGui",
+      "name": "Закрыть интерфейс рецепта",
+      "category": "jei",
+      "binding": "key.keyboard.escape",
+      "display": "ESCAPE",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jei.copy.recipe.id",
+      "name": "Скопировать ID рецепта в буфер обмена",
+      "category": "jei",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.mekanism.mode",
+      "name": "Переключить режим предмета",
+      "category": "mekanism",
+      "binding": "key.keyboard.n",
+      "display": "N",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.mekanism.head_mode",
+      "name": "Переключить режим шлема",
+      "category": "mekanism",
+      "binding": "key.keyboard.v",
+      "display": "V",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.mekanism.chest_mode",
+      "name": "Переключить режим ранца",
+      "category": "mekanism",
+      "binding": "key.keyboard.g",
+      "display": "G",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.mekanism.legs_mode",
+      "name": "Переключить режим штанов",
+      "category": "mekanism",
+      "binding": "key.keyboard.j",
+      "display": "J",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.mekanism.feet_mode",
+      "name": "Переключить режим бегунков",
+      "category": "mekanism",
+      "binding": "key.keyboard.b",
+      "display": "B",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.mekanism.details",
+      "name": "Подробности",
+      "category": "mekanism",
+      "binding": "key.keyboard.left.shift",
+      "display": "Левый Shift",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.mekanism.description",
+      "name": "Показать описание",
+      "category": "mekanism",
+      "binding": "key.keyboard.n:SHIFT",
+      "display": "Shift + N",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.mekanism.module_tweaker",
+      "name": "Настройка модулей",
+      "category": "mekanism",
+      "binding": "key.keyboard.backslash",
+      "display": "\\",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.mekanism.key_boost",
+      "name": "Ускорение",
+      "category": "mekanism",
+      "binding": "key.keyboard.left.control",
+      "display": "Левый Ctrl",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.mekanism.key_hud",
+      "name": "Показать HUD",
+      "category": "mekanism",
+      "binding": "key.keyboard.h",
+      "display": "H",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.cpm.gestureMenu",
+      "name": "Меню жестов",
+      "category": "cpm",
+      "binding": "key.keyboard.g",
+      "display": "G",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.cpm.renderToggle",
+      "name": "Переключить отображение",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_1",
+      "name": "Быстрый доступ  1",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_2",
+      "name": "Быстрый доступ  2",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_3",
+      "name": "Быстрый доступ  3",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_4",
+      "name": "Быстрый доступ  4",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_5",
+      "name": "Быстрый доступ  5",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_6",
+      "name": "Быстрый доступ  6",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_7",
+      "name": "Быстрый доступ  7",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_8",
+      "name": "Быстрый доступ  8",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_9",
+      "name": "Быстрый доступ  9",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_10",
+      "name": "Быстрый доступ 10",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_11",
+      "name": "Быстрый доступ 11",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_12",
+      "name": "Быстрый доступ 12",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_13",
+      "name": "Быстрый доступ 13",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_14",
+      "name": "Быстрый доступ 14",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_15",
+      "name": "Быстрый доступ 15",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.cpm.qa_16",
+      "name": "Быстрый доступ 16",
+      "category": "cpm",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.options",
+      "name": "Общие параметры Пневмоброни",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.u",
+      "display": "U",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "pneumaticcraft.helmet.hack",
+      "name": "Хакерство с Пневмошлемом",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.h",
+      "display": "H",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "pneumaticcraft.helmet.debugging.drone",
+      "name": "Отладка дронов с Пневмошлемом",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.y",
+      "display": "Y",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "pneumaticcraft.boots.kick",
+      "name": "Пневмоудар ботинками",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.x:CONTROL",
+      "display": "Ctrl + X",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.chestplate.launcher",
+      "name": "Пусковая установка Пневмоброни",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.c:CONTROL",
+      "display": "Ctrl + C",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.boots.jet_boots",
+      "name": "Тяга рактивных ботинок",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.space",
+      "display": "Пробел",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.guideme.guide",
+      "name": "Открыть руководство для предметов",
+      "category": "guideme",
+      "binding": "key.keyboard.g",
+      "display": "G",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.ars_nouveau.open_book",
+      "name": "(Книга заклинаний) Откр. книгу",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.c",
+      "display": "C",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.ars_nouveau.selection_hud",
+      "name": "Перекл. HUD",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.v",
+      "display": "V",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.ars_nouveau.next_slot",
+      "name": "(Книга заклинаний) След. слот",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.x",
+      "display": "X",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.ars_nouveau.previous_slot",
+      "name": "(Книга заклинаний) Пред. слот",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.z",
+      "display": "Z",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.ars_nouveau.head_curio_hotkey",
+      "name": "Главное меню Curio",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.g",
+      "display": "G",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.ars_nouveau.open_documentation",
+      "name": "Открыть документацию",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.left.control",
+      "display": "Левый Ctrl",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.ars_nouveau.qc1",
+      "name": "Слот быстрого каста 01",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.ars_nouveau.qc2",
+      "name": "Слот быстрого каста 02",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.ars_nouveau.qc3",
+      "name": "Слот быстрого каста 03",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.ars_nouveau.qc4",
+      "name": "Слот быстрого каста 04",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.ars_nouveau.qc5",
+      "name": "Слот быстрого каста 05",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.ars_nouveau.qc6",
+      "name": "Слот быстрого каста 06",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.ars_nouveau.qc7",
+      "name": "Слот быстрого каста 07",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.ars_nouveau.qc8",
+      "name": "Слот быстрого каста 08",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.ars_nouveau.qc9",
+      "name": "Слот быстрого каста 09",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.ars_nouveau.qc10",
+      "name": "Слот быстрого каста 10",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.ars_nouveau.familiar_toggle",
+      "name": "Призвать/рассеять фамильяра",
+      "category": "ars_nouveau",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.draconicevolution.place_item",
+      "name": "Поставить предмет в мир",
+      "category": "draconicevolution",
+      "binding": "key.keyboard.p",
+      "display": "P",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.draconicevolution.tool_config",
+      "name": "Настроить инструмент",
+      "category": "draconicevolution",
+      "binding": "key.keyboard.c",
+      "display": "C",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.draconicevolution.tool_modules",
+      "name": "Меню модулей инструмента",
+      "category": "draconicevolution",
+      "binding": "key.keyboard.c:SHIFT",
+      "display": "Shift + C",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.draconicevolution.toggle_flight",
+      "name": "Включить полёт",
+      "category": "draconicevolution",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.draconicevolution.toggle_magnet",
+      "name": "Включить телепортационный магнит",
+      "category": "draconicevolution",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.draconicevolution.dislocator_teleport",
+      "name": "Телепортироваться на точку",
+      "category": "draconicevolution",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.draconicevolution.dislocator_blink",
+      "name": "Продвинутый телепортер: Телепорт. по напр. взгляда",
+      "category": "draconicevolution",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.draconicevolution.dislocator_gui",
+      "name": "GUI продвинутого телепортера",
+      "category": "draconicevolution",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.draconicevolution.dislocator_up",
+      "name": "Продвинутый телепортер: выбрать точку выше",
+      "category": "draconicevolution",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.draconicevolution.dislocator_down",
+      "name": "Продвинутый телепортер: выбрать точку ниже",
+      "category": "draconicevolution",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.push_to_talk",
+      "name": "Нажмите, чтобы говорить",
+      "category": "voicechat",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.whisper",
+      "name": "Шептать",
+      "category": "voicechat",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.mute_microphone",
+      "name": "Выключить микрофон",
+      "category": "voicechat",
+      "binding": "key.keyboard.m",
+      "display": "M",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.disable_voice_chat",
+      "name": "Отключить голосовой чат",
+      "category": "voicechat",
+      "binding": "key.keyboard.n",
+      "display": "N",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.hide_icons",
+      "name": "Скрыть иконки голосового чата",
+      "category": "voicechat",
+      "binding": "key.keyboard.h",
+      "display": "H",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.voice_chat",
+      "name": "Графический интерфейс голосового чата",
+      "category": "voicechat",
+      "binding": "key.keyboard.v",
+      "display": "V",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.voice_chat_settings",
+      "name": "Настройки голосового чата",
+      "category": "voicechat",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.voice_chat_group",
+      "name": "Групповой голосовой чат",
+      "category": "voicechat",
+      "binding": "key.keyboard.g",
+      "display": "G",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.voice_chat_toggle_recording",
+      "name": "Переключить запись",
+      "category": "voicechat",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.voice_chat_adjust_volumes",
+      "name": "Настроить громкость",
+      "category": "voicechat",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "railways.keyinfo.bogey_menu",
+      "name": "Открыть меню выбора вагонной тележки",
+      "category": "railways",
+      "binding": "key.keyboard.left.alt",
+      "display": "Левый Alt",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "railways.keyinfo.cycle_menu",
+      "name": "Открыть радиальное меню вариаций блока",
+      "category": "railways",
+      "binding": "key.keyboard.left.alt",
+      "display": "Левый Alt",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.jade.config",
+      "name": "Открыть настройки",
+      "category": "jade",
+      "binding": "key.keyboard.keypad.0",
+      "display": "NUM 0",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jade.show_overlay",
+      "name": "Показать наложение",
+      "category": "jade",
+      "binding": "key.keyboard.keypad.1",
+      "display": "NUM 1",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jade.toggle_liquid",
+      "name": "Переключить жидкости",
+      "category": "jade",
+      "binding": "key.keyboard.keypad.2",
+      "display": "NUM 2",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jade.show_recipes",
+      "name": "Показать рецепты",
+      "category": "jade",
+      "binding": "key.keyboard.keypad.3",
+      "display": "NUM 3",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jade.show_uses",
+      "name": "Показать применения",
+      "category": "jade",
+      "binding": "key.keyboard.keypad.4",
+      "display": "NUM 4",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jade.narrate",
+      "name": "Комментатор",
+      "category": "jade",
+      "binding": "key.keyboard.keypad.5",
+      "display": "NUM 5",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.jade.show_details",
+      "name": "Показать подробности",
+      "category": "jade",
+      "binding": "key.keyboard.left.shift",
+      "display": "Левый Shift",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.ae2.mouse_wheel_item_modifier",
+      "name": "Модификатор для предметов колёсика мыши",
+      "category": "ae2",
+      "binding": "key.keyboard.left.shift",
+      "display": "Левый Shift",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.ae2.part_placement_opposite",
+      "name": "Поместите части на противоположную сторону",
+      "category": "ae2",
+      "binding": "key.keyboard.left.control",
+      "display": "Левый Ctrl",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.ae2.portable_item_cell",
+      "name": "Открыть переносную предметную ячейку",
+      "category": "ae2",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.ae2.portable_fluid_cell",
+      "name": "Открыть переносную жидкостную ячейку",
+      "category": "ae2",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.ae2.wireless_terminal",
+      "name": "Открыть беспроводной терминал",
+      "category": "ae2",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.modern_industrialization.toggle_3x3",
+      "name": "Вкл/выкл Копание 3х3",
+      "category": "modern_industrialization",
+      "binding": "key.keyboard.y",
+      "display": "Y",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.modern_industrialization.toggle_flight",
+      "name": "Вкл/выкл Полёт",
+      "category": "modern_industrialization",
+      "binding": "key.keyboard.v",
+      "display": "V",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.extended_industrialization.toggle_main_hand_ability",
+      "name": "Переключить способность в основной руке",
+      "category": "extended_industrialization",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.extended_industrialization.toggle_boots_ability",
+      "name": "Переключить способность ботинок",
+      "category": "extended_industrialization",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.extended_industrialization.toggle_chestplate_ability",
+      "name": "Переключить способность нагрудника",
+      "category": "extended_industrialization",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.extended_industrialization.toggle_helmet_ability",
+      "name": "Переключить способность шлема",
+      "category": "extended_industrialization",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.extended_industrialization.toggle_leggings_ability",
+      "name": "Переключить способность поножей",
+      "category": "extended_industrialization",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.ponder.ponder",
+      "name": "key.ponder.ponder",
+      "category": "Прочее",
+      "binding": "key.keyboard.w",
+      "display": "W",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "create.keyinfo.toolmenu",
+      "name": "Фокусировка на интерфейсе схематики",
+      "category": "create",
+      "binding": "key.keyboard.left.alt",
+      "display": "Левый Alt",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "create.keyinfo.toolbelt",
+      "name": "Доступ к ящикам для инструментов",
+      "category": "create",
+      "binding": "key.keyboard.left.alt",
+      "display": "Левый Alt",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "create.keyinfo.rotate_menu",
+      "name": "Открыть меню вращения блока",
+      "category": "create",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "create.keyinfo.shift_modifier",
+      "name": "Модификатор Shift",
+      "category": "create",
+      "binding": "key.keyboard.left.shift",
+      "display": "Левый Shift",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "create.keyinfo.ctrl_modifier",
+      "name": "Модификатор Ctrl",
+      "category": "create",
+      "binding": "key.keyboard.left.control",
+      "display": "Левый Ctrl",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "create.keyinfo.alt_modifier",
+      "name": "Модификатор Alt",
+      "category": "create",
+      "binding": "key.keyboard.left.alt",
+      "display": "Левый Alt",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "framedblocks.key.update_cull",
+      "name": "Обновить кэш отсечения",
+      "category": "framedblocks",
+      "binding": "key.keyboard.f9",
+      "display": "F9",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "framedblocks.key.wipe_cache",
+      "name": "Очистить кэш моделей",
+      "category": "framedblocks",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_minimap_settings",
+      "name": "Настройки мини-карты",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.y",
+      "display": "Y",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "gui.xaero_minimap_server_profiles",
+      "name": "Серверные настройки миникарты",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_zoom_in",
+      "name": "Приблизить мини-карту",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_zoom_out",
+      "name": "Отдалить мини-карту",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_new_waypoint",
+      "name": "Новая метка",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.b",
+      "display": "B",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "gui.xaero_waypoints_key",
+      "name": "Точки на карте",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.u",
+      "display": "U",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "gui.xaero_enlarge_map",
+      "name": "Увеличить мини-карту",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.z",
+      "display": "Z",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "gui.xaero_toggle_map",
+      "name": "Вкл/Выкл мини-карту",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_toggle_waypoints",
+      "name": "Вкл/Выкл метки в мире",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_toggle_map_waypoints",
+      "name": "Вкл/Выкл метки на мини-карте",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_toggle_slime",
+      "name": "Вкл/выкл подсветку чанков слизней",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_toggle_grid",
+      "name": "Вкл/выкл сетку чанков",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_instant_waypoint",
+      "name": "Быстрая метка",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.keypad.add",
+      "display": "NUM ADD",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_switch_waypoint_set",
+      "name": "Сменить набор меток",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_display_all_sets",
+      "name": "Показывать все наборы меток",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_toggle_light_overlay",
+      "name": "Вкл/Выкл оверлей освещения",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_toggle_entity_radar",
+      "name": "Переключить радар сущностей",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_reverse_entity_radar",
+      "name": "Реверсивный радарный рендер",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_toggle_manual_cave_mode",
+      "name": "Вкл/Выкл ручной режим пещеры",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_alternative_list_players",
+      "name": "Альтернатива «Списка игроков»",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_toggle_tracked_players_on_map",
+      "name": "Переключить игроков на миникарте",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_toggle_tracked_players_in_world",
+      "name": "Переключить игроков в мире",
+      "category": "xaerominimap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "gui.xaero_toggle_pac_chunk_claims",
+      "name": "Отобразить чанки участков",
+      "category": "xaeroworldmap",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.buildinggadgets2.settings_menu",
+      "name": "Меню настроек",
+      "category": "buildinggadgets2",
+      "binding": "key.keyboard.g",
+      "display": "G",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.buildinggadgets2.undo",
+      "name": "Отменить",
+      "category": "buildinggadgets2",
+      "binding": "key.keyboard.u",
+      "display": "U",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.buildinggadgets2.anchor",
+      "name": "Якорь",
+      "category": "buildinggadgets2",
+      "binding": "key.keyboard.h",
+      "display": "H",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "key.buildinggadgets2.range",
+      "name": "Дальность",
+      "category": "buildinggadgets2",
+      "binding": "key.keyboard.r",
+      "display": "R",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": true
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.fall_protection",
+      "name": "Защита от падения",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.jet_boots.module.hover",
+      "name": "Парение",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.air_conditioning",
+      "name": "Воздушное кондиционорование",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.stomp",
+      "name": "Поступь",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.jet_boots.module.flight_stabilizers",
+      "name": "Стабилизаторы полета",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.block_tracker",
+      "name": "Трекер блоков",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.jump_boost",
+      "name": "Усилитель прыжка",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.charging",
+      "name": "Автозарядник",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.step_assist",
+      "name": "Помощник шага",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.coordinate_tracker",
+      "name": "Трекер координат",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.entity_tracker",
+      "name": "Трекер обьектов",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.run_speed",
+      "name": "Скорость бега",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.block_tracker.module.spawner",
+      "name": "Спаунеры мобов",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.ender_visor",
+      "name": "Эндер визор",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.night_vision",
+      "name": "Ночное зрение",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.reach_distance",
+      "name": "Достигнуто усилений",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.magnet",
+      "name": "Притяжение",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.jet_boots",
+      "name": "Реактивные ботинки",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.block_tracker.module.energy",
+      "name": "Forge Energy блоки",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.block_tracker.module.fluids",
+      "name": "Резервуары с жидкостью",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.block_tracker.module.inventories",
+      "name": "Инвентари",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.core_components",
+      "name": "Основные компоненты",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.elytra",
+      "name": "Элитра",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.search",
+      "name": "Поиск предметов",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.block_tracker.module.misc",
+      "name": "Разные блоки",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.jet_boots.module.smart_hover",
+      "name": "Умное парение",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.block_tracker.module.hackables",
+      "name": "Взломано",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.scuba",
+      "name": "Акваланг",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.jet_boots.module.builder_mode",
+      "name": "Режим строителя",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "pneumaticcraft.armor.upgrade.block_tracker.module.end_portal",
+      "name": "Рамки портала Края",
+      "category": "pneumaticcraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Контрольный профиль alpha.46, options.txt",
+      "shared_binding": false
+    },
+    {
+      "id": "key.couplesmod.open_gui",
+      "name": "Couples Mod: экран отношений",
+      "category": "couplesmod",
+      "binding": "key.keyboard.g",
+      "display": "G",
+      "source": "Заводское назначение из байткода JAR; проверить личный профиль",
+      "shared_binding": true
+    },
+    {
+      "id": "key.emotecraft.fastchoose",
+      "name": "Emotecraft: колесо эмоций",
+      "category": "emotecraft",
+      "binding": "key.keyboard.b",
+      "display": "B",
+      "source": "Заводское назначение из байткода JAR; проверить личный профиль",
+      "shared_binding": true
+    },
+    {
+      "id": "key.emotecraft.stop",
+      "name": "Emotecraft: остановить эмоцию",
+      "category": "emotecraft",
+      "binding": "key.keyboard.unknown",
+      "display": "Не назначено",
+      "source": "Заводское назначение из байткода JAR; проверить личный профиль",
+      "shared_binding": false
+    }
+  ]
+}

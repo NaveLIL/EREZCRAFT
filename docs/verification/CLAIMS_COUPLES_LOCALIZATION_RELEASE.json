@@ -1,0 +1,34 @@
+{
+  "publication": {
+    "promoted": true,
+    "sequence": 49,
+    "passed": true,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 117,
+    "client_jars": 98,
+    "unchanged_files": 115,
+    "ui_sha256": "171e04a027c6941a094f380097b77f71bd9cfd7fac0e2f0bbc5ba3d03c4d7572",
+    "native_gui_verified": false
+  },
+  "delivery": {
+    "checked": 117,
+    "live_catalog_verified": true,
+    "old_sequence": 48,
+    "owner_profile_used": false,
+    "passed": true,
+    "personal_options_world_serverlist_ui_config_preserved": true,
+    "quarantined": 0,
+    "real_https_addons_downloaded": true,
+    "repair_same_size_same_mtime": true,
+    "repaired_corrupt_ui": 1,
+    "repaired_on_update": 2,
+    "repeat_repaired": 0,
+    "sequence": 49
+  },
+  "opac_keys": 702,
+  "couples_item_and_key_labels": 33,
+  "couples_screen_keys": 21,
+  "runtime_gui_pending": true,
+  "server_restarted": false
+}

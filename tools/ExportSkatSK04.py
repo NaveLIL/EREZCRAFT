@@ -57,6 +57,43 @@ def quads(poly,material,origin=(0,0,0)):
     return result
 def cell(p):return cells.setdefault(tuple(p),{'pos':list(p),'boxes':[],'quads':[],'role':'part','cargo':-1})
 
+def covered_forepeak_faces():
+    """The cheeks hide the glacis sides. Keep all exposed surfaces and the full collision solids."""
+    parts = {obj['source_part']: obj for obj in bpy.data.objects if obj.type == 'MESH' and 'source_part' in obj}
+    glacis = parts.get('SK03_forepeak_glacis')
+    if glacis is None:
+        return set()
+
+    def planes(obj, x):
+        for face in obj.data.polygons:
+            points = [convert(obj.matrix_world @ obj.data.vertices[obj.data.loops[i].vertex_index].co)
+                      for i in reversed(list(face.loop_indices))]
+            if all(abs(p[0] - x) <= 1e-7 for p in points):
+                yield face.index, [(p[1], p[2]) for p in points]
+
+    def oriented_area(points):
+        return sum(a[0] * b[1] - a[1] * b[0] for a, b in zip(points, points[1:] + points[:1]))
+
+    def contains(cover, points, side):
+        # Check orientation, convexity and coverage in the shared Y/Z plane.
+        return (side * oriented_area(cover) > 1e-8 and side * oriented_area(points) > 1e-8
+                and all(side * ((b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0])) >= -1e-8
+                        for a, b in zip(cover, cover[1:] + cover[:1]) for p in cover + points))
+
+    covered = set()
+    for side in (-1, 1):
+        cheek = parts.get(f'SK03_forepeak_cheek_{side}')
+        if cheek is None:
+            continue
+        x = side * max(side * convert(cheek.matrix_world @ vertex.co)[0] for vertex in cheek.data.vertices)
+        borders = [points for _, points in planes(cheek, x)]
+        covered.update(index for index, points in planes(glacis, x)
+                       if any(contains(border, points, side) for border in borders))
+    return covered
+
+
+forepeak_backing_faces = covered_forepeak_faces()
+
 for ob in bpy.data.objects:
     if ob.type!='MESH' or 'source_part' not in ob:continue
     source_count+=1
@@ -68,6 +105,8 @@ for ob in bpy.data.objects:
     origin=convert(Vector(pivot)) if group in design['rotor_groups'] else [0,0,0]
     # Axis swap reverses handedness: reverse winding as well.
     for face in mesh.polygons:
+        if spec['name'] == 'SK03_forepeak_glacis' and face.index in forepeak_backing_faces:
+            continue
         poly=[]
         for li in reversed(list(face.loop_indices)):
             vertex=ob.matrix_world@mesh.vertices[mesh.loops[li].vertex_index].co
