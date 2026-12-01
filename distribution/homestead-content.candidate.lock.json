@@ -1,0 +1,129 @@
+{
+  "minecraft": "1.21.1",
+  "loader": "neoforge",
+  "base_release": "alpha.68",
+  "client_release": "alpha.69",
+  "upstream": "https://modrinth.com/modpack/homestead/version/2.0.1",
+  "mods": [
+    {
+      "id": "appleskin",
+      "name": "AppleSkin",
+      "version": "3.0.9+mc1.21",
+      "source": "https://modrinth.com/mod/appleskin/version/uAKA6Laj",
+      "download": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar",
+      "filename": "appleskin-neoforge-mc1.21-3.0.9.jar",
+      "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
+      "dependency": false
+    },
+    {
+      "id": "meadow",
+      "name": "[Let's Do] Meadow",
+      "version": "1.4.11",
+      "source": "https://modrinth.com/mod/lets-do-meadow/version/7Vh0PDaP",
+      "download": "https://cdn.modrinth.com/data/ra7o6Sl7/versions/7Vh0PDaP/letsdo-meadow-neoforge-1.4.11.jar",
+      "filename": "letsdo-meadow-neoforge-1.4.11.jar",
+      "sha256": "96c240d3d49b4b18f5040ab918cb72a03280075a36591d06523bf7bba7be7321",
+      "dependency": false
+    },
+    {
+      "id": "foundation",
+      "name": "[Let's Do] Foundation",
+      "version": "1.1.0-neoforge",
+      "source": "https://modrinth.com/mod/lets-do-foundation/version/eJNr3phb",
+      "download": "https://cdn.modrinth.com/data/fUmGbGfK/versions/eJNr3phb/letsdo-foundation-neoforge-1.1.0.jar",
+      "filename": "letsdo-foundation-neoforge-1.1.0.jar",
+      "sha256": "d791a82c8dc26e7c9194de82b5fa6d918adbd5cd219e6d962e354df1f0e6ace1",
+      "dependency": true
+    },
+    {
+      "id": "bakery",
+      "name": "[Let's Do] Bakery - Farm&Charm Compat",
+      "version": "2.1.12",
+      "source": "https://modrinth.com/mod/lets-do-bakery-farmcharm-compat/version/DCBD28KS",
+      "download": "https://cdn.modrinth.com/data/oNB5jhlA/versions/DCBD28KS/letsdo-bakery-neoforge-2.1.12.jar",
+      "filename": "letsdo-bakery-neoforge-2.1.12.jar",
+      "sha256": "d7d433ff15b8cd1d721d67d3c51f07b1b6ba9e366db75387573e14b1729b7231",
+      "dependency": false
+    },
+    {
+      "id": "herbalbrews",
+      "name": "[Let's Do] HerbalBrews",
+      "version": "1.1.4",
+      "source": "https://modrinth.com/mod/lets-do-herbalbrews/version/kGYbyn9P",
+      "download": "https://cdn.modrinth.com/data/Eh11TaTm/versions/kGYbyn9P/letsdo-herbalbrews-neoforge-1.1.4.jar",
+      "filename": "letsdo-herbalbrews-neoforge-1.1.4.jar",
+      "sha256": "c84a3479d520e7a3da3f87272176ac9f3b2308ccc81cac3c51a4aac81c91406a",
+      "dependency": false
+    },
+    {
+      "id": "beachparty",
+      "name": "[Let's Do] Beachparty",
+      "version": "2.1.5",
+      "source": "https://modrinth.com/mod/lets-do-beachparty/version/HN4rzKRl",
+      "download": "https://cdn.modrinth.com/data/GyKzAh3l/versions/HN4rzKRl/letsdo-beachparty-neoforge-2.1.5.jar",
+      "filename": "letsdo-beachparty-neoforge-2.1.5.jar",
+      "sha256": "e8deaf37b0092f5be93fa57d8a4ce1d35c119c2267ea4a8c508198652541fb33",
+      "dependency": false
+    },
+    {
+      "id": "mcwpaths",
+      "name": "Macaw's Paths and Pavings",
+      "version": "1.1.1",
+      "source": "https://modrinth.com/mod/macaws-paths-and-pavings/version/tlymsxUG",
+      "download": "https://cdn.modrinth.com/data/VRLhWB91/versions/tlymsxUG/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar",
+      "filename": "mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar",
+      "sha256": "f04b51518f75c8a7d5fe1be5589dbcb8a7b0d4f67373ca903578804d971b1286",
+      "dependency": false
+    },
+    {
+      "id": "mcwholidays",
+      "name": "Macaw's Holidays",
+      "version": "1.1.2",
+      "source": "https://modrinth.com/mod/macaws-holidays/version/2mO9Xhpt",
+      "download": "https://cdn.modrinth.com/data/rH20L2Lp/versions/2mO9Xhpt/mcw-holidays-1.1.2-mc1.21.1neoforge.jar",
+      "filename": "mcw-holidays-1.1.2-mc1.21.1neoforge.jar",
+      "sha256": "f972b8d62ce77539129015732eb2e2d2d600cc036bf2cfbd7491b9d66e199350",
+      "dependency": false
+    },
+    {
+      "id": "mcwpaintings",
+      "name": "Macaw's Paintings",
+      "version": "1.1.0",
+      "source": "https://modrinth.com/mod/macaws-paintings/version/W9QHKmDh",
+      "download": "https://cdn.modrinth.com/data/okE6QVAY/versions/W9QHKmDh/mcw-paintings-1.1.0-mc1.21.1neoforge.jar",
+      "filename": "mcw-paintings-1.1.0-mc1.21.1neoforge.jar",
+      "sha256": "fddf73508f3c98cadd9b3c1fe08d792141eb3db7f89134cf313ed175c3ba031c",
+      "dependency": false
+    },
+    {
+      "id": "suppsquared",
+      "name": "Supplementaries Squared",
+      "version": "1.21-1.2.18",
+      "source": "https://modrinth.com/mod/supplementaries-squared/version/1uYFhgHN",
+      "download": "https://cdn.modrinth.com/data/dCCkNFwE/versions/1uYFhgHN/suppsquared-neoforge-1.21-1.2.18.jar",
+      "filename": "suppsquared-neoforge-1.21-1.2.18.jar",
+      "sha256": "df0757828d562557e69bf00cdd43532193e292069303b8c1f47216d759c31e0c",
+      "dependency": false
+    },
+    {
+      "id": "cratedelight",
+      "name": "Crate Delight",
+      "version": "26.07.01-1.21-neoforge",
+      "source": "https://modrinth.com/mod/crate-delight/version/8x7j76JV",
+      "download": "https://cdn.modrinth.com/data/9rlXSyLg/versions/8x7j76JV/cratedelight-26.07.01-1.21-neoforge.jar",
+      "filename": "cratedelight-26.07.01-1.21-neoforge.jar",
+      "sha256": "a530f387b2fc973dc730e07b516fd6d01cd9917979525ee507c62bea06d433b2",
+      "dependency": false
+    },
+    {
+      "id": "oceansdelight",
+      "name": "Ocean's Delight",
+      "version": "1.0.4",
+      "source": "https://modrinth.com/mod/oceans-delight/version/ja5Qg1xw",
+      "download": "https://cdn.modrinth.com/data/DGiq4ZSW/versions/ja5Qg1xw/oceansdelight-neoforge-1.0.4-1.21.1.jar",
+      "filename": "oceansdelight-neoforge-1.0.4-1.21.1.jar",
+      "sha256": "30fec2263f77bcd4002995d9fc127a911c964317dbd0e3c54e348954d1722d38",
+      "dependency": false
+    }
+  ]
+}

@@ -6,6 +6,9 @@ version = project.mod_version
 group = project.maven_group
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 java.withSourcesJar()
+def metroCreateApi = files(fileTree(providers.gradleProperty('freightApiMods').getOrElse('.verification/poses55/client/mods')) {
+    include 'create-1.21.1-6.0.10.jar'
+})
 sourceSets {
     avatarSupport {
         compileClasspath += sourceSets.main.compileClasspath + files('D:/repos/Blender/catalog/custom_player_models/CustomPlayerModels-1.21-0.6.27a.jar')
@@ -95,10 +98,7 @@ sourceSets {
         })
     }
     metro {
-        def packMods = providers.gradleProperty('freightApiMods').getOrElse('.verification/poses55/client/mods')
-        compileClasspath += sourceSets.main.compileClasspath + files(fileTree(packMods) {
-            include 'create-1.21.1-6.0.10.jar'
-        })
+        compileClasspath += sourceSets.main.compileClasspath + metroCreateApi
     }
     homeDefense {
         def packMods = providers.gradleProperty('homeDefenseApiMods').getOrElse('.verification/today-release63/source/mods')
@@ -121,7 +121,7 @@ sourceSets {
     }
     clientUi {
         // A separate, optional client artifact: never bundled into the realm/server mod.
-        compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output.classesDirs
+        compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output.classesDirs + metroCreateApi
     }
     smoke {
         compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
@@ -176,7 +176,7 @@ tasks.register('pairedSocialJar', Jar) {
 tasks.register('familyPlanningJar', Jar) {
     dependsOn tasks.named('familyPlanningClasses')
     archiveBaseName = 'erez-family-planning'
-    archiveVersion = '0.8.0'
+    archiveVersion = '0.10.0'
     from sourceSets.familyPlanning.output
 }
 tasks.register('portMarketJar', Jar) {
@@ -314,7 +314,7 @@ tasks.register('homeDefenseJar', Jar) {
 tasks.register('familyPerimeterJar', Jar) {
     dependsOn tasks.named('familyPerimeterClasses')
     archiveBaseName = 'erez-family-perimeter'
-    archiveVersion = '0.1.3'
+    archiveVersion = '0.1.6'
     preserveFileTimestamps = false
     reproducibleFileOrder = true
     from sourceSets.familyPerimeter.output

@@ -1,0 +1,185 @@
+{
+  "minecraft": "1.21.1",
+  "loader": "neoforge",
+  "base_release": "alpha.69",
+  "client_release": "alpha.70",
+  "upstream": "https://modrinth.com/modpack/homestead/version/2.0.1",
+  "remove": [
+    "letsdo-farm_and_charm-neoforge-1.1.29.jar"
+  ],
+  "server_datapacks": [
+    "distribution/datapacks/erez-homestead-compat"
+  ],
+  "mods": [
+    {
+      "id": "farm_and_charm",
+      "name": "[Let's Do] Farm & Charm",
+      "version": "1.1.30",
+      "filename": "letsdo-farm_and_charm-neoforge-1.1.30.jar",
+      "source": "https://modrinth.com/mod/lets-do-farm-charm/version/MHwqmUI6",
+      "download": "https://cdn.modrinth.com/data/HJetCzWo/versions/MHwqmUI6/letsdo-farm_and_charm-neoforge-1.1.30.jar",
+      "sha256": "4348494ee4b746952eb2b5d835c3f2e83f84b49eb9033ce2f7645107fe3248cd",
+      "role": "replacement"
+    },
+    {
+      "id": "candlelight",
+      "name": "[Let's Do] Candlelight - Farm&Charm compat",
+      "version": "2.1.16",
+      "filename": "letsdo-candlelight-neoforge-2.1.16.jar",
+      "source": "https://modrinth.com/mod/lets-do-candlelight-farmcharm-compat/version/VBjFCOjP",
+      "download": "https://cdn.modrinth.com/data/qwbArkQk/versions/VBjFCOjP/letsdo-candlelight-neoforge-2.1.16.jar",
+      "sha256": "1360c5ba9143be4c0e81de712ca1a0c988817e4566e116662f56d11d9d559cfe",
+      "role": "content"
+    },
+    {
+      "id": "createdeco",
+      "name": "Create Deco",
+      "version": "2.1.3",
+      "filename": "createdeco-2.1.3.jar",
+      "source": "https://modrinth.com/mod/create-deco/version/qrcMVoBD",
+      "download": "https://cdn.modrinth.com/data/sMvUb4Rb/versions/qrcMVoBD/createdeco-2.1.3.jar",
+      "sha256": "edacf1ad0bd6b9f1667d711650dc0cde604356d91caca7ca1ec428c2f9400c6e",
+      "role": "content"
+    },
+    {
+      "id": "copycats",
+      "name": "Create: Copycats+",
+      "version": "3.0.11+mc.1.21.1-neoforge",
+      "filename": "copycats-3.0.11-mc.1.21.1-neoforge.jar",
+      "source": "https://modrinth.com/mod/copycats/version/zLlVJXf0",
+      "download": "https://cdn.modrinth.com/data/UT2M39wf/versions/zLlVJXf0/copycats-3.0.11%2Bmc.1.21.1-neoforge.jar",
+      "sha256": "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759",
+      "role": "content"
+    },
+    {
+      "id": "twigs",
+      "name": "Twigs",
+      "version": "1.21.1-3.1.2",
+      "filename": "Twigs-1.21.1-3.1.2.jar",
+      "source": "https://modrinth.com/mod/twigs/version/r1egimV5",
+      "download": "https://cdn.modrinth.com/data/RG50cUrX/versions/r1egimV5/Twigs-1.21.1-3.1.2.jar",
+      "sha256": "794dfad0c38b33f9b580a8205e72e8b2004ddb5e0bce398735c2b775cbf5cd77",
+      "role": "content"
+    },
+    {
+      "id": "fetzisasiandeco",
+      "name": "Fetzi's Asian Decoration",
+      "version": "1.8.2.1",
+      "filename": "fetzisasiandeco-neoforge-1.8.2.1-1.21.1.jar",
+      "source": "https://modrinth.com/mod/fetzis-asian-decoration/version/s19lhMuC",
+      "download": "https://cdn.modrinth.com/data/Eg3hDPUB/versions/s19lhMuC/fetzisasiandeco-neoforge-1.8.2.1-1.21.1.jar",
+      "sha256": "b604bf554901d479dfa53d88031c8e4195cdf837841d926a4de5e24d3a996e6d",
+      "role": "content"
+    },
+    {
+      "id": "darkpaintings",
+      "name": "Dark Paintings",
+      "version": "21.1.7",
+      "filename": "darkpaintings-neoforge-1.21.1-21.1.7.jar",
+      "source": "https://modrinth.com/mod/dark-paintings/version/G4l3EuRR",
+      "download": "https://cdn.modrinth.com/data/lFGQ4Hnk/versions/G4l3EuRR/darkpaintings-neoforge-1.21.1-21.1.7.jar",
+      "sha256": "9868fa609e4fccdf9153f21864e6592f26ebc79be9bfc223f100134e78ad78a7",
+      "role": "content"
+    },
+    {
+      "id": "bookshelf",
+      "name": "Bookshelf",
+      "version": "21.1.81",
+      "filename": "bookshelf-neoforge-1.21.1-21.1.81.jar",
+      "source": "https://modrinth.com/mod/bookshelf-lib/version/1sdJl7J1",
+      "download": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/1sdJl7J1/bookshelf-neoforge-1.21.1-21.1.81.jar",
+      "sha256": "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76",
+      "role": "dependency"
+    },
+    {
+      "id": "prickle",
+      "name": "Prickle",
+      "version": "21.1.11",
+      "filename": "prickle-neoforge-1.21.1-21.1.11.jar",
+      "source": "https://modrinth.com/mod/prickle/version/EE1FHDyD",
+      "download": "https://cdn.modrinth.com/data/aaRl8GiW/versions/EE1FHDyD/prickle-neoforge-1.21.1-21.1.11.jar",
+      "sha256": "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167",
+      "role": "dependency"
+    },
+    {
+      "id": "sootychimneys",
+      "name": "Sooty Chimneys",
+      "version": "1.3.5",
+      "filename": "sootychimneys-neoforge-1.3.5.jar",
+      "source": "https://modrinth.com/mod/sooty-chimneys/version/prx2oU0O",
+      "download": "https://cdn.modrinth.com/data/b3w1XM9H/versions/prx2oU0O/sootychimneys-neoforge-1.3.5.jar",
+      "sha256": "e492f89c632b423c60f2a6f91386133f3a31e6e02ea9970f9ef30ece5fce41d4",
+      "role": "content"
+    },
+    {
+      "id": "immersive_furniture",
+      "name": "Immersive Furniture",
+      "version": "0.5.0+1.21.1",
+      "filename": "immersive_furniture-neoforge-0.5.0-1.21.1.jar",
+      "source": "https://modrinth.com/mod/immersive-furniture/version/iPF8j9Wj",
+      "download": "https://cdn.modrinth.com/data/SvN6UGeF/versions/iPF8j9Wj/immersive_furniture-neoforge-0.5.0%2B1.21.1.jar",
+      "sha256": "f630f4fc9f12356dfa68502084d003846cf94db577bd8ab3de442077cb04755e",
+      "role": "content"
+    },
+    {
+      "id": "comforts",
+      "name": "Comforts",
+      "version": "9.0.5+1.21.1",
+      "filename": "comforts-neoforge-9.0.5-1.21.1.jar",
+      "source": "https://modrinth.com/mod/comforts/version/3kpPjcTc",
+      "download": "https://cdn.modrinth.com/data/SaCpeal4/versions/3kpPjcTc/comforts-neoforge-9.0.5%2B1.21.1.jar",
+      "sha256": "6b0fd35a1349107e08a45539adbde9683bb203febc43a3305f6fc4ac73e59615",
+      "role": "content"
+    },
+    {
+      "id": "armorstatues",
+      "name": "Armor Statues",
+      "version": "v21.1.0-1.21.1-NeoForge",
+      "filename": "ArmorStatues-v21.1.0-1.21.1-NeoForge.jar",
+      "source": "https://modrinth.com/mod/armor-statues/version/SGpwIu7v",
+      "download": "https://cdn.modrinth.com/data/bbGCtEvb/versions/SGpwIu7v/ArmorStatues-v21.1.0-1.21.1-NeoForge.jar",
+      "sha256": "46583801bce6a80b84e0aaf9a10ddb135206c94bee4df9aef6f69f5c0f47a7ed",
+      "role": "content"
+    },
+    {
+      "id": "puzzleslib",
+      "name": "Puzzles Lib",
+      "version": "21.1.66",
+      "filename": "puzzleslib-v21.1.66-mc1.21.1-neoforge.jar",
+      "source": "https://modrinth.com/mod/puzzles-lib/version/kmN5PWk9",
+      "download": "https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
+      "sha256": "cb02de7e1d4a133746ec7b43a64eddc2cb621122cdc49e134a15272f456c31f2",
+      "role": "dependency"
+    },
+    {
+      "id": "clumps",
+      "name": "Clumps",
+      "version": "19.0.0.1",
+      "filename": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "source": "https://modrinth.com/mod/clumps/version/jo7lDoK4",
+      "download": "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
+      "role": "content"
+    },
+    {
+      "id": "chefsdelight",
+      "name": "Chef's Delight - Farmer's Delight Villagers",
+      "version": "1.0.6-neoforge-1.21.1",
+      "filename": "chefsdelight-1.0.6.jar",
+      "source": "https://modrinth.com/mod/chefs-delight/version/N8hZwT7r",
+      "download": "https://cdn.modrinth.com/data/pvcsfne4/versions/N8hZwT7r/chefsdelight-1.0.6.jar",
+      "sha256": "e89ccae883669019178c4c157489dff68382e6f9001b8067f1cee06b5b8b4ba2",
+      "role": "content"
+    },
+    {
+      "id": "animal_feeding_trough",
+      "name": "Animal Feeding Trough",
+      "version": "1.1.2+1.21(.1)-neoforge",
+      "filename": "animal_feeding_trough-1.1.2-1.21-neoforge.jar",
+      "source": "https://modrinth.com/mod/animal_feeding_trough/version/9u4bmtUp",
+      "download": "https://cdn.modrinth.com/data/bRFWnJ87/versions/9u4bmtUp/animal_feeding_trough-1.1.2%2B1.21-neoforge.jar",
+      "sha256": "236e7b7f789a08e5393c0b1570ffe4e77f4719cc818a0b41f0454850c1e5ffe2",
+      "role": "content"
+    }
+  ]
+}
