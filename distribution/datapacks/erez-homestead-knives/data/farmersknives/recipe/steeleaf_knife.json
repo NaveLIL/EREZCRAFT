@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "m",
+    "s"
+  ],
+  "key": {
+    "m": {
+      "item": "twilightforest:steeleaf_ingot"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "farmersknives:steeleaf_knife",
+    "components": {
+      "minecraft:enchantments": {
+        "levels": {
+          "minecraft:looting": 2
+        }
+      }
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "farmersknives:steeleaf_knife"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "twilightforest:steeleaf_ingot"
+    }
+  ]
+}

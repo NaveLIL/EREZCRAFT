@@ -17,6 +17,8 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
+import pro.erez.familyplanning.ChildPanel;
+import pro.erez.familyplanning.FamilyChild;
 
 /** Private appearance data for the local player and explicitly shared partners. */
 @EventBusSubscriber(modid = "erez_family_planning", value = Dist.CLIENT)
@@ -35,6 +37,18 @@ public final class FamilyPlanningClient {
 
     public static boolean isAvailable(ClientPacketListener connection) {
         return connection != null && connection.hasChannel(APPEARANCE_CHANNEL);
+    }
+
+    static boolean hasCustomChildSkins() {
+        var connection = Minecraft.getInstance().getConnection();
+        return connection != null && connection.hasChannel(ChildPanel.Skin.CUSTOM_CHANNEL);
+    }
+
+    public static void acceptChildSkin(int entityId, UUID uuid, ChildPanel.Skin skin) {
+        var level = Minecraft.getInstance().level;
+        if (level != null && level.getEntity(entityId) instanceof FamilyChild child && child.getUUID().equals(uuid)) {
+            child.acceptCustomSkin(skin);
+        }
     }
 
     /** Called by the client payload handler. A zero stage switches off the preview. */

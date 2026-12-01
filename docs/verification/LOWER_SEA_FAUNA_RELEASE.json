@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-28",
+  "release": "alpha.66",
+  "previousSequence": 65,
+  "publication": {
+    "promoted": true,
+    "sequence": 66,
+    "already_active": false,
+    "passed": true,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 277,
+    "client_jars": 116,
+    "unchanged_files": 275,
+    "catalogSha256": "a0949f1c8727e9cd8d325070e73b522bd6b0031d87d6c8c477dbc8576ece552c",
+    "manifestSha256": "82125c0efbb8520b69bec4e29f0ece76e3c65ba27c5bb01919be4df3eb953063"
+  },
+  "server": {
+    "installed": true,
+    "healthy": true,
+    "bridge_running": true,
+    "jars": 114,
+    "unchanged_jars": 113,
+    "installed_sha256": {
+      "interstice-0.7.0-preview.159-skat-docking-r10.jar": "12235bd770048934171860ba7b40009aced5347b6ea7a69e80a3e35a8200f8ee"
+    },
+    "registered_types_and_block": true,
+    "online": 0,
+    "startedAt": "2026-11-28T10:40:35.656541585Z",
+    "announcementSent": false,
+    "playersAtPreflight": 0
+  },
+  "minecraftStatus": {
+    "public": {
+      "status_ms": 172,
+      "pong_ms": 94,
+      "protocol": 767,
+      "online": 0
+    },
+    "LAN": {
+      "status_ms": 0,
+      "pong_ms": 0,
+      "protocol": 767,
+      "online": 0
+    }
+  },
+  "installer": {
+    "upgrade": {
+      "checked": 277,
+      "files": {
+        "config/erezcraft-pack.json": "a24d9a559a289740fb3a91143ef7aaf653f6b8d846c9f30633b6a0a04afb3581",
+        "mods/interstice-0.7.0-preview.159-skat-docking-r10.jar": "12235bd770048934171860ba7b40009aced5347b6ea7a69e80a3e35a8200f8ee"
+      },
+      "live": false,
+      "manifest_sha256": "82125c0efbb8520b69bec4e29f0ece76e3c65ba27c5bb01919be4df3eb953063",
+      "old_sequence": 65,
+      "passed": true,
+      "repairTest": true,
+      "repaired": 2,
+      "sequence": 66,
+      "unchangedPersonalData": true
+    },
+    "live": {
+      "checked": 277,
+      "files": {
+        "config/erezcraft-pack.json": "a24d9a559a289740fb3a91143ef7aaf653f6b8d846c9f30633b6a0a04afb3581",
+        "mods/interstice-0.7.0-preview.159-skat-docking-r10.jar": "12235bd770048934171860ba7b40009aced5347b6ea7a69e80a3e35a8200f8ee"
+      },
+      "live": true,
+      "manifest_sha256": "82125c0efbb8520b69bec4e29f0ece76e3c65ba27c5bb01919be4df3eb953063",
+      "old_sequence": 65,
+      "passed": true,
+      "repairTest": false,
+      "repaired": 0,
+      "sequence": 66,
+      "unchangedPersonalData": true
+    }
+  },
+  "stand": {
+    "lumenella": {
+      "passed": true,
+      "naturalSchool": true,
+      "sameUuidAcrossTide": true,
+      "throughCreateGlass": true,
+      "opaqueBlockRejected": true,
+      "lookingAwayRejected": true,
+      "separateJournalEntries": true,
+      "journalPages": 23,
+      "calmY": 24.8,
+      "surgeY": 27.112882128852146,
+      "afterEbbY": 24.631630201788326
+    },
+    "rimacarisWarm": {
+      "passed": true,
+      "mayachnaya": true,
+      "anchor": true,
+      "threeSecondSighting": true,
+      "sprintRetreat": true,
+      "audiblePacket": true,
+      "shellPickedUp": true,
+      "journalPages": 24,
+      "cycle": 3
+    },
+    "rimacarisCold": {
+      "passed": true,
+      "sightingPersisted": true,
+      "pickupPersisted": true,
+      "noDuplicateInSameCycle": true,
+      "moltInNextCycle": true
+    },
+    "veloraja": {
+      "passed": true,
+      "realSkat": true,
+      "bothCrew": true,
+      "bystanderExcluded": true,
+      "positionalCall": true,
+      "onePerCycle": true,
+      "clearance": 2.1168802119131698,
+      "lowY": 25.5,
+      "highY": 32.68888888888888,
+      "overlapTicks": 87,
+      "pages": 25
+    },
+    "equipmentWarm": {
+      "passed": true,
+      "regularPlacement": true,
+      "hanging": true,
+      "fourColors": true,
+      "scalePickedUp": true,
+      "bothRecipes": true,
+      "miningDrop": true,
+      "protection": true,
+      "damage": [
+        0,
+        6,
+        3,
+        6
+      ],
+      "ship": true,
+      "cycle": 11
+    },
+    "equipmentCold": {
+      "passed": true,
+      "scalePersisted": true,
+      "noCycleDuplicate": true,
+      "lanternsAfterRestart": true
+    },
+    "equipmentNative": "PASS: TCP, Distant Horizons, the four colors in both orientations"
+  },
+  "deliveryHost": {
+    "transport": "Tailscale SSH",
+    "availableBytesAfterStaging": 2173083648,
+    "cachedAptArchiveRemoved": "tailscale_1.104.5_amd64.deb",
+    "cachedArchiveBytes": 40768068
+  }
+}

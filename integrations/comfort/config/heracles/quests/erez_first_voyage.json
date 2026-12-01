@@ -1,0 +1,36 @@
+{
+  "display": {
+    "title": "{\"text\":\"Первый рейс на НС-01\"}",
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:compass"
+      }
+    },
+    "description": [
+      "Стойка экспедиций в обычном мире у спавна: X −187, Y 70, Z 464. Нажми ПКМ по табличке или введи /voyage и возьми билет рядом со стойкой.",
+      "На НС-01 вызови М1, сядь в вагон и доедь до Маячной. Поднимись к морскому причалу и нажми ПКМ по табличке «Проба».",
+      "Вернись на М1 до НС-01. Выйди из вагона и нажми «Вернуться к стойке» в чате. Сдай пробу у стойки и забери 32 ₪ и 16 блоков Междуморья.",
+      "Прогресс личный, даже если едете вместе. Команда /voyage подскажет следующий шаг."
+    ],
+    "groups": {
+      "Начало в EREZCRAFT": {
+        "position": [0, 58]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "repeatable": false,
+    "unlockNotification": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "sample": {
+      "type": "heracles:advancement",
+      "title": "Сдай первую пробу с Маячной",
+      "advancements": ["erez_metro:first_voyage"]
+    }
+  },
+  "rewards": {}
+}

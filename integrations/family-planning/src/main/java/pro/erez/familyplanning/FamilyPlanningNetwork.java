@@ -67,6 +67,17 @@ final class FamilyPlanningNetwork {
         }
     }
 
+    record ChildSkin(int entity, UUID child, ChildPanel.Skin skin) implements CustomPacketPayload {
+        private static final Type<ChildSkin> TYPE = new Type<>(ChildPanel.Skin.CUSTOM_CHANNEL);
+        private static final StreamCodec<FriendlyByteBuf, ChildSkin> CODEC = StreamCodec.of((buffer, packet) -> {
+            buffer.writeVarInt(packet.entity());
+            buffer.writeUUID(packet.child());
+            buffer.writeEnum(packet.skin());
+        }, buffer -> new ChildSkin(buffer.readVarInt(), buffer.readUUID(), buffer.readEnum(ChildPanel.Skin.class)));
+
+        @Override public Type<ChildSkin> type() { return TYPE; }
+    }
+
     static void register(RegisterPayloadHandlersEvent event) {
         event.registrar("1").optional()
             .playToClient(Appearance.TYPE, Appearance.CODEC,
@@ -77,6 +88,9 @@ final class FamilyPlanningNetwork {
                 (packet, context) -> context.enqueueWork(() -> FamilyPlanningClient.acceptPartnerName(packet.id(), packet.name())))
             .playToClient(ChildPanel.View.TYPE, ChildPanel.View.CODEC,
                 (packet, context) -> context.enqueueWork(() -> FamilyChildScreen.accept(packet)))
+            .playToClient(ChildSkin.TYPE, ChildSkin.CODEC,
+                (packet, context) -> context.enqueueWork(() ->
+                    FamilyPlanningClient.acceptChildSkin(packet.entity(), packet.child(), packet.skin())))
             .playToClient(FamilyStatusView.TYPE, FamilyStatusView.CODEC,
                 (packet, context) -> context.enqueueWork(() -> FamilyStatusScreen.accept(packet)))
             .playToServer(ChildPanel.Input.TYPE, ChildPanel.Input.CODEC, (packet, context) ->
@@ -118,7 +132,19 @@ final class FamilyPlanningNetwork {
     }
 
     static void sendChildPanel(ServerPlayer player, ChildPanel.View view) {
-        if (hasChildPanel(player)) PacketDistributor.sendToPlayer(player, view);
+        if (hasChildPanel(player)) {
+            PacketDistributor.sendToPlayer(player, knowsChildSkins(player) ? view : view.withSkin(view.skin().legacy()));
+        }
+    }
+
+    private static boolean knowsChildSkins(ServerPlayer player) {
+        return player.connection != null && player.connection.hasChannel(ChildSkin.TYPE);
+    }
+
+    static void sendChildSkin(ServerPlayer player, FamilyChild child) {
+        if (knowsChildSkins(player)) {
+            PacketDistributor.sendToPlayer(player, new ChildSkin(child.getId(), child.getUUID(), child.skin()));
+        }
     }
 
     static boolean hasFamilyStatus(ServerPlayer player) {

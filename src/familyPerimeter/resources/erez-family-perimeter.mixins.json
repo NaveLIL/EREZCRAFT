@@ -5,7 +5,9 @@
   "mixins": [
     "FamilyTurretTargetingMixin",
     "FamilyTurretFireMixin",
-    "FamilyMaxwellModesMixin"
+    "FamilyMaxwellModesMixin",
+    "QuarryBulletMixin",
+    "FamilyArtilleryFireMixin"
   ],
   "injectors": {
     "defaultRequire": 1

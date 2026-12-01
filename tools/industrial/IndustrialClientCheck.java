@@ -28,7 +28,7 @@ public final class IndustrialClientCheck {
     static Minecraft mc(){return Minecraft.getInstance();}
     static void save(){try{report.add("page_checks",pages);Files.writeString(mc().gameDirectory.toPath().resolve("industrial-validation.json"),new GsonBuilder().setPrettyPrinting().create().toJson(report));}catch(Exception e){throw new RuntimeException(e);}}
     static void pageCheck()throws Exception{
-        var content=book.get(DataComponents.WRITTEN_BOOK_CONTENT);IndustrialCheck.need(content!=null&&content.pages().size()==21,"New guide pages and 26 milestones");
+        var content=book.get(DataComponents.WRITTEN_BOOK_CONTENT);IndustrialCheck.need(content!=null&&content.pages().size()==26,"Guide with five marine pages and 26 milestones");
         for(String lang:List.of("ru_ru","en_us")){
             var json=JsonParser.parseReader(new java.io.InputStreamReader(FieldJournal.class.getResourceAsStream("/assets/interstice/lang/"+lang+".json"),java.nio.charset.StandardCharsets.UTF_8)).getAsJsonObject();
             for(String key:List.of("industrial_start","industrial_workshop","industrial_supply","industrial_safety")){

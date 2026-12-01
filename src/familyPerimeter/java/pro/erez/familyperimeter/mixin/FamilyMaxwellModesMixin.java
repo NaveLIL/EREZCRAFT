@@ -8,6 +8,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import pro.erez.familyperimeter.FamilyPerimeter;
+import pro.erez.familyperimeter.QuarryDefense;
 
 @Mixin(value = BlockEntityTurretMaxwell.class, remap = false)
 abstract class FamilyMaxwellModesMixin {
@@ -31,7 +32,8 @@ abstract class FamilyMaxwellModesMixin {
 
     @Unique
     private void erez$clearModes() {
-        if (!FamilyPerimeter.manages((BlockEntityTurretMaxwell) (Object) this)) return;
+        var turret = (BlockEntityTurretMaxwell) (Object) this;
+        if (!FamilyPerimeter.manages(turret) && !QuarryDefense.manages(turret)) return;
         pinkLevel = 0;
         fiveG = false;
         screm = false;

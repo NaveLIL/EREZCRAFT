@@ -3,6 +3,7 @@
   "package": "pro.erez.clientui.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [
+    "M2CarriageCollisionMixin",
     "PlayerTabOverlayMixin",
     "LoadingOverlayMixin",
     "NeoForgeLoadingOverlayMixin",

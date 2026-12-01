@@ -105,6 +105,7 @@ final class MetroService {
         if (MetroTrain.arrived(train, target)) {
             MetroTrain.setDoors(level, destination, true);
             data.arrive();
+            if (level.dimension().equals(Metro.REGION)) FirstVoyage.arrived(level, train.id, next);
             dwellThrough = level.getGameTime() + ARRIVAL_DWELL_TICKS;
             announce(next, "Станция «" + label.apply(next) + "».");
             return;

@@ -12,6 +12,7 @@ import java.util.UUID;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.Mirror;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.neoforge.common.util.FakePlayerFactory;
@@ -31,7 +32,8 @@ final class FamilyTrackCurves {
 
     /** The supplied straight anchors flank a turn with offset (+8, 0, -20). */
     static void join(ServerLevel level, BlockPos start, BlockPos end) {
-        if (!start.offset(8, 0, -20).equals(end)) {
+        int side = Integer.signum(end.getX() - start.getX());
+        if (side == 0 || !start.offset(side * 8, 0, -20).equals(end)) {
             throw new IllegalArgumentException("Unexpected family metro turn offset: " + start.toShortString()
                     + " to " + end.toShortString());
         }
@@ -39,28 +41,30 @@ final class FamilyTrackCurves {
         BlockState target = requireTrack(level, end);
         TrackShape firstShape = source.getValue(TrackBlock.SHAPE);
         TrackShape lastShape = target.getValue(TrackBlock.SHAPE);
-        boolean straightFirst = firstShape == TrackShape.ZO && lastShape == TrackShape.ND;
+        TrackShape diagonal = side > 0 ? TrackShape.ND : source.setValue(TrackBlock.SHAPE, TrackShape.ND)
+                .mirror(Mirror.FRONT_BACK).getValue(TrackBlock.SHAPE);
+        boolean straightFirst = firstShape == TrackShape.ZO && lastShape == diagonal;
         if (source.getBlock() != target.getBlock()
-                || !straightFirst && (firstShape != TrackShape.ND || lastShape != TrackShape.ZO)) {
+                || !straightFirst && (firstShape != diagonal || lastShape != TrackShape.ZO)) {
             throw new IllegalStateException("Family metro turn needs matching ZO and ND tracks at "
                     + start.toShortString() + " and " + end.toShortString());
         }
 
-        BlockPos first = straightFirst ? start.north(8) : start.offset(5, 0, -5);
-        BlockPos last = straightFirst ? end.offset(-5, 0, 5) : end.south(8);
+        BlockPos first = straightFirst ? start.north(8) : start.offset(side * 5, 0, -5);
+        BlockPos last = straightFirst ? end.offset(-side * 5, 0, 5) : end.south(8);
         if (!level.hasChunkAt(first) || !level.hasChunkAt(last)) {
             throw new IllegalStateException("Family metro turn connections are outside loaded chunks");
         }
         if (paired(level, first, last, firstShape, lastShape)) return;
 
         for (int i = 0; i <= (straightFirst ? 8 : 5); i++) {
-            checkStraightCell(level, start.offset(straightFirst ? 0 : i, 0, -i), source);
+            checkStraightCell(level, start.offset(straightFirst ? 0 : side * i, 0, -i), source);
         }
         for (int i = 0; i <= (straightFirst ? 5 : 8); i++) {
-            checkStraightCell(level, end.offset(straightFirst ? -i : 0, 0, i), target);
+            checkStraightCell(level, end.offset(straightFirst ? -side * i : 0, 0, i), target);
         }
         for (BlockPos offset : straightFirst ? STRAIGHT_TO_DIAGONAL : DIAGONAL_TO_STRAIGHT) {
-            BlockPos at = start.offset(offset);
+            BlockPos at = start.offset(side * offset.getX(), offset.getY(), offset.getZ());
             checkAvailable(level, at);
             if (!level.isEmptyBlock(at)) {
                 throw new IllegalStateException("Occupied family metro curve cell " + at.toShortString());
@@ -76,8 +80,8 @@ final class FamilyTrackCurves {
         float previousYaw = builder.getYRot();
         float previousPitch = builder.getXRot();
         float previousHeadYaw = builder.getYHeadRot();
-        float yaw = straightFirst ? -135 : 180;
-        Vec3 axis = new Vec3(straightFirst ? 0 : 1, 0, -1);
+        float yaw = straightFirst ? -side * 135 : 180;
+        Vec3 axis = new Vec3(straightFirst ? 0 : side, 0, -1);
         var stack = new ItemStack(track.asItem(), 64);
         stack.set(AllDataComponents.TRACK_CONNECTING_FROM, new TrackPlacement.ConnectingFrom(start, axis,
                 track.getUpNormal(level, start, source).normalize(), track.getCurveStart(level, start, source, axis)));

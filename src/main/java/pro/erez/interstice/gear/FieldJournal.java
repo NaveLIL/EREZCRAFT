@@ -16,6 +16,9 @@ import net.minecraft.world.level.Level;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.*;
 import pro.erez.interstice.Interstice;
+import pro.erez.interstice.fauna.LowerSeaFauna;
+import pro.erez.interstice.fauna.Rimacaris;
+import pro.erez.interstice.fauna.Veloraja;
 
 /** Read-only, locally translated handbook. Opening refreshes server-owned advancement progress. */
 public final class FieldJournal extends Item {
@@ -38,6 +41,14 @@ public final class FieldJournal extends Item {
             pages.add(Filterable.passThrough(Component.translatable("journal.interstice." + key)));
         for (String key : List.of("industrial_start", "industrial_workshop", "industrial_supply", "industrial_safety"))
             pages.add(Filterable.passThrough(Component.translatable("journal.interstice." + key)));
+        pages.add(Filterable.passThrough(Component.translatable("journal.interstice.lumenella")));
+        pages.add(Filterable.passThrough(Component.translatable("journal.interstice.lumenella_log",
+                observation(player, LowerSeaFauna.MAYACHNAYA_LOG), observation(player, LowerSeaFauna.ANCHOR_LOG))));
+        pages.add(Filterable.passThrough(Component.translatable("journal.interstice.rimacaris",
+                observation(player, Rimacaris.JOURNAL_ENTRY))));
+        pages.add(Filterable.passThrough(Component.translatable("journal.interstice.veloraja",
+                observation(player, Veloraja.JOURNAL_ENTRY))));
+        pages.add(Filterable.passThrough(Component.translatable("journal.interstice.shore_equipment")));
         for (int start = 0; start < MILESTONES.size(); start += 5) {
             var page = Component.translatable("journal.interstice.checklist").append("\n\n");
             for (int i = start; i < Math.min(start + 5, MILESTONES.size()); i++) {
@@ -52,10 +63,17 @@ public final class FieldJournal extends Item {
     @Override public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
         ItemStack stack = player.getItemInHand(hand);
         if (player instanceof ServerPlayer serverPlayer) {
+            LowerSeaFauna.observe(serverPlayer);
+            Rimacaris.observe(serverPlayer);
             refresh(stack, serverPlayer); serverPlayer.inventoryMenu.broadcastChanges();
             serverPlayer.connection.send(new ClientboundOpenBookPacket(hand));
         }
         return InteractionResultHolder.sidedSuccess(stack, level.isClientSide);
+    }
+
+    private static Component observation(ServerPlayer player, String entry) {
+        String status = ExpeditionTrials.completed(player, entry) ? "recorded" : "pending";
+        return Component.translatable("journal.interstice.lumenella_" + status);
     }
     @Override public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> text, TooltipFlag flags) {
         text.add(Component.translatable("tooltip.interstice.field_journal"));

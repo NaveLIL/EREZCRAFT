@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "m",
+    "s"
+  ],
+  "key": {
+    "m": {
+      "item": "betternether:cincinnasite_ingot"
+    },
+    "s": {
+      "item": "betternether:nether_reed_stem"
+    }
+  },
+  "result": {
+    "id": "farmersknives:cincinnasite_knife"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "betternether:cincinnasite_ingot"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "farmersknives:cincinnasite_knife"
+    }
+  ]
+}

@@ -27,6 +27,7 @@ import net.minecraft.world.entity.PathfinderMob;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.Brain;
+import net.minecraft.world.entity.ai.control.LookControl;
 import net.minecraft.world.entity.ai.memory.MemoryModuleType;
 import net.minecraft.world.entity.ai.navigation.GroundPathNavigation;
 import net.minecraft.world.entity.ai.navigation.PathNavigation;
@@ -59,6 +60,7 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
 
     static final int WALK_RADIUS = 10;
     private static final int FOLLOW_RADIUS = 24;
+    private static final int FOLLOW_CLIMB_HEIGHT = 32;
     private static final int FOLLOW_START_REACH_SQUARED = 6 * 6;
     private static final int PLAY_RADIUS = 5;
     private static final float RETREAT_HEALTH = 6F;
@@ -68,10 +70,19 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
     private FamilyHome places = FamilyHome.EMPTY;
     private ServerPlayer accessGuardian;
     private ServerPlayer walkingGuardian;
+    private int followBlockedSince = -1;
+    private LadderRoute followLadder;
+    private BlockPos jumpLanding;
+    private int jumpUntil;
+    private ChildPanel.Skin customSkin;
     private UUID errandOwner;
     private BlockPos errandGoal;
     private boolean returnRequested;
     private boolean stayHome;
+    private int liftCell = -1;
+    private BlockPos transitApproach;
+    private int approachUntil;
+    private BlockPos travelShelter;
     private boolean guard;
     private ItemStack provisions = ItemStack.EMPTY;
     private int nextHit;
@@ -81,8 +92,16 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
     private int threatenedUntil;
     private int nextDangerNotice;
 
+    private record LadderRoute(BlockPos foot, BlockPos exit) {}
+
     FamilyChild(EntityType<? extends FamilyChild> type, Level level) {
         super(type, level);
+        lookControl = new LookControl(this) {
+            @Override
+            protected boolean resetXRotOnTick() {
+                return !tracksGuardian(walkingGuardian);
+            }
+        };
         setPathfindingMalus(PathType.WATER, -1F);
         setPathfindingMalus(PathType.DAMAGE_FIRE, -1F);
         setPathfindingMalus(PathType.DANGER_FIRE, -1F);
@@ -105,11 +124,16 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
     }
 
     public ChildPanel.Skin skin() {
-        return ChildPanel.Skin.values()[entityData.get(SKIN)];
+        return customSkin != null ? customSkin : ChildPanel.Skin.values()[entityData.get(SKIN)];
     }
 
     void setSkin(ChildPanel.Skin skin) {
-        entityData.set(SKIN, skin.ordinal());
+        customSkin = skin.custom() ? skin : null;
+        entityData.set(SKIN, skin.legacy().ordinal());
+    }
+
+    public void acceptCustomSkin(ChildPanel.Skin skin) {
+        if (level().isClientSide) customSkin = skin.custom() ? skin : null;
     }
 
     void loadGear(Gear gear) {
@@ -148,7 +172,7 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
             : isSleeping() ? ChildPanel.Activity.SLEEPING
             : tickCount < playingUntil ? ChildPanel.Activity.PLAYING
             : walkingGuardian != null ? ChildPanel.Activity.FOLLOWING : ChildPanel.Activity.HOME;
-        ChildPanel.Mode mode = guard ? ChildPanel.Mode.GUARD : walkingGuardian != null ? ChildPanel.Mode.FOLLOW
+        ChildPanel.Mode mode = walkingGuardian != null ? ChildPanel.Mode.FOLLOW
             : stayHome ? ChildPanel.Mode.HOME : ChildPanel.Mode.ROAM;
         return new ChildPanel.View(getUUID(), open, true, profile.name(), getHealth(), getMaxHealth(), activity, mode,
             profile.skin(), List.copyOf(items), List.copyOf(recent));
@@ -160,6 +184,17 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
         getNavigation().stop();
         getLookControl().setLookAt(player, 35, 30);
         swing(InteractionHand.MAIN_HAND);
+    }
+
+    boolean canPlayBall() {
+        return isAlive() && !isPassenger() && !isSleeping() && walkingGuardian == null && !onErrand()
+            && tickCount >= threatenedUntil && getHealth() > RETREAT_HEALTH;
+    }
+
+    boolean seekBall(ServerPlayer player, BlockPos pos) {
+        if (!CradleAccess.allowed(player, pos)) return false;
+        playingUntil = tickCount + 80;
+        return moveSafely(player.serverLevel(), pos, .85);
     }
 
     void setHome(BlockPos position) {
@@ -227,6 +262,33 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
         setTarget(null);
     }
 
+    boolean isRoaming() { return !stayHome && walkingGuardian == null; }
+
+    void roamHere() {
+        stopFollowing();
+        returnRequested = false;
+        stayHome = false;
+        getNavigation().stop();
+    }
+
+    int liftCell() { return liftCell; }
+
+    void setLiftCell(int cell) { liftCell = cell; }
+
+    void setTravelShelter(BlockPos pos) { travelShelter = pos; }
+
+    boolean moveToTransit(BlockPos pos) {
+        transitApproach = pos;
+        approachUntil = tickCount + FamilyChildren.UPDATE_INTERVAL + 1;
+        return distanceToSqr(pos.getBottomCenter()) <= 2.25 || moveSafely((ServerLevel) level(), pos, 1.25);
+    }
+
+    @Override
+    public void rideTick() {
+        super.rideTick();
+        if (!level().isClientSide() && liftCell >= 0) FamilyTransit.alignLiftPassenger(this);
+    }
+
     FollowResult requestWalk(ServerPlayer player) {
         if (!isAlive() || !player.isAlive() || player.isSpectator() || player.isFakePlayer()
                 || !FamilyPlanning.canCare(player, getUUID())) return FollowResult.UNAVAILABLE;
@@ -250,6 +312,9 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
         if (isSleeping()) stopSleeping();
         finishErrand();
         walkingGuardian = player;
+        followBlockedSince = -1;
+        followLadder = null;
+        jumpLanding = null;
         clearRestriction();
         returnRequested = false;
         stayHome = false;
@@ -261,13 +326,28 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
         var player = walkingGuardian;
         if (player == null || !player.isAlive() || player.isSpectator() || player.isFakePlayer()
                 || player.serverLevel() != level || level.getServer().getPlayerList().getPlayer(player.getUUID()) != player
-                || !FamilyPlanning.canCare(player, getUUID()) || distanceToSqr(player) > FOLLOW_RADIUS * FOLLOW_RADIUS
-                || !CradleAccess.allowed(player, blockPosition()) || !CradleAccess.allowed(player, player.blockPosition())) return null;
-        return player;
+                || !FamilyPlanning.canCare(player, getUUID()) || !CradleAccess.allowed(player, player.blockPosition())) return null;
+        BlockPos origin = blockPosition();
+        boolean canLeave = level.hasChunkAt(origin) || getRemovalReason() != RemovalReason.UNLOADED_TO_CHUNK
+            ? CradleAccess.allowed(player, origin) : CradleAccess.allowedUnloadedOrigin(player, origin);
+        return canLeave ? player : null;
+    }
+
+    boolean needsFollowCatchUp(ServerPlayer player) {
+        double gap = distanceToSqr(player);
+        return followLadder == null && (gap > FOLLOW_RADIUS * FOLLOW_RADIUS
+            || gap > 64 && followBlockedSince >= 0 && tickCount - followBlockedSince >= 60);
+    }
+
+    boolean canResumeEscort() {
+        return !isPassenger() && tickCount >= threatenedUntil && getHealth() > RETREAT_HEALTH && getTarget() == null;
     }
 
     private void stopFollowing() {
         walkingGuardian = null;
+        followBlockedSince = -1;
+        followLadder = null;
+        jumpLanding = null;
         if (home != null) restrictTo(home, WALK_RADIUS);
     }
 
@@ -315,10 +395,113 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
     protected void customServerAiStep() {
         super.customServerAiStep();
         if (home != null && !FamilyChildVoyage.manages(this) && level() instanceof ServerLevel server) {
-            if (walkingGuardian != null && activeFollowGuardian(server) == null) requestReturn();
             if (tickCount % 20 == 0) watchForZombies(server);
+            if (walkingGuardian != null) {
+                ServerPlayer guardian = activeFollowGuardian(server);
+                if (guardian == null) requestReturn();
+                else if (tracksGuardian(guardian)) {
+                    getLookControl().setLookAt(guardian, 12F, 10F);
+                }
+                if (guardian != null && getTarget() == null
+                        && (moveOnFollowLadder(server, guardian) || moveOnFollowJump(server, guardian))) return;
+            }
             tickBrain(this);
         }
+    }
+
+    private boolean tracksGuardian(ServerPlayer player) {
+        return player != null && getTarget() == null && player.position().subtract(position()).horizontalDistanceSqr() > 0.25;
+    }
+
+    private boolean moveOnFollowLadder(ServerLevel level, ServerPlayer player) {
+        if (followLadder == null) return false;
+        var route = followLadder;
+        BlockPos here = blockPosition();
+        if (here.equals(route.exit()) || !CradleAccess.allowed(player, route.exit())
+                || player.blockPosition().distSqr(route.exit()) > 25) {
+            followLadder = null;
+            return false;
+        }
+        boolean exiting = getY() >= route.exit().getY();
+        BlockPos rung = exiting ? new BlockPos(route.foot().getX(), route.exit().getY() - 1, route.foot().getZ()) : here;
+        boolean climbing = here.getX() == route.foot().getX() && here.getZ() == route.foot().getZ();
+        if (climbing && (!usableRung(level, player, rung)
+                || !exiting && !CradleAccess.allowed(player, rung.above()))) {
+            followLadder = null;
+            return false;
+        }
+        Vec3 target = Vec3.atBottomCenterOf(exiting ? route.exit() : route.foot());
+        Vec3 offset = target.subtract(position());
+        if (!climbing && (here.getY() != route.foot().getY() || offset.horizontalDistanceSqr() > 1.7
+                || !walkableGround(level, here) || !usableRung(level, player, route.foot()))) return false;
+        getNavigation().stop();
+        followBlockedSince = -1;
+        double rise = climbing ? exiting ? 0.08 : 0.18 : getDeltaMovement().y;
+        setDeltaMovement(Math.clamp(offset.x * 0.36, -0.16, 0.16), rise, Math.clamp(offset.z * 0.36, -0.16, 0.16));
+        return true;
+    }
+
+    private LadderRoute findFollowLadder(ServerLevel level, ServerPlayer player) {
+        if (player.getY() - getY() < 1.5 || player.getY() - getY() > FOLLOW_CLIMB_HEIGHT + 1) return null;
+        for (BlockPos base : BlockPos.withinManhattan(blockPosition(), 4, 0, 4)) {
+            if (!usableRung(level, player, base) || !walkableGround(level, base)) continue;
+            BlockPos top = base.above();
+            while (top.getY() - base.getY() <= FOLLOW_CLIMB_HEIGHT && usableRung(level, player, top)) top = top.above();
+            if (!level.getBlockState(top).getCollisionShape(level, top).isEmpty()
+                    || !dryAndSafe(level.getBlockState(top)) || !CradleAccess.allowed(player, top)) continue;
+            BlockPos exit = null;
+            for (Direction direction : Direction.Plane.HORIZONTAL) {
+                BlockPos candidate = top.relative(direction);
+                if (candidate.distSqr(player.blockPosition()) <= 25
+                        && (exit == null || candidate.distSqr(player.blockPosition()) < exit.distSqr(player.blockPosition()))
+                        && safeFamilyGround(level, candidate) && CradleAccess.allowed(player, candidate)) exit = candidate;
+            }
+            if (exit != null) return new LadderRoute(base.immutable(), exit);
+        }
+        return null;
+    }
+
+    private static boolean usableRung(ServerLevel level, ServerPlayer player, BlockPos pos) {
+        if (!CradleAccess.allowed(player, pos)) return false;
+        var state = level.getBlockState(pos);
+        return state.is(Blocks.LADDER) && dryAndSafe(state);
+    }
+
+    private boolean tryFollowJump(ServerLevel level, ServerPlayer player) {
+        if (!onGround() || player.getY() - getY() < 0.75) return false;
+        BlockPos goal = player.blockPosition();
+        for (BlockPos approach : BlockPos.withinManhattan(blockPosition(), 3, 0, 3)) {
+            if (!walkableGround(level, approach) || !CradleAccess.allowed(player, approach)
+                    || !level.getBlockState(approach.above(2)).getCollisionShape(level, approach.above(2)).isEmpty()) continue;
+            for (Direction direction : Direction.Plane.HORIZONTAL) {
+                BlockPos landing = approach.relative(direction).above();
+                if (landing.distSqr(goal) >= approach.distSqr(goal) || !safeFamilyGround(level, landing)
+                        || !CradleAccess.allowed(player, landing)) continue;
+                if (!approach.equals(blockPosition())) {
+                    if (moveSafely(level, approach, 1.20)) return true;
+                    continue;
+                }
+                getNavigation().stop();
+                jumpLanding = landing;
+                jumpUntil = tickCount + 20;
+                jumpFromGround();
+                return moveOnFollowJump(level, player);
+            }
+        }
+        return false;
+    }
+
+    private boolean moveOnFollowJump(ServerLevel level, ServerPlayer player) {
+        if (jumpLanding == null) return false;
+        if (tickCount >= jumpUntil || onGround() && getY() >= jumpLanding.getY()
+                || !safeFamilyGround(level, jumpLanding) || !CradleAccess.allowed(player, jumpLanding)) {
+            jumpLanding = null;
+            return false;
+        }
+        Vec3 offset = Vec3.atBottomCenterOf(jumpLanding).subtract(position());
+        setDeltaMovement(Math.clamp(offset.x * 0.32, -0.22, 0.22), getDeltaMovement().y,
+            Math.clamp(offset.z * 0.32, -0.22, 0.22));
+        return true;
     }
 
     private void watchForZombies(ServerLevel server) {
@@ -361,7 +544,7 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
     }
 
     boolean readyToDefend() {
-        return home != null && !isSleeping() && !FamilyChildVoyage.manages(this)
+        return home != null && !isSleeping() && !isPassenger() && !FamilyChildVoyage.manages(this)
             && guard && getHealth() > RETREAT_HEALTH && ChildEquipment.weapon(getMainHandItem());
     }
 
@@ -424,7 +607,7 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
             markThreat();
             if (getHealth() <= RETREAT_HEALTH) {
                 setTarget(null);
-                requestReturn();
+                getNavigation().stop();
             }
             FamilyPlanning.saveChildGear(this);
         }
@@ -453,13 +636,42 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
 
     void homeRoutine() {
         if (!(level() instanceof ServerLevel server) || home == null) return;
+        if (isPassenger()) {
+            getNavigation().stop();
+            return;
+        }
+        if (tickCount < threatenedUntil) {
+            playingUntil = 0;
+            finishErrand();
+            if (travelShelter != null && distanceToSqr(travelShelter.getCenter()) <= 24 * 24
+                    && moveSafely(server, travelShelter, 1.35)) return;
+            if (walkingGuardian != null && walkingGuardian.level() == server
+                    && walkableGround(server, walkingGuardian.blockPosition())) {
+                moveSafely(server, walkingGuardian.blockPosition(), 1.35);
+            } else if (safeFamilyGround(server, home)) moveSafely(server, home, 1.2);
+            return;
+        }
+        if (transitApproach != null && tickCount < approachUntil) {
+            if (distanceToSqr(transitApproach.getBottomCenter()) > 1.2) moveSafely(server, transitApproach, 1.25);
+            return;
+        }
         if (walkingGuardian != null) {
             ServerPlayer player = activeFollowGuardian(server);
             if (player == null) requestReturn();
             else {
                 double gap = distanceToSqr(player);
-                getLookControl().setLookAt(player, 30, 30);
-                if (gap <= 5 || !moveSafely(server, player.blockPosition(), gap > 64 ? 1.65 : 1.30)) getNavigation().stop();
+                if (followLadder == null) followLadder = findFollowLadder(server, player);
+                if (followLadder != null) {
+                    if (moveOnFollowLadder(server, player) || followLadder != null && moveSafely(server, followLadder.foot(), 1.15)) return;
+                    followLadder = null;
+                }
+                if (gap > 5 && (moveSafely(server, player.blockPosition(), gap > 64 ? 1.65 : 1.30) || tryFollowJump(server, player))) {
+                    followBlockedSince = -1;
+                } else {
+                    getNavigation().stop();
+                    if (gap <= 64) followBlockedSince = -1;
+                    else if (followBlockedSince < 0) followBlockedSince = tickCount;
+                }
                 return;
             }
         }
@@ -575,9 +787,11 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
         var feet = level.getBlockState(pos);
         var head = level.getBlockState(pos.above());
         var floor = level.getBlockState(pos.below());
-        if (!dryAndSafe(feet) || !dryAndSafe(head) || !dryAndSafe(floor) || !head.getCollisionShape(level, pos.above()).isEmpty()) return false;
+        if (!dryAndSafe(feet) || !dryAndSafe(head) || !dryAndSafe(floor)
+                || !head.is(Blocks.LADDER) && !head.getCollisionShape(level, pos.above()).isEmpty()) return false;
         // The vanilla walker verifies collision and rise on dry partial blocks.
         if (feet.is(BlockTags.STAIRS) || feet.is(BlockTags.SLABS)) return true;
+        if (feet.is(Blocks.LADDER)) return floor.isFaceSturdy(level, pos.below(), Direction.UP);
         return walkableCover(feet, feet.getCollisionShape(level, pos)) && (floor.is(BlockTags.STAIRS) || floor.is(BlockTags.SLABS)
                 || floor.isFaceSturdy(level, pos.below(), Direction.UP));
     }
@@ -601,7 +815,7 @@ public final class FamilyChild extends PathfinderMob implements SmartBrainOwner<
     }
 
     private static boolean walkableCover(BlockState state, VoxelShape shape) {
-        return shape.isEmpty() || state.is(BlockTags.WOOL_CARPETS) && shape.max(Direction.Axis.Y) <= 0.125;
+        return shape.isEmpty() || (state.is(BlockTags.WOOL_CARPETS) || state.is(Blocks.SNOW)) && shape.max(Direction.Axis.Y) <= 0.125;
     }
 
     static Vec3 standingPoint(ServerLevel level, BlockPos pos) {

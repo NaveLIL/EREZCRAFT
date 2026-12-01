@@ -56,6 +56,7 @@ public final class LowerToxinRenderer {
         var camera=e.getCamera().getPosition();int cx=(int)Math.floor(camera.x/16),cz=(int)Math.floor(camera.z/16),radius=mc.options.getEffectiveRenderDistance()+1,remaining=4;
         var sprite=mc.getTextureAtlas(TextureAtlas.LOCATION_BLOCKS).apply(ResourceLocation.fromNamespaceAndPath(Interstice.ID,"block/heavy_oc01"));
         LowerToxinHullMask.bind(shader,camera);
+        VelorajaRenderer.bindShadow(shader, camera, e.getPartialTick().getGameTimeDeltaPartialTick(false));
         int oldAtlas=RenderSystem.getShaderTexture(0);RenderSystem.setShaderTexture(0,TextureAtlas.LOCATION_BLOCKS);
         shader.setSampler("Sampler0",mc.getTextureManager().getTexture(TextureAtlas.LOCATION_BLOCKS).getId());mc.gameRenderer.lightTexture().turnOnLightLayer();shader.setSampler("Sampler2",RenderSystem.getShaderTexture(2));
         shader.safeGetUniform("ErezWaveScale").set(VERIFY_FLAT?0f:1f);

@@ -1,7 +1,6 @@
 package pro.erez.familyplanning;
 
 import com.google.gson.Gson;
-import com.google.gson.JsonParseException;
 import java.io.IOException;
 import java.nio.channels.FileChannel;
 import java.nio.file.Files;
@@ -14,10 +13,11 @@ import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 import java.util.UUID;
+import net.minecraft.core.BlockPos;
 
 /** Pregnancy and child creation share one atomic world file. Cradles hold no family records. */
 final class FamilyLedger {
-    private static final int VERSION = 3;
+    private static final int VERSION = 4;
     private static final long RETRY_TICKS = 5 * FamilyTimeline.MINUTE_TICKS;
 
     enum LastResult {
@@ -139,6 +139,48 @@ final class FamilyLedger {
         Home {
             Objects.requireNonNull(dimension);
             Objects.requireNonNull(nonce);
+        }
+    }
+
+    /** A null leader means to wait at the saved dry standing place. */
+    record Ride(UUID vehicle, int carriage, int seat, String stop) {}
+
+    record Travel(String dimension, long position, UUID leader, boolean roaming, Long garden, Long shelter,
+                  Ride ride, String stop) {
+        Travel(String dimension, long position, UUID leader) {
+            this(dimension, position, leader, false, null, null, null, null);
+        }
+
+        Travel {
+            Objects.requireNonNull(dimension);
+        }
+
+        Travel waiting() {
+            return leader(null);
+        }
+
+        Travel leader(UUID next) {
+            return new Travel(dimension, position, next, false, garden, shelter, ride, stop);
+        }
+
+        Travel at(String level, BlockPos pos) {
+            boolean sameLevel = dimension.equals(level);
+            return new Travel(level, pos.asLong(), leader, roaming, sameLevel ? garden : null,
+                sameLevel ? shelter : null, null, null);
+        }
+
+        Travel transit(Ride next, String station) {
+            return new Travel(dimension, position, leader, false, garden, shelter, next, station);
+        }
+
+        Travel roam() {
+            return new Travel(dimension, position, null, true, garden, shelter, null, null);
+        }
+
+        Travel place(FamilyHome.Place place, BlockPos pos) {
+            return new Travel(dimension, position, leader, roaming,
+                place == FamilyHome.Place.GARDEN ? pos.asLong() : garden,
+                place == FamilyHome.Place.PLAY ? pos.asLong() : shelter, ride, stop);
         }
     }
 
@@ -268,6 +310,11 @@ final class FamilyLedger {
                 restored, moments, skin, until, places, milestones, parcel);
         }
 
+        Child recovered() {
+            return new Child(id, owner, proposedGuardian, shared, name, home, careActions, lastCareAt, activeAge,
+                gear, moments, skin, 0, places, milestones, parcel);
+        }
+
         Child playedWith(String caregiver, long now) {
             List<Moment> recent = new ArrayList<>(moments);
             if (recent.size() == 6) recent.remove(0);
@@ -278,32 +325,35 @@ final class FamilyLedger {
         }
     }
 
-    private record Snapshot(int version, Map<UUID, Plan> plans, Map<UUID, Child> children) {}
+    private record Snapshot(int version, Map<UUID, Plan> plans, Map<UUID, Child> children, Map<UUID, Travel> travels) {}
     private static final Gson JSON = new Gson();
     private final Path file;
     private final Map<UUID, Plan> plans;
     private final Map<UUID, Child> children;
+    private final Map<UUID, Travel> travels;
     private boolean dirty;
 
-    private FamilyLedger(Path file, Map<UUID, Plan> plans, Map<UUID, Child> children) {
+    private FamilyLedger(Path file, Map<UUID, Plan> plans, Map<UUID, Child> children, Map<UUID, Travel> travels) {
         this.file = file.toAbsolutePath();
         this.plans = new HashMap<>(Map.copyOf(plans));
         this.children = new HashMap<>(Map.copyOf(children));
+        this.travels = new HashMap<>(Map.copyOf(travels));
     }
 
     static FamilyLedger open(Path file) throws IOException {
-        if (Files.notExists(file)) return new FamilyLedger(file, Map.of(), Map.of());
+        if (Files.notExists(file)) return new FamilyLedger(file, Map.of(), Map.of(), Map.of());
         try {
             Snapshot snapshot = JSON.fromJson(Files.readString(file), Snapshot.class);
             if (snapshot == null || snapshot.version() < 1 || snapshot.version() > VERSION) {
                 throw new IOException("Unsupported family planning data");
             }
-            FamilyLedger ledger = new FamilyLedger(file, snapshot.plans(), snapshot.children());
+            FamilyLedger ledger = new FamilyLedger(file, snapshot.plans(), snapshot.children(),
+                snapshot.travels() == null ? Map.of() : snapshot.travels());
             if (snapshot.version() == 1) {
                 ledger.plans.replaceAll((id, plan) -> plan.migrateLegacyCycle());
             }
             return ledger;
-        } catch (JsonParseException | IllegalArgumentException | NullPointerException error) {
+        } catch (RuntimeException error) {
             throw new IOException("Invalid family planning data", error);
         }
     }
@@ -325,6 +375,14 @@ final class FamilyLedger {
 
     Child child(UUID id) {
         return children.get(id);
+    }
+
+    Travel travel(UUID id) {
+        return travels.get(id);
+    }
+
+    Map<UUID, Travel> travelEntries() {
+        return Map.copyOf(travels);
     }
 
     Child occupant(Home home) {
@@ -373,7 +431,40 @@ final class FamilyLedger {
 
     void progressDefeat(Child child) {
         children.put(child.id(), child);
+        travels.remove(child.id());
         dirty = true;
+    }
+
+    void progressRecoveryComplete(Child child) {
+        if (child.recoverUntil() == 0) return;
+        children.put(child.id(), child.recovered());
+        dirty = true;
+    }
+
+    void progressTravel(UUID id, Travel travel) {
+        if (Objects.equals(travel, travels.get(id))) return;
+        if (travel == null) travels.remove(id);
+        else travels.put(id, travel);
+        dirty = true;
+    }
+
+    void commitTravel(Child child, Travel travel) throws IOException {
+        UUID id = child.id();
+        Child previous = children.get(id);
+        if (previous == null) throw new IllegalArgumentException("Unknown child");
+        Travel previousTravel = travels.get(id);
+        boolean wasDirty = dirty;
+        try {
+            progressTravel(id, travel);
+            children.put(id, child);
+            dirty = true;
+            flush();
+        } catch (IOException error) {
+            children.put(id, previous);
+            progressTravel(id, previousTravel);
+            dirty = wasDirty;
+            throw error;
+        }
     }
 
     Child birth(UUID owner, Home home) throws IOException {
@@ -413,7 +504,7 @@ final class FamilyLedger {
         Files.createDirectories(directory);
         Path pending = Files.createTempFile(directory, ".erez-family-", ".pending");
         try {
-            Files.writeString(pending, JSON.toJson(new Snapshot(VERSION, plans, children)), StandardOpenOption.TRUNCATE_EXISTING);
+            Files.writeString(pending, JSON.toJson(new Snapshot(VERSION, plans, children, travels)), StandardOpenOption.TRUNCATE_EXISTING);
             try (FileChannel channel = FileChannel.open(pending, StandardOpenOption.WRITE)) {
                 channel.force(true);
             }

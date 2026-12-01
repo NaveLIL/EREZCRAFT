@@ -30,18 +30,8 @@ final class ChildEquipment {
     static String slot(FamilyChild child, ItemStack stack) {
         if (weapon(stack)) return EquipmentSlot.MAINHAND.getName();
         if (food(stack)) return FOOD;
-        return ARMOR.stream().filter(slot -> hasArmorTag(stack, slot) && child.getEquipmentSlotForItem(stack) == slot)
-            .map(EquipmentSlot::getName).findFirst().orElse(null);
-    }
-
-    private static boolean hasArmorTag(ItemStack stack, EquipmentSlot slot) {
-        return switch (slot) {
-            case HEAD -> stack.is(ItemTags.HEAD_ARMOR);
-            case CHEST -> stack.is(ItemTags.CHEST_ARMOR);
-            case LEGS -> stack.is(ItemTags.LEG_ARMOR);
-            case FEET -> stack.is(ItemTags.FOOT_ARMOR);
-            default -> false;
-        };
+        EquipmentSlot slot = child.getEquipmentSlotForItem(stack);
+        return slot != null && ARMOR.contains(slot) ? slot.getName() : null;
     }
 
     static ItemStack decode(HolderLookup.Provider registries, String saved) {

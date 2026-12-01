@@ -61,6 +61,10 @@ public final class SkatEscape {
         return 0;
     }
 
+    public static SubLevel occupiedShip(ServerPlayer player) {
+        return trackedShip(player, true);
+    }
+
     private static SubLevel trackedShip(ServerPlayer player, boolean searchLocalHull) {
         if (player.getVehicle() instanceof SkatSeatEntity seat) {
             SubLevel body = seat.ship();

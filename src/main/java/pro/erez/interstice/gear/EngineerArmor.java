@@ -49,7 +49,17 @@ public final class EngineerArmor {
     private static final ThreadLocal<net.minecraft.world.entity.LivingEntity> LOWER_CONTACT=new ThreadLocal<>();
     public static boolean lowerContact(net.minecraft.world.entity.LivingEntity entity){return LOWER_CONTACT.get()==entity;}
     public static void lowerSeaDamage(net.minecraft.world.entity.LivingEntity entity,net.minecraft.world.damagesource.DamageSource source,float amount){
-        var previous=LOWER_CONTACT.get();LOWER_CONTACT.set(entity);try{entity.hurt(source,amount);}finally{if(previous==null)LOWER_CONTACT.remove();else LOWER_CONTACT.set(previous);}
+        var previous = LOWER_CONTACT.get();
+        var player = entity instanceof net.minecraft.server.level.ServerPlayer wearer ? wearer : null;
+        var boots = entity.getItemBySlot(EquipmentSlot.FEET);
+        boolean cushioned = player != null && source.is(pro.erez.interstice.ToxicLiquidBlock.TOXIN) && ShoreEquipment.hasLining(boots);
+        LOWER_CONTACT.set(entity);
+        try {
+            if (entity.hurt(source, cushioned ? amount * .5F : amount) && cushioned) ShoreEquipment.spendLining(player, boots);
+        } finally {
+            if (previous == null) LOWER_CONTACT.remove();
+            else LOWER_CONTACT.set(previous);
+        }
     }
     public static final class Piece extends ArmorItem{
         Piece(Type type){super(MATERIAL,type,new Item.Properties().durability(type.getDurability(45)));}

@@ -33,6 +33,18 @@ public final class FamilyClaim {
         return new Access(owner, level.dimension().location(), api.getServerClaimsManager(), api.getChunkProtection(), profile);
     }
 
+    static Access at(ServerLevel level, UUID owner, BlockPos origin) {
+        var api = OpenPACServerAPI.get(level.getServer());
+        var claims = api.getServerClaimsManager();
+        var claim = claims.get(level.dimension().location(), origin);
+        if (claim == null || !owner.equals(claim.getPlayerId())) return null;
+        var config = api.getPlayerConfigManager().getLoadedConfig(owner);
+        if (config == null) return null;
+        var profile = config.getEffectiveSubConfig(claim.getSubConfigIndex());
+        if (profile == null || profile.isBeingDeleted() || !profile.getEffective(PlayerConfigOptions.PROTECT_CLAIMED_CHUNKS)) return null;
+        return new Access(owner, level.dimension().location(), claims, api.getChunkProtection(), profile);
+    }
+
     /** Preflights the whole rectangle before adding anything and restores any added cells on failure. */
     public static Result claim(ServerLevel level, UUID owner, boolean apply) {
         if (!level.getServer().isSameThread()) {
@@ -116,6 +128,17 @@ public final class FamilyClaim {
         /** Checks the physical Minecraft chunk against OPAC's current ownership. */
         public boolean contains(BlockPos at) {
             return belongs(claims.get(dimension, at));
+        }
+
+        boolean contains(BlockPos at, int index) {
+            var claim = claims.get(dimension, at);
+            return claim != null && owner.equals(claim.getPlayerId()) && claim.getSubConfigIndex() == index;
+        }
+
+        int profileIndex() { return profile.getSubIndex(); }
+
+        boolean unclaimed(BlockPos at) {
+            return claims.get(dimension, at) == null;
         }
 
         /** Evaluates the active OPAC full-access group for the supplied UUID. */

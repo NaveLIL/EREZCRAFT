@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "hanging=false,phase=calm": {
+      "model": "interstice:block/tidal_lantern/standing_calm"
+    },
+    "hanging=false,phase=warning": {
+      "model": "interstice:block/tidal_lantern/standing_warning"
+    },
+    "hanging=false,phase=surge": {
+      "model": "interstice:block/tidal_lantern/standing_surge"
+    },
+    "hanging=false,phase=ebb": {
+      "model": "interstice:block/tidal_lantern/standing_ebb"
+    },
+    "hanging=true,phase=calm": {
+      "model": "interstice:block/tidal_lantern/hanging_calm"
+    },
+    "hanging=true,phase=warning": {
+      "model": "interstice:block/tidal_lantern/hanging_warning"
+    },
+    "hanging=true,phase=surge": {
+      "model": "interstice:block/tidal_lantern/hanging_surge"
+    },
+    "hanging=true,phase=ebb": {
+      "model": "interstice:block/tidal_lantern/hanging_ebb"
+    }
+  }
+}

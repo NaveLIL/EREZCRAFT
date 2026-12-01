@@ -207,6 +207,24 @@
       }
     ]
   },
+  "veloraja.call": {
+    "subtitle": "subtitles.interstice.veloraja.call",
+    "sounds": [
+      {
+        "name": "interstice:veloraja/call",
+        "attenuation_distance": 44
+      }
+    ]
+  },
+  "rimacaris.click": {
+    "subtitle": "subtitles.interstice.rimacaris.click",
+    "sounds": [
+      {
+        "name": "interstice:rimacaris/click",
+        "attenuation_distance": 12
+      }
+    ]
+  },
   "rd01.hinge": {
     "sounds": [
       {

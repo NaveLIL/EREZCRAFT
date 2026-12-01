@@ -1,0 +1,167 @@
+{
+  "version": "0.1.12",
+  "date": "2026-11-28",
+  "server": {
+    "healthy": true,
+    "installedSha256": "ce17044cdd0f4aef13a6b160fb3f4f21705d90b30fae8f6e3f24ca9ba80c14ea",
+    "otherJars": 113,
+    "lines": [
+      "M2 stage=RUNNING planCells=0 chunks=0/0 blocked=0 written=0 matched=0 fault= trains=[387677b0-b782-4cb0-b15e-c28483ed73ce arrivals=395 last=Семейный дом · Отправление next=Бункер · Прибытие speed=0.77 crew=true/true, 9061b459-d31f-4cff-a95d-2d1c9b77dce5 arrivals=396 last=Семейный дом · Прибытие next=Дачный участок · К дачам speed=0.00 crew=true/true, 75697f66-ea43-408d-a27f-8bb98fbfad19 arrivals=263 last=Городской спавн · К дачам next=Спавн · К дачам speed=-0.77 crew=true/true, 4fb41401-0282-4e19-bd46-057007448d57 arrivals=263 last=Дачный участок · К спавну next=Семейный дом · Отправление speed=-0.77 crew=true/true] lifts=[floor=0 y=75.0, floor=0 y=67.0]",
+      "Through M2 RUNNING cells=0 written=0 conflicts=0 progress=0/0 served=0 fault= lifts=[floor=0 y=74.0, floor=0 y=74.0, floor=0 y=86.0, floor=0 y=66.0, floor=0 y=67.0]",
+      "build=complete train=e77512ea-7aae-4db5-8a30-9e19a94a401f station=NS01 destination=null trips=2"
+    ],
+    "panels": "Семейный дом · панель на 3 остановки\nБункер · панель на 2 остановки\nСтарый участок · панель на 2 остановки\nСпавн · панель на 2 остановки\nГородской спавн · панель на 2 остановки\nДачный участок · панель на 2 остановки\nДача Кизи · панель на 2 остановки",
+    "online": 0,
+    "startedAt": "2026-11-28T11:19:24.96495848Z",
+    "saved": true,
+    "retrofit": true,
+    "rconShutdownStallRecovered": true,
+    "worldSaveVerifiedBeforeForcedStop": true
+  },
+  "distribution": {
+    "public": {
+      "status_ms": 188,
+      "pong_ms": 78,
+      "protocol": 767,
+      "online": 0
+    },
+    "LAN": {
+      "status_ms": 31,
+      "pong_ms": 16,
+      "protocol": 767,
+      "online": 0
+    },
+    "catalogSequence": 66,
+    "catalogUnchanged": true
+  },
+  "previousJarSha256": "b1f9bc617268352f0c6f65fd3f28120472067df764025f41d8fa7058019581d4",
+  "shaftWallsReadOnly": {
+    "home": {
+      "checked": 528,
+      "holes": 0
+    },
+    "bunker": {
+      "checked": 480,
+      "holes": 0
+    },
+    "old": {
+      "checked": 330,
+      "holes": 0
+    },
+    "spawn": {
+      "checked": 330,
+      "holes": 0
+    },
+    "city": {
+      "checked": 402,
+      "holes": 0
+    },
+    "dacha": {
+      "checked": 696,
+      "holes": 0
+    },
+    "kizya": {
+      "checked": 702,
+      "holes": 0
+    }
+  },
+  "stand": {
+    "warm": {
+      "passed": true,
+      "cabins": 7,
+      "landings": 15,
+      "validCreatePackets": true,
+      "outsideClickRejected": true,
+      "conflictingClickRejected": true,
+      "twoStandingPositions": true,
+      "threeClearLanes": true,
+      "gateSequence": true,
+      "idempotent": true
+    },
+    "cold": {
+      "passed": true,
+      "allCabinsPersisted": true,
+      "clickAfterRestart": true
+    },
+    "persistedLabels": [
+      [
+        [
+          -211.0,
+          74.0,
+          503.0
+        ],
+        [
+          "К поездам",
+          "Выход"
+        ]
+      ],
+      [
+        [
+          -95.0,
+          67.0,
+          1603.0
+        ],
+        [
+          "К поездам",
+          "Выход"
+        ]
+      ],
+      [
+        [
+          -550.0,
+          67.0,
+          5757.0
+        ],
+        [
+          "К поездам",
+          "Выход"
+        ]
+      ],
+      [
+        [
+          -927.0,
+          66.0,
+          5777.0
+        ],
+        [
+          "К поездам",
+          "Выход"
+        ]
+      ],
+      [
+        [
+          -557.0,
+          74.0,
+          1168.0
+        ],
+        [
+          "К поездам",
+          "Выход"
+        ]
+      ],
+      [
+        [
+          -788.0,
+          74.9156900598282,
+          3020.0
+        ],
+        [
+          "К поездам",
+          "Семейный дом",
+          "Выход"
+        ]
+      ],
+      [
+        [
+          536.0,
+          86.0,
+          179.0
+        ],
+        [
+          "К поездам",
+          "Выход"
+        ]
+      ]
+    ]
+  }
+}

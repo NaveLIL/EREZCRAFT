@@ -26,6 +26,10 @@ public final class ModSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> SKAT_WAVE = skat("wave", 40);
     public static final DeferredHolder<SoundEvent, SoundEvent> SKAT_LATCH = skat("latch", 20);
     public static final DeferredHolder<SoundEvent, SoundEvent> SKAT_HORN = skat("horn", 64);
+    public static final DeferredHolder<SoundEvent, SoundEvent> RIMACARIS_CLICK = SOUNDS.register("rimacaris.click",
+            () -> SoundEvent.createFixedRangeEvent(ResourceLocation.fromNamespaceAndPath(Interstice.ID, "rimacaris.click"), 12));
+    public static final DeferredHolder<SoundEvent, SoundEvent> VELORAJA_CALL = SOUNDS.register("veloraja.call",
+            () -> SoundEvent.createFixedRangeEvent(ResourceLocation.fromNamespaceAndPath(Interstice.ID, "veloraja.call"), 44));
 
     private static DeferredHolder<SoundEvent, SoundEvent> skat(String key, int range) {
         String id = "skat." + key;

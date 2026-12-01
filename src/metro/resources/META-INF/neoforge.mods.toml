@@ -4,7 +4,7 @@ license="Apache-2.0"
 
 [[mods]]
 modId="erez_metro"
-version="0.1.2"
+version="0.1.13"
 displayName="EREZCRAFT Metro"
 displayTest="IGNORE_ALL_VERSION"
 description='''Native Create passenger trains for the Lower Sea and Overworld. Uses blocks and seats already in the modpack.'''

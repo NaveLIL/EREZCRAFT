@@ -33,9 +33,16 @@ public final class ChildPanel {
     }
 
     public enum Skin {
-        STEVE, EFE, SUNNY, NOOR;
+        STEVE, EFE, SUNNY, NOOR, BOY, GIRL;
 
         public String key() { return name().toLowerCase(Locale.ROOT); }
+
+        public boolean custom() { return this == BOY || this == GIRL; }
+
+        Skin legacy() { return this == BOY ? STEVE : this == GIRL ? EFE : this; }
+
+        public static final ResourceLocation CUSTOM_CHANNEL =
+            ResourceLocation.fromNamespaceAndPath(FamilyPlanning.ID, "child_custom_skin");
 
         static Skin defaultFor(UUID child) { return (child.hashCode() & 1) == 0 ? STEVE : EFE; }
     }
@@ -45,18 +52,19 @@ public final class ChildPanel {
     public enum Age { INFANT, WALKING, HELPER }
     public enum Action {
         CLOSE, EQUIP, TAKE, HOME, FOLLOW, GUARD, PLAY, SKIN, SAFE_RETURN, SET_BED, SET_PLAY, SET_YARD, SET_GARDEN,
-        GARDEN, BOARD, LAND
+        GARDEN, BOARD, LAND, ROAM
     }
 
     public record Life(Age age, BlockPos position, String dimension, String leader, boolean nearby, int places,
-                       int milestones, boolean hasHome, boolean parcel, boolean voyageAvailable, boolean aboard, Component notice) {
-        static final Life EMPTY = new Life(Age.INFANT, null, "", "", false, 0, 0, false, false, false, false, null);
+                       int milestones, boolean hasHome, boolean parcel, boolean voyageAvailable, boolean aboard,
+                       boolean guard, boolean transit, Component notice) {
+        static final Life EMPTY = new Life(Age.INFANT, null, "", "", false, 0, 0, false, false, false, false, false, false, null);
     }
 
     public record View(UUID child, boolean open, boolean available, String name, float health, float maximumHealth,
                        Activity activity, Mode mode, Skin skin, List<ItemStack> slots, List<String> moments, Life life)
             implements CustomPacketPayload {
-        public static final Type<View> TYPE = new Type<>(ResourceLocation.fromNamespaceAndPath(FamilyPlanning.ID, "child_panel_v3"));
+        public static final Type<View> TYPE = new Type<>(ResourceLocation.fromNamespaceAndPath(FamilyPlanning.ID, "child_panel_v4"));
         public static final StreamCodec<RegistryFriendlyByteBuf, View> CODEC = StreamCodec.of(
             ChildPanel::writeView, ChildPanel::readView);
 
@@ -70,10 +78,14 @@ public final class ChildPanel {
         View withLife(Activity activity, Life life) {
             return new View(child, open, available, name, health, maximumHealth, activity, mode, skin, slots, moments, life);
         }
+
+        View withSkin(Skin skin) {
+            return new View(child, open, available, name, health, maximumHealth, activity, mode, skin, slots, moments, life);
+        }
     }
 
     public record Input(UUID child, Action action, Slot slot, Skin skin) implements CustomPacketPayload {
-        public static final Type<Input> TYPE = new Type<>(ResourceLocation.fromNamespaceAndPath(FamilyPlanning.ID, "child_panel_input_v3"));
+        public static final Type<Input> TYPE = new Type<>(ResourceLocation.fromNamespaceAndPath(FamilyPlanning.ID, "child_panel_input_v4"));
         public static final StreamCodec<RegistryFriendlyByteBuf, Input> CODEC = StreamCodec.of(
             (buffer, packet) -> {
                 buffer.writeUUID(packet.child());
@@ -114,6 +126,8 @@ public final class ChildPanel {
         buffer.writeBoolean(life.parcel());
         buffer.writeBoolean(life.voyageAvailable());
         buffer.writeBoolean(life.aboard());
+        buffer.writeBoolean(life.guard());
+        buffer.writeBoolean(life.transit());
         buffer.writeBoolean(life.notice() != null);
         if (life.notice() != null) ComponentSerialization.STREAM_CODEC.encode(buffer, life.notice());
     }
@@ -140,6 +154,7 @@ public final class ChildPanel {
         String dimension = located ? buffer.readUtf(256) : "";
         Life life = new Life(age, position, dimension, buffer.readUtf(32), buffer.readBoolean(), buffer.readVarInt(),
             buffer.readVarInt(), buffer.readBoolean(), buffer.readBoolean(), buffer.readBoolean(), buffer.readBoolean(),
+            buffer.readBoolean(), buffer.readBoolean(),
             buffer.readBoolean() ? ComponentSerialization.STREAM_CODEC.decode(buffer) : null);
         return new View(id, open, true, name, health, maximum, activity, mode, skin, List.copyOf(slots), List.copyOf(moments), life);
     }

@@ -1,0 +1,75 @@
+{
+  "world": "minecraft:overworld",
+  "tracks": "M2",
+  "production": {
+    "sha256": "0f33047349cf10b1012795e367dfbcac634ad858a4bbb9fde5e5f9ac4e2a2e2d",
+    "before": {
+      "m1": "build=complete train=e77512ea-7aae-4db5-8a30-9e19a94a401f station=NS01 destination=null trips=2",
+      "m2": "M2 stage=RUNNING planCells=534801 chunks=302/0 blocked=0 written=487254 matched=47547 fault= trains=[387677b0-b782-4cb0-b15e-c28483ed73ce arrivals=13 last=Семейный дом · Отправление next=Бункер · Прибытие speed=0.00, 9061b459-d31f-4cff-a95d-2d1c9b77dce5 arrivals=11 last=Бункер · Прибытие next=- speed=0.00] lifts=[floor=0 y=75.0, floor=0 y=67.0]"
+    },
+    "status": {
+      "m1": "build=complete train=e77512ea-7aae-4db5-8a30-9e19a94a401f station=NS01 destination=null trips=2",
+      "m2": "M2 stage=RUNNING planCells=0 chunks=0/0 blocked=0 written=0 matched=0 fault= trains=[387677b0-b782-4cb0-b15e-c28483ed73ce arrivals=13 last=Семейный дом · Отправление next=Бункер · Прибытие speed=0.00 crew=true/true, 9061b459-d31f-4cff-a95d-2d1c9b77dce5 arrivals=11 last=Бункер · Прибытие next=- speed=0.00 crew=false/false] lifts=[unavailable, unavailable]"
+    },
+    "otherMods": 113,
+    "healthy": true
+  },
+  "directEntry": {
+    "passed": true,
+    "world": "minecraft:overworld",
+    "entry": [
+      -796,
+      56,
+      3009
+    ],
+    "stage": [
+      -788,
+      56,
+      3018
+    ],
+    "floorSequence": [
+      2,
+      1,
+      2
+    ],
+    "checks": 459,
+    "lift": "M2 stage=RUNNING planCells=0 chunks=0/0 blocked=0 written=0 matched=0 fault= trains=[387677b0-b782-4cb0-b15e-c28483ed73ce arrivals=16 last=Бункер · Отправление next=- speed=0.00 crew=true/true, 9061b459-d31f-4cff-a95d-2d1c9b77dce5 arrivals=14 last=Семейный дом · Прибытие next=- speed=0.00 crew=true/true] lifts=[floor=2 y=58.0, floor=0 y=67.0]\n"
+  },
+  "mainEntrance": [
+    -788,
+    73,
+    3018
+  ],
+  "callButton": [
+    -790,
+    56,
+    3017
+  ],
+  "cycleTest": {
+    "passed": true,
+    "homeLanding": "lifts=[floor=2 y=58.0, floor=0 y=67.0]",
+    "platform": "lifts=[floor=1 y=-11.0, floor=0 y=67.0]",
+    "returned": "lifts=[floor=2 y=58.0, floor=0 y=67.0]",
+    "base": "M2 stage=RUNNING planCells=0 chunks=0/0 blocked=0 written=0 matched=0 fault= trains=[9bec4bb5-d225-4737-a30d-71ab58a8a869 arrivals=5 last=???????? ??? � ???????? next=- speed=0.00 crew=true/true, c6af9362-95ef-469d-8c62-ddc4604c2676 arrivals=5 last=?????? � ???????? next=- speed=0.00 crew=true/true] lifts=[floor=0 y=75.0, floor=0 y=67.0]\r",
+    "killed": "Killed 4 entities",
+    "replacement": "Test passed, count: 4",
+    "crew": "M2 stage=RUNNING planCells=0 chunks=0/0 blocked=0 written=0 matched=0 fault= trains=[9bec4bb5-d225-4737-a30d-71ab58a8a869 arrivals=6 last=??? � ?????? next=- speed=0.46 crew=true/true, c6af9362-95ef-469d-8c62-ddc4604c2676 arrivals=6 last=?????? � ?????? next=- speed=0.45 crew=true/true] lifts=[floor=2 y=58.0, floor=0 y=67.0]\r"
+  },
+  "olderRouteRetired": {
+    "passed": true,
+    "sharedUpperGalleryPreserved": true,
+    "plannedRemoval": 137130,
+    "chunks": 147,
+    "preservedMismatches": {},
+    "preservedExamples": [],
+    "existingInfrastructureEntities": 38,
+    "oldTrackBlocks": 1429,
+    "oldStations": 2,
+    "readOnly": false,
+    "published": true,
+    "saved": true,
+    "retiredPlan": "/opt/minecraft/erezcraft/data/staging/metro-retire-rubezh/old-family-metro-plan.json",
+    "legacyReadback": 137130,
+    "mainline": "M2 stage=RUNNING planCells=534801 chunks=302/0 blocked=0 written=487254 matched=47547 fault= trains=[387677b0-b782-4cb0-b15e-c28483ed73ce arrivals=13 last=Семейный дом · Отправление next=Бункер · Прибытие speed=0.00, 9061b459-d31f-4cff-a95d-2d1c9b77dce5 arrivals=11 last=Бункер · Прибытие next=- speed=0.00] lifts=[floor=0 y=75.0, floor=0 y=67.0]\n"
+  }
+}

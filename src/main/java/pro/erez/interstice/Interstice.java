@@ -125,6 +125,8 @@ public final class Interstice {
     public static final DeferredHolder<Item, pro.erez.interstice.item.RiftsilverHeavyBucketItem> RIFTSILVER_HEAVY_BUCKET = ITEMS.register("riftsilver_heavy_bucket", () -> new pro.erez.interstice.item.RiftsilverHeavyBucketItem(new Item.Properties().craftRemainder(RIFTSILVER_BUCKET.get()).stacksTo(1)));
     public static final DeferredHolder<Item, pro.erez.interstice.item.RiftsilverInvertedBucketItem> RIFTSILVER_INVERTED_BUCKET = ITEMS.register("riftsilver_inverted_bucket", () -> new pro.erez.interstice.item.RiftsilverInvertedBucketItem(new Item.Properties().craftRemainder(RIFTSILVER_BUCKET.get()).stacksTo(1)));
     public static final DeferredHolder<Item, pro.erez.interstice.item.TideIndicatorItem> TIDE_INDICATOR = ITEMS.register("tide_indicator", () -> new pro.erez.interstice.item.TideIndicatorItem(new Item.Properties().stacksTo(1)));
+    public static final DeferredHolder<Item, Item> RIMACARIS_SHELL =
+            ITEMS.register("rimacaris_shell", () -> new Item(new Item.Properties().stacksTo(16)));
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> TAB = TABS.register("fluids", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.interstice"))
             .icon(() -> RIFTSILVER_INVERTED_BUCKET.get().getDefaultInstance())
@@ -152,6 +154,8 @@ public final class Interstice {
                 pro.erez.interstice.gear.RealmGear.displayItems(output);
                 pro.erez.interstice.gear.RealmArmaments.displayItems(output);
                 output.accept(pro.erez.interstice.gear.FieldJournal.JOURNAL.get());
+                output.accept(RIMACARIS_SHELL.get());
+                pro.erez.interstice.gear.ShoreEquipment.displayItems(output);
                 pro.erez.interstice.tether.RiftTethers.displayItems(output);
                 if(net.neoforged.fml.ModList.get().isLoaded("aeronautics"))output.accept(pro.erez.interstice.ship.SkatShips.BLUEPRINT.get());
                 pro.erez.interstice.lift.RealmLift.displayItems(output);
@@ -212,8 +216,10 @@ public final class Interstice {
         pro.erez.interstice.fauna.LozhnokorenFauna.register(bus);
         pro.erez.interstice.entity.SpiderBrain.register(bus);
         pro.erez.interstice.fauna.TideFauna.register(bus);
+        pro.erez.interstice.fauna.LowerSeaFauna.register(bus);
         pro.erez.interstice.ecology.RealmEcology.register(bus);
         pro.erez.interstice.gear.RealmGear.register(bus);
+        pro.erez.interstice.gear.ShoreEquipment.register(bus);
         pro.erez.interstice.gear.RealmArmaments.register(bus);
         pro.erez.interstice.gear.FieldJournal.register(bus);
         pro.erez.interstice.tether.RiftTethers.register(bus);

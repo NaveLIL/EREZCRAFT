@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-28",
+  "metroVersion": "0.1.11",
+  "artifactSha256": "b1f9bc617268352f0c6f65fd3f28120472067df764025f41d8fa7058019581d4",
+  "previousArtifactSha256": "fccbe5296a1cc61c8b2c5a189e1a43721f8fe9ab5f5af30bf102d14ed5150f6a",
+  "dedicated": {
+    "fixture": "Disposable commissioned M1 r7, NeoForge 21.1.252, Create 6.0.10",
+    "passengersWithoutOperatorRights": 2,
+    "eachTookOwnSampleAndCompletedBothCreateTrainLegs": true,
+    "earlyClaimRemoteDispatchAndReturnWhileSeatedRejected": true,
+    "fullInventoryDefersReward": true,
+    "firstPayoutPerPlayer": { "shekels": 32, "palestoneBricks": 16 },
+    "coldRestartRetainedPayoutAdvancementMarkersAndDailyLock": true,
+    "repeatOrderAcrossUtcMidnightExercised": false,
+    "pierFootpathOutAndBackMeters": [44.75, 42.5],
+    "quayFootpathOutAndBackMeters": [19.25, 17.0]
+  },
+  "client": {
+    "alpha": 55,
+    "distantHorizons": "3.3.3",
+    "localDedicatedTcpWithExactShippingArtifact": true,
+    "f10OpensHeraclesAndRussianQuestDetails": true
+  },
+  "production": {
+    "healthy": true,
+    "playersAtRestart": 0,
+    "worldFlushConfirmedBeforeRestart": true,
+    "oldProcessShutdownTimedOut": true,
+    "otherServerJarsUnchanged": 113,
+    "m1Train": "e77512ea-7aae-4db5-8a30-9e19a94a401f",
+    "m2TrainsAvailable": 4,
+    "savedSignsVerified": {
+      "office": [-187, 70, 464],
+      "ns01": [24, 26, 54],
+      "mayachnayaPlatform": [21, 26, 208],
+      "pierSample": [24, 36, 226],
+      "quaySample": [29, 37, 200]
+    },
+    "lanAndPublicGameEndpointsReturnedMinecraft1211Status": true,
+    "newMarketPlazaClosed": true,
+    "clientUpdateRequired": false
+  }
+}

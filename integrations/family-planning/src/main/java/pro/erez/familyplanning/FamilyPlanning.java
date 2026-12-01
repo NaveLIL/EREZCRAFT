@@ -109,6 +109,7 @@ public final class FamilyPlanning {
     private final FamilyOffers offers = new FamilyOffers();
     private final FamilyChildren children = new FamilyChildren();
     private final FamilyChildErrands errands = new FamilyChildErrands();
+    private final FamilyBallGame ballGame = new FamilyBallGame();
     private final Map<UUID, Long> lastActive = new HashMap<>();
     private final Map<UUID, Integer> sentStages = new HashMap<>();
     private final Map<UUID, SharedStage> sharedStages = new HashMap<>();
@@ -132,9 +133,11 @@ public final class FamilyPlanning {
         NeoForge.EVENT_BUS.addListener(this::playerLoggedIn);
         NeoForge.EVENT_BUS.addListener(this::playerRespawned);
         NeoForge.EVENT_BUS.addListener(this::playerLoggedOut);
+        NeoForge.EVENT_BUS.addListener(this::playerStartsTracking);
         NeoForge.EVENT_BUS.addListener(this::serverStarted);
         NeoForge.EVENT_BUS.addListener(this::serverTick);
         NeoForge.EVENT_BUS.addListener(this::serverStopping);
+        NeoForge.EVENT_BUS.addListener(ballGame::impact);
     }
 
     private void registerCommands(RegisterCommandsEvent event) {
@@ -198,6 +201,8 @@ public final class FamilyPlanning {
             .then(literal("call").then(argument("child", UuidArgument.uuid())
                 .executes(ctx -> use(ctx.getSource().getPlayerOrException(), p -> callChild(p, UuidArgument.getUuid(ctx, "child"))))))
             .then(literal("home").then(argument("child", UuidArgument.uuid())
+                .executes(ctx -> use(ctx.getSource().getPlayerOrException(), p -> sendHome(p, UuidArgument.getUuid(ctx, "child"))))))
+            .then(literal("wait").then(argument("child", UuidArgument.uuid())
                 .executes(ctx -> use(ctx.getSource().getPlayerOrException(), p -> sendHome(p, UuidArgument.getUuid(ctx, "child"))))))
             .then(literal("child_return").then(argument("child", UuidArgument.uuid())
                 .executes(ctx -> use(ctx.getSource().getPlayerOrException(), p -> returnChildSafely(p, UuidArgument.getUuid(ctx, "child"))))))
@@ -288,7 +293,8 @@ public final class FamilyPlanning {
             case TAKE -> take(player, id, input.slot().key());
             case PLAY -> play(player, id);
             case SKIN -> child == null ? denied(player, "child.unavailable") : changeChildSkin(child, input.skin());
-            case HOME, GUARD -> child == null ? denied(player, "child.unavailable") : changePanelMode(child, input.action() == ChildPanel.Action.GUARD);
+            case HOME -> sendHome(player, id);
+            case GUARD -> setGuard(player, id, !ledger.child(id).gear().guard());
             case FOLLOW -> walk(player, id, true);
             case SAFE_RETURN -> returnChildSafely(player, id);
             case SET_BED -> room(player, id, FamilyHome.Place.BED);
@@ -298,6 +304,7 @@ public final class FamilyPlanning {
             case GARDEN -> garden(player, id);
             case BOARD -> voyage(player, id, true);
             case LAND -> voyage(player, id, false);
+            case ROAM -> settleChild(player, id, true);
             case CLOSE -> 0;
         };
         FamilyPlanningNetwork.sendChildPanel(player, panelView(player, ledger.child(id), false));
@@ -307,14 +314,18 @@ public final class FamilyPlanning {
     private ChildPanel.View panelView(ServerPlayer player, Child record, boolean open) {
         FamilyChild child = children.live(record.id());
         Home home = record.home();
+        var travel = ledger.travel(record.id());
+        boolean riding = travel != null && travel.ride() != null;
         boolean nearby = child != null && child.level() == player.serverLevel() && player.distanceToSqr(child) <= 36;
         boolean aboard = child != null && FamilyChildVoyage.aboard(child);
-        ServerPlayer following = child == null || child.follows() == null ? null
-            : player.server.getPlayerList().getPlayer(child.follows());
+        UUID leader = travel != null ? travel.leader() : child != null ? child.follows() : null;
+        ServerPlayer following = leader == null ? null : player.server.getPlayerList().getPlayer(leader);
         int locations = 0;
         for (var place : FamilyHome.Place.values()) {
             if (record.places().get(place) != null) locations |= 1 << place.ordinal();
         }
+        if (travel != null && travel.garden() != null) locations |= 1 << FamilyHome.Place.GARDEN.ordinal();
+        if (travel != null && travel.shelter() != null) locations |= 1 << FamilyHome.Place.PLAY.ordinal();
         int milestones = 0;
         for (var milestone : Milestone.values()) {
             if (record.reached(milestone)) milestones |= 1 << milestone.ordinal();
@@ -322,14 +333,26 @@ public final class FamilyPlanning {
         ChildPanel.Age age = !record.canWalk() ? ChildPanel.Age.INFANT
             : record.canHelp() ? ChildPanel.Age.HELPER : ChildPanel.Age.WALKING;
         StatusNotice notice = statusNotices.get(player.getUUID());
-        var life = new ChildPanel.Life(age, child != null ? child.blockPosition() : home == null ? null : BlockPos.of(home.position()),
-            child != null ? child.level().dimension().location().toString() : home == null ? "" : home.dimension(),
+        Component travelNotice = notice != null && notice.expires() > now(player) ? notice.text() : null;
+        if (travelNotice == null && record.recoverUntil() > now(player)) {
+            travelNotice = msg("child.travel.recovery", (record.recoverUntil() - now(player) + 19) / 20);
+        } else if (travelNotice == null && riding) {
+            travelNotice = msg(travel.ride().carriage() == FamilyTransit.LIFT ? "child.travel.lift" : "child.travel.train");
+        } else if (travelNotice == null && travel != null && travel.stop() != null) {
+            travelNotice = msg(travel.leader() == null ? "child.travel.platform" : "child.travel.boarding", travel.stop());
+        } else if (travelNotice == null && child == null && travel != null) {
+            travelNotice = msg(travel.leader() == null || following == null ? "child.travel.waiting" : "child.travel.landing");
+        }
+        var life = new ChildPanel.Life(age, child != null ? child.blockPosition()
+                : travel != null ? BlockPos.of(travel.position()) : home == null ? null : BlockPos.of(home.position()),
+            child != null ? child.level().dimension().location().toString()
+                : travel != null ? travel.dimension() : home == null ? "" : home.dimension(),
             following == null ? "" : following.getGameProfile().getName(), nearby, locations, milestones,
-            home != null, record.parcel() != null, FamilyChildVoyage.available(), aboard,
-            notice != null && notice.expires() > now(player) ? notice.text() : null);
+            home != null, record.parcel() != null, FamilyChildVoyage.available(), aboard, record.gear().guard(), riding,
+            travelNotice);
         if (child != null) {
             var view = child.panelView(record, open);
-            ChildPanel.Activity activity = aboard ? ChildPanel.Activity.ABOARD
+            ChildPanel.Activity activity = aboard || riding ? ChildPanel.Activity.ABOARD
                 : errands.active(record.id()) ? ChildPanel.Activity.ERRAND : view.activity();
             return view.withLife(activity, life);
         }
@@ -339,7 +362,7 @@ public final class FamilyPlanning {
             stored.add(saved == null ? ItemStack.EMPTY : readPanelGear(player, saved));
         }
         ChildPanel.Activity activity = record.recoverUntil() > now(player) ? ChildPanel.Activity.RECOVERING
-            : !record.canWalk() && home != null ? ChildPanel.Activity.CRADLE : ChildPanel.Activity.AWAY;
+            : home != null && (record.recoverUntil() != 0 || !record.canWalk()) ? ChildPanel.Activity.CRADLE : ChildPanel.Activity.AWAY;
         return new ChildPanel.View(record.id(), open, true, record.name(), record.gear().health(), Gear.MAX_HEALTH,
             activity, ChildPanel.Mode.HOME, record.skin(), stored, List.of(), life);
     }
@@ -357,15 +380,19 @@ public final class FamilyPlanning {
         if (profile.skin() != skin) {
             ledger.commitChild(profile.withSkin(skin));
             child.setSkin(skin);
+            if (child.level() instanceof ServerLevel level) {
+                for (ServerPlayer viewer : level.getChunkSource().chunkMap.getPlayers(child.chunkPosition(), false)) {
+                    FamilyPlanningNetwork.sendChildSkin(viewer, child);
+                }
+            }
         }
         return 1;
     }
 
-    private int changePanelMode(FamilyChild child, boolean guard) throws IOException {
-        Gear gear = child.saveGear();
-        if (gear.guard() != guard) storeGear(child, new Gear(gear.health(), guard, gear.slots()));
-        child.requestReturn();
-        return 1;
+    private void playerStartsTracking(PlayerEvent.StartTracking event) {
+        if (event.getEntity() instanceof ServerPlayer viewer && event.getTarget() instanceof FamilyChild child && child.skin().custom()) {
+            FamilyPlanningNetwork.sendChildSkin(viewer, child);
+        }
     }
 
     static void saveChildGear(FamilyChild child) {
@@ -771,7 +798,7 @@ public final class FamilyPlanning {
 
     private FamilyChild interactiveChild(ServerPlayer player, UUID id) {
         FamilyChild child = children.nearby(id, player);
-        return child != null && !player.isSpectator() && canCare(player, id) && !FamilyChildVoyage.aboard(child) ? child : null;
+        return child != null && !player.isSpectator() && canCare(player, id) && !child.isPassenger() ? child : null;
     }
 
     private int walk(ServerPlayer player, UUID id) throws IOException {
@@ -786,24 +813,35 @@ public final class FamilyPlanning {
         if (profile.recoverUntil() > now(player)) return denied(player, "child.follow.recovering");
         FamilyChild child = children.live(id);
         if (child == null) return denied(player, "child.follow.not_present");
+        var travel = ledger.travel(id);
+        if (travel != null && travel.ride() != null && child.level() == player.level()
+                && child.distanceToSqr(player) <= 36 && CradleAccess.allowed(player, player.blockPosition())) {
+            var vehicle = FamilyTransit.locate(player.serverLevel(), travel.ride());
+            if (vehicle == null || !FamilyTransit.withLeader(vehicle, player)
+                    && FamilyTransit.stop(vehicle, id, child.position()) == null) return denied(player, "child.follow.aboard");
+            ledger.commitTravel(profile.withGear(child.saveGear()), travel.leader(player.getUUID()));
+            return 1;
+        }
         var result = child.requestWalk(player);
         if (result != FamilyChild.FollowResult.ACCEPTED) {
             return denied(player, "child.follow." + result.name().toLowerCase(Locale.ROOT));
         }
-        if (fromPanel) {
-            Gear gear = child.saveGear();
-            if (gear.guard()) storeGear(child, new Gear(gear.health(), false, gear.slots()));
-        }
-        rememberWalk(id);
+        rememberWalk(player, id, child);
         statusNotices.remove(player.getUUID());
         if (!fromPanel) player.sendSystemMessage(msg("child.walking"));
         return 1;
     }
 
-    private void rememberWalk(UUID id) throws IOException {
+    private void rememberWalk(ServerPlayer player, UUID id, FamilyChild child) throws IOException {
         Child record = ledger.child(id);
-        Child updated = record.withMilestone(Milestone.FIRST_WALK);
-        if (updated != record) ledger.commitChild(updated);
+        var previous = ledger.travel(id);
+        var travel = previous == null ? FamilyChildren.travelAt(child, player.getUUID())
+            : previous.leader(player.getUUID()).at(child.level().dimension().location().toString(), child.blockPosition());
+        if (!FamilyChild.safeFamilyGround(player.serverLevel(), child.blockPosition())) {
+            if (previous != null) travel = previous.leader(player.getUUID());
+            else travel = new FamilyLedger.Travel(record.home().dimension(), record.home().position(), player.getUUID());
+        }
+        ledger.commitTravel(record.withGear(child.saveGear()).withMilestone(Milestone.FIRST_WALK), travel);
     }
 
     private int room(ServerPlayer player, UUID id, String raw) throws IOException {
@@ -819,13 +857,23 @@ public final class FamilyPlanning {
                 || !(player.pick(5, 0, false) instanceof BlockHitResult hit)
                 || hit.getType() != net.minecraft.world.phys.HitResult.Type.BLOCK) return denied(player, "room.unavailable");
         FamilyChild live = children.live(id);
-        if (live != null && FamilyChildVoyage.aboard(live)) return denied(player, "room.unavailable");
+        if (live != null && live.isPassenger()) return denied(player, "room.unavailable");
         BlockPos position = switch (place) {
             case PLAY, YARD -> hit.getBlockPos().above();
             case BED, GARDEN -> hit.getBlockPos();
         };
-        if (!FamilyHome.canAssign(player, record, place, position)) return denied(player, "room.unavailable");
-        ledger.commitChild(record.withPlaces(record.places().with(place, position)));
+        if (FamilyHome.canAssign(player, record, place, position)) {
+            ledger.commitChild(record.withPlaces(record.places().with(place, position)));
+        } else {
+            var travel = ledger.travel(id);
+            if (live == null || travel == null || !player.serverLevel().dimension().location().toString().equals(travel.dimension())
+                    || live.level() != player.level() || live.distanceToSqr(player) > 36
+                    || (place != FamilyHome.Place.GARDEN && place != FamilyHome.Place.PLAY)
+                    || FamilyHome.usable(player, BlockPos.of(travel.position()), place, position) == null) {
+                return denied(player, "room.unavailable");
+            }
+            ledger.commitTravel(record, travel.place(place, position));
+        }
         postStatus(player, "room.saved");
         return 1;
     }
@@ -840,15 +888,23 @@ public final class FamilyPlanning {
         return 1;
     }
 
-    private int callChild(ServerPlayer player, UUID id) {
+    private int callChild(ServerPlayer player, UUID id) throws IOException {
         if (!canCare(player, id) || player.isSpectator()) return denied(player, "child.unavailable");
         Child profile = ledger.child(id);
         if (!profile.canWalk()) return denied(player, "child.follow.infant");
         if (profile.recoverUntil() > now(player)) return denied(player, "child.follow.recovering");
-        var result = children.callToGuardian(profile, player);
+        if (profile.recoverUntil() != 0) return denied(player, "child.follow.at_cradle");
+        var travel = ledger.travel(id);
+        if (travel != null && (travel.ride() != null || travel.stop() != null
+                && (!player.serverLevel().dimension().location().toString().equals(travel.dimension())
+                    || player.distanceToSqr(BlockPos.of(travel.position()).getCenter()) > 16 * 16))) {
+            return denied(player, "child.travel.collect_at_stop");
+        }
+        var result = children.callToGuardian(profile, player, true);
         if (result != FamilyChild.FollowResult.ACCEPTED) {
             return denied(player, "child.follow." + result.name().toLowerCase(Locale.ROOT));
         }
+        rememberWalk(player, id, children.live(id));
         errands.cancel(id, children);
         postStatus(player, "child.called");
         return 1;
@@ -876,11 +932,24 @@ public final class FamilyPlanning {
         return 1;
     }
 
-    private int sendHome(ServerPlayer player, UUID id) {
+    private int sendHome(ServerPlayer player, UUID id) throws IOException {
+        return settleChild(player, id, false);
+    }
+
+    private int settleChild(ServerPlayer player, UUID id, boolean roam) throws IOException {
         FamilyChild child = interactiveChild(player, id);
         if (child == null) return denied(player, "child.unavailable");
-        child.requestReturn();
-        player.sendSystemMessage(msg("child.returning"));
+        if (!FamilyChild.safeFamilyGround(player.serverLevel(), child.blockPosition())
+                || !CradleAccess.allowed(player, child.blockPosition())) return denied(player, "child.wait.unsafe");
+        var previous = ledger.travel(id);
+        var travel = previous == null ? FamilyChildren.travelAt(child, null)
+            : previous.waiting().at(player.serverLevel().dimension().location().toString(), child.blockPosition());
+        ledger.commitTravel(ledger.child(id).withGear(child.saveGear()), roam ? travel.roam() : travel);
+        errands.cancel(id, children);
+        child.setHome(child.blockPosition());
+        if (roam) child.roamHere();
+        else child.requestReturn();
+        postStatus(player, roam ? "child.roam.ready" : "child.wait.ready");
         return 1;
     }
 
@@ -905,6 +974,7 @@ public final class FamilyPlanning {
             player.sendSystemMessage(msg("child.played", childName(profile)));
         }
         child.playWith(player);
+        ballGame.start(child, player);
         return 1;
     }
 
@@ -919,12 +989,17 @@ public final class FamilyPlanning {
         String slot = ChildEquipment.slot(child, held);
         if (slot == null || requiredSlot != null && !requiredSlot.equals(slot)) return denied(player, "child.equip.invalid");
         Gear gear = child.saveGear();
-        if (gear.slots().containsKey(slot)) return denied(player, "child.equip.occupied");
-        var slots = new HashMap<>(gear.slots());
         int count = slot.equals(ChildEquipment.FOOD) ? held.getCount() : 1;
+        String previous = gear.slots().get(slot);
+        if (previous != null && (requiredSlot == null || count != held.getCount())) {
+            return denied(player, "child.equip.occupied");
+        }
+        ItemStack returned = ChildEquipment.decode(player.registryAccess(), previous);
+        var slots = new HashMap<>(gear.slots());
         slots.put(slot, held.copyWithCount(count).save(player.registryAccess()).getAsString());
         storeGear(child, new Gear(gear.health(), gear.guard(), slots));
-        held.shrink(count);
+        if (returned.isEmpty()) held.shrink(count);
+        else player.setItemInHand(InteractionHand.MAIN_HAND, returned);
         player.sendSystemMessage(msg("child.equip.ready"));
         return 1;
     }
@@ -1249,6 +1324,7 @@ public final class FamilyPlanning {
     }
 
     private void serverTick(ServerTickEvent.Post event) {
+        ballGame.tick(event.getServer(), children);
         if (ledger == null) return;
         if (event.getServer().getTickCount() % FamilyChildren.UPDATE_INTERVAL == 0) {
             children.tick(event.getServer(), ledger);
@@ -1281,6 +1357,7 @@ public final class FamilyPlanning {
     private void serverStopping(ServerStoppingEvent event) {
         flush();
         errands.clear();
+        ballGame.clear();
         children.clear();
         ledger = null;
         offers.clear();

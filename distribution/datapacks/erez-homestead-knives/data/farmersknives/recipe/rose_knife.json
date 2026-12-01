@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": {
+    "item": "farmersdelight:golden_knife"
+  },
+  "addition": {
+    "item": "progression_reborn:rose_ingot"
+  },
+  "result": {
+    "id": "farmersknives:rose_knife"
+  },
+  "template": {
+    "item": "progression_reborn:rose_upgrade_smithing_template"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "farmersknives:rose_knife"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "progression_reborn:rose_ingot"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "progression_reborn:rose_upgrade_smithing_template"
+    }
+  ]
+}

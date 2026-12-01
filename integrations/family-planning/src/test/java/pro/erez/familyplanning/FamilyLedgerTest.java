@@ -179,7 +179,7 @@ public final class FamilyLedgerTest {
         ledger.flush();
         check(Files.readString(file).contains("\"version\": 1"), "Opening and closing without changes preserves the rollback file");
         ledger.commitPlan(OWNER, existing);
-        check(Files.readString(file).contains("\"version\":3"), "A durable change writes schema 3");
+        check(Files.readString(file).contains("\"version\":4"), "A durable change writes schema 4");
         FamilyLedger reopened = FamilyLedger.open(file);
         check(reopened.get(OWNER).equals(existing) && reopened.get(OTHER_PLAYER).equals(oldPending)
                 && reopened.child(existingChild).equals(child), "Reopening the migrated ledger does not migrate twice");

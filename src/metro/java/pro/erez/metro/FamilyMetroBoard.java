@@ -36,8 +36,26 @@ final class FamilyMetroBoard {
 
     static TextDisplay update(ServerLevel level, MetroTrain.Stop platform, String trainName, Component status,
                               Component detail) {
-        var wall = platform.rail().relative(platform.platformSide(), 7)
-                .relative(platform.assemblyDirection().getOpposite(), platform.targetDirection() ? 3 : 5).above(3);
+        return update(level, platform, trainName, status, detail, 3);
+    }
+
+    static BlockPos wallAt(MetroTrain.Stop platform, int height) {
+        return platform.rail().relative(platform.platformSide(), 7)
+                .relative(platform.assemblyDirection().getOpposite(), platform.targetDirection() ? 3 : 5).above(height);
+    }
+
+    static TextDisplay update(ServerLevel level, MetroTrain.Stop platform, String trainName, Component status,
+                              Component detail, int height) {
+        return update(level, platform, trainName, status, detail, height, "М2");
+    }
+
+    static TextDisplay update(ServerLevel level, MetroTrain.Stop platform, String trainName, Component status,
+                              Component detail, int height, String line) {
+        return update(level, platform, trainName, status, detail, wallAt(platform, height), line);
+    }
+
+    static TextDisplay update(ServerLevel level, MetroTrain.Stop platform, String trainName, Component status,
+                              Component detail, BlockPos wall, String line) {
         var facing = platform.platformSide().getOpposite();
         var position = Vec3.atBottomCenterOf(wall).add(Vec3.atLowerCornerOf(facing.getNormal()).scale(0.56));
         BlockPos anchor = BlockPos.containing(position);
@@ -51,7 +69,7 @@ final class FamilyMetroBoard {
         if (display == null) return null;
 
         var text = Component.empty();
-        appendLine(text, Component.literal("М2  ·  " + platform.name())
+        appendLine(text, Component.literal(line + "  ·  " + platform.name())
                 .withStyle(style -> style.withColor(TITLE_COLOR).withBold(true)));
         appendLine(text, Component.literal(trainName).withStyle(style -> style.withColor(TRAIN_COLOR)));
         appendLine(text, status);

@@ -31,8 +31,8 @@ final class FamilyChildErrands {
         if (!record.canCare(actor.getUUID())) return Result.UNAVAILABLE;
         if (jobs.containsKey(id)) return Result.BUSY;
         if (record.parcel() != null) return collect(actor, record, ledger);
-        BlockPos crop = record.places().get(FamilyHome.Place.GARDEN);
-        if (!record.canHelp() || !child.canRunErrand() || !FamilyHome.canAssign(actor, record, FamilyHome.Place.GARDEN, crop)) {
+        BlockPos crop = cropAt(actor, record, ledger.travel(id));
+        if (!record.canHelp() || !child.canRunErrand() || crop == null) {
             return Result.UNAVAILABLE;
         }
         var state = actor.serverLevel().getBlockState(crop);
@@ -59,7 +59,7 @@ final class FamilyChildErrands {
             if (child != null && actor != null && !actor.isSpectator() && actor.level() == child.level()
                     && record != null && record.canCare(actor.getUUID()) && now < job.expires()
                     && child.onErrand() && child.canRunErrand()
-                    && FamilyHome.canAssign(actor, record, FamilyHome.Place.GARDEN, job.crop())) {
+                    && job.crop().equals(cropAt(actor, record, ledger.travel(record.id())))) {
                 if (record.parcel() == null) {
                     if (child.distanceToSqr(job.stand().getBottomCenter()) > 1.1) continue;
                     if (harvest(actor, child, record, job.crop(), ledger) && child.requestErrand(actor, job.delivery())) continue;
@@ -78,7 +78,7 @@ final class FamilyChildErrands {
 
     private boolean harvest(ServerPlayer actor, FamilyChild child, Child record, BlockPos crop, FamilyLedger ledger) throws IOException {
         var level = actor.serverLevel();
-        if (!crop.equals(record.places().get(FamilyHome.Place.GARDEN)) || !level.mayInteract(actor, crop)) return false;
+        if (!crop.equals(cropAt(actor, record, ledger.travel(record.id()))) || !level.mayInteract(actor, crop)) return false;
         var state = level.getBlockState(crop);
         if (!(state.getBlock() instanceof CropBlock plant) || !plant.isMaxAge(state)) return false;
         Produce produce = state.is(Blocks.CARROTS) ? Produce.CARROT : state.is(Blocks.POTATOES) ? Produce.POTATO : null;
@@ -92,6 +92,17 @@ final class FamilyChildErrands {
         }
         child.swing(net.minecraft.world.InteractionHand.MAIN_HAND);
         return true;
+    }
+
+    private static BlockPos cropAt(ServerPlayer actor, Child record, FamilyLedger.Travel travel) {
+        if (travel != null && travel.garden() != null
+                && actor.serverLevel().dimension().location().toString().equals(travel.dimension())) {
+            var crop = BlockPos.of(travel.garden());
+            if (actor.distanceToSqr(crop.getCenter()) <= 36 && actor.serverLevel().hasChunkAt(crop)
+                    && FamilyHome.usable(actor, BlockPos.of(travel.position()), FamilyHome.Place.GARDEN, crop) != null) return crop;
+        }
+        var homeCrop = record.places().get(FamilyHome.Place.GARDEN);
+        return FamilyHome.canAssign(actor, record, FamilyHome.Place.GARDEN, homeCrop) ? homeCrop : null;
     }
 
     private Result collect(ServerPlayer actor, Child record, FamilyLedger ledger) throws IOException {

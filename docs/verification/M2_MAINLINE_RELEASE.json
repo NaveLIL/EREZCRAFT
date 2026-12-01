@@ -1,0 +1,193 @@
+{
+  "passed": true,
+  "release": "EREZCRAFT Metro 0.1.3",
+  "date": "2026-11-28",
+  "dimension": "minecraft:overworld",
+  "releaseStartup": {
+    "installed": true,
+    "sha256": "a935baaae46f16f11186286ca0954c74471a9fe50228a506293d5638205feb4f",
+    "preflight": "M2 stage=READY planCells=534801 chunks=302/302 blocked=0 written=0 matched=0 fault= trains=[] lifts=[unavailable, unavailable]",
+    "service": "M2 stage=RUNNING planCells=534801 chunks=302/0 blocked=0 written=487254 matched=47547 fault= trains=[387677b0-b782-4cb0-b15e-c28483ed73ce arrivals=1 last=Семейный дом · Отправление next=- speed=0.00, 9061b459-d31f-4cff-a95d-2d1c9b77dce5 arrivals=1 last=Бункер · Отправление next=- speed=0.00] lifts=[floor=0 y=75.0, floor=0 y=67.0]",
+    "previousLines": {
+      "legacy": "built=true train=1de6348a-bd29-4a1d-8ff4-a0ef89d8e8a6 station=NS01 destination=COAST trips=674 nextDeparture=56340858 gameTime=58136366 name=Рубеж",
+      "m1": "build=complete train=e77512ea-7aae-4db5-8a30-9e19a94a401f station=NS01 destination=null trips=2",
+      "mainline": "M2 stage=IDLE planCells=0 chunks=0/0 blocked=0 written=0 matched=0 fault= trains=[] lifts=[unavailable, unavailable]"
+    },
+    "healthy": true
+  },
+  "entrances": {
+    "family": [
+      -788,
+      73,
+      3014
+    ],
+    "bunker": [
+      -95,
+      65,
+      1597
+    ]
+  },
+  "railY": -16,
+  "centerlineXOffsetBlocks": 16,
+  "survey": {
+    "columns": 302,
+    "cells": 534801,
+    "unknownChunks": [],
+    "overlapsOldProtectedCells": [],
+    "foreignBlockEntities": [],
+    "nonTerrain": []
+  },
+  "dedicated": {
+    "passed": true,
+    "candidateSha": "37353236ff77b5d868a7a70bb6e3ee98f5e97fbd7b9e90a116df3232596f7468",
+    "syntheticExistingConstructionRejected": "M2 stage=FAILED planCells=534666 chunks=302/302 blocked=1 written=0 matched=0 fault= trains=[] lifts=[unavailable, unavailable]\r",
+    "surveyed": "M2 stage=READY planCells=534666 chunks=302/302 blocked=0 written=0 matched=0 fault= trains=[] lifts=[unavailable, unavailable]\r",
+    "warm": "M2 stage=RUNNING planCells=534666 chunks=302/0 blocked=0 written=228668 matched=305998 fault= trains=[9bec4bb5-d225-4737-a30d-71ab58a8a869 arrivals=3 last=?????? � ?????? next=- speed=0.00, c6af9362-95ef-469d-8c62-ddc4604c2676 arrivals=3 last=??? � ?????? next=- speed=0.00] lifts=[floor=0 y=75.0, floor=0 y=67.0]\r",
+    "liftsLower": "lifts=[floor=1 y=-11.0, floor=1 y=-11.0]",
+    "liftsSurface": "lifts=[floor=0 y=75.0, floor=0 y=67.0]",
+    "cold": "M2 stage=RUNNING planCells=0 chunks=0/0 blocked=0 written=0 matched=0 fault= trains=[9bec4bb5-d225-4737-a30d-71ab58a8a869 arrivals=5 last=???????? ??? � ???????? next=- speed=0.00, c6af9362-95ef-469d-8c62-ddc4604c2676 arrivals=5 last=?????? � ???????? next=- speed=0.00] lifts=[floor=0 y=75.0, floor=0 y=67.0]\r",
+    "releaseDifference": "Surface entrance stairs only, build footprint checked on production"
+  },
+  "production": {
+    "liftRoundTrip": [
+      "M2 stage=RUNNING planCells=534801 chunks=302/0 blocked=0 written=487254 matched=47547 fault= trains=[387677b0-b782-4cb0-b15e-c28483ed73ce arrivals=1 last=Семейный дом · Отправление next=- speed=0.00, 9061b459-d31f-4cff-a95d-2d1c9b77dce5 arrivals=1 last=Бункер · Отправление next=- speed=0.00] lifts=[floor=0 y=75.0, floor=0 y=67.0]",
+      "M2 stage=RUNNING planCells=534801 chunks=302/0 blocked=0 written=487254 matched=47547 fault= trains=[387677b0-b782-4cb0-b15e-c28483ed73ce arrivals=1 last=Семейный дом · Отправление next=Бункер · Прибытие speed=0.32, 9061b459-d31f-4cff-a95d-2d1c9b77dce5 arrivals=1 last=Бункер · Отправление next=Семейный дом · Прибытие speed=0.31] lifts=[floor=1 y=-11.0, floor=1 y=-11.0]",
+      "M2 stage=RUNNING planCells=534801 chunks=302/0 blocked=0 written=487254 matched=47547 fault= trains=[387677b0-b782-4cb0-b15e-c28483ed73ce arrivals=1 last=Семейный дом · Отправление next=Бункер · Прибытие speed=0.77, 9061b459-d31f-4cff-a95d-2d1c9b77dce5 arrivals=1 last=Бункер · Отправление next=Семейный дом · Прибытие speed=0.77] lifts=[floor=0 y=75.0, floor=0 y=67.0]"
+    ],
+    "boards": [
+      "Text Display has the following entity data: '{\"text\":\"\",\"extra\":[\"  \",{\"text\":\"М2  ·  Семейный дом · Прибытие\",\"color\":\"#A2E6D6\",\"bold\":true},\"  \",\"\\\\n\",\"  \",{\"text\":\"Магистраль М2\",\"color\":\"#EEF3F7\"},\"  \",\"\\\\n\",\"  \",{\"text\":\"Ожидайте поезд\",\"color\":\"#9DECC7\"},\"  \",\"\\\\n\",\"  \",\"Семейный дом ↔ Бункер\",\"  \"]}'",
+      "Text Display has the following entity data: '{\"text\":\"\",\"extra\":[\"  \",{\"text\":\"М2  ·  Семейный дом · Отправление\",\"color\":\"#A2E6D6\",\"bold\":true},\"  \",\"\\\\n\",\"  \",{\"text\":\"М2 · 01\",\"color\":\"#EEF3F7\"},\"  \",\"\\\\n\",\"  \",{\"text\":\"Посадка\",\"color\":\"#9DECC7\"},\"  \",\"\\\\n\",\"  \",\"Семейный дом ↔ Бункер\",\"  \"]}'",
+      "Text Display has the following entity data: '{\"text\":\"\",\"extra\":[\"  \",{\"text\":\"М2  ·  Бункер · Прибытие\",\"color\":\"#A2E6D6\",\"bold\":true},\"  \",\"\\\\n\",\"  \",{\"text\":\"Магистраль М2\",\"color\":\"#EEF3F7\"},\"  \",\"\\\\n\",\"  \",{\"text\":\"Ожидайте поезд\",\"color\":\"#9DECC7\"},\"  \",\"\\\\n\",\"  \",\"Бункер ↔ Семейный дом\",\"  \"]}'",
+      "Text Display has the following entity data: '{\"text\":\"\",\"extra\":[\"  \",{\"text\":\"М2  ·  Бункер · Отправление\",\"color\":\"#A2E6D6\",\"bold\":true},\"  \",\"\\\\n\",\"  \",{\"text\":\"М2 · 02\",\"color\":\"#EEF3F7\"},\"  \",\"\\\\n\",\"  \",{\"text\":\"Посадка\",\"color\":\"#9DECC7\"},\"  \",\"\\\\n\",\"  \",\"Бункер ↔ Семейный дом\",\"  \"]}'"
+    ],
+    "enrouteBoards": [
+      "Text Display has the following entity data: '{\"text\":\"\",\"extra\":[\"  \",{\"text\":\"М2  ·  Семейный дом · Прибытие\",\"color\":\"#A2E6D6\",\"bold\":true},\"  \",\"\\\\n\",\"  \",{\"text\":\"М2 · 02\",\"color\":\"#EEF3F7\"},\"  \",\"\\\\n\",\"  \",{\"text\":\"В пути\",\"color\":\"#9DECC7\"},\"  \",\"\\\\n\",\"  \",\"До платформы 615 бл.\",\"  \"]}'",
+      "Text Display has the following entity data: '{\"text\":\"\",\"extra\":[\"  \",{\"text\":\"М2  ·  Бункер · Прибытие\",\"color\":\"#A2E6D6\",\"bold\":true},\"  \",\"\\\\n\",\"  \",{\"text\":\"М2 · 01\",\"color\":\"#EEF3F7\"},\"  \",\"\\\\n\",\"  \",{\"text\":\"В пути\",\"color\":\"#9DECC7\"},\"  \",\"\\\\n\",\"  \",\"До платформы 620 бл.\",\"  \"]}'"
+    ],
+    "positionsAfterBothTurnouts": {
+      "01": [
+        [
+          -102.5,
+          -15.0,
+          1547.5000004768372
+        ],
+        [
+          -102.5,
+          -15.0,
+          1563.4999998807907
+        ],
+        [
+          -102.5,
+          -15.0,
+          1579.5000002384186
+        ]
+      ],
+      "02": [
+        [
+          -778.5,
+          -15.0,
+          3011.5
+        ],
+        [
+          -778.5,
+          -15.0,
+          3027.5
+        ],
+        [
+          -778.5,
+          -15.0,
+          3043.499999642372
+        ]
+      ]
+    },
+    "arrivals": [
+      "[03:15:27] [Server thread/INFO] [pr.er.me.M2Mainline/]: М2 · 02 reached Семейный дом · Прибытие on the M2 mainline (arrival 2)",
+      "[03:15:27] [Server thread/INFO] [pr.er.me.M2Mainline/]: М2 · 01 reached Бункер · Прибытие on the M2 mainline (arrival 2)",
+      "[03:16:02] [Server thread/INFO] [pr.er.me.M2Mainline/]: М2 · 02 reached Дом · Оборот on the M2 mainline (arrival 3)",
+      "[03:16:03] [Server thread/INFO] [pr.er.me.M2Mainline/]: М2 · 01 reached Бункер · Оборот on the M2 mainline (arrival 3)",
+      "[03:16:23] [Server thread/INFO] [pr.er.me.M2Mainline/]: М2 · 02 reached Семейный дом · Отправление on the M2 mainline (arrival 4)",
+      "[03:16:24] [Server thread/INFO] [pr.er.me.M2Mainline/]: М2 · 01 reached Бункер · Отправление on the M2 mainline (arrival 4)",
+      "[03:18:56] [Server thread/INFO] [pr.er.me.M2Mainline/]: М2 · 02 reached Бункер · Прибытие on the M2 mainline (arrival 5)",
+      "[03:18:56] [Server thread/INFO] [pr.er.me.M2Mainline/]: М2 · 01 reached Семейный дом · Прибытие on the M2 mainline (arrival 5)"
+    ],
+    "saved": {
+      "oldProtectedBlockCount": 137731,
+      "legacyBlocksSha256": "fb4c13b6075a9ddc756a794f718d4194aa6a554b834a935be047cfa1833ddc52",
+      "otherTrains": [
+        "e77512ea-7aae-4db5-8a30-9e19a94a401f",
+        "e15401d6-e8aa-4824-a5ca-3791dae17b28"
+      ],
+      "mainline": {
+        "9061b459-d31f-4cff-a95d-2d1c9b77dce5": {
+          "cars": 3,
+          "two_cabs": true,
+          "cycle": true,
+          "paused": false,
+          "schedule": [
+            "Семейный дом · Прибытие",
+            "Дом · Оборот",
+            "Семейный дом · Отправление",
+            "Бункер · Прибытие",
+            "Бункер · Оборот",
+            "Бункер · Отправление"
+          ],
+          "dwell": [
+            20,
+            5,
+            20,
+            20,
+            5,
+            20
+          ],
+          "graph": "ff4a19c6-bbcb-47c4-acc3-5cb64889609f",
+          "currentEntry": 3
+        },
+        "387677b0-b782-4cb0-b15e-c28483ed73ce": {
+          "cars": 3,
+          "two_cabs": true,
+          "cycle": true,
+          "paused": false,
+          "schedule": [
+            "Семейный дом · Прибытие",
+            "Дом · Оборот",
+            "Семейный дом · Отправление",
+            "Бункер · Прибытие",
+            "Бункер · Оборот",
+            "Бункер · Отправление"
+          ],
+          "dwell": [
+            20,
+            5,
+            20,
+            20,
+            5,
+            20
+          ],
+          "graph": "ff4a19c6-bbcb-47c4-acc3-5cb64889609f",
+          "currentEntry": 0
+        }
+      },
+      "arrivals": [
+        5,
+        5
+      ],
+      "samples": {
+        "dividerSouth": "minecraft:polished_tuff",
+        "dividerDiagonal": "minecraft:tuff_bricks",
+        "dividerNorth": "minecraft:polished_tuff",
+        "familyLift": "create:elevator_pulley",
+        "bunkerLift": "create:elevator_pulley",
+        "familyStair": "minecraft:polished_andesite_stairs",
+        "bunkerStair": "minecraft:polished_andesite_stairs"
+      },
+      "oldSingleTrackPresentInCreate": false
+    }
+  },
+  "previousSingleTrackNote": "Controller reported the same 674 trips with pending COAST destination before and after deployment. The Create registry after the drive contains no train with that controller UUID; the last departure recorded by the controller was over 1.7 million game ticks before deployment.",
+  "plannedRestart": {
+    "warnedInGame": true,
+    "saveAllFlushBeforeStop": true,
+    "oldProcessStoppedByContainerTimeout": true,
+    "postStartHealth": "healthy"
+  }
+}

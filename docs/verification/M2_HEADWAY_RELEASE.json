@@ -1,0 +1,64 @@
+{
+  "release": "0.1.8",
+  "date": "2026-11-28",
+  "sha256": "7583b55d4a17f8652a59fcefdad0982a2a2878abc08a461b0bd29466ca12d7f5",
+  "baseline": {
+    "productionArrivalLogRecords": 105,
+    "typicalHeadwaysSeconds": [
+      [
+        701,
+        706
+      ],
+      [
+        881,
+        886
+      ]
+    ]
+  },
+  "stand": {
+    "observationsTicks": [
+      [
+        0,
+        0,
+        15900
+      ],
+      [
+        13519,
+        2381,
+        15900
+      ],
+      [
+        12677,
+        1611,
+        14288
+      ],
+      [
+        14289,
+        0,
+        14288
+      ],
+      [
+        14288,
+        0,
+        14288
+      ]
+    ],
+    "rate": "Sprint completed with 559 ticks per second, or 1,79 ms per tick",
+    "service": "Through M2 RUNNING cells=0 written=0 conflicts=0 progress=0/0 served=16 fault= lifts=[floor=0 y=74.0, floor=0 y=74.0, floor=0 y=86.0, floor=0 y=66.0, floor=0 y=67.0]\r"
+  },
+  "standAfterRestart": {
+    "headway": "M2 headway target=714s gap=714s hold=0s corrections=2 reference=c6af9362-95ef-469d-8c62-ddc4604c2676",
+    "trains": "M2 stage=RUNNING planCells=0 chunks=0/0 blocked=0 written=0 matched=0 fault= trains=[9bec4bb5-d225-4737-a30d-71ab58a8a869 arrivals=90 last=????? � ? ?????? next=????????? ????? � ? ?????? speed=0.77 crew=true/true, c6af9362-95ef-469d-8c62-ddc4604c2676 arrivals=89 last=?????? ??????? � ? ????? next=???? ???? � ? ????? speed=0.77 crew=true/true"
+  },
+  "production": {
+    "otherModsVerified": 113,
+    "train": "М2 · 01",
+    "observedHeadwayTicks": 13683,
+    "holdTicks": 2217,
+    "targetTicks": 15900,
+    "arrivedAfterTurnaround": "[06:33:48] [Server thread/INFO] [pr.er.me.M2Mainline/]: М2 · 01 reached Городской спавн · К дачам on the EREZ metro (arrival 113)",
+    "health": true,
+    "controller": "M2 headway target=795s gap=684s hold=110s corrections=1 reference=387677b0-b782-4cb0-b15e-c28483ed73ce",
+    "service": "M2 stage=RUNNING planCells=0 chunks=0/0 blocked=0 written=0 matched=0 fault= trains=[387677b0-b782-4cb0-b15e-c28483ed73ce arrivals=113 last=Городской спавн · К дачам next=- speed=0.00 crew=true/true, 9061b459-d31f-4cff-a95d-2d1c9b77dce5 arrivals=112 last=Дача Кизи · К спавну next=Дачный участок · К спавну speed=-0.70 crew=true/true] lifts=[floor=2 y=58.0, floor=0 y=67.0]"
+  }
+}

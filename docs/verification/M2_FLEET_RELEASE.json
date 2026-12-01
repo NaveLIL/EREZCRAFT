@@ -1,0 +1,56 @@
+{
+  "release": "0.1.9",
+  "date": "2026-11-28",
+  "artifactSha256": "9cb0d0c4ac86c130e383bdeee54292a849c29a52b3d2be365625e45dbe27d2ee",
+  "stand": {
+    "ticks": 132000,
+    "arrivalsPerNewTrain": [
+      55,
+      55
+    ],
+    "bothCrewsAfterRestart": 4,
+    "lastEightHeadwaysSeconds": [
+      513.25,
+      442.2,
+      442.2,
+      431.0,
+      514.35,
+      396.4,
+      442.2,
+      416.0
+    ],
+    "meanHeadwaySeconds": 449.7
+  },
+  "production": {
+    "otherModsVerified": 113,
+    "commissioningVolumesClear": [
+      1175,
+      1175
+    ],
+    "launchHeadwaysSeconds": {
+      "03": 412,
+      "04": 413
+    },
+    "boardsAllDirectionsChecked": 14,
+    "request": "M2 fleet=4 pending=false Four trains in service",
+    "fleet": "M2 fleet=4 pending=false Four trains in service",
+    "trains": "M2 stage=RUNNING planCells=0 chunks=0/0 blocked=0 written=0 matched=0 fault= trains=[387677b0-b782-4cb0-b15e-c28483ed73ce arrivals=137 last=Дача Кизи · К спавну next=Дачный участок · К спавну speed=0.00 crew=true/true, 9061b459-d31f-4cff-a95d-2d1c9b77dce5 arrivals=138 last=Старый участок · К дачам next=Бункер · Отправление speed=0.77 crew=true/true, 75697f66-ea43-408d-a27f-8bb98fbfad19 arrivals=4 last=Спавн · К спавну next=- speed=0.00 crew=true/true, 4fb41401-0282-4e19-bd46-057007448d57 arrivals=3 last=Дачный участок · К дачам next=- speed=0.00 crew=true/true] lifts=[floor=2 y=58.0, floor=0 y=67.0]",
+    "stations": "М2 · Основной мир\nДача Кизи → Дачный участок → Семейный дом → Бункер → Старый участок → Спавн → Городской спавн\nНа платформе проверь направление и время прибытия на табло. Лифты ведут к выходам.",
+    "liveBoard": "Text Display has the following entity data: '{\"text\":\"\",\"extra\":[\"  \",{\"text\":\"М2  ·  Семейный дом · Отправление\",\"color\":\"#A2E6D6\",\"bold\":true},\"  \",\"\\\\n\",\"  \",{\"text\":\"М2 · 01\",\"color\":\"#EEF3F7\"},\"  \",\"\\\\n\",\"  \",\"Прибытие ≈ 4 мин\",\"  \",\"\\\\n\",\"  \",\"К Городскому спавну\",\"  \"]}'",
+    "boards": "Test passed, count: 14",
+    "newTrainStations": {
+      "04": [
+        "Бункер · Отправление",
+        "Дачный участок · К дачам",
+        "Семейный дом · Прибытие"
+      ],
+      "03": [
+        "Бункер · Прибытие",
+        "Семейный дом · Отправление",
+        "Спавн · К спавну",
+        "Старый участок · К спавну"
+      ]
+    },
+    "healthy": true
+  }
+}

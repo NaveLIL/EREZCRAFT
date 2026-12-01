@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {"item": "interstice:rimacaris_shell"},
+    {"item": "minecraft:leather"},
+    {"item": "minecraft:string"}
+  ],
+  "result": {"id": "interstice:rimacaris_boot_lining", "count": 1}
+}

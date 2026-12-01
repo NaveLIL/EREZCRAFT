@@ -70,7 +70,9 @@ public final class FamilyChildScreen extends Screen {
         int halfWidth = (panelWidth - 28) / 2;
         actionButton("play", ChildPanel.Action.PLAY, left + 12, top + 134, halfWidth);
         skin = addRenderableWidget(CycleButton.<ChildPanel.Skin>builder(value -> label("skin." + value.key()))
-            .withValues(ChildPanel.Skin.values()).withInitialValue(panel.skin())
+            .withValues(java.util.Arrays.stream(ChildPanel.Skin.values())
+                .filter(value -> !value.custom() || FamilyPlanningClient.hasCustomChildSkins()).toList())
+            .withInitialValue(panel.skin())
             .create(left + 16 + halfWidth, top + 134, halfWidth, 20, label("skin"),
                 (button, value) -> send(ChildPanel.Action.SKIN, ChildPanel.Slot.MAINHAND, value)));
         outfitButtons.add(skin);
@@ -83,7 +85,7 @@ public final class FamilyChildScreen extends Screen {
         routineButton("yard", ChildPanel.Action.SET_YARD, 110, false, halfWidth);
         routineButton("garden", ChildPanel.Action.SET_GARDEN, 110, true, halfWidth);
         routineButton("errand", ChildPanel.Action.GARDEN, 134, false, halfWidth);
-        routineButton("safe_return", ChildPanel.Action.SAFE_RETURN, 134, true, halfWidth);
+        routineButton("roam", ChildPanel.Action.ROAM, 134, true, halfWidth);
         call = addRenderableWidget(Button.builder(label("routine.call"), ignored -> {
             if (minecraft != null && minecraft.getConnection() != null) {
                 minecraft.getConnection().sendCommand("familyplanning call " + panel.child());
@@ -117,15 +119,15 @@ public final class FamilyChildScreen extends Screen {
     private void updateButtons() {
         if (home == null) return;
         var life = panel.life();
-        boolean nearby = life.nearby() && !life.aboard();
+        boolean nearby = life.nearby() && !life.aboard() && !life.transit();
         for (var widget : outfitButtons) {
             widget.visible = !routine;
             widget.active = nearby;
         }
         home.active = nearby && panel.mode() != ChildPanel.Mode.HOME;
-        boolean followsYou = panel.mode() == ChildPanel.Mode.FOLLOW && minecraft != null && minecraft.player != null
+        boolean followsYou = minecraft != null && minecraft.player != null
             && life.leader().equals(minecraft.player.getGameProfile().getName());
-        follow.active = nearby && !followsYou;
+        follow.active = (nearby || life.nearby() && life.transit()) && !followsYou;
         String followHint = life.aboard() ? "child.follow.aboard"
             : !life.hasHome() ? "child.follow.home_missing"
             : life.age() == ChildPanel.Age.INFANT ? "child.follow.infant"
@@ -134,19 +136,21 @@ public final class FamilyChildScreen extends Screen {
             : followsYou ? "panel.follow.active"
             : !life.leader().isEmpty() ? "panel.follow.handoff" : null;
         follow.setTooltip(followHint == null ? null : Tooltip.create(Component.translatable(FamilyPlanning.ID + "." + followHint)));
-        guard.active = nearby && panel.mode() != ChildPanel.Mode.GUARD;
+        guard.active = nearby;
+        guard.setMessage(label(life.guard() ? "guard_on" : "guard"));
         equipmentTab.active = routine;
         routineTab.active = !routine;
         skin.setValue(panel.skin());
-        call.visible = routine && panel.activity() == ChildPanel.Activity.AWAY && life.hasHome()
-            && life.age() != ChildPanel.Age.INFANT && !life.aboard();
+        call.visible = routine && !life.nearby() && life.hasHome() && life.age() != ChildPanel.Age.INFANT
+            && panel.activity() != ChildPanel.Activity.CRADLE && panel.activity() != ChildPanel.Activity.RECOVERING
+            && !life.aboard() && !life.transit();
         call.active = call.visible;
         for (var entry : routineButtons.entrySet()) {
             Button button = entry.getValue();
-            button.visible = routine && (entry.getKey() != ChildPanel.Action.SAFE_RETURN || !call.visible);
+            button.visible = routine && (entry.getKey() != ChildPanel.Action.ROAM || !call.visible);
             button.active = switch (entry.getKey()) {
-                case SET_BED, SET_PLAY, SET_YARD, SET_GARDEN -> life.hasHome() && !life.aboard();
-                case SAFE_RETURN -> life.hasHome() && life.age() != ChildPanel.Age.INFANT && !life.aboard();
+                case SET_BED, SET_PLAY, SET_YARD, SET_GARDEN -> life.hasHome() && !life.aboard() && !life.transit();
+                case ROAM -> nearby && panel.mode() != ChildPanel.Mode.ROAM;
                 case GARDEN -> nearby && (life.parcel() || (life.age() == ChildPanel.Age.HELPER && (life.places() & 8) != 0));
                 case BOARD -> nearby && life.voyageAvailable();
                 case LAND -> life.voyageAvailable() && life.aboard();

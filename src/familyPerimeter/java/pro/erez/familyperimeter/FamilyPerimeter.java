@@ -46,6 +46,7 @@ public final class FamilyPerimeter {
 
     private void start(ServerStartedEvent event) {
         var server = event.getServer();
+        QuarryDefense.start(server);
         var file = server.getWorldPath(LevelResource.ROOT).resolve(ID + ".json");
         if (!Files.isRegularFile(file)) return;
         try {
@@ -56,10 +57,13 @@ public final class FamilyPerimeter {
     }
 
     private void stop(ServerStoppingEvent event) {
+        QuarryDefense.stop(event.getServer());
         if (site != null && site.level.getServer() == event.getServer()) site = null;
     }
 
     private void supplyTauon(ServerTickEvent.Post event) {
+        QuarryDefense.supply(event.getServer());
+        if (site != null && site.level.getGameTime() % 20 == 0) FamilyArtillery.activate(site.level);
         if (site != null && site.plan.tauonReserves() && event.getServer() == site.level.getServer()
                 && site.level.getGameTime() % 5 == 0) {
             TauonSupply.refill(site.level, site.plan, access());
@@ -68,7 +72,8 @@ public final class FamilyPerimeter {
 
     public static boolean manages(BlockEntityTurretBaseNT turret) {
         return turret.getLevel() instanceof ServerLevel
-                && (turret.getPersistentData().getBoolean("erez_family_turret") || configured(turret));
+                && (turret.getPersistentData().getBoolean("erez_family_turret")
+                    || turret.getPersistentData().hasUUID("erez_cottage_owner") || configured(turret));
     }
 
     private static boolean configured(BlockEntityTurretBaseNT turret) {
@@ -76,10 +81,23 @@ public final class FamilyPerimeter {
     }
 
     public static boolean permits(BlockEntityTurretBaseNT turret, Entity entity) {
+        if (turret.getPersistentData().hasUUID("erez_cottage_owner")) {
+            if (site == null || !site.mode.armed || turret.getLevel() != site.level || !turret.isOn
+                    || !(entity instanceof LivingEntity living) || !living.isAlive() || living.level() != site.level) return false;
+            var family = access();
+            var owner = turret.getPersistentData().getUUID("erez_cottage_owner");
+            var cottage = FamilyClaim.at(site.level, owner, turret.getBlockPos());
+            return family != null && cottage != null && cottage.contains(living.blockPosition(), cottage.profileIndex())
+                    && eligible(family, living) && eligible(cottage, living);
+        }
         if (!configured(turret) || !site.mode.armed || !(entity instanceof LivingEntity living) || !living.isAlive()
                 || living.level() != site.level || !site.plan.inside(living.blockPosition())) return false;
         var access = access();
         if (access == null || !access.contains(turret.getBlockPos()) || !access.contains(living.blockPosition())) return false;
+        return eligible(access, living);
+    }
+
+    static boolean eligible(FamilyClaim.Access access, LivingEntity living) {
         if (living instanceof Player player) {
             return !player.isCreative() && !player.isSpectator() && !access.mayPass(player.getUUID());
         }
@@ -88,6 +106,12 @@ public final class FamilyPerimeter {
 
     private static FamilyClaim.Access access() {
         return FamilyClaim.resolve(site.level, site.plan.owner());
+    }
+
+    static FamilyClaim.Access artilleryAccess(BlockEntityTurretBaseNT gun) {
+        if (site == null || !site.mode.armed || gun.getLevel() != site.level) return null;
+        var access = access();
+        return access != null && access.contains(gun.getBlockPos()) ? access : null;
     }
 
     private static boolean owner(CommandSourceStack source) {
@@ -101,6 +125,11 @@ public final class FamilyPerimeter {
     }
 
     private void commands(RegisterCommandsEvent event) {
+        event.getDispatcher().register(Commands.literal("erezquarrydefense")
+                .requires(source -> source.hasPermission(4))
+                .then(Commands.literal("status").executes(context -> QuarryDefense.status(context.getSource())))
+                .then(Commands.literal("arm").executes(context -> QuarryDefense.arm(context.getSource(), true)))
+                .then(Commands.literal("disarm").executes(context -> QuarryDefense.arm(context.getSource(), false))));
         event.getDispatcher().register(Commands.literal("erezwall")
                 .requires(FamilyPerimeter::owner)
                 .then(Commands.literal("status").executes(context -> status(context.getSource())))

@@ -1,0 +1,207 @@
+{
+  "sequence": 73,
+  "new_roots": 24,
+  "total_roots": 99,
+  "local_dedicated_warm_and_cold": true,
+  "local_stand_tick_samples": {
+    "profile": "stand-wmhlmypy",
+    "phase": "warm",
+    "bootSeconds": 119.33,
+    "peakPrivateCommit": 5332172800,
+    "msPerTick": [
+      {
+        "mean": 2.8,
+        "p50": 2.7,
+        "p95": 3.6,
+        "p99": 7.5
+      },
+      {
+        "mean": 2.7,
+        "p50": 2.6,
+        "p95": 3.4,
+        "p99": 4.0
+      },
+      {
+        "mean": 2.4,
+        "p50": 2.4,
+        "p95": 2.9,
+        "p99": 3.1
+      }
+    ],
+    "forcedTestChunks": 10,
+    "players": 0
+  },
+  "synthetic_world_upgraded_from_72": {
+    "passed": true,
+    "prior_world": "stand-o81tsbs8",
+    "anchors": {
+      "8 8 8": "create_connected:copycat_board",
+      "10 8 8": "copycats:copycat_board",
+      "12 8 8": "farm_and_charm:stove",
+      "14 8 8": "candlelight:table",
+      "8 8 10": "createdeco:corner_pearl_brick_wall",
+      "10 8 10": "ae2:controller"
+    },
+    "spark_background_profiler_disabled": true
+  },
+  "native": {
+    "loadedModIds": 82,
+    "verifiedBakedModels": 3,
+    "verifiedBakedModelsAfterReload": 3,
+    "resourceReload": true,
+    "placedBlocks": 6,
+    "worldSaved": true,
+    "heapLimitBytes": 6442450944,
+    "heapEndUsedBytes": 4474417584,
+    "chunkTravel": true,
+    "passed": true
+  },
+  "installer": {
+    "optimization_config_verified": true,
+    "passed": true,
+    "update": {
+      "checked": 389,
+      "quarantined": 0,
+      "releaseId": "techmagic-0-1-0-alpha-73-homestead-exploration",
+      "repaired": 18
+    }
+  },
+  "catalog": {
+    "promoted": true,
+    "sequence": 73,
+    "already_active": false,
+    "passed": true,
+    "public_https_verified": true,
+    "signatures_verified": true,
+    "files": 389,
+    "client_jars": 225,
+    "unchanged_files": 371,
+    "catalogSha256": "f3e94323582c1b3dd5ad5e74a87861d6209083a3c219485e6192d1ee17257b15",
+    "manifestSha256": "288b7a8f021c0cbfa89aacda03cbadfa7250f65a6dfa14b312af024fc848110a"
+  },
+  "launcher": {
+    "passed": true,
+    "version": "0.4.17",
+    "sequence": 18,
+    "sha256": "5e0507a7ac7db6fcdfdba44416916ca150dead66585c2ca57af952e66bde88dd",
+    "size": 20151808,
+    "ed25519_verified": true,
+    "https_bytes_verified": true,
+    "site_assets_verified": true,
+    "private_key_transferred": false,
+    "site_only": false
+  },
+  "launcher_native": {
+    "architecture": "x86_64",
+    "catalog_verified": true,
+    "credentials_read": false,
+    "game_started": false,
+    "os": "windows",
+    "servers": 1,
+    "version": "0.4.17",
+    "webview_acknowledged": true,
+    "passed": true,
+    "modules": 225,
+    "pack": "alpha.73",
+    "aboutChecked": true,
+    "historyChecked": true
+  },
+  "launcher_updater": {
+    "passed": true,
+    "from": "0.4.16",
+    "to": "0.4.17",
+    "sequence": 18,
+    "sha256": "5e0507a7ac7db6fcdfdba44416916ca150dead66585c2ca57af952e66bde88dd",
+    "native_webview_acknowledged": true,
+    "signed_https_update": true
+  },
+  "network": {
+    "passed": true,
+    "routes": [
+      {
+        "route": "LAN",
+        "status": "ok",
+        "version": "1.21.1",
+        "players": 0
+      },
+      {
+        "route": "WAN",
+        "status": "ok",
+        "version": "1.21.1",
+        "players": 0
+      }
+    ],
+    "after_catalog_promotion": true
+  },
+  "health": {
+    "passed": true,
+    "startedAt": "2026-11-29T22:30:07.511509581Z",
+    "elapsed_seconds": 91.5,
+    "samples": [
+      {
+        "online": 0,
+        "target_ticks_per_second": 20.0,
+        "average_ms_per_tick": 24.9,
+        "restart_count": 0,
+        "memory_events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        }
+      },
+      {
+        "online": 0,
+        "target_ticks_per_second": 20.0,
+        "average_ms_per_tick": 26.9,
+        "restart_count": 0,
+        "memory_events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        }
+      },
+      {
+        "online": 0,
+        "target_ticks_per_second": 20.0,
+        "average_ms_per_tick": 22.8,
+        "restart_count": 0,
+        "memory_events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        }
+      }
+    ],
+    "lithium_config_applied": true,
+    "spark_diagnostics_available": true,
+    "spark_background_profiler_disabled": true
+  },
+  "production_server": {
+    "installed": true,
+    "healthy": true,
+    "bridge_running": true,
+    "datapack_enabled": true,
+    "lithium_config_applied": true,
+    "copycats_migration_disabled": true,
+    "structure_layout_optimizer_loaded": true,
+    "template_pool_weights_preserved": true,
+    "spark_background_profiler_disabled": true,
+    "jars": 235,
+    "unchanged_jars": 219,
+    "manifestSha256": "288b7a8f021c0cbfa89aacda03cbadfa7250f65a6dfa14b312af024fc848110a",
+    "startedAt": "2026-11-29T22:30:07.511509581Z",
+    "online": 0
+  },
+  "online_before_restart": 0,
+  "server_jars_added": 16,
+  "client_jars_added": 16
+}

@@ -1,0 +1,103 @@
+{
+  "release": "0.1.10",
+  "date": "2026-11-28",
+  "artifactSha256": "fccbe5296a1cc61c8b2c5a189e1a43721f8fe9ab5f5af30bf102d14ed5150f6a",
+  "otherModsVerified": 113,
+  "pavilions": {
+    "stations": {
+      "home": {
+        "total": 223,
+        "change": 222,
+        "conflicts": []
+      },
+      "bunker": {
+        "total": 162,
+        "change": 162,
+        "conflicts": []
+      },
+      "old": {
+        "total": 171,
+        "change": 171,
+        "conflicts": []
+      },
+      "spawn": {
+        "total": 153,
+        "change": 153,
+        "conflicts": []
+      },
+      "city": {
+        "total": 162,
+        "change": 162,
+        "conflicts": []
+      },
+      "dacha": {
+        "total": 171,
+        "change": 171,
+        "conflicts": []
+      },
+      "kizya": {
+        "total": 171,
+        "change": 171,
+        "conflicts": []
+      }
+    },
+    "verified": {
+      "home": {
+        "total": 223,
+        "change": 0,
+        "conflicts": []
+      },
+      "bunker": {
+        "total": 162,
+        "change": 0,
+        "conflicts": []
+      },
+      "old": {
+        "total": 171,
+        "change": 0,
+        "conflicts": []
+      },
+      "spawn": {
+        "total": 153,
+        "change": 0,
+        "conflicts": []
+      },
+      "city": {
+        "total": 162,
+        "change": 0,
+        "conflicts": []
+      },
+      "dacha": {
+        "total": 171,
+        "change": 0,
+        "conflicts": []
+      },
+      "kizya": {
+        "total": 171,
+        "change": 0,
+        "conflicts": []
+      }
+    },
+    "signs": "Test passed, count: 7\n",
+    "temporaryChunksReleased": 18
+  },
+  "surfaceIndicators": {
+    "home": "minecraft:polished_tuff",
+    "bunker": "minecraft:verdant_froglight",
+    "old": "minecraft:verdant_froglight",
+    "spawn": "minecraft:verdant_froglight",
+    "city": "minecraft:verdant_froglight",
+    "dacha": "minecraft:verdant_froglight",
+    "kizya": "minecraft:verdant_froglight"
+  },
+  "liveLiftTest": {
+    "street": "M2 stage=RUNNING planCells=0 chunks=0/0 blocked=0 written=0 matched=0 fault= trains=[387677b0-b782-4cb0-b15e-c28483ed73ce arrivals=208 last=Городской спавн · Оборот next=- speed=0.00 crew=true/true, 9061b459-d31f-4cff-a95d-2d1c9b77dce5 arrivals=205 last=Дачный участок · К дачам next=- speed=0.00 crew=true/true, 75697f66-ea43-408d-a27f-8bb98fbfad19 arrivals=74 last=Бункер · Отправление next=Семейный дом · Прибытие speed=-0.77 crew=true/true, 4fb41401-0282-4e19-bd46-057007448d57 arrivals=73 last=Бункер · Прибытие next=Старый участок · К спавну speed=-0.72 crew=true/true] lifts=[floor=0 y=75.0, floor=0 y=67.0]",
+    "upperActive": "Test passed",
+    "platform": "M2 stage=RUNNING planCells=0 chunks=0/0 blocked=0 written=0 matched=0 fault= trains=[387677b0-b782-4cb0-b15e-c28483ed73ce arrivals=208 last=Городской спавн · Оборот next=- speed=0.00 crew=true/true, 9061b459-d31f-4cff-a95d-2d1c9b77dce5 arrivals=205 last=Дачный участок · К дачам next=Дача Кизи · К дачам speed=0.77 crew=true/true, 75697f66-ea43-408d-a27f-8bb98fbfad19 arrivals=74 last=Бункер · Отправление next=Семейный дом · Прибытие speed=-0.77 crew=true/true, 4fb41401-0282-4e19-bd46-057007448d57 arrivals=74 last=Старый участок · К спавну next=- speed=0.00 crew=true/true] lifts=[floor=1 y=-11.0, floor=0 y=67.0]",
+    "platformActive": "Test passed",
+    "upperInactive": "Test passed",
+    "restored": "M2 stage=RUNNING planCells=0 chunks=0/0 blocked=0 written=0 matched=0 fault= trains=[387677b0-b782-4cb0-b15e-c28483ed73ce arrivals=208 last=Городской спавн · Оборот next=Городской спавн · К дачам speed=-0.70 crew=true/true, 9061b459-d31f-4cff-a95d-2d1c9b77dce5 arrivals=205 last=Дачный участок · К дачам next=Дача Кизи · К дачам speed=0.77 crew=true/true, 75697f66-ea43-408d-a27f-8bb98fbfad19 arrivals=75 last=Семейный дом · Прибытие next=- speed=0.00 crew=true/true, 4fb41401-0282-4e19-bd46-057007448d57 arrivals=74 last=Старый участок · К спавну next=Спавн · К спавну speed=-0.77 crew=true/true] lifts=[floor=2 y=58.0, floor=0 y=67.0]",
+    "healthy": true,
+    "saved": "Saving the game (this may take a moment!)\nSaved the game"
+  }
+}

@@ -4,7 +4,7 @@ license="Apache-2.0"
 
 [[mods]]
 modId="erez_family_planning"
-version="0.8.0"
+version="0.10.0"
 displayName="EREZ Family Planning"
 authors="EREZ Dev"
 description="Optional private family planning, birth, recovery and a cradle for Couples Mod."
@@ -41,6 +41,13 @@ side="CLIENT"
 modId="smartbrainlib"
 type="required"
 versionRange="[1.16.11]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.erez_family_planning]]
+modId="create"
+type="required"
+versionRange="[6.0.10,6.1)"
 ordering="AFTER"
 side="BOTH"
 
